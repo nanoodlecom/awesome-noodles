@@ -32,6 +32,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Exploded check, disassembly-audited](exploded-check.md) | [`graphs/exploded-check.noodle-graph.json`](../graphs/exploded-check.noodle-graph.json) | defaults in graph |
 | [Feeling check, emotion-audited](feeling-check.md) | [`graphs/feeling-check.noodle-graph.json`](../graphs/feeling-check.noodle-graph.json) | defaults in graph |
 | [Field check, field-audited](field-check.md) | [`graphs/field-check.noodle-graph.json`](../graphs/field-check.noodle-graph.json) | defaults in graph |
+| [Float check, buoyancy-audited](float-check.md) | [`graphs/float-check.noodle-graph.json`](../graphs/float-check.noodle-graph.json) | defaults in graph |
 | [Focus check, depth-of-field-audited](focus-check.md) | [`graphs/focus-check.noodle-graph.json`](../graphs/focus-check.noodle-graph.json) | defaults in graph |
 | [Fridge to feast](fridge-to-feast.md) | [`graphs/fridge-to-feast.noodle-graph.json`](../graphs/fridge-to-feast.noodle-graph.json) | needs Fridge photo |
 | [Gear check, transmission-audited](gear-check.md) | [`graphs/gear-check.noodle-graph.json`](../graphs/gear-check.noodle-graph.json) | defaults in graph |
