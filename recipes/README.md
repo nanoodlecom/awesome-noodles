@@ -24,6 +24,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Clip to comic, order-checked](clip-to-comic.md) | [`graphs/clip-to-comic.noodle-graph.json`](../graphs/clip-to-comic.noodle-graph.json) | needs Clip |
 | [Clock check, time-audited](clock-check.md) | [`graphs/clock-check.noodle-graph.json`](../graphs/clock-check.noodle-graph.json) | defaults in graph |
 | [A composer that watches your film](composer-watches-your-film.md) | [`graphs/composer-watches-your-film.noodle-graph.json`](../graphs/composer-watches-your-film.noodle-graph.json) | defaults in graph |
+| [Contour check, gradient-audited](contour-check.md) | [`graphs/contour-check.noodle-graph.json`](../graphs/contour-check.noodle-graph.json) | defaults in graph |
 | [Cover version, lyric-checked](cover-version.md) | [`graphs/cover-version.noodle-graph.json`](../graphs/cover-version.noodle-graph.json) | defaults in graph |
 | [Cube net check, fold-audited](cube-net-check.md) | [`graphs/cube-net-check.noodle-graph.json`](../graphs/cube-net-check.noodle-graph.json) | defaults in graph |
 | [Cutaway check, interior-audited](cutaway-check.md) | [`graphs/cutaway-check.noodle-graph.json`](../graphs/cutaway-check.noodle-graph.json) | defaults in graph |
