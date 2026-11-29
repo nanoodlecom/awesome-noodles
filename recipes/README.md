@@ -85,6 +85,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Sheet music check, measure-audited](sheet-music-check.md) | [`graphs/sheet-music-check.noodle-graph.json`](../graphs/sheet-music-check.noodle-graph.json) | defaults in graph |
 | [Shutter check, exposure-audited](shutter-check.md) | [`graphs/shutter-check.noodle-graph.json`](../graphs/shutter-check.noodle-graph.json) | defaults in graph |
 | [Spot the difference, diff-checked](spot-the-difference.md) | [`graphs/spot-the-difference.noodle-graph.json`](../graphs/spot-the-difference.noodle-graph.json) | defaults in graph |
+| [Spring check, Hooke-audited](spring-check.md) | [`graphs/spring-check.noodle-graph.json`](../graphs/spring-check.noodle-graph.json) | defaults in graph |
 | [Squint test, two-distance-checked](squint-test.md) | [`graphs/squint-test.noodle-graph.json`](../graphs/squint-test.noodle-graph.json) | defaults in graph |
 | [Stack check, support-audited](stack-check.md) | [`graphs/stack-check.noodle-graph.json`](../graphs/stack-check.noodle-graph.json) | defaults in graph |
 | [Stereo check, disparity-audited](stereo-check.md) | [`graphs/stereo-check.noodle-graph.json`](../graphs/stereo-check.noodle-graph.json) | defaults in graph |
