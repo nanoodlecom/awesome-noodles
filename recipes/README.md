@@ -104,6 +104,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Trajectory check, ballistic-audited](trajectory-check.md) | [`graphs/trajectory-check.noodle-graph.json`](../graphs/trajectory-check.noodle-graph.json) | defaults in graph |
 | [Tree-ring check, growth-audited](tree-ring-check.md) | [`graphs/tree-ring-check.noodle-graph.json`](../graphs/tree-ring-check.noodle-graph.json) | defaults in graph |
 | [Turnaround check, viewpoint-audited](turnaround-check.md) | [`graphs/turnaround-check.noodle-graph.json`](../graphs/turnaround-check.noodle-graph.json) | defaults in graph |
+| [Vanish check, trace-audited](vanish-check.md) | [`graphs/vanish-check.noodle-graph.json`](../graphs/vanish-check.noodle-graph.json) | defaults in graph |
 | [Venn check, logic-audited](venn-check.md) | [`graphs/venn-check.noodle-graph.json`](../graphs/venn-check.noodle-graph.json) | defaults in graph |
 | [Weave check, parity-audited](weave-check.md) | [`graphs/weave-check.noodle-graph.json`](../graphs/weave-check.noodle-graph.json) | defaults in graph |
 | [Word square check, transpose-audited](word-square-check.md) | [`graphs/word-square-check.noodle-graph.json`](../graphs/word-square-check.noodle-graph.json) | defaults in graph |
