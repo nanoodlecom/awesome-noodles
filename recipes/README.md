@@ -36,6 +36,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Falloff check, inverse-square-audited](falloff-check.md) | [`graphs/falloff-check.noodle-graph.json`](../graphs/falloff-check.noodle-graph.json) | defaults in graph |
 | [Feeling check, emotion-audited](feeling-check.md) | [`graphs/feeling-check.noodle-graph.json`](../graphs/feeling-check.noodle-graph.json) | defaults in graph |
 | [Field check, field-audited](field-check.md) | [`graphs/field-check.noodle-graph.json`](../graphs/field-check.noodle-graph.json) | defaults in graph |
+| [Fingerprint check, topology-audited](fingerprint-check.md) | [`graphs/fingerprint-check.noodle-graph.json`](../graphs/fingerprint-check.noodle-graph.json) | defaults in graph |
 | [Fingerspell check, handshape-audited](fingerspell-check.md) | [`graphs/fingerspell-check.noodle-graph.json`](../graphs/fingerspell-check.noodle-graph.json) | defaults in graph |
 | [Float check, buoyancy-audited](float-check.md) | [`graphs/float-check.noodle-graph.json`](../graphs/float-check.noodle-graph.json) | defaults in graph |
 | [Focus check, depth-of-field-audited](focus-check.md) | [`graphs/focus-check.noodle-graph.json`](../graphs/focus-check.noodle-graph.json) | defaults in graph |
