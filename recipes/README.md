@@ -29,6 +29,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Cover version, lyric-checked](cover-version.md) | [`graphs/cover-version.noodle-graph.json`](../graphs/cover-version.noodle-graph.json) | defaults in graph |
 | [Cube net check, fold-audited](cube-net-check.md) | [`graphs/cube-net-check.noodle-graph.json`](../graphs/cube-net-check.noodle-graph.json) | defaults in graph |
 | [Cutaway check, interior-audited](cutaway-check.md) | [`graphs/cutaway-check.noodle-graph.json`](../graphs/cutaway-check.noodle-graph.json) | defaults in graph |
+| [Cycloid check, rolling-audited](cycloid-check.md) | [`graphs/cycloid-check.noodle-graph.json`](../graphs/cycloid-check.noodle-graph.json) | defaults in graph |
 | [Diffusion check, square-root-audited](diffusion-check.md) | [`graphs/diffusion-check.noodle-graph.json`](../graphs/diffusion-check.noodle-graph.json) | defaults in graph |
 | [Droste check, recursion-audited](droste-check.md) | [`graphs/droste-check.noodle-graph.json`](../graphs/droste-check.noodle-graph.json) | defaults in graph |
 | [Edit with references](edit-with-references.md) | [`graphs/edit-with-references.noodle-graph.json`](../graphs/edit-with-references.noodle-graph.json) | needs Main photo, Reference 1 · outfit, Reference 2 · accessory, Reference 3 · companion |
