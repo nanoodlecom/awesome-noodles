@@ -79,6 +79,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Photo to scene mesh](photo-to-scene-mesh.md) | [`graphs/photo-to-scene-mesh.noodle-graph.json`](../graphs/photo-to-scene-mesh.noodle-graph.json) | needs Scene photo |
 | [Phyllotaxis check, golden-angle-audited](phyllotaxis-check.md) | [`graphs/phyllotaxis-check.noodle-graph.json`](../graphs/phyllotaxis-check.noodle-graph.json) | defaults in graph |
 | [Pictogram check, meaning-audited](pictogram-check.md) | [`graphs/pictogram-check.noodle-graph.json`](../graphs/pictogram-check.noodle-graph.json) | defaults in graph |
+| [Pulley check, advantage-audited](pulley-check.md) | [`graphs/pulley-check.noodle-graph.json`](../graphs/pulley-check.noodle-graph.json) | defaults in graph |
 | [Red reveal, channel-audited](red-reveal-check.md) | [`graphs/red-reveal-check.noodle-graph.json`](../graphs/red-reveal-check.noodle-graph.json) | defaults in graph |
 | [Refraction check, displacement-audited](refraction-check.md) | [`graphs/refraction-check.noodle-graph.json`](../graphs/refraction-check.noodle-graph.json) | defaults in graph |
 | [Relay drift, hop-checked](relay-drift.md) | [`graphs/relay-drift.noodle-graph.json`](../graphs/relay-drift.noodle-graph.json) | defaults in graph |
