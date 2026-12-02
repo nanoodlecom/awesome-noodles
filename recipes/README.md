@@ -33,6 +33,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Cycloid check, rolling-audited](cycloid-check.md) | [`graphs/cycloid-check.noodle-graph.json`](../graphs/cycloid-check.noodle-graph.json) | defaults in graph |
 | [Diffusion check, square-root-audited](diffusion-check.md) | [`graphs/diffusion-check.noodle-graph.json`](../graphs/diffusion-check.noodle-graph.json) | defaults in graph |
 | [Droste check, recursion-audited](droste-check.md) | [`graphs/droste-check.noodle-graph.json`](../graphs/droste-check.noodle-graph.json) | defaults in graph |
+| [Echo check, reflection-audited](echo-check.md) | [`graphs/echo-check.noodle-graph.json`](../graphs/echo-check.noodle-graph.json) | defaults in graph |
 | [Edit with references](edit-with-references.md) | [`graphs/edit-with-references.noodle-graph.json`](../graphs/edit-with-references.noodle-graph.json) | needs Main photo, Reference 1 · outfit, Reference 2 · accessory, Reference 3 · companion |
 | [Exploded check, disassembly-audited](exploded-check.md) | [`graphs/exploded-check.noodle-graph.json`](../graphs/exploded-check.noodle-graph.json) | defaults in graph |
 | [Falloff check, inverse-square-audited](falloff-check.md) | [`graphs/falloff-check.noodle-graph.json`](../graphs/falloff-check.noodle-graph.json) | defaults in graph |
