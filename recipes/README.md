@@ -28,6 +28,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [A composer that watches your film](composer-watches-your-film.md) | [`graphs/composer-watches-your-film.noodle-graph.json`](../graphs/composer-watches-your-film.noodle-graph.json) | defaults in graph |
 | [Contour check, gradient-audited](contour-check.md) | [`graphs/contour-check.noodle-graph.json`](../graphs/contour-check.noodle-graph.json) | defaults in graph |
 | [Cover version, lyric-checked](cover-version.md) | [`graphs/cover-version.noodle-graph.json`](../graphs/cover-version.noodle-graph.json) | defaults in graph |
+| [Cradle check, transfer-audited](cradle-check.md) | [`graphs/cradle-check.noodle-graph.json`](../graphs/cradle-check.noodle-graph.json) | defaults in graph |
 | [Cube net check, fold-audited](cube-net-check.md) | [`graphs/cube-net-check.noodle-graph.json`](../graphs/cube-net-check.noodle-graph.json) | defaults in graph |
 | [Cutaway check, interior-audited](cutaway-check.md) | [`graphs/cutaway-check.noodle-graph.json`](../graphs/cutaway-check.noodle-graph.json) | defaults in graph |
 | [Cycloid check, rolling-audited](cycloid-check.md) | [`graphs/cycloid-check.noodle-graph.json`](../graphs/cycloid-check.noodle-graph.json) | defaults in graph |
