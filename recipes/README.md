@@ -74,6 +74,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Paint mix check, colour-algebra-audited](paint-mix-check.md) | [`graphs/paint-mix-check.noodle-graph.json`](../graphs/paint-mix-check.noodle-graph.json) | defaults in graph |
 | [Paint through music, round-trip](paint-through-music.md) | [`graphs/paint-through-music.noodle-graph.json`](../graphs/paint-through-music.noodle-graph.json) | defaults in graph |
 | [Palette transplant, re-measured](palette-transplant.md) | [`graphs/palette-transplant.noodle-graph.json`](../graphs/palette-transplant.noodle-graph.json) | defaults in graph |
+| [Permanence check, occlusion-audited](permanence-check.md) | [`graphs/permanence-check.noodle-graph.json`](../graphs/permanence-check.noodle-graph.json) | defaults in graph |
 | [Perspective check, convergence-audited](perspective-check.md) | [`graphs/perspective-check.noodle-graph.json`](../graphs/perspective-check.noodle-graph.json) | defaults in graph |
 | [Pet portrait, likeness-checked](pet-portrait-studio.md) | [`graphs/pet-portrait-studio.noodle-graph.json`](../graphs/pet-portrait-studio.noodle-graph.json) | needs Pet photo |
 | [Photo to 3D splat](photo-to-3d-splat.md) | [`graphs/photo-to-3d-splat.noodle-graph.json`](../graphs/photo-to-3d-splat.noodle-graph.json) | needs Object photo |
