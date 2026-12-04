@@ -9,6 +9,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 
 | Recipe | Graph | Inputs |
 | --- | --- | --- |
+| [Abacus check, carry-audited](abacus-check.md) | [`graphs/abacus-check.noodle-graph.json`](../graphs/abacus-check.noodle-graph.json) | defaults in graph |
 | [Act it out, motion-checked](act-it-out.md) | [`graphs/act-it-out.noodle-graph.json`](../graphs/act-it-out.noodle-graph.json) | defaults in graph |
 | [ADetailer finisher](adetailer-finisher.md) | [`graphs/adetailer-finisher.noodle-graph.json`](../graphs/adetailer-finisher.noodle-graph.json) | needs Portrait |
 | [Anamorphosis check, squeeze-audited](anamorphosis-check.md) | [`graphs/anamorphosis-check.noodle-graph.json`](../graphs/anamorphosis-check.noodle-graph.json) | defaults in graph |
