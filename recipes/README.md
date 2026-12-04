@@ -72,6 +72,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Moon phase check, sun-law-audited](moon-phase-check.md) | [`graphs/moon-phase-check.noodle-graph.json`](../graphs/moon-phase-check.noodle-graph.json) | defaults in graph |
 | [Morse check, duration-audited](morse-check.md) | [`graphs/morse-check.noodle-graph.json`](../graphs/morse-check.noodle-graph.json) | defaults in graph |
 | [Negative space check, figure-ground-audited](negative-space-check.md) | [`graphs/negative-space-check.noodle-graph.json`](../graphs/negative-space-check.noodle-graph.json) | defaults in graph |
+| [Nonogram check, clue-audited](nonogram-check.md) | [`graphs/nonogram-check.noodle-graph.json`](../graphs/nonogram-check.noodle-graph.json) | defaults in graph |
 | [One photo, whole campaign](one-photo-whole-campaign.md) | [`graphs/one-photo-whole-campaign.noodle-graph.json`](../graphs/one-photo-whole-campaign.noodle-graph.json) | needs Product photo |
 | [Paint mix check, colour-algebra-audited](paint-mix-check.md) | [`graphs/paint-mix-check.noodle-graph.json`](../graphs/paint-mix-check.noodle-graph.json) | defaults in graph |
 | [Paint through music, round-trip](paint-through-music.md) | [`graphs/paint-through-music.noodle-graph.json`](../graphs/paint-through-music.noodle-graph.json) | defaults in graph |
