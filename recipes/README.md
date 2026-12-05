@@ -69,6 +69,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Mesh diet](mesh-diet.md) | [`graphs/mesh-diet.noodle-graph.json`](../graphs/mesh-diet.noodle-graph.json) | needs Object photo |
 | [Metamorphosis check, transformation-audited](metamorphosis-check.md) | [`graphs/metamorphosis-check.noodle-graph.json`](../graphs/metamorphosis-check.noodle-graph.json) | defaults in graph |
 | [Metro map, station-checked](metro-map-audit.md) | [`graphs/metro-map-audit.noodle-graph.json`](../graphs/metro-map-audit.noodle-graph.json) | defaults in graph |
+| [Minesweeper check, neighbour-count-audited](minesweeper-check.md) | [`graphs/minesweeper-check.noodle-graph.json`](../graphs/minesweeper-check.noodle-graph.json) | defaults in graph |
 | [Mirror check, reflection-audited](mirror-check.md) | [`graphs/mirror-check.noodle-graph.json`](../graphs/mirror-check.noodle-graph.json) | defaults in graph |
 | [Molecule check, valence-audited](molecule-check.md) | [`graphs/molecule-check.noodle-graph.json`](../graphs/molecule-check.noodle-graph.json) | defaults in graph |
 | [Moon phase check, sun-law-audited](moon-phase-check.md) | [`graphs/moon-phase-check.noodle-graph.json`](../graphs/moon-phase-check.noodle-graph.json) | defaults in graph |
