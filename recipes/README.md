@@ -21,6 +21,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Calendar check, weekday-audited](calendar-check.md) | [`graphs/calendar-check.noodle-graph.json`](../graphs/calendar-check.noodle-graph.json) | defaults in graph |
 | [Capillary check, rise-audited](capillary-check.md) | [`graphs/capillary-check.noodle-graph.json`](../graphs/capillary-check.noodle-graph.json) | defaults in graph |
 | [Character to rigged, skin-verified](character-to-rigged.md) | [`graphs/character-to-rigged.noodle-graph.json`](../graphs/character-to-rigged.noodle-graph.json) | defaults in graph |
+| [Checkers check, jump-audited](checkers-check.md) | [`graphs/checkers-check.noodle-graph.json`](../graphs/checkers-check.noodle-graph.json) | defaults in graph |
 | [Chladni check, mode-audited](chladni-check.md) | [`graphs/chladni-check.noodle-graph.json`](../graphs/chladni-check.noodle-graph.json) | defaults in graph |
 | [Chord check, pitch-audited](chord-check.md) | [`graphs/chord-check.noodle-graph.json`](../graphs/chord-check.noodle-graph.json) | defaults in graph |
 | [Circuit check, wiring-audited](circuit-check.md) | [`graphs/circuit-check.noodle-graph.json`](../graphs/circuit-check.noodle-graph.json) | defaults in graph |
