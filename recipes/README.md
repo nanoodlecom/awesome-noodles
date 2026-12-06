@@ -46,6 +46,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Fingerprint check, topology-audited](fingerprint-check.md) | [`graphs/fingerprint-check.noodle-graph.json`](../graphs/fingerprint-check.noodle-graph.json) | defaults in graph |
 | [Fingerspell check, handshape-audited](fingerspell-check.md) | [`graphs/fingerspell-check.noodle-graph.json`](../graphs/fingerspell-check.noodle-graph.json) | defaults in graph |
 | [Float check, buoyancy-audited](float-check.md) | [`graphs/float-check.noodle-graph.json`](../graphs/float-check.noodle-graph.json) | defaults in graph |
+| [Flow check, path-law-audited](flow-check.md) | [`graphs/flow-check.noodle-graph.json`](../graphs/flow-check.noodle-graph.json) | defaults in graph |
 | [Focus check, depth-of-field-audited](focus-check.md) | [`graphs/focus-check.noodle-graph.json`](../graphs/focus-check.noodle-graph.json) | defaults in graph |
 | [Fret check, tuning-audited](fret-check.md) | [`graphs/fret-check.noodle-graph.json`](../graphs/fret-check.noodle-graph.json) | defaults in graph |
 | [Fridge to feast](fridge-to-feast.md) | [`graphs/fridge-to-feast.noodle-graph.json`](../graphs/fridge-to-feast.noodle-graph.json) | needs Fridge photo |
