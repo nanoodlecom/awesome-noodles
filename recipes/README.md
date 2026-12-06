@@ -16,6 +16,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Balance check, torque-audited](balance-check.md) | [`graphs/balance-check.noodle-graph.json`](../graphs/balance-check.noodle-graph.json) | defaults in graph |
 | [Bar chart, number-checked](bar-chart-audit.md) | [`graphs/bar-chart-audit.noodle-graph.json`](../graphs/bar-chart-audit.noodle-graph.json) | defaults in graph |
 | [Bistable check, ambiguity-audited](bistable-check.md) | [`graphs/bistable-check.noodle-graph.json`](../graphs/bistable-check.noodle-graph.json) | defaults in graph |
+| [Blend check, camouflage-audited](blend-check.md) | [`graphs/blend-check.noodle-graph.json`](../graphs/blend-check.noodle-graph.json) | defaults in graph |
 | [Bookshelf next-read, phantom-checked](bookshelf-next-read.md) | [`graphs/bookshelf-next-read.noodle-graph.json`](../graphs/bookshelf-next-read.noodle-graph.json) | needs Shelf photo |
 | [Braille check, dot-audited](braille-check.md) | [`graphs/braille-check.noodle-graph.json`](../graphs/braille-check.noodle-graph.json) | defaults in graph |
 | [Calendar check, weekday-audited](calendar-check.md) | [`graphs/calendar-check.noodle-graph.json`](../graphs/calendar-check.noodle-graph.json) | defaults in graph |
