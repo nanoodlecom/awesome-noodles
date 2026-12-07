@@ -37,6 +37,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Cube net check, fold-audited](cube-net-check.md) | [`graphs/cube-net-check.noodle-graph.json`](../graphs/cube-net-check.noodle-graph.json) | defaults in graph |
 | [Cutaway check, interior-audited](cutaway-check.md) | [`graphs/cutaway-check.noodle-graph.json`](../graphs/cutaway-check.noodle-graph.json) | defaults in graph |
 | [Cycloid check, rolling-audited](cycloid-check.md) | [`graphs/cycloid-check.noodle-graph.json`](../graphs/cycloid-check.noodle-graph.json) | defaults in graph |
+| [Dewey check, decimal-audited](dewey-check.md) | [`graphs/dewey-check.noodle-graph.json`](../graphs/dewey-check.noodle-graph.json) | defaults in graph |
 | [Diffusion check, square-root-audited](diffusion-check.md) | [`graphs/diffusion-check.noodle-graph.json`](../graphs/diffusion-check.noodle-graph.json) | defaults in graph |
 | [Droste check, recursion-audited](droste-check.md) | [`graphs/droste-check.noodle-graph.json`](../graphs/droste-check.noodle-graph.json) | defaults in graph |
 | [Echo check, reflection-audited](echo-check.md) | [`graphs/echo-check.noodle-graph.json`](../graphs/echo-check.noodle-graph.json) | defaults in graph |
