@@ -73,6 +73,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Level check, level-audited](level-check.md) | [`graphs/level-check.noodle-graph.json`](../graphs/level-check.noodle-graph.json) | defaults in graph |
 | [Lights out check, toggle-audited](lights-out-check.md) | [`graphs/lights-out-check.noodle-graph.json`](../graphs/lights-out-check.noodle-graph.json) | defaults in graph |
 | [Lissajous check, ratio-audited](lissajous-check.md) | [`graphs/lissajous-check.noodle-graph.json`](../graphs/lissajous-check.noodle-graph.json) | defaults in graph |
+| [Luhn check, check-digit-audited](luhn-check.md) | [`graphs/luhn-check.noodle-graph.json`](../graphs/luhn-check.noodle-graph.json) | defaults in graph |
 | [Map colouring check, adjacency-audited](map-colouring-check.md) | [`graphs/map-colouring-check.noodle-graph.json`](../graphs/map-colouring-check.noodle-graph.json) | defaults in graph |
 | [Mastermind check, key-peg-audited](mastermind-check.md) | [`graphs/mastermind-check.noodle-graph.json`](../graphs/mastermind-check.noodle-graph.json) | defaults in graph |
 | [Maze run, solve-checked](maze-solve-audit.md) | [`graphs/maze-solve-audit.noodle-graph.json`](../graphs/maze-solve-audit.noodle-graph.json) | defaults in graph |
