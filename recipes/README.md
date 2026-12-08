@@ -68,6 +68,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Ishihara check, hue-only-audited](ishihara-check.md) | [`graphs/ishihara-check.noodle-graph.json`](../graphs/ishihara-check.noodle-graph.json) | defaults in graph |
 | [Kaleidoscope check, symmetry-audited](kaleidoscope-check.md) | [`graphs/kaleidoscope-check.noodle-graph.json`](../graphs/kaleidoscope-check.noodle-graph.json) | defaults in graph |
 | [Kanizsa check, illusion-audited](kanizsa-check.md) | [`graphs/kanizsa-check.noodle-graph.json`](../graphs/kanizsa-check.noodle-graph.json) | defaults in graph |
+| [Knight check, reach-audited](knight-check.md) | [`graphs/knight-check.noodle-graph.json`](../graphs/knight-check.noodle-graph.json) | defaults in graph |
 | [Knot check, crossing-audited](knot-check.md) | [`graphs/knot-check.noodle-graph.json`](../graphs/knot-check.noodle-graph.json) | defaults in graph |
 | [Lens check, projection-audited](lens-check.md) | [`graphs/lens-check.noodle-graph.json`](../graphs/lens-check.noodle-graph.json) | defaults in graph |
 | [Level check, level-audited](level-check.md) | [`graphs/level-check.noodle-graph.json`](../graphs/level-check.noodle-graph.json) | defaults in graph |
