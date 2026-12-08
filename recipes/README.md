@@ -41,6 +41,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Dewey check, decimal-audited](dewey-check.md) | [`graphs/dewey-check.noodle-graph.json`](../graphs/dewey-check.noodle-graph.json) | defaults in graph |
 | [Diffusion check, square-root-audited](diffusion-check.md) | [`graphs/diffusion-check.noodle-graph.json`](../graphs/diffusion-check.noodle-graph.json) | defaults in graph |
 | [DNA check, reverse-complement-audited](dna-check.md) | [`graphs/dna-check.noodle-graph.json`](../graphs/dna-check.noodle-graph.json) | defaults in graph |
+| [Domino check, matching-chain-audited](domino-check.md) | [`graphs/domino-check.noodle-graph.json`](../graphs/domino-check.noodle-graph.json) | defaults in graph |
 | [Droste check, recursion-audited](droste-check.md) | [`graphs/droste-check.noodle-graph.json`](../graphs/droste-check.noodle-graph.json) | defaults in graph |
 | [Echo check, reflection-audited](echo-check.md) | [`graphs/echo-check.noodle-graph.json`](../graphs/echo-check.noodle-graph.json) | defaults in graph |
 | [Edit with references](edit-with-references.md) | [`graphs/edit-with-references.noodle-graph.json`](../graphs/edit-with-references.noodle-graph.json) | needs Main photo, Reference 1 · outfit, Reference 2 · accessory, Reference 3 · companion |
