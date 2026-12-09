@@ -67,6 +67,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Idea to 3D model](idea-to-3d-model.md) | [`graphs/idea-to-3d-model.noodle-graph.json`](../graphs/idea-to-3d-model.noodle-graph.json) | defaults in graph |
 | [Impossible loop check, cycle-audited](impossible-loop-check.md) | [`graphs/impossible-loop-check.noodle-graph.json`](../graphs/impossible-loop-check.noodle-graph.json) | defaults in graph |
 | [Ishihara check, hue-only-audited](ishihara-check.md) | [`graphs/ishihara-check.noodle-graph.json`](../graphs/ishihara-check.noodle-graph.json) | defaults in graph |
+| [Jug check, pour-audited](jug-check.md) | [`graphs/jug-check.noodle-graph.json`](../graphs/jug-check.noodle-graph.json) | defaults in graph |
 | [Kaleidoscope check, symmetry-audited](kaleidoscope-check.md) | [`graphs/kaleidoscope-check.noodle-graph.json`](../graphs/kaleidoscope-check.noodle-graph.json) | defaults in graph |
 | [Kanizsa check, illusion-audited](kanizsa-check.md) | [`graphs/kanizsa-check.noodle-graph.json`](../graphs/kanizsa-check.noodle-graph.json) | defaults in graph |
 | [Knight check, reach-audited](knight-check.md) | [`graphs/knight-check.noodle-graph.json`](../graphs/knight-check.noodle-graph.json) | defaults in graph |
