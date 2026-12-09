@@ -12,6 +12,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Abacus check, carry-audited](abacus-check.md) | [`graphs/abacus-check.noodle-graph.json`](../graphs/abacus-check.noodle-graph.json) | defaults in graph |
 | [Act it out, motion-checked](act-it-out.md) | [`graphs/act-it-out.noodle-graph.json`](../graphs/act-it-out.noodle-graph.json) | defaults in graph |
 | [ADetailer finisher](adetailer-finisher.md) | [`graphs/adetailer-finisher.noodle-graph.json`](../graphs/adetailer-finisher.noodle-graph.json) | needs Portrait |
+| [Alphametic check, digit-assignment-audited](alphametic-check.md) | [`graphs/alphametic-check.noodle-graph.json`](../graphs/alphametic-check.noodle-graph.json) | defaults in graph |
 | [Anamorphosis check, squeeze-audited](anamorphosis-check.md) | [`graphs/anamorphosis-check.noodle-graph.json`](../graphs/anamorphosis-check.noodle-graph.json) | defaults in graph |
 | [Balance check, torque-audited](balance-check.md) | [`graphs/balance-check.noodle-graph.json`](../graphs/balance-check.noodle-graph.json) | defaults in graph |
 | [Bar chart, number-checked](bar-chart-audit.md) | [`graphs/bar-chart-audit.noodle-graph.json`](../graphs/bar-chart-audit.noodle-graph.json) | defaults in graph |
