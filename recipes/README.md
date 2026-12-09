@@ -74,6 +74,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Ladder check, word-ladder-audited](ladder-check.md) | [`graphs/ladder-check.noodle-graph.json`](../graphs/ladder-check.noodle-graph.json) | defaults in graph |
 | [Lens check, projection-audited](lens-check.md) | [`graphs/lens-check.noodle-graph.json`](../graphs/lens-check.noodle-graph.json) | defaults in graph |
 | [Level check, level-audited](level-check.md) | [`graphs/level-check.noodle-graph.json`](../graphs/level-check.noodle-graph.json) | defaults in graph |
+| [Life check, evolution-audited](life-check.md) | [`graphs/life-check.noodle-graph.json`](../graphs/life-check.noodle-graph.json) | defaults in graph |
 | [Lights out check, toggle-audited](lights-out-check.md) | [`graphs/lights-out-check.noodle-graph.json`](../graphs/lights-out-check.noodle-graph.json) | defaults in graph |
 | [Lissajous check, ratio-audited](lissajous-check.md) | [`graphs/lissajous-check.noodle-graph.json`](../graphs/lissajous-check.noodle-graph.json) | defaults in graph |
 | [Luhn check, check-digit-audited](luhn-check.md) | [`graphs/luhn-check.noodle-graph.json`](../graphs/luhn-check.noodle-graph.json) | defaults in graph |
