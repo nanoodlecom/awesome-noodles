@@ -126,6 +126,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Sheet music check, measure-audited](sheet-music-check.md) | [`graphs/sheet-music-check.noodle-graph.json`](../graphs/sheet-music-check.noodle-graph.json) | defaults in graph |
 | [Shutter check, exposure-audited](shutter-check.md) | [`graphs/shutter-check.noodle-graph.json`](../graphs/shutter-check.noodle-graph.json) | defaults in graph |
 | [Solstice check, tilt-audited](solstice-check.md) | [`graphs/solstice-check.noodle-graph.json`](../graphs/solstice-check.noodle-graph.json) | defaults in graph |
+| [Sort check, network-audited](sort-check.md) | [`graphs/sort-check.noodle-graph.json`](../graphs/sort-check.noodle-graph.json) | defaults in graph |
 | [Spectrum check, dispersion-audited](spectrum-check.md) | [`graphs/spectrum-check.noodle-graph.json`](../graphs/spectrum-check.noodle-graph.json) | defaults in graph |
 | [Spot the difference, diff-checked](spot-the-difference.md) | [`graphs/spot-the-difference.noodle-graph.json`](../graphs/spot-the-difference.noodle-graph.json) | defaults in graph |
 | [Spring check, Hooke-audited](spring-check.md) | [`graphs/spring-check.noodle-graph.json`](../graphs/spring-check.noodle-graph.json) | defaults in graph |
