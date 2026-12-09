@@ -70,6 +70,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Kanizsa check, illusion-audited](kanizsa-check.md) | [`graphs/kanizsa-check.noodle-graph.json`](../graphs/kanizsa-check.noodle-graph.json) | defaults in graph |
 | [Knight check, reach-audited](knight-check.md) | [`graphs/knight-check.noodle-graph.json`](../graphs/knight-check.noodle-graph.json) | defaults in graph |
 | [Knot check, crossing-audited](knot-check.md) | [`graphs/knot-check.noodle-graph.json`](../graphs/knot-check.noodle-graph.json) | defaults in graph |
+| [Ladder check, word-ladder-audited](ladder-check.md) | [`graphs/ladder-check.noodle-graph.json`](../graphs/ladder-check.noodle-graph.json) | defaults in graph |
 | [Lens check, projection-audited](lens-check.md) | [`graphs/lens-check.noodle-graph.json`](../graphs/lens-check.noodle-graph.json) | defaults in graph |
 | [Level check, level-audited](level-check.md) | [`graphs/level-check.noodle-graph.json`](../graphs/level-check.noodle-graph.json) | defaults in graph |
 | [Lights out check, toggle-audited](lights-out-check.md) | [`graphs/lights-out-check.noodle-graph.json`](../graphs/lights-out-check.noodle-graph.json) | defaults in graph |
