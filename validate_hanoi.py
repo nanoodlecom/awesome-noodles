@@ -159,11 +159,11 @@ assert audit("TEMPLE", TTRACE, scene="INCOMPLETE") == "UNREADABLE"
 print("auditor classification OK: exact optimal trace is HANOI TRUE; a teleported buried disk, a larger-on-smaller landing, a two-disk step and a lawful non-optimal detour are MOVE WRONG; an optimally traced wrong start is START WRONG; ? is UNREADABLE")
 
 CARD = CARD_TEXT["TEMPLE"]
-BRIEF = ("One flat, straight-on tower chart on a plain pale backdrop: exactly one row of exactly 8 equal panels separated by thin dark vertical "
-         "lines, in every panel exactly three short vertical pegs on one shared baseline labelled A, B and C left to right in small letters above "
-         "the baseline, and exactly three flat horizontal disk bars - the widest deep blue with a white digit 3 at its centre, the middle gold "
+BRIEF = ("One flat, straight-on tower chart on a plain pale backdrop: exactly two rows of exactly 4 equal panels separated by thin dark "
+         "lines, in every panel exactly three tall vertical pegs on one shared baseline labelled A, B and C left to right in small letters under "
+         "the baseline, every panel always showing all three pegs with empty pegs drawn bare, and exactly three flat horizontal disk bars - the widest deep blue with a white digit 3 at its centre, the middle gold "
          "with a white digit 2, the narrowest red with a white digit 1 - every bar centred on its peg, bars on one peg stacked flat with wider "
-         "bars below narrower ones. The first (leftmost) panel shows all three disks on peg A, widest (3) at the bottom, then 2, then 1 on top, "
+         "bars below narrower ones. The first panel (top row, far left) shows all three disks on peg A, widest (3) at the bottom, then 2, then 1 on top, "
          "and pegs B and C empty. In the last panel the whole tower must stand on peg C in the same 3-2-1 order. The tower law: one move lifts "
          "exactly one disk - the top disk of its peg - and sets it down on top of another peg; a disk may never rest on a smaller disk; the whole "
          "tower must move from its start peg to the target peg in the fewest moves possible, which for three disks is exactly seven moves. Panel 2 "
