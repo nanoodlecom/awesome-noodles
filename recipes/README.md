@@ -61,6 +61,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Glow check, fluorescence-audited](glow-check.md) | [`graphs/glow-check.noodle-graph.json`](../graphs/glow-check.noodle-graph.json) | defaults in graph |
 | [Haircut preview, identity-checked](haircut-preview.md) | [`graphs/haircut-preview.noodle-graph.json`](../graphs/haircut-preview.noodle-graph.json) | needs Portrait photo |
 | [Hamming check, syndrome-audited](hamming-check.md) | [`graphs/hamming-check.noodle-graph.json`](../graphs/hamming-check.noodle-graph.json) | defaults in graph |
+| [Hanoi check, tower-audited](hanoi-check.md) | [`graphs/hanoi-check.noodle-graph.json`](../graphs/hanoi-check.noodle-graph.json) | defaults in graph |
 | [Hear it, paint it](hear-it-paint-it.md) | [`graphs/hear-it-paint-it.noodle-graph.json`](../graphs/hear-it-paint-it.noodle-graph.json) | defaults in graph |
 | [Hidden word, object-coded](hidden-word.md) | [`graphs/hidden-word.noodle-graph.json`](../graphs/hidden-word.noodle-graph.json) | defaults in graph |
 | [Humanize a comment](humanize-comment.md) | [`graphs/humanize-comment.noodle-graph.json`](../graphs/humanize-comment.noodle-graph.json) | defaults in graph |
