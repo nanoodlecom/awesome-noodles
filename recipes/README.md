@@ -108,6 +108,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Photo to scene mesh](photo-to-scene-mesh.md) | [`graphs/photo-to-scene-mesh.noodle-graph.json`](../graphs/photo-to-scene-mesh.noodle-graph.json) | needs Scene photo |
 | [Phyllotaxis check, golden-angle-audited](phyllotaxis-check.md) | [`graphs/phyllotaxis-check.noodle-graph.json`](../graphs/phyllotaxis-check.noodle-graph.json) | defaults in graph |
 | [Pictogram check, meaning-audited](pictogram-check.md) | [`graphs/pictogram-check.noodle-graph.json`](../graphs/pictogram-check.noodle-graph.json) | defaults in graph |
+| [Pigpen check, cipher-audited](pigpen-check.md) | [`graphs/pigpen-check.noodle-graph.json`](../graphs/pigpen-check.noodle-graph.json) | defaults in graph |
 | [Pulley check, advantage-audited](pulley-check.md) | [`graphs/pulley-check.noodle-graph.json`](../graphs/pulley-check.noodle-graph.json) | defaults in graph |
 | [Punch check, unfold-audited](punch-check.md) | [`graphs/punch-check.noodle-graph.json`](../graphs/punch-check.noodle-graph.json) | defaults in graph |
 | [Queens check, diagonal-audited](queens-check.md) | [`graphs/queens-check.noodle-graph.json`](../graphs/queens-check.noodle-graph.json) | defaults in graph |
