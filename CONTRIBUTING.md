@@ -61,7 +61,10 @@ The offline tests below let you check the requests before spending credit.
 Commit the generated README, recipe and recipes index with the graph and catalog. Tests check every row, decode the portable links, compare each graph and check the instructions for stale commands.
 
 The portable link works immediately. To publish the short editor link, sync the reviewed revision in the [site repository](https://github.com/nanoodlecom/nanoodle) with `node scripts/sync-examples.mjs --graphs ../awesome-noodles/graphs` and run its browser checks. Open the public link after deployment.
+
 ## Offline checks
+
+### Check the recipe logic
 
 You can test a recipe’s logic before paying for a run. For example, the [Tower of Hanoi test](test/validate_hanoi.py) works out the legal moves, then feeds the workflow a set of prepared answers. A passing test tells you the steps handled those answers correctly. You still need to look at a real drawing to check the disks.
 
@@ -76,6 +79,27 @@ python3 scripts/check-simulations.py
 The last command runs all the simulations in temporary directories without keys. The Python requests go to a local server. The video test also makes a small MP4, extracts real frames and removes the temporary files.
 
 To add a simulation, use `test/validate_<name>.py`. Drop a final `-check` from the recipe slug and replace hyphens with underscores. Load the actual graph with `graph_path("hanoi-check")` using your recipe’s slug. Check the requests as well as the answers. Run `npm run recipes` to link the simulation from the recipe and `npm test` to verify the links.
+
+### Try the terminal commands
+
+With Node.js 24 and the same Python setup, put the [site](https://github.com/nanoodlecom/nanoodle),
+[JavaScript runner](https://github.com/nanoodlecom/nanoodle-js) and Python runner beside this checkout.
+Use the two runner revisions in the [terminal guide](recipes/README.md#current-runners).
+Install FFmpeg and ffprobe for the local video edits.
+
+From this repository, replace `rewrite-check` with your recipe name.
+Leave out the name to check every recipe.
+
+```sh
+node ../nanoodle/scripts/smoke-workflow-runs.mjs --recipes rewrite-check
+```
+
+The test uses local copies of the graphs and temporary folders. It checks
+the inputs and outputs printed by `inspect`, the models requested by `run`
+and the files listed under **Find your results**. If the recipe suggests
+editing `input.txt`, both runners try that edit and save the new files
+under `./second`. Model replies are simulated. You can run these checks
+without a key or credit.
 
 ## Rules
 
