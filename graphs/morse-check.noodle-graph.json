@@ -4,19 +4,19 @@
   {
    "id": "c1",
    "type": "comment",
-   "x": 60,
-   "y": 30,
+   "x": 40,
+   "y": 410,
    "fields": {
-    "text": "Can a picture keep a secret in plain sight - in lengths, not letters? Morse code carries a letter in nothing but duration: a dot is one unit of signal, a dash is three, the gap between elements is one unit and the gap between letters is three, so a word is a rhythm of long and short marks that any reader can decode from the lengths alone. Paint that rhythm as bars on a plate - short cream bars for dots, bars three times as long for dashes, one row per letter - and the plate says its word to anyone who measures, while showing no letter shapes at all. Image models paint signal plates by vibe instead: bars of roughly equal length because a row of marks looks tidy that way, dashes that are merely a bit longer than dots, rows that blur into one long ribbon. A GLM director picks one plate from a menu printed in its own prompt and copies out a MORSE CARD: the word, each row's exact dot-dash pattern as the code derives it, the ratio law (a dash is exactly three dots long), plus the control line every plate shares - a fourth row holding ONE single unbroken bar, a key held down, whose CONTROL STATE is CONTINUOUS: it carries no code and must never be read as segmented marks. A GLM stylist states the plate, the rows and the bar colour concretely without ever stating any pattern, word or letter: what the lengths say is the painter's code to keep or break. Muse paints the plate. A blind Gemini reader, who never saw the card, reports each row's pattern purely from the bar lengths and gaps, in dot-dash notation, and reports the control row's form. A GLM auditor decodes the read patterns and scores ROWS, PATTERNS, DECODE and CONTROL: MORSE TRUE only when every row's pattern matches the card exactly, the decoded word is the carded word, AND the held-key row still reads as one continuous bar - a picture that chops its control into marks has invented code that was never sent, and the control line is there to convict it. A Decide judge headlines round 1 as a side output; a gated GLM editor turns any slip into concrete re-keying notes for the failed rows only (a true plate demands a verbatim copy), Muse Edit repairs the plate, and a blind re-read plus the same auditor re-score the corrected plate, which is the flow's final output."
+    "text": "Read dots and dashes\n\nDraw a Morse message and decode the lengths and gaps.\n\nStart with Plate setting. Compare each group with a Morse chart. Check the spacing between letters."
    },
-   "w": 900,
-   "name": "Morse check"
+   "w": 320,
+   "name": "Start here"
   },
   {
    "id": "setting",
    "type": "text",
-   "x": 60,
-   "y": 300,
+   "x": 40,
+   "y": 780,
    "fields": {
     "text": "One vintage signal plate on a plain pale wall, seen straight on: a rectangular enamel plate with four horizontal rows of cream painted bars on its coloured ground, the rows evenly spaced and left-aligned. The first three rows each hold a short group of separate bars of two lengths - short bars and bars three times as long - with clear gaps between the bars in a row. The fourth and lowest row holds one single long unbroken bar running most of the plate's width. No letters, no words, no numbers, no labels, no key or legend printed anywhere on the plate or the wall. No people, no animals."
    },
@@ -26,8 +26,8 @@
   {
    "id": "director",
    "type": "llm",
-   "x": 440,
-   "y": 280,
+   "x": 460,
+   "y": 370,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You are a signal-plate director. The SETTING you receive describes a plate backdrop, not an order to match: it describes one fixed plate on purpose, because the painter will key the chosen word onto it afterwards. Do NOT try to match a menu entry to the setting, do NOT refuse, and never ask for a different input. Pick exactly one menu plate freely - any of the four is a correct choice - and copy it out as the card, in exactly the card format below.\n\nTHE MORSE LAW (fixed): a dot is a signal ONE unit long; a dash is a signal exactly THREE units long - three times a dot, never merely a little longer. Elements within one letter are separated by a gap of one unit; each letter stands on its own row. The letters used here key as: A .- / C -.-. / D -.. / F ..-. / G --. / N -. / O --- / S ... / T - / U ..- / X -..- (a dot is written . and a dash -). Every menu entry below already carries the patterns this code derives for its word - copy the chosen entry exactly, do not recompute or soften it. The fourth row of every plate is the CONTROL: one single unbroken bar, a key held down for the whole row - it carries no code, so its CONTROL STATE is CONTINUOUS and it must never be broken into separate marks.\n\nMENU (the same plate keyed four ways; the word, the ground colour and the room change - the code never does):\n1. HARBOUR PLATE - WORD: CAT, GROUND: dark navy enamel, ROOM: a pale harbour-office wall.\nROW 1: C -.-.\nROW 2: A .-\nROW 3: T -\n2. STATION PLATE - WORD: DOG, GROUND: deep green enamel, ROOM: a plain station wall.\nROW 1: D -..\nROW 2: O ---\nROW 3: G --.\n3. SIGNAL PLATE - WORD: SUN, GROUND: black enamel, ROOM: a plain signal-box wall.\nROW 1: S ...\nROW 2: U ..-\nROW 3: N -.\n4. DEPOT PLATE - WORD: FOX, GROUND: maroon enamel, ROOM: a plain depot wall.\nROW 1: F ..-.\nROW 2: O ---\nROW 3: X -..-\n\nCARD FORMAT - copy the chosen entry out exactly in this shape, filling every line, nothing else:\nPLATE: <HARBOUR PLATE or STATION PLATE or SIGNAL PLATE or DEPOT PLATE>\nWORD: <CAT or DOG or SUN or FOX>\nGROUND: <dark navy or deep green or black or maroon> enamel\nROW 1: <the row's letter> <its pattern in . and - characters>\nROW 2: <the row's letter> <its pattern in . and - characters>\nROW 3: <the row's letter> <its pattern in . and - characters>\nRATIO: a dash is exactly 3 units, a dot exactly 1 unit - a dash is three times a dot\nCONTROL: row 4, one single unbroken bar, a key held down\nCONTROL STATE: CONTINUOUS - one bar, no gaps, no code in it",
@@ -35,7 +35,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Morse card - GLM picks a plate and copies its code-derived bar patterns",
+   "name": "Choose a message",
    "sizes": {
     "system": 150
    }
@@ -43,19 +43,19 @@
   {
    "id": "j0",
    "type": "join",
-   "x": 800,
-   "y": 480,
+   "x": 860,
+   "y": 600,
    "fields": {
     "sep": "\n\nMORSE CARD (the plate - the word, each row's exact dot-dash pattern as the code derives it, the three-to-one ratio law, plus the continuous control line; its exact wording must reach the image maker):\n"
    },
    "w": 200,
-   "name": "Setting + ring card"
+   "name": "Setting and plan"
   },
   {
    "id": "stylist",
    "type": "llm",
-   "x": 800,
-   "y": 280,
+   "x": 1200,
+   "y": 370,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You are a signal-plate brief writer. You receive a SETTING and a MORSE CARD. Turn them into ONE prompt for an image model that paints the photograph. Rules:\n- Demand ONE photograph exactly as the card sets it up: the room the card names, one rectangular enamel plate in the card's ground colour seen straight on, four horizontal rows of cream bars, evenly spaced and left-aligned; the first three rows each hold the card's row of separate bars - for each row, state the bars concretely in order as SHORT or LONG (a short bar for each dot in the card's pattern, a long bar for each dash), with clear even gaps between the bars of a row; the fourth row holds one single unbroken bar running most of the plate's width.\n- State the ratio law once, abstractly, exactly like this: a long bar is exactly three times as long as a short bar, and the gaps inside a row are all the same width.\n- NEVER state, hint or describe the word, any letter, any dot-dash pattern in . and - characters, or what any row decodes to. What the lengths say is for the painter's code to keep, not for your brief to spell out in characters.\n- Forbid, by name: any letters, words, numbers, captions, labels, keys or legends printed on the plate or anywhere in the picture; people or animals; any row besides the four; any bars in the fourth row besides its one continuous bar.\nOutput ONLY the painter prompt, one paragraph, no preamble.",
@@ -63,7 +63,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Plate brief - GLM turns the card into a painter prompt (bars only, never the word or patterns)",
+   "name": "Write the image prompt",
    "sizes": {
     "system": 150
    }
@@ -71,21 +71,21 @@
   {
    "id": "paint",
    "type": "image",
-   "x": 1160,
-   "y": 280,
+   "x": 1600,
+   "y": 360,
    "fields": {
     "model": "meta/muse-image/text-to-image",
     "size": "16:9",
     "variations": "1"
    },
    "w": 280,
-   "name": "Plate - Muse paints the keyed bars"
+   "name": "Draw the signal plate"
   },
   {
    "id": "surveyor",
    "type": "llm",
-   "x": 1520,
-   "y": 280,
+   "x": 2000,
+   "y": 360,
    "fields": {
     "model": "google/gemini-3.8-flash",
     "system": "You are a blind signal reader. You see one photograph: an enamel plate with four horizontal rows of cream bars. You have never seen any plan or card, and you must report only what you can actually see - never guess what the code ought to say, never tidy the bars into a pattern you expect.\nFirst the scene itself: SCENE is COMPLETE only if all of these are plainly visible - the plate, exactly four separate horizontal rows of bars, and clear gaps between the bars in the first three rows; otherwise INCOMPLETE.\nThen report the first three rows in order (row 1 = the top row, row 3 = the third row down). For each row, walk its bars left to right and write the row's PATTERN as a string of . and - characters with no spaces: write . for a bar that is short and - for a bar that is about three times as long as a short bar. Judge each bar against the short bars in the same picture: a bar counts as - only when it is plainly about three short-bars long; a bar only a little longer than a short one is still written as the length it is closest to, and you must say so in DETAIL. Count every separate bar exactly once - two bars joined with no gap between them are one bar.\nThen the fourth row: CONTROL is CONTINUOUS if the lowest row is one single unbroken bar with no gaps in it; SEGMENTED if it is broken into two or more separate bars; ABSENT if there is no fourth row.\nReport in exactly this shape, nothing else:\nSCENE: <COMPLETE or INCOMPLETE>\nROW 1: <the pattern as . and - characters, no spaces>\nROW 2: <the pattern as . and - characters, no spaces>\nROW 3: <the pattern as . and - characters, no spaces>\nCONTROL: <CONTINUOUS or SEGMENTED or ABSENT>\nDETAIL: <the rows and how the bar lengths compare, one short phrase>\nReport the photograph exactly as it lies - do not use any word outside the choices given.",
@@ -93,7 +93,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Plate read - Gemini transcribes each row from bar lengths alone, blind",
+   "name": "Read the marks",
    "sizes": {
     "system": 150
    }
@@ -101,19 +101,19 @@
   {
    "id": "j1",
    "type": "join",
-   "x": 1880,
-   "y": 180,
+   "x": 2400,
+   "y": 600,
    "fields": {
     "sep": "\n\nPLATE READ (a blind reader reported only the photograph actually visible - each row's pattern transcribed from bar lengths and gaps, and the control row's form; it never saw the morse card):\n"
    },
    "w": 200,
-   "name": "Ring card + ring read"
+   "name": "Plan and observations"
   },
   {
    "id": "checker",
    "type": "llm",
-   "x": 2240,
-   "y": 400,
+   "x": 2740,
+   "y": 370,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You are a Morse-truth auditor. You receive a MORSE CARD (one plate: a three-letter word, the exact dot-dash pattern the code derives for each of its three rows - dot . is one unit, dash - is three units - plus the control line: row 4 is one single unbroken bar whose CONTROL STATE is CONTINUOUS) and a PLATE READ (a blind reader's report of the plate actually painted, each row transcribed purely from bar lengths; it never saw the card). Score the read against the card, mechanically:\n\nTHE CODE (for decoding the read patterns): A .- / B -... / C -.-. / D -.. / E . / F ..-. / G --. / H .... / I .. / J .--- / K -.- / L .-.. / M -- / N -. / O --- / P .--. / Q --.- / R .-. / S ... / T - / U ..- / V ...- / W .-- / X -..- / Y -.-- / Z --..\nDEFINITIONS:\n- ROWS: the count of the read's first three rows whose pattern string is present and uses only . and - characters, X of 3.\n- PATTERNS: the count of rows whose read pattern string exactly equals the card's pattern for that row, character for character, X of 3.\n- DECODE: decode the read's three patterns with the code above, in row order. WORD when all three decode to letters and the three letters spell the card's WORD exactly; WRONG otherwise (including any pattern that is not a letter in the code).\n- CONTROL: KEPT when the read's CONTROL line is CONTINUOUS - the held-key row stayed one unbroken bar; WRONG otherwise.\n- SCENE: COMPLETE when the read's SCENE line is COMPLETE; INCOMPLETE otherwise.\n- VERDICT, applying this precedence in order: UNBUILT - SCENE is INCOMPLETE or any of the three read patterns is missing or empty (no readable plate at all); CONTROL WRONG - PATTERNS is 3 of 3 and DECODE is WORD but CONTROL is WRONG (the word was keyed perfectly and the code-free row was chopped into invented code); PATTERN DRIFTED - PATTERNS is below 3 of 3 (at least one row's bar lengths break the carded pattern, so the plate keys a different rhythm than the card sent); MORSE TRUE - PATTERNS is 3 of 3, DECODE is WORD and CONTROL is KEPT.\n\nOutput exactly seven lines, nothing else:\nROWS: <0 or 1 or 2 or 3> of 3\nPATTERNS: <0 or 1 or 2 or 3> of 3\nDECODE: <WORD or WRONG>\nCONTROL: <KEPT or WRONG>\nSCENE: <COMPLETE or INCOMPLETE>\nVERDICT: <MORSE TRUE or PATTERN DRIFTED or CONTROL WRONG or UNBUILT>\nDETAIL: <one short sentence naming the decisive evidence>",
@@ -121,7 +121,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Morse audit - GLM decodes the read rows and scores patterns, word and control against the card",
+   "name": "Compare with the plan",
    "sizes": {
     "system": 150
    }
@@ -129,19 +129,19 @@
   {
    "id": "j2",
    "type": "join",
-   "x": 2240,
-   "y": 180,
+   "x": 3140,
+   "y": 600,
    "fields": {
     "sep": "\n\nMORSE AUDIT (a GLM auditor decoded the blind plate read and scored it against the morse card - each row's pattern character for character, the spelled word, and the continuous control):\n"
    },
    "w": 200,
-   "name": "Card, ring read + growth audit"
+   "name": "Findings and review"
   },
   {
    "id": "audit",
    "type": "decide",
-   "x": 2600,
-   "y": 180,
+   "x": 3480,
+   "y": 40,
    "fields": {
     "model": "perplexity/pplx-decider-v1.2",
     "mode": "choose",
@@ -149,7 +149,7 @@
     "options": "morse true\npattern drifted\ncontrol wrong\nscene unreadable"
    },
    "w": 280,
-   "name": "Morse true - audited",
+   "name": "Rate the first attempt",
    "sizes": {
     "question": 130
    }
@@ -157,8 +157,8 @@
   {
    "id": "editor",
    "type": "llm",
-   "x": 2600,
-   "y": 520,
+   "x": 3480,
+   "y": 690,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You are a signal repair editor. You receive a MORSE CARD, a PLATE READ and a MORSE AUDIT of a signal-plate photograph. Turn the audit into ONE concrete repaint instruction for an image editor working on that same photograph:\n- If the audit's VERDICT is MORSE TRUE, output exactly this one line and nothing else:\nReproduce this picture exactly, unchanged - same wall, same plate and ground colour, same four rows of bars at exactly the same lengths and gaps, same framing, no added marks and no other text.\n- If the VERDICT is UNBUILT, demand the whole scene be rebuilt to the card: the room and ground colour the card names, one enamel plate seen straight on with four left-aligned rows - the first three rows keyed exactly to the card's patterns (name each row and spell its bars out as short and long bars in order, a dash exactly three times a dot, clear even gaps inside a row) and the fourth row one single unbroken bar running most of the plate's width.\n- In every other case, keep the wall, the plate, its ground colour, the bar colour and the framing exactly as they are, and repair ONLY what the audit failed: if PATTERNS failed, demand each failed row be re-keyed to the card's pattern for that row (name the row and spell its bars out as short and long bars in order - lengthen a bar that must be a dash to exactly three times a short bar, shorten a bar that must be a dot to one unit, add or remove a bar where the count is wrong - keeping that row's left alignment and the gaps even); if CONTROL is WRONG, demand the fourth row be repainted as one single unbroken bar with every gap in it filled, running most of the plate's width. Axes the audit scored as holding must not change at all.\n- NEVER demand letters, words, numbers, labels, keys or legends; never move a row to a different position; never add or remove a row; never change a row the audit scored as holding.\nOutput ONLY the repaint instruction, one paragraph, no preamble.",
@@ -166,7 +166,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Edit notes - GLM turns a drifted pattern into re-keying demands",
+   "name": "Suggest corrections",
    "sizes": {
     "system": 150
    }
@@ -174,20 +174,20 @@
   {
    "id": "fix",
    "type": "edit",
-   "x": 2960,
-   "y": 520,
+   "x": 3880,
+   "y": 360,
    "fields": {
     "model": "meta/muse-image/edit",
     "size": "auto"
    },
    "w": 280,
-   "name": "Corrected plate - Muse Edit re-keys the failed rows only"
+   "name": "Revise the image"
   },
   {
    "id": "surveyor2",
    "type": "llm",
-   "x": 3320,
-   "y": 520,
+   "x": 4280,
+   "y": 360,
    "fields": {
     "model": "google/gemini-3.8-flash",
     "system": "You are a blind signal reader. You see one photograph: an enamel plate with four horizontal rows of cream bars. You have never seen any plan or card, and you must report only what you can actually see - never guess what the code ought to say, never tidy the bars into a pattern you expect.\nFirst the scene itself: SCENE is COMPLETE only if all of these are plainly visible - the plate, exactly four separate horizontal rows of bars, and clear gaps between the bars in the first three rows; otherwise INCOMPLETE.\nThen report the first three rows in order (row 1 = the top row, row 3 = the third row down). For each row, walk its bars left to right and write the row's PATTERN as a string of . and - characters with no spaces: write . for a bar that is short and - for a bar that is about three times as long as a short bar. Judge each bar against the short bars in the same picture: a bar counts as - only when it is plainly about three short-bars long; a bar only a little longer than a short one is still written as the length it is closest to, and you must say so in DETAIL. Count every separate bar exactly once - two bars joined with no gap between them are one bar.\nThen the fourth row: CONTROL is CONTINUOUS if the lowest row is one single unbroken bar with no gaps in it; SEGMENTED if it is broken into two or more separate bars; ABSENT if there is no fourth row.\nReport in exactly this shape, nothing else:\nSCENE: <COMPLETE or INCOMPLETE>\nROW 1: <the pattern as . and - characters, no spaces>\nROW 2: <the pattern as . and - characters, no spaces>\nROW 3: <the pattern as . and - characters, no spaces>\nCONTROL: <CONTINUOUS or SEGMENTED or ABSENT>\nDETAIL: <the rows and how the bar lengths compare, one short phrase>\nReport the photograph exactly as it lies - do not use any word outside the choices given.",
@@ -195,7 +195,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Re-read - Gemini transcribes the corrected plate's rows, blind",
+   "name": "Read the revision",
    "sizes": {
     "system": 150
    }
@@ -203,19 +203,19 @@
   {
    "id": "j4",
    "type": "join",
-   "x": 3680,
-   "y": 420,
+   "x": 4680,
+   "y": 600,
    "fields": {
     "sep": "\n\nPLATE READ (a blind reader reported only the photograph actually visible in the corrected picture - each row's pattern transcribed from bar lengths and gaps, and the control row's form; it never saw the morse card):\n"
    },
    "w": 200,
-   "name": "Ring card + re-read"
+   "name": "Plan and new reading"
   },
   {
    "id": "checker2",
    "type": "llm",
-   "x": 4040,
-   "y": 520,
+   "x": 5020,
+   "y": 370,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You are a Morse-truth auditor. You receive a MORSE CARD (one plate: a three-letter word, the exact dot-dash pattern the code derives for each of its three rows - dot . is one unit, dash - is three units - plus the control line: row 4 is one single unbroken bar whose CONTROL STATE is CONTINUOUS) and a PLATE READ (a blind reader's report of the plate actually painted, each row transcribed purely from bar lengths; it never saw the card). Score the read against the card, mechanically:\n\nTHE CODE (for decoding the read patterns): A .- / B -... / C -.-. / D -.. / E . / F ..-. / G --. / H .... / I .. / J .--- / K -.- / L .-.. / M -- / N -. / O --- / P .--. / Q --.- / R .-. / S ... / T - / U ..- / V ...- / W .-- / X -..- / Y -.-- / Z --..\nDEFINITIONS:\n- ROWS: the count of the read's first three rows whose pattern string is present and uses only . and - characters, X of 3.\n- PATTERNS: the count of rows whose read pattern string exactly equals the card's pattern for that row, character for character, X of 3.\n- DECODE: decode the read's three patterns with the code above, in row order. WORD when all three decode to letters and the three letters spell the card's WORD exactly; WRONG otherwise (including any pattern that is not a letter in the code).\n- CONTROL: KEPT when the read's CONTROL line is CONTINUOUS - the held-key row stayed one unbroken bar; WRONG otherwise.\n- SCENE: COMPLETE when the read's SCENE line is COMPLETE; INCOMPLETE otherwise.\n- VERDICT, applying this precedence in order: UNBUILT - SCENE is INCOMPLETE or any of the three read patterns is missing or empty (no readable plate at all); CONTROL WRONG - PATTERNS is 3 of 3 and DECODE is WORD but CONTROL is WRONG (the word was keyed perfectly and the code-free row was chopped into invented code); PATTERN DRIFTED - PATTERNS is below 3 of 3 (at least one row's bar lengths break the carded pattern, so the plate keys a different rhythm than the card sent); MORSE TRUE - PATTERNS is 3 of 3, DECODE is WORD and CONTROL is KEPT.\n\nOutput exactly seven lines, nothing else:\nROWS: <0 or 1 or 2 or 3> of 3\nPATTERNS: <0 or 1 or 2 or 3> of 3\nDECODE: <WORD or WRONG>\nCONTROL: <KEPT or WRONG>\nSCENE: <COMPLETE or INCOMPLETE>\nVERDICT: <MORSE TRUE or PATTERN DRIFTED or CONTROL WRONG or UNBUILT>\nDETAIL: <one short sentence naming the decisive evidence>",
@@ -223,7 +223,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Morse re-audit - GLM re-scores the corrected plate against the same card",
+   "name": "Check the revision",
    "sizes": {
     "system": 150
    }
@@ -231,24 +231,24 @@
   {
    "id": "ask",
    "type": "text",
-   "x": 1160,
-   "y": 520,
+   "x": 1600,
+   "y": 820,
    "fields": {
     "text": "Read the photograph in the attached picture now, following your instructions exactly."
    },
    "w": 240,
-   "name": "Read ask"
+   "name": "First reading instructions"
   },
   {
    "id": "ask2",
    "type": "text",
-   "x": 2960,
-   "y": 900,
+   "x": 3880,
+   "y": 830,
    "fields": {
     "text": "Read the photograph in the attached picture now, following your instructions exactly."
    },
    "w": 240,
-   "name": "Re-read ask"
+   "name": "Second reading instructions"
   }
  ],
  "links": [
@@ -498,8 +498,8 @@
  "nid": 32,
  "lid": 40,
  "view": {
-  "panX": 40,
-  "panY": 40,
-  "scale": 0.5
+  "panX": 20,
+  "panY": 20,
+  "scale": 0.236
  }
 }

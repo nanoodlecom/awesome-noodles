@@ -4,19 +4,19 @@
   {
    "id": "c1",
    "type": "comment",
-   "x": 60,
-   "y": 30,
+   "x": 40,
+   "y": 400,
    "fields": {
-    "text": "Can a flat map tell the truth about a slope? A contour line joins every point at one height, so a hill becomes a set of nested closed rings - and the rings carry the gradient in their spacing: where the ground rises steeply the rings crowd close together, where it rises gently they spread wide apart, and where the rings cross a valley they bend into sharp Vs that point uphill, toward the higher ground, because the valley floor at one height sits further up the valley than the slopes beside it. Image models draw maps by vibe instead: handsome concentric ovals at even spacing all round - which secretly claims the hill is a perfect cone with the same slope on every side - or Vs pointing downhill like arrowheads showing where the water runs, or decorative rings wandering across the flat meadow that should carry none. A GLM director picks one terrain from a menu printed in its own prompt and copies out a CONTOUR CARD: the peak's quadrant, exactly four rings, the steep side and the gentle side the gradient law derives from the spacing, the valley side and the uphill V direction, plus the control line every terrain shares - a flat meadow in the opposite corner, whose CONTROL STATE is CLEAR because flat land has no height change for a ring to follow. A GLM stylist states the map, the hill, the meadow and the valley stream concretely and states the contour law once and abstractly, but is forbidden from stating which side is steep, which is gentle, or which way the Vs point: the spacing is the painter's physics, not the brief's. Muse paints the map. A blind Gemini reader, who never saw the card, reports the peak quadrant, counts the closed rings, names the side where the rings are closest and the side where they are widest, finds the valley Vs and their direction, and swears whether any ring enters the meadow. A GLM auditor scores PEAK, RINGS, GRADIENT, VALLEY and CONTROL: CONTOUR TRUE only when the spacing follows the derived gradient AND the Vs point uphill AND the meadow stays clear. A Decide judge headlines round 1 as a side output; a gated GLM editor turns any slip into concrete respacing notes for the failed axes only (a lawful map demands a verbatim copy), Muse Edit repairs the map, and a blind re-read plus the same auditor re-score the corrected map, which is the flow's final output."
+    "text": "Read a contour map\n\nDraw a hill as contour lines and compare the steep and gentle slopes.\n\nStart with Map setting. Trace the nested lines and check where the gaps narrow. Inspect the elevation labels."
    },
-   "w": 900,
-   "name": "Contour check"
+   "w": 320,
+   "name": "Start here"
   },
   {
    "id": "setting",
    "type": "text",
-   "x": 60,
-   "y": 300,
+   "x": 40,
+   "y": 790,
    "fields": {
     "text": "One printed topographic survey map on plain cream paper, seen straight from above: a single hill drawn as nested closed contour rings in fine brown ink around one summit, a small blue stream running out of a valley on one side of the hill, and one flat meadow corner of the sheet left blank of rings. No shading, no relief drawing, no place names, no text, no labels, no numbers, no compass rose, no scale bar, no grid. The whole hill sits well inside the sheet with a blank paper margin on every side, so every ring closes inside the sheet and no ring touches or leaves any edge. The map is the whole picture."
    },
@@ -26,8 +26,8 @@
   {
    "id": "director",
    "type": "llm",
-   "x": 440,
-   "y": 280,
+   "x": 460,
+   "y": 370,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You are a survey-map director. The SETTING you receive describes a map backdrop, not an order to match: it describes one fixed hill on purpose, because the painter will set the chosen terrain up afterwards. Do NOT try to match a menu entry to the setting, do NOT refuse, and never ask for a different input. Pick exactly one menu terrain freely - any of the four is a correct choice - and copy it out as the card, in exactly the card format below.\n\nCONTOUR LAW (fixed): a contour ring joins points of equal height. Four rings at equal height steps enclose the peak. Where the ground rises STEEPLY the rings sit CLOSE together; where it rises GENTLY they sit WIDE apart - spacing is the gradient, so the closest side and the widest side are derived from the steep and gentle sides, never a decoration. Where the rings cross a VALLEY they bend into sharp Vs, and every V points UPHILL - toward the peak, toward higher ground - because the valley floor reaches a given height further up the valley than the slopes beside it; a V pointing away from the peak is a downhill arrow and is wrong. Flat land has no height change, so no ring may enter the flat meadow: the meadow is the CONTROL and its state is CLEAR. Every menu entry below already carries what this law derives - copy the chosen entry exactly, do not recompute or soften it.\n\nMENU (the same map drawn four ways; the peak, the steep side and the valley move - the law never does):\n1. NORTH RIDGE - PEAK: NORTH-WEST, RINGS: 4, STEEP SIDE: WEST, GENTLE SIDE: EAST, VALLEY SIDE: SOUTH, V DIRECTION: NORTH (toward the peak, uphill), MEADOW: SOUTH-EAST corner.\n2. SOUTH DOME - PEAK: SOUTH-EAST, RINGS: 4, STEEP SIDE: EAST, GENTLE SIDE: WEST, VALLEY SIDE: NORTH, V DIRECTION: SOUTH (toward the peak, uphill), MEADOW: NORTH-WEST corner.\n3. WEST COL - PEAK: NORTH-EAST, RINGS: 4, STEEP SIDE: NORTH, GENTLE SIDE: SOUTH, VALLEY SIDE: WEST, V DIRECTION: EAST (toward the peak, uphill), MEADOW: SOUTH-WEST corner.\n4. EAST FELL - PEAK: SOUTH-WEST, RINGS: 4, STEEP SIDE: SOUTH, GENTLE SIDE: NORTH, VALLEY SIDE: EAST, V DIRECTION: WEST (toward the peak, uphill), MEADOW: NORTH-EAST corner.\n\nCARD FORMAT - copy the chosen entry out exactly in this shape, filling every line, nothing else:\nTERRAIN: <NORTH RIDGE or SOUTH DOME or WEST COL or EAST FELL>\nPEAK: <NORTH-WEST or SOUTH-EAST or NORTH-EAST or SOUTH-WEST>\nRINGS: 4\nSTEEP SIDE: <WEST or EAST or NORTH or SOUTH> - rings CLOSEST there\nGENTLE SIDE: <EAST or WEST or SOUTH or NORTH> - rings WIDEST there\nVALLEY SIDE: <SOUTH or NORTH or WEST or EAST>\nV DIRECTION: <NORTH or SOUTH or EAST or WEST> (toward the peak, uphill)\nMEADOW: <SOUTH-EAST or NORTH-WEST or SOUTH-WEST or NORTH-EAST> corner\nCONTROL: the flat meadow in the <same> corner\nCONTROL STATE: CLEAR - no ring enters the meadow",
@@ -35,7 +35,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Contour card - GLM picks a terrain and copies its law-derived spacing and V direction",
+   "name": "Choose the terrain",
    "sizes": {
     "system": 150
    }
@@ -43,19 +43,19 @@
   {
    "id": "j0",
    "type": "join",
-   "x": 800,
-   "y": 480,
+   "x": 860,
+   "y": 600,
    "fields": {
     "sep": "\n\nCONTOUR CARD (the terrain - the peak, the ring count, the steep and gentle sides the gradient law derives, the valley and its uphill V direction, plus the clear-meadow control line; its exact wording must reach the image maker):\n"
    },
    "w": 200,
-   "name": "Setting + ring card"
+   "name": "Setting and plan"
   },
   {
    "id": "stylist",
    "type": "llm",
-   "x": 800,
-   "y": 280,
+   "x": 1200,
+   "y": 370,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You are a survey-map brief writer. You receive a SETTING and a CONTOUR CARD. Turn them into ONE prompt for an image model that paints the map. Rules:\n- Demand ONE printed topographic survey map exactly as the card sets it up: plain cream paper seen straight from above, one hill in the card's peak quadrant drawn as exactly the card's number of nested closed contour rings in fine brown ink around one small summit mark, the whole hill small enough to sit entirely inside the sheet with a clear blank margin of paper on every side and every ring a complete closed loop inside the margins - no ring touching, crossing or leaving any edge of the sheet - one flat meadow in the card's meadow corner, and one small blue stream running out of a valley on the card's valley side of the hill.\n- State the contour law once, abstractly, exactly like this: contour rings join points of equal height; the rings crowd close together where the ground rises steeply and spread wide apart where it rises gently; where the rings cross the valley they bend into sharp Vs that point uphill, toward the higher ground; flat land carries no rings.\n- NEVER state, hint or describe which side of this hill is steep or gentle, how the ring spacing compares on any named side, which way this map's Vs point, or that any corner must stay clear. What the spacing does is for the painter's surveying, not for your brief.\n- Forbid, by name: any text, labels, captions, numbers, place names, compass rose, scale bar or grid printed on the picture; shading or drawn relief; people, buildings or animals; any second hill or any ring besides the carded rings around the one peak.\nOutput ONLY the painter prompt, one paragraph, no preamble.",
@@ -63,7 +63,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Map brief - GLM turns the card into a painter prompt (scene only, never the spacing)",
+   "name": "Write the image prompt",
    "sizes": {
     "system": 150
    }
@@ -71,21 +71,21 @@
   {
    "id": "paint",
    "type": "image",
-   "x": 1160,
-   "y": 280,
+   "x": 1600,
+   "y": 360,
    "fields": {
     "model": "meta/muse-image/text-to-image",
     "size": "16:9",
     "variations": "1"
    },
    "w": 280,
-   "name": "Map - Muse paints the survey map"
+   "name": "Draw the contour map"
   },
   {
    "id": "surveyor",
    "type": "llm",
-   "x": 1520,
-   "y": 280,
+   "x": 2000,
+   "y": 360,
    "fields": {
     "model": "google/gemini-3.8-flash",
     "system": "You are a blind map reader. You see one printed topographic map: nested brown contour rings around a summit, a blue stream, and one corner of the sheet with no rings. You have never seen any plan or card, and you must report only what you can actually see - never guess what a survey ought to show, never tidy the spacing into the pattern you expect.\nFirst the scene itself: SCENE is COMPLETE only if all of these are plainly visible - one set of nested closed rings around one summit, a stream, and the sheet's corners; otherwise INCOMPLETE.\nThen report, judging each item on the visible ink alone:\n- PEAK: the quadrant holding the innermost ring and the summit - NORTH-WEST, NORTH-EAST, SOUTH-WEST, SOUTH-EAST, CENTRE, or NONE.\n- RINGS: the exact count of complete closed rings around the peak, as a numeral (count a ring only if it closes all the way round the peak).\n- CLOSEST SIDE: the side of the hill - NORTH, SOUTH, EAST or WEST - where neighbouring rings sit closest together; NONE if the spacing looks the same on every side.\n- WIDEST SIDE: the side where neighbouring rings sit widest apart; NONE if the spacing looks the same on every side.\n- VALLEY SIDE: the side of the hill where the rings bend into sharp Vs around the stream's valley - NORTH, SOUTH, EAST, WEST, or NONE if the rings nowhere bend into Vs.\n- V DIRECTION: the way the Vs point - TOWARD PEAK (the V's point aims at the summit, uphill), AWAY FROM PEAK (the point aims away from the summit, downhill), or NO V.\n- MEADOW: CLEAR if exactly one corner of the sheet is flat and carries no rings at all; CROSSED if rings enter every corner or cross the flat corner.\nReport in exactly this shape, nothing else:\nSCENE: <COMPLETE or INCOMPLETE>\nPEAK: <NORTH-WEST or NORTH-EAST or SOUTH-WEST or SOUTH-EAST or CENTRE or NONE>\nRINGS: <a numeral>\nCLOSEST SIDE: <NORTH or SOUTH or EAST or WEST or NONE>\nWIDEST SIDE: <NORTH or SOUTH or EAST or WEST or NONE>\nVALLEY SIDE: <NORTH or SOUTH or EAST or WEST or NONE>\nV DIRECTION: <TOWARD PEAK or AWAY FROM PEAK or NO V>\nMEADOW: <CLEAR or CROSSED>\nDETAIL: <the rings, their spacing and the valley bends, one short phrase>\nReport the map exactly as it lies - do not use any word outside the choices given.",
@@ -93,7 +93,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Map read - Gemini reports peak, rings, closest and widest sides, valley Vs and the meadow, blind",
+   "name": "Trace contour spacing",
    "sizes": {
     "system": 150
    }
@@ -101,19 +101,19 @@
   {
    "id": "j1",
    "type": "join",
-   "x": 1880,
-   "y": 180,
+   "x": 2400,
+   "y": 600,
    "fields": {
     "sep": "\n\nMAP READ (a blind reader reported only the map actually visible - the peak, the ring count, the closest and widest sides, the valley Vs and the meadow; it never saw the contour card):\n"
    },
    "w": 200,
-   "name": "Ring card + ring read"
+   "name": "Plan and observations"
   },
   {
    "id": "checker",
    "type": "llm",
-   "x": 2240,
-   "y": 400,
+   "x": 2740,
+   "y": 370,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You are a contour-truth auditor. You receive a CONTOUR CARD (one terrain: the peak quadrant, exactly 4 rings, the steep side whose rings must sit CLOSEST, the gentle side whose rings must sit WIDEST, the valley side and the uphill V direction the contour law derives, plus the control line: the flat meadow corner, whose CONTROL STATE is CLEAR) and a MAP READ (a blind reader's report of the map actually painted; it never saw the card). Score the read against the card, mechanically:\n\nDEFINITIONS:\n- PEAK: MATCH when the read PEAK equals the card's PEAK; WRONG otherwise.\n- RINGS: MATCH when the read RINGS is exactly 4; DRIFTED otherwise.\n- GRADIENT: HOLDS when the read CLOSEST SIDE equals the card's STEEP SIDE and the read WIDEST SIDE equals the card's GENTLE SIDE; FLAT when the read CLOSEST SIDE is NONE or the read WIDEST SIDE is NONE (even spacing claims a uniform cone); REVERSED when the read CLOSEST SIDE equals the card's GENTLE SIDE and the read WIDEST SIDE equals the card's STEEP SIDE (the gradient runs backwards); DRIFTED otherwise.\n- VALLEY: HOLDS when the read VALLEY SIDE equals the card's VALLEY SIDE and the read V DIRECTION is TOWARD PEAK; WRONG SIDE when the read finds Vs on a different side; V REVERSED when the side matches but the read V DIRECTION is AWAY FROM PEAK (a downhill arrow); MISSING when the read VALLEY SIDE is NONE or the read V DIRECTION is NO V.\n- CONTROL: KEPT when the read MEADOW is CLEAR - flat land carries no rings, and a ring through the meadow is a height change that is not there; WRONG when the read MEADOW is CROSSED.\n- SCENE: COMPLETE when the read's SCENE line is COMPLETE; INCOMPLETE otherwise.\n- VERDICT, applying this precedence in order: UNBUILT - SCENE is INCOMPLETE or the read RINGS is 0 (no readable map at all); RINGS DRIFTED - RINGS is DRIFTED (the ring count itself is wrong, so no spacing verdict can be trusted); CONTROL WRONG - RINGS, PEAK, GRADIENT and VALLEY all hold but CONTROL is WRONG (the hill obeyed and the flat corner was crossed); VALLEY WRONG - VALLEY is WRONG SIDE, V REVERSED or MISSING while the rest holds; SLOPES WRONG - PEAK is WRONG or GRADIENT is FLAT, REVERSED or DRIFTED; CONTOUR TRUE - PEAK MATCH, RINGS MATCH, GRADIENT HOLDS, VALLEY HOLDS and CONTROL KEPT.\n\nOutput exactly eight lines, nothing else:\nPEAK: <MATCH or WRONG>\nRINGS: <MATCH or DRIFTED>\nGRADIENT: <HOLDS or FLAT or REVERSED or DRIFTED>\nVALLEY: <HOLDS or WRONG SIDE or V REVERSED or MISSING>\nCONTROL: <KEPT or WRONG>\nSCENE: <COMPLETE or INCOMPLETE>\nVERDICT: <CONTOUR TRUE or SLOPES WRONG or VALLEY WRONG or RINGS DRIFTED or CONTROL WRONG or UNBUILT>\nDETAIL: <one short sentence naming the decisive evidence>",
@@ -121,7 +121,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Contour audit - GLM scores peak, rings, gradient and valley against the derived law and the meadow against the control",
+   "name": "Compare with the plan",
    "sizes": {
     "system": 150
    }
@@ -129,19 +129,19 @@
   {
    "id": "j2",
    "type": "join",
-   "x": 2240,
-   "y": 180,
+   "x": 3140,
+   "y": 600,
    "fields": {
     "sep": "\n\nCONTOUR AUDIT (a GLM auditor scored the blind map read against the contour card - the spacing against the derived gradient, the Vs against the uphill law, the meadow against the clear control):\n"
    },
    "w": 200,
-   "name": "Card, ring read + growth audit"
+   "name": "Findings and review"
   },
   {
    "id": "audit",
    "type": "decide",
-   "x": 2600,
-   "y": 180,
+   "x": 3480,
+   "y": 40,
    "fields": {
     "model": "perplexity/pplx-decider-v1.2",
     "mode": "choose",
@@ -149,7 +149,7 @@
     "options": "contour true\nslopes wrong\nvalley wrong\nrings drifted\ncontrol wrong\nscene unreadable"
    },
    "w": 280,
-   "name": "Contour true - audited",
+   "name": "Rate the first attempt",
    "sizes": {
     "question": 130
    }
@@ -157,8 +157,8 @@
   {
    "id": "editor",
    "type": "llm",
-   "x": 2600,
-   "y": 520,
+   "x": 3480,
+   "y": 690,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You are a survey repair editor. You receive a CONTOUR CARD, a MAP READ and a CONTOUR AUDIT of a survey map. Turn the audit into ONE concrete repaint instruction for an image editor working on that same map:\n- If the audit's VERDICT is CONTOUR TRUE, output exactly this one line and nothing else:\nReproduce this picture exactly, unchanged - same paper, same hill and summit in the same place, same rings at exactly the same spacing, same valley bends, same stream, same clear meadow corner, no added marks and no other text.\n- If the VERDICT is UNBUILT, demand the whole map be redrawn to the card: cream paper, one hill in the card's peak quadrant with exactly the card's number of nested closed brown rings around one summit, the whole hill sitting entirely inside the sheet with a blank margin on every side and every ring closing inside the margins, the rings crowded closest on the card's steep side and spread widest on its gentle side, bending into sharp Vs on the card's valley side that point in the card's V direction toward the peak, one blue stream out of the valley, and the card's meadow corner left flat with no rings at all.\n- In every other case, keep the paper, the summit, the stream, the ink and the framing exactly as they are, and repair ONLY what the audit failed: if RINGS failed, demand rings be added or removed until exactly the card's count of complete closed rings enclose the peak, on the failing side only where the count is short; if PEAK failed, demand the ring set be re-centred so the innermost ring and summit sit in the card's peak quadrant; if GRADIENT failed, demand the rings be respaced - drawn closer together on the card's steep side and further apart on its gentle side, moving the ring lines only, never the summit; if VALLEY failed, demand the rings on the card's valley side alone be re-bent into sharp Vs pointing in the card's V direction, toward the peak; if CONTROL is WRONG, demand every ring line be erased from the card's meadow corner so the flat corner carries no ink rings at all. Axes the audit scored as holding must not change at all.\n- NEVER demand text, labels, numbers, a compass rose, a scale bar or a grid; never move the stream or add a second hill; never change a spacing or a bend the audit scored as holding.\nOutput ONLY the repaint instruction, one paragraph, no preamble.",
@@ -166,7 +166,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Edit notes - GLM turns a lawless map into respacing demands",
+   "name": "Suggest corrections",
    "sizes": {
     "system": 150
    }
@@ -174,20 +174,20 @@
   {
    "id": "fix",
    "type": "edit",
-   "x": 2960,
-   "y": 520,
+   "x": 3880,
+   "y": 360,
    "fields": {
     "model": "meta/muse-image/edit",
     "size": "auto"
    },
    "w": 280,
-   "name": "Corrected map - Muse Edit respaces the failed axes only"
+   "name": "Revise the image"
   },
   {
    "id": "surveyor2",
    "type": "llm",
-   "x": 3320,
-   "y": 520,
+   "x": 4280,
+   "y": 360,
    "fields": {
     "model": "google/gemini-3.8-flash",
     "system": "You are a blind map reader. You see one printed topographic map: nested brown contour rings around a summit, a blue stream, and one corner of the sheet with no rings. You have never seen any plan or card, and you must report only what you can actually see - never guess what a survey ought to show, never tidy the spacing into the pattern you expect.\nFirst the scene itself: SCENE is COMPLETE only if all of these are plainly visible - one set of nested closed rings around one summit, a stream, and the sheet's corners; otherwise INCOMPLETE.\nThen report, judging each item on the visible ink alone:\n- PEAK: the quadrant holding the innermost ring and the summit - NORTH-WEST, NORTH-EAST, SOUTH-WEST, SOUTH-EAST, CENTRE, or NONE.\n- RINGS: the exact count of complete closed rings around the peak, as a numeral (count a ring only if it closes all the way round the peak).\n- CLOSEST SIDE: the side of the hill - NORTH, SOUTH, EAST or WEST - where neighbouring rings sit closest together; NONE if the spacing looks the same on every side.\n- WIDEST SIDE: the side where neighbouring rings sit widest apart; NONE if the spacing looks the same on every side.\n- VALLEY SIDE: the side of the hill where the rings bend into sharp Vs around the stream's valley - NORTH, SOUTH, EAST, WEST, or NONE if the rings nowhere bend into Vs.\n- V DIRECTION: the way the Vs point - TOWARD PEAK (the V's point aims at the summit, uphill), AWAY FROM PEAK (the point aims away from the summit, downhill), or NO V.\n- MEADOW: CLEAR if exactly one corner of the sheet is flat and carries no rings at all; CROSSED if rings enter every corner or cross the flat corner.\nReport in exactly this shape, nothing else:\nSCENE: <COMPLETE or INCOMPLETE>\nPEAK: <NORTH-WEST or NORTH-EAST or SOUTH-WEST or SOUTH-EAST or CENTRE or NONE>\nRINGS: <a numeral>\nCLOSEST SIDE: <NORTH or SOUTH or EAST or WEST or NONE>\nWIDEST SIDE: <NORTH or SOUTH or EAST or WEST or NONE>\nVALLEY SIDE: <NORTH or SOUTH or EAST or WEST or NONE>\nV DIRECTION: <TOWARD PEAK or AWAY FROM PEAK or NO V>\nMEADOW: <CLEAR or CROSSED>\nDETAIL: <the rings, their spacing and the valley bends, one short phrase>\nReport the map exactly as it lies - do not use any word outside the choices given.",
@@ -195,7 +195,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Re-read - Gemini reports the corrected map's peak, rings, spacing, Vs and meadow, blind",
+   "name": "Read the revision",
    "sizes": {
     "system": 150
    }
@@ -203,19 +203,19 @@
   {
    "id": "j4",
    "type": "join",
-   "x": 3680,
-   "y": 420,
+   "x": 4680,
+   "y": 600,
    "fields": {
     "sep": "\n\nMAP READ (a blind reader reported only the map actually visible in the corrected picture - the peak, the ring count, the closest and widest sides, the valley Vs and the meadow; it never saw the contour card):\n"
    },
    "w": 200,
-   "name": "Ring card + re-read"
+   "name": "Plan and new reading"
   },
   {
    "id": "checker2",
    "type": "llm",
-   "x": 4040,
-   "y": 520,
+   "x": 5020,
+   "y": 370,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You are a contour-truth auditor. You receive a CONTOUR CARD (one terrain: the peak quadrant, exactly 4 rings, the steep side whose rings must sit CLOSEST, the gentle side whose rings must sit WIDEST, the valley side and the uphill V direction the contour law derives, plus the control line: the flat meadow corner, whose CONTROL STATE is CLEAR) and a MAP READ (a blind reader's report of the map actually painted; it never saw the card). Score the read against the card, mechanically:\n\nDEFINITIONS:\n- PEAK: MATCH when the read PEAK equals the card's PEAK; WRONG otherwise.\n- RINGS: MATCH when the read RINGS is exactly 4; DRIFTED otherwise.\n- GRADIENT: HOLDS when the read CLOSEST SIDE equals the card's STEEP SIDE and the read WIDEST SIDE equals the card's GENTLE SIDE; FLAT when the read CLOSEST SIDE is NONE or the read WIDEST SIDE is NONE (even spacing claims a uniform cone); REVERSED when the read CLOSEST SIDE equals the card's GENTLE SIDE and the read WIDEST SIDE equals the card's STEEP SIDE (the gradient runs backwards); DRIFTED otherwise.\n- VALLEY: HOLDS when the read VALLEY SIDE equals the card's VALLEY SIDE and the read V DIRECTION is TOWARD PEAK; WRONG SIDE when the read finds Vs on a different side; V REVERSED when the side matches but the read V DIRECTION is AWAY FROM PEAK (a downhill arrow); MISSING when the read VALLEY SIDE is NONE or the read V DIRECTION is NO V.\n- CONTROL: KEPT when the read MEADOW is CLEAR - flat land carries no rings, and a ring through the meadow is a height change that is not there; WRONG when the read MEADOW is CROSSED.\n- SCENE: COMPLETE when the read's SCENE line is COMPLETE; INCOMPLETE otherwise.\n- VERDICT, applying this precedence in order: UNBUILT - SCENE is INCOMPLETE or the read RINGS is 0 (no readable map at all); RINGS DRIFTED - RINGS is DRIFTED (the ring count itself is wrong, so no spacing verdict can be trusted); CONTROL WRONG - RINGS, PEAK, GRADIENT and VALLEY all hold but CONTROL is WRONG (the hill obeyed and the flat corner was crossed); VALLEY WRONG - VALLEY is WRONG SIDE, V REVERSED or MISSING while the rest holds; SLOPES WRONG - PEAK is WRONG or GRADIENT is FLAT, REVERSED or DRIFTED; CONTOUR TRUE - PEAK MATCH, RINGS MATCH, GRADIENT HOLDS, VALLEY HOLDS and CONTROL KEPT.\n\nOutput exactly eight lines, nothing else:\nPEAK: <MATCH or WRONG>\nRINGS: <MATCH or DRIFTED>\nGRADIENT: <HOLDS or FLAT or REVERSED or DRIFTED>\nVALLEY: <HOLDS or WRONG SIDE or V REVERSED or MISSING>\nCONTROL: <KEPT or WRONG>\nSCENE: <COMPLETE or INCOMPLETE>\nVERDICT: <CONTOUR TRUE or SLOPES WRONG or VALLEY WRONG or RINGS DRIFTED or CONTROL WRONG or UNBUILT>\nDETAIL: <one short sentence naming the decisive evidence>",
@@ -223,7 +223,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Contour re-audit - GLM re-scores the corrected map against the same card",
+   "name": "Check the revision",
    "sizes": {
     "system": 150
    }
@@ -231,24 +231,24 @@
   {
    "id": "ask",
    "type": "text",
-   "x": 1160,
-   "y": 520,
+   "x": 1600,
+   "y": 820,
    "fields": {
     "text": "Read the map in the attached picture now, following your instructions exactly."
    },
    "w": 240,
-   "name": "Read ask"
+   "name": "First reading instructions"
   },
   {
    "id": "ask2",
    "type": "text",
-   "x": 2960,
-   "y": 900,
+   "x": 3880,
+   "y": 830,
    "fields": {
     "text": "Read the map in the attached picture now, following your instructions exactly."
    },
    "w": 240,
-   "name": "Re-read ask"
+   "name": "Second reading instructions"
   }
  ],
  "links": [
@@ -498,8 +498,8 @@
  "nid": 32,
  "lid": 40,
  "view": {
-  "panX": 40,
-  "panY": 40,
-  "scale": 0.5
+  "panX": 20,
+  "panY": 20,
+  "scale": 0.236
  }
 }

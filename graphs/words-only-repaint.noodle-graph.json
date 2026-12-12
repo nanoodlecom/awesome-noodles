@@ -4,19 +4,19 @@
     {
       "id": "c1",
       "type": "comment",
-      "x": 60,
-      "y": 30,
+      "x": 40,
+      "y": 210,
       "fields": {
-        "text": "A vision model describes your photo as a SCENE INVENTORY - 8 numbered facts in fixed slots: subject, appearance, position, secondary elements, setting, foreground, light, and one small telling detail. A GLM writer turns the inventory into one image prompt, and Muse paints a repaint from those words alone - the painter never sees your photo; the words are the only bridge. Then a second vision read inventories the repaint in the same 8 slots, a GLM auditor scores the original inventory against that read-back slot by slot - SURVIVED, CHANGED, LOST, plus INVENTED lines for anything the words never said - and a Decide judge labels the repaint faithful, mostly survived, half lost or a different scene. Every other audit in this catalog hands the renderer the pixels or a plan it wrote itself; this one measures what language alone can carry. See recipes/words-only-repaint.md."
+        "text": "Recreate a photo from words\n\nDescribe a photo, repaint it from the description alone and compare the results.\n\nStart with Scene photo. Look for missing objects and changed positions. Check what the description left out."
       },
-      "w": 900,
-      "name": "Words only, repainted - describe it, repaint it blind, score what survived"
+      "w": 320,
+      "name": "Start here"
     },
     {
       "id": "src",
       "type": "upload",
-      "x": 60,
-      "y": 300,
+      "x": 40,
+      "y": 600,
       "fields": {
         "image": ""
       },
@@ -26,14 +26,14 @@
     {
       "id": "describe",
       "type": "vision",
-      "x": 380,
-      "y": 300,
+      "x": 460,
+      "y": 370,
       "fields": {
         "model": "google/gemini-3.8-flash",
         "q": "You are the describer in a repaint-by-words pipeline. Look at this photo and write a SCENE INVENTORY: exactly 8 numbered lines, in this fixed order, one line per slot: 1. Main subject - what or who it is and how many. 2. Subject appearance - colours, clothing or pattern, distinguishing features. 3. Subject position and action - where in the frame and what it is doing. 4. Secondary elements - every other person, animal or notable object, with counts. 5. Setting - the place and its main structures, with colours. 6. Foreground and ground - the surface and anything on it. 7. Light and sky - time of day, weather, direction and quality of light. 8. Small telling detail - one specific small detail that makes this scene itself. Each line starts with its number and a colon. Be concrete and factual: exact counts, exact colours, left/right/centre positions. List ONLY what you can actually see; if you are unsure of a detail, give your best guess and mark it '(?)'. No opinions, no mood words, no photography advice, no suggestions for changing anything - this inventory is the ONLY thing a painter who cannot see the photo will ever get."
       },
       "w": 260,
-      "name": "Scene inventory - Gemini describes the photo",
+      "name": "Describe the scene",
       "sizes": {
         "q": 150
       }
@@ -41,8 +41,8 @@
     {
       "id": "writer",
       "type": "llm",
-      "x": 720,
-      "y": 280,
+      "x": 860,
+      "y": 200,
       "fields": {
         "model": "z-ai/glm-5.3-flash",
         "system": "You write ONE image prompt from a scene inventory: 8 numbered factual lines about a photo. Turn the inventory into a single flowing photograph prompt that carries EVERY fact in it - every subject, count, colour, position, element, surface, light condition and the small telling detail. You may add only generic photograph framing words (for example 'photorealistic, eye-level photograph'). Add NO new objects, people, animals, colours, counts or details of your own, and drop none. Keep it under 130 words. Output the prompt only, no preamble.",
@@ -50,7 +50,7 @@
         "reasoningEffort": "low"
       },
       "w": 280,
-      "name": "Repaint prompt - GLM turns facts into a prompt",
+      "name": "Write the image prompt",
       "sizes": {
         "system": 150
       }
@@ -58,21 +58,21 @@
     {
       "id": "repaint",
       "type": "image",
-      "x": 1080,
-      "y": 280,
+      "x": 1260,
+      "y": 350,
       "fields": {
         "model": "meta/muse-image/text-to-image",
         "size": "1:1",
         "variations": "1"
       },
       "w": 260,
-      "name": "Repaint - Muse paints from words alone"
+      "name": "Repaint from words"
     },
     {
       "id": "audit",
       "type": "decide",
-      "x": 1420,
-      "y": 280,
+      "x": 1660,
+      "y": 40,
       "fields": {
         "model": "perplexity/pplx-decider-v1.2",
         "mode": "choose",
@@ -80,7 +80,7 @@
         "options": "faithful repaint\nmostly survived\nhalf lost\ndifferent scene"
       },
       "w": 280,
-      "name": "Repaint - audited",
+      "name": "Rate the match",
       "sizes": {
         "question": 130
       }
@@ -88,14 +88,14 @@
     {
       "id": "look",
       "type": "vision",
-      "x": 1080,
-      "y": 580,
+      "x": 1660,
+      "y": 690,
       "fields": {
         "model": "google/gemini-3.8-flash",
         "q": "You are the reader in a repaint-by-words pipeline. Look at this image and write a SCENE INVENTORY of it in exactly the same shape: exactly 8 numbered lines, in this fixed order, one line per slot: 1. Main subject - what or who it is and how many. 2. Subject appearance - colours, clothing or pattern, distinguishing features. 3. Subject position and action - where in the frame and what it is doing. 4. Secondary elements - every other person, animal or notable object, with counts. 5. Setting - the place and its main structures, with colours. 6. Foreground and ground - the surface and anything on it. 7. Light and sky - time of day, weather, direction and quality of light. 8. Small telling detail - one specific small detail that makes this scene itself. Each line starts with its number and a colon. Be concrete and factual: exact counts, exact colours, left/right/centre positions. List ONLY what you can actually see; if you are unsure of a detail, give your best guess and mark it '(?)'. Do not compare it to any other picture; just report what is visibly there."
       },
       "w": 260,
-      "name": "Repaint read-back - Gemini inventories the repaint",
+      "name": "Describe the new scene",
       "sizes": {
         "q": 150
       }
@@ -103,19 +103,19 @@
     {
       "id": "j1",
       "type": "join",
-      "x": 1420,
-      "y": 580,
+      "x": 2060,
+      "y": 430,
       "fields": {
         "sep": "\n\nREPAINT READ-BACK:\n"
       },
       "w": 200,
-      "name": "Inventory + read-back"
+      "name": "Both descriptions"
     },
     {
       "id": "checker",
       "type": "llm",
-      "x": 1700,
-      "y": 560,
+      "x": 2400,
+      "y": 200,
       "fields": {
         "model": "z-ai/glm-5.3-flash",
         "system": "You are a survival auditor. The input gives a SCENE INVENTORY - 8 numbered factual lines describing an original photo - then the marker 'REPAINT READ-BACK:' and a reader's inventory, in the same 8 slots, of a repaint that was made from the first inventory's words alone. Compare slot by slot. Output one line per numbered slot, in order, starting 'SURVIVED - ' if the read-back carries the same fact (same subject, count, colour and position), 'CHANGED - ' if the slot is there but a count, colour, position or identity differs (say what differs), or 'LOST - ' if the fact cannot be found in the read-back at all, followed by the fact in a few words. Then one 'INVENTED - ' line for each notable element the read-back lists that the original inventory never had, if any. End with one line 'Summary: X of 8 facts survived.' Judge by the two texts only. Output the audit only, no preamble.",
@@ -123,7 +123,7 @@
         "reasoningEffort": "low"
       },
       "w": 280,
-      "name": "Survival audit - GLM scores slot by slot",
+      "name": "Check what changed",
       "sizes": {
         "system": 150
       }
@@ -233,8 +233,8 @@
   "nid": 11,
   "lid": 10,
   "view": {
-    "panX": 40,
-    "panY": 40,
-    "scale": 0.6
+    "panX": 20,
+    "panY": 20,
+    "scale": 0.457
   }
 }

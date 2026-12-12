@@ -4,20 +4,20 @@
     {
       "id": "c1",
       "type": "comment",
-      "x": -40,
-      "y": -380,
-      "w": 560,
-      "name": "Character to rigged, skin-verified - a statue goes in, a puppet comes out",
+      "x": 40,
+      "y": 80,
+      "w": 320,
+      "name": "Start here",
       "fields": {
         "color": "yellow",
-        "text": "A statue goes in, a puppet comes out. Describe a humanoid character in plain words. A GLM concept writer expands the brief into a rig-ready character reference (full body, strict T-pose, solid connected parts), a Join adds fixed reference rules, and Nano Banana paints it. Tripo 2.5 lifts that single picture into a 3D statue - and then the new trick: the statue's MESH travels the model wire into Hyper3D Rigging, a mesh-processing model that cannot run without it, which fits a human skeleton and skin weights and returns a GLB that can actually be posed and animated. The proof is structural, not visual: parse the returned GLB and check it carries a skin (JOINTS_0 / WEIGHTS_0 attributes and a skins entry) - no screenshot can prove a model is rigged, only its binary can. Swap the character and \u25b6 Run. See recipes/character-to-rigged.md."
+        "text": "Make a rigged character\n\nTurn a character brief into a picture and a 3D model with a skeleton.\n\nStart with Character brief. Check the joints and skin weights in a 3D viewer. Watch how the limbs bend."
       }
     },
     {
       "id": "brief",
       "type": "text",
-      "x": -40,
-      "y": 0,
+      "x": 40,
+      "y": 470,
       "w": 320,
       "name": "Character brief",
       "fields": {
@@ -27,13 +27,13 @@
     {
       "id": "concept",
       "type": "llm",
-      "x": 380,
-      "y": 0,
+      "x": 460,
+      "y": 210,
       "w": 320,
       "sizes": {
         "system": 120
       },
-      "name": "Character reference description - GLM expands the brief for rigging",
+      "name": "Design the character",
       "fields": {
         "model": "z-ai/glm-5.3-flash",
         "reasoningEffort": "low",
@@ -44,8 +44,8 @@
     {
       "id": "style",
       "type": "text",
-      "x": 380,
-      "y": 420,
+      "x": 40,
+      "y": 780,
       "w": 320,
       "name": "Rig-ready reference rules",
       "fields": {
@@ -55,10 +55,10 @@
     {
       "id": "j-prompt",
       "type": "join",
-      "x": 800,
-      "y": 160,
+      "x": 880,
+      "y": 440,
       "w": 240,
-      "name": "Reference prompt",
+      "name": "Pose and appearance",
       "fields": {
         "sep": "\\n\\n"
       }
@@ -66,13 +66,13 @@
     {
       "id": "paint",
       "type": "image",
-      "x": 1140,
-      "y": 60,
+      "x": 1220,
+      "y": 360,
       "w": 300,
       "sizes": {
         "prompt": 0
       },
-      "name": "Character reference - Nano Banana paints the T-pose",
+      "name": "Draw the character",
       "fields": {
         "model": "nano-banana"
       }
@@ -80,10 +80,10 @@
     {
       "id": "statue",
       "type": "model3d",
-      "x": 1540,
-      "y": 60,
+      "x": 1620,
+      "y": 40,
       "w": 440,
-      "name": "Statue - Tripo lifts the reference into a 3D mesh",
+      "name": "Build a 3D model",
       "fields": {
         "model": "tripo3d/v2.5",
         "prompt": ""
@@ -92,10 +92,10 @@
     {
       "id": "rig",
       "type": "model3d",
-      "x": 2060,
-      "y": 60,
+      "x": 2160,
+      "y": 40,
       "w": 440,
-      "name": "Rigged model - Hyper3D fits a skeleton and skin weights to the statue's mesh",
+      "name": "Add a skeleton",
       "fields": {
         "model": "hyper3d/rigging",
         "modelOpts": {

@@ -6,16 +6,16 @@ import { checkRecipes } from "../scripts/check-recipes.mjs";
 import { makeLink } from "../scripts/make-link.mjs";
 import { authorInputs } from "../scripts/graph-io.mjs";
 
-test("every README share link decodes and matches its committed graph", () => {
+test("every README entry links to its recipe, matching graph and portable share link", () => {
   const { entries, problems } = checkLinks();
   assert.deepEqual(problems, []);
-  assert.equal(entries, 148, "the curated catalog has one hundred and forty-eight workflows");
+  assert.equal(entries, 153, "the curated catalog has 153 workflows");
 });
 
 test("every catalog graph has a generated run-headless recipe that matches its committed graph", () => {
   const { entries, files, problems } = checkRecipes();
   assert.deepEqual(problems, []);
-  assert.equal(entries, 148, "the curated catalog has one hundred and forty-eight workflow recipes");
+  assert.equal(entries, 153, "the curated catalog has 153 workflow recipes");
   assert.ok(files === entries + 1, `expected ${entries} recipes + index, found ${files} files`);
 });
 

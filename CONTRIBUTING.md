@@ -1,61 +1,49 @@
-# Contributing a noodle
+# Contributing a workflow
 
-One PR = one noodle. Here's the whole recipe.
+## 1. Save a working example
 
-## 1. Get your graph file
+Build it in [Nanoodle](https://nanoodle.com/). Use **Save** and put the downloaded graph in `graphs/<slug>.noodle-graph.json`. Use lowercase letters, numbers and hyphens in the slug. Give every text input a useful starting value. Check the blank state for each upload. Keep node IDs stable so existing scripts can still supply inputs by ID.
 
-Build and test your workflow at [nanoodle.com](https://nanoodle.com), then hit
-the **💾 save** button — it downloads `noodle-graph.json`. Commit it as
-`graphs/<slug>.noodle-graph.json` (kebab-case slug, e.g.
-`graphs/podcast-to-poster.noodle-graph.json`), pretty-printed.
+Leave enough room for the editor’s controls on a narrow screen. Add a comment named **Start here** beside the first input. The recipe generator fills it from the catalog. Put any custom instructions in a separate comment. Keep longer observations, model settings, dates and measured costs in `graphs/<slug>.NOTE.txt`. The recipe will link to it.
 
-## 2. Make the share link
+## 2. Add the task to the catalog
 
-Either of these produces the same kind of link:
+Add the slug under the most relevant heading in [catalog.json](catalog.json). Use the ID of an editable, unwired input for `first`. Give the reader a specific change to try in `edit` and an observable test in `check`. Add `caution` for any extra constraint. Only add `"guide": true` if there’s a saved result under the same slug on the site. Keep the title, task, instructions and check in sync with the matching editor card.
 
-- `node scripts/make-link.mjs graphs/<slug>.noodle-graph.json` — prints the
-  link for exactly the file you committed (preferred: the link checker
-  compares against the committed file), or
-- the editor's own **Share** button (note: the editor's link packs your live
-  canvas — including layout/view extras — so if you use it, save the graph
-  file from the same canvas state).
+For a damaged scan, show what to look for even if the model says the repair succeeded.
 
-## 3. Generate the run-headless recipe
-
-```bash
-node scripts/make-recipes.mjs
+```json
+{
+  "restore-the-photo": {
+    "title": "Restore a damaged photo",
+    "task": "Repair a scan, then compare the repaired face with the original.",
+    "first": "photo",
+    "edit": "Choose a scan with one face, visible scratches and no private information.",
+    "check": "Look closely at the eyes, ears and jewelry. The repair may invent details that the review misses.",
+    "guide": true
+  }
+}
 ```
 
-This writes `recipes/<slug>.md` (and the [recipes/](recipes/) index) from
-every committed catalog graph. Do not hand-edit those files. Each recipe has
-offline `inspect` and paid `run` one-liners for `npx nanoodle` and
-`nanoodle-py`, using a share link regenerated from the graph JSON.
+For an edit that runs entirely on the device, see [Join two shots](recipes/join-two-shots.md). Its `practice` entry pairs each upload ID with a public example file. Use the slug of the [field note](https://nanoodle.com/guide/field-notes/) in `story`. Add the corresponding files and their source hashes to the site so **Use sample** works there too.
 
-## 4. Add your entry to README.md
+## 3. Generate and verify the links
 
-Add a concise catalog entry, matching this template, then regenerate recipes
-so their titles match the README:
-
-```markdown
-- <emoji> **<Name>** — <required input → useful output; model choice and rough cost>. [Open in nanoodle](<share link>) · [run headless](recipes/<slug>.md) · [graph](graphs/<slug>.noodle-graph.json) · [See sample](<saved output or finished application>)
-```
-
-## 5. Run the checks
-
-```bash
+```sh
+npm run recipes
 npm test
 ```
 
-This decodes every share link in the README, round-trips it, compares it
-against your committed graph file, and checks that `recipes/` matches
-`node scripts/make-recipes.mjs`. It must pass.
+Commit the generated README, recipe and recipes index with the graph and catalog. Tests check every row, decode the portable links, compare each graph and check the instructions for stale commands.
+
+The portable link works immediately. To publish the short editor link, sync the reviewed revision in the [site repository](https://github.com/nanoodlecom/nanoodle) with `node scripts/sync-examples.mjs --graphs ../awesome-noodles/graphs` and run its browser checks. Open the public link after deployment.
+
 
 ## Rules
 
 - **It must load and run.** Open your own link in the editor and run it
   end-to-end before submitting.
-- **Note the rough cost** if it uses paid models (most do) — a ballpark in the
-  description or PR is fine, e.g. "~$0.05/run" or "video: expect $0.20+".
+- **Describe the cost.** Give a dated estimate or a measured example for paid steps. State any local software requirements for no-key examples.
 - **Keep it safe-for-work.** Prompts, node names, outputs — all of it.
 - **One PR per noodle.** Small PRs get merged fast.
 - **No secrets.** Graph files must not contain API keys, tokens, or personal
@@ -63,14 +51,14 @@ against your committed graph file, and checks that `recipes/` matches
 
 ## Curation bar
 
-Every example must earn a distinct place in the gallery:
+Choose a distinct task someone can finish and verify.
 
-- Show a useful dependency or comparison between model calls. Explain what passing one result onward, combining branches, or comparing outputs accomplishes. Extra input, join or prompt-writing nodes do not turn a single-call wrapper into a workflow worth featuring.
+- For a model workflow, explain what one step contributes to the next or how the comparison changes a decision. Remove any prompt-writing or review step that adds no useful information.
+- For a local exercise, supply files the reader can try without an account. Include a specific check such as the duration, number of frames or sound at a cut. Test different inputs, including the effect of switching their order when relevant.
 - Name the user, repeatable task, required inputs and usable output. A new setting or model name alone does not justify a duplicate workflow.
 - Changing each advertised input must change the result meaningfully. Keep sample-specific subjects in editable inputs, never in reusable system instructions.
-- Use the least complex graph that meets the output bar. Each paid model call needs a purpose; avoid extra prompt-writing calls that merely restate an already complete brief.
-- Check pinned IDs, modalities, reference counts, supported sizes and meaningful options against the live provider catalog. Record the date and price basis; catalog presence does not establish output quality.
-- Run the default and at least one materially different input. Inspect actual outputs against explicit acceptance criteria, including text/fact preservation, identity, geometry, motion or audio as appropriate. Record which checks passed and any failures; structural tests alone are insufficient.
+- When using a model, check the ID, input types, reference counts, supported sizes and settings in the provider catalog. Record the date and price basis. Judge quality from the actual results.
+- Run the default and at least one materially different input. Inspect actual outputs against explicit acceptance criteria, including text/fact preservation, identity, geometry, motion or audio as appropriate. Record which checks passed and any failures. Structural tests alone are insufficient.
 - Share a real output or finished application where possible, with its graph/skill and reproducible invocation. Distinguish generated assets from local processing and agent-written code.
 - Remove or archive examples that duplicate a stronger workflow, offer decorative controls, make unsupported quality claims, or cannot meet their stated output bar.
 
@@ -80,4 +68,4 @@ Record the decision, model rationale, output checks and verification evidence in
 
 For a skill example, lead with a result someone can try, then show the capability they can give their own agent. [Iron Verdict](https://nanoodle.com/examples/iron-verdict/) is the first model: a character brief becomes reusable animation assets, which a coding agent turns into a playable fighter.
 
-Include the user goal, the exact skill and workflow, the finished artifact, a reproducible invocation, observed cost and validation, and known limits. Distinguish model output, local processing and agent-written application code. Publish the linked skill and graph before or alongside the example. Prefer a useful completed task over an impressive intermediate image; explain what the skill enables without claiming the goal was previously impossible.
+Include the user goal, the exact skill and workflow, the finished artifact, a reproducible invocation, observed cost and validation, and known limits. Distinguish model output, local processing and agent-written application code. Publish the linked skill and graph before or alongside the example. Prefer a useful completed task over an impressive intermediate image. Explain what the skill enables without claiming the goal was previously impossible.

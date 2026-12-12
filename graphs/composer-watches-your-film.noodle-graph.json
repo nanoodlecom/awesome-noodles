@@ -5,21 +5,19 @@
       "id": "c-intent",
       "type": "comment",
       "x": 40,
-      "y": -260,
-      "w": 1100,
-      "sizes": {
-        "text": 122
-      },
+      "y": 120,
+      "w": 320,
       "fields": {
         "color": "yellow",
-        "text": "The composer watches your film. A silent 10 s clip is cut into 10 frames (one per second). Elorian Glimpse, a video-reasoning model, looks at them in order and writes a timed instrumental music brief: tempo, instruments, and the second where the music should hush or swell. ElevenLabs Music composes exactly 10 s from that brief, and Soundtrack lays it on the picture. A second Music node gets only the shot's text (no frames) as the blind comparison."
-      }
+        "text": "Score a scene two ways\n\nCompare music written from sampled frames with music written from text alone.\n\nStart with Shot. Listen to both scores over the clip. Note where either one follows the change of pace."
+      },
+      "name": "Start here"
     },
     {
       "id": "shot",
       "type": "text",
       "x": 40,
-      "y": 40,
+      "y": 510,
       "w": 340,
       "name": "Shot",
       "fields": {
@@ -29,10 +27,10 @@
     {
       "id": "film",
       "type": "tvideo",
-      "x": 420,
-      "y": 40,
+      "x": 520,
+      "y": 70,
       "w": 320,
-      "name": "Silent film · H3 Max Turbo",
+      "name": "Make a silent clip",
       "fields": {
         "model": "minimax/h3-max-turbo",
         "prompt": "",
@@ -46,7 +44,7 @@
     {
       "id": "frames",
       "type": "vframes",
-      "x": 780,
+      "x": 940,
       "y": 40,
       "w": 240,
       "name": "10 frames, one per second",
@@ -59,10 +57,10 @@
     {
       "id": "ask",
       "type": "text",
-      "x": 780,
-      "y": 320,
+      "x": 940,
+      "y": 890,
       "w": 300,
-      "name": "Ask",
+      "name": "Task for the composer",
       "fields": {
         "text": "Score this 10-second clip."
       }
@@ -70,10 +68,10 @@
     {
       "id": "composer",
       "type": "llm",
-      "x": 1060,
-      "y": 40,
+      "x": 1340,
+      "y": 180,
       "w": 380,
-      "name": "Composer · Elorian Glimpse",
+      "name": "Describe music for the clip",
       "fields": {
         "model": "elorian/glimpse",
         "reasoningEffort": "default",
@@ -85,10 +83,10 @@
     {
       "id": "score",
       "type": "music",
-      "x": 1480,
-      "y": 40,
+      "x": 1820,
+      "y": 300,
       "w": 300,
-      "name": "Fitted score · ElevenLabs Music",
+      "name": "Compose from the pictures",
       "fields": {
         "model": "elevenlabs/music",
         "prompt": "",
@@ -100,10 +98,10 @@
     {
       "id": "final",
       "type": "soundtrack",
-      "x": 1820,
-      "y": 40,
+      "x": 2220,
+      "y": 480,
       "w": 260,
-      "name": "Film + fitted score",
+      "name": "Film with the fitted score",
       "fields": {
         "loop": false
       }
@@ -111,10 +109,10 @@
     {
       "id": "blind-text",
       "type": "text",
-      "x": 1060,
-      "y": 420,
+      "x": 40,
+      "y": 820,
       "w": 380,
-      "name": "Blind brief (no frames)",
+      "name": "Music brief without pictures",
       "fields": {
         "text": "An instrumental film score cue, exactly 10 seconds long, no vocals, for this scene: night on a still mountain lake; a firefly lights a paper lantern, a wave of lanterns lights up across the lake, and they all rise into the sky."
       }
@@ -122,10 +120,10 @@
     {
       "id": "blind",
       "type": "music",
-      "x": 1480,
-      "y": 420,
+      "x": 520,
+      "y": 520,
       "w": 300,
-      "name": "Blind score · ElevenLabs Music",
+      "name": "Compose from text only",
       "fields": {
         "model": "elevenlabs/music",
         "prompt": "",
@@ -137,10 +135,10 @@
     {
       "id": "final-blind",
       "type": "soundtrack",
-      "x": 1820,
-      "y": 420,
+      "x": 940,
+      "y": 600,
       "w": 260,
-      "name": "Film + blind score",
+      "name": "Film with the text-only score",
       "fields": {
         "loop": false
       }

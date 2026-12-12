@@ -6,19 +6,20 @@
   {
    "id": "c-intent",
    "type": "comment",
-   "x": -40,
-   "y": -380,
-   "w": 560,
+   "x": 40,
+   "y": 420,
+   "w": 320,
    "fields": {
-    "text": "Photo → real 3D scene mesh. Upload one photo of a place. A vision model surveys it (what is there, near to far), MoGe 3 reconstructs the visible geometry into a textured GLB you can orbit, and an LLM turns the survey into a viewing guide for the mesh — including what a single photo cannot reconstruct. Swap the photo and ▶ Run.",
+    "text": "Rebuild a scene from a photo\n\nEstimate depth in a scene photo and turn the visible surfaces into a 3D mesh.\n\nStart with Scene photo. Move the camera sideways. Inspect gaps behind objects and along the image edges.",
     "color": "yellow"
-   }
+   },
+   "name": "Start here"
   },
   {
    "id": "src",
    "type": "upload",
-   "x": -40,
-   "y": 0,
+   "x": 40,
+   "y": 810,
    "w": 320,
    "name": "Scene photo",
    "fields": {
@@ -28,10 +29,10 @@
   {
    "id": "survey",
    "type": "vision",
-   "x": 380,
-   "y": -40,
+   "x": 460,
+   "y": 40,
    "w": 340,
-   "name": "Scene survey — Gemini reads the photo",
+   "name": "Describe the scene",
    "fields": {
     "model": "google/gemini-3.8-flash",
     "q": "You are the surveyor in a photo-to-3D pipeline. Look at this photo and write a SCENE SURVEY in this exact shape:\nSetting: <what place this is, one line>\nCamera: <viewpoint and rough height, one line>\nNear to far: <the main objects and surfaces in depth order, nearest first, comma separated>\nSurfaces: <floor, wall, ceiling or ground and sky materials, one line>\nTricky geometry: <glass, mirrors, shiny or very thin objects a reconstruction may get wrong, or 'none'>\nPlain factual lines only. No advice, no markdown, no extra lines."
@@ -40,10 +41,10 @@
   {
    "id": "geo",
    "type": "model3d",
-   "x": 380,
-   "y": 300,
+   "x": 460,
+   "y": 440,
    "w": 440,
-   "name": "Reconstruct the scene — MoGe 3",
+   "name": "Build the scene model",
    "fields": {
     "model": "microsoft/moge-3",
     "prompt": "",
@@ -56,10 +57,10 @@
   {
    "id": "guide",
    "type": "llm",
-   "x": 820,
-   "y": -40,
+   "x": 1000,
+   "y": 410,
    "w": 340,
-   "name": "Viewing guide — GLM writes the tour",
+   "name": "Write a viewing guide",
    "sizes": {
     "system": 120
    },

@@ -4,19 +4,19 @@
   {
    "id": "c1",
    "type": "comment",
-   "x": 60,
-   "y": 30,
+   "x": 40,
+   "y": 400,
    "fields": {
-    "text": "Can a picture be a TRUE SEAMLESS TILE? A GLM director picks one tile design from a spec menu printed in its own prompt (four designs; each a background, one main motif, exactly three supporting elements with in-tile positions, and two EDGE CROSSINGS: one element exits the tile's right edge at a stated height and re-enters at the left at the same height, and one element is cut by the top edge at a stated position and continues at the bottom) and copies out a TILE CARD. A second GLM turns the card into one prompt for a flat pattern shown as a 2 by 2 repeat of that single tile - four identical copies, same orientation, no rotation, no mirroring, no grid lines - and Muse paints it. A blind Gemini reader, who never saw the card, reports each quadrant's motif and elements, whether elements crossing the centre vertical and horizontal seams continue aligned across them, and whether elements cut at the outer edges WRAP (a right-edge exit matching a left-edge entry at the same height, a top exit matching a bottom entry). A GLM auditor scores COPIES, MOTIF, ELEMENTS, SEAM V, SEAM H and WRAP against the card. A Decide judge headlines round 1. That verdict is not the deliverable: a GLM editor turns the audit into one concrete edit instruction (gated - on a perfect audit it must demand a verbatim unchanged copy), Muse Edit repairs the pattern, and a blind re-read plus the same auditor re-score the corrected pattern against the same card. The corrected 2 by 2 pattern - a tile that could actually repeat forever - is the flow's final output."
+    "text": "Test a repeating tile\n\nCreate a repeating pattern and look for visible seams along the edges.\n\nStart with Pattern setting. Repeat the tile in both directions. Follow motifs across the joins and inspect the corners."
    },
-   "w": 900,
-   "name": "Tile check"
+   "w": 320,
+   "name": "Start here"
   },
   {
    "id": "setting",
    "type": "text",
-   "x": 60,
-   "y": 300,
+   "x": 40,
+   "y": 790,
    "fields": {
     "text": "A flat, straight-on seamless repeating surface pattern that fills the whole frame edge to edge, shown as a 2 by 2 repeat of one single tile design (four identical copies in a grid: top-left, top-right, bottom-left, bottom-right), bold flat colours, crisp clean shapes, no text, no borders or grid lines between the copies, no shadows, no three-dimensional objects - a clean fabric or wallpaper pattern."
    },
@@ -26,8 +26,8 @@
   {
    "id": "director",
    "type": "llm",
-   "x": 440,
-   "y": 280,
+   "x": 460,
+   "y": 370,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You are a surface-pattern designer. Given a PATTERN SETTING, design a TILE CARD for one seamless tile. Choose ONE design from this menu ONLY, and copy its spec EXACTLY - every colour, every element, every position, every crossing:\n\nMENU:\n1. MIDNIGHT VINE - BACKGROUND: deep teal. MOTIF: one large cream moonflower bloom at the centre-left of the tile. ELEMENTS: (1) one curling green vine tendril at the top-right, (2) two small gold stars at the top-left and bottom-right, (3) one pair of sage leaves at the bottom-left. CROSSING RIGHT-LEFT: the vine tendril exits the RIGHT edge at the upper third and re-enters at the LEFT edge at the upper third. CROSSING TOP-BOTTOM: one gold star is cut in half by the TOP edge at the centre and its other half continues at the BOTTOM edge at the centre.\n2. CITRUS GROVE - BACKGROUND: warm cream. MOTIF: one large orange half-slice at the centre-right of the tile. ELEMENTS: (1) one green leaf sprig at the top-left, (2) three tiny white blossoms scattered at the left, (3) one thin brown branch line running along the lower third. CROSSING RIGHT-LEFT: the branch line exits the LEFT edge at the lower third and re-enters at the RIGHT edge at the lower third. CROSSING TOP-BOTTOM: one white blossom is cut in half by the BOTTOM edge right of centre and its other half continues at the TOP edge right of centre.\n3. WAVE AND GULL - BACKGROUND: pale sand. MOTIF: one bold indigo wave curl at the centre of the tile. ELEMENTS: (1) one white gull at the top-right, (2) two small white foam circles at the bottom-left, (3) one small red sun dot at the top-left. CROSSING RIGHT-LEFT: the wave's foam edge exits the RIGHT edge at the middle and re-enters at the LEFT edge at the middle. CROSSING TOP-BOTTOM: the red sun dot is cut in half by the TOP edge left of centre and its other half continues at the BOTTOM edge left of centre.\n4. KITE PAPER - BACKGROUND: soft sky blue. MOTIF: one red diamond kite at the centre-left of the tile. ELEMENTS: (1) one long curling kite string trailing to the bottom-right, (2) two small white clouds at the top-right and bottom-left, (3) three tiny yellow ribbon bows along the string. CROSSING RIGHT-LEFT: one white cloud is cut in half by the RIGHT edge at the lower quarter and its other half continues at the LEFT edge at the lower quarter. CROSSING TOP-BOTTOM: the kite string exits the BOTTOM edge at the centre and re-enters at the TOP edge at the centre.\n\nOutput EXACTLY this shape, copying the chosen design's spec word for word in the values:\nTILE: <design name>\nBACKGROUND: <colour>\nMOTIF: <the main motif and its position in the tile>\nELEMENTS: <the three supporting elements with their positions, separated by semicolons>\nCROSSING RIGHT-LEFT: <the element, the edge it exits, its height, and that it re-enters at the opposite edge at the same height>\nCROSSING TOP-BOTTOM: <the element, the edge that cuts it, its position, and that it continues at the opposite edge at the same position>\nREPEAT: 2 by 2, same orientation, no rotation, no mirroring\nNo other text.",
@@ -35,7 +35,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Tile card - GLM picks a tile design and copies its exact motif, elements and crossings",
+   "name": "Choose a repeating motif",
    "sizes": {
     "system": 150
    }
@@ -43,19 +43,19 @@
   {
    "id": "j0",
    "type": "join",
-   "x": 800,
-   "y": 480,
+   "x": 860,
+   "y": 600,
    "fields": {
     "sep": "\n\nTILE CARD (the tile design - its background, motif, elements and edge crossings; its exact wording must reach the pattern maker):\n"
    },
    "w": 200,
-   "name": "Setting + tile card"
+   "name": "Setting and plan"
   },
   {
    "id": "stylist",
    "type": "llm",
-   "x": 800,
-   "y": 280,
+   "x": 1200,
+   "y": 370,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You turn a TILE CARD into ONE prompt for an AI image generator. The input gives a PATTERN SETTING first, then 'TILE CARD' with one tile design. Write a single-paragraph prompt for a flat seamless pattern image, demanding all of this:\n- The whole square frame is a 2 by 2 repeat of the ONE tile from the card: four copies of exactly the same tile design in a grid (top-left, top-right, bottom-left, bottom-right), every copy the same size, the same orientation, never rotated, never mirrored, no borders, frames or grid lines between the copies.\n- Each copy shows the card's background colour, its main motif at its carded position inside the tile, and its three supporting elements at their carded positions - identical in all four copies.\n- The card's RIGHT-LEFT crossing element exits each tile's right edge at its carded height and re-enters at the left edge at the same height, so across the vertical centre seam of the picture the element continues in one unbroken line, and the part cut at the picture's right edge matches the part cut at its left edge at the same height.\n- The card's TOP-BOTTOM crossing element is cut by each tile's top edge at its carded position and continues at the bottom edge at the same position, so across the horizontal centre seam it continues unbroken, and the part cut at the picture's top edge matches the part cut at its bottom edge.\n- Flat bold colours, crisp clean shapes, a clean fabric or wallpaper pattern, filling the frame edge to edge; no text, no letters, no numbers, no shadows, no three-dimensional objects, no photograph of a room or fabric - the pattern itself, straight-on.\nOutput ONLY the prompt paragraph.",
@@ -63,7 +63,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Pattern brief - GLM turns the card into a seamless-pattern painter prompt",
+   "name": "Write the image prompt",
    "sizes": {
     "system": 150
    }
@@ -71,21 +71,21 @@
   {
    "id": "paint",
    "type": "image",
-   "x": 1160,
-   "y": 280,
+   "x": 1600,
+   "y": 360,
    "fields": {
     "model": "meta/muse-image/text-to-image",
     "size": "1:1",
     "variations": "1"
    },
    "w": 280,
-   "name": "Pattern - Muse paints the 2 by 2 tile repeat"
+   "name": "Draw one tile"
   },
   {
    "id": "surveyor",
    "type": "llm",
-   "x": 1520,
-   "y": 280,
+   "x": 2000,
+   "y": 360,
    "fields": {
     "model": "google/gemini-3.8-flash",
     "system": "You are a pattern inspector examining a flat 2 by 2 repeating pattern (four copies of one tile: top-left TL, top-right TR, bottom-left BL, bottom-right BR). You do not know what was planned - report only what you actually see, in exactly this format:\nQUADRANT TL: MOTIF <the main central motif you see in this quadrant and its position, or NONE>; ELEMENTS <every supporting element you see in this quadrant, comma-separated, or NONE>\nQUADRANT TR: MOTIF <same>; ELEMENTS <same>\nQUADRANT BL: MOTIF <same>; ELEMENTS <same>\nQUADRANT BR: MOTIF <same>; ELEMENTS <same>\nSEAM V: <look at the vertical centre line of the whole picture, where the left tiles meet the right tiles: name any element that crosses that line and say CONTINUES if it runs across aligned and unbroken, OFFSET if it crosses but is shifted or mismatched, BREAKS if an element reaches the line and stops or its other half is missing; if nothing crosses, write NOTHING CROSSES>\nSEAM H: <the same for the horizontal centre line, where the top tiles meet the bottom tiles: CONTINUES, OFFSET, BREAKS, or NOTHING CROSSES, naming the element>\nWRAP: <compare the outer edges: an element cut at the RIGHT edge should match an element cut at the LEFT edge at the same height, and one cut at the TOP edge should match one cut at the BOTTOM edge at the same sideways position. Write MATCH if both pairs match, PARTIAL if only one pair matches, BROKEN if neither matches, or NO CUTS if no element is cut at any outer edge>\nEXTRA: <anything in the pattern that is not a motif or a repeated supporting element - borders, grid lines, text, one-off objects - or 'none'>\nBe literal and brief. Judge each quadrant on its own. Do not invent elements you cannot see.",
@@ -93,7 +93,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Pattern read - Gemini reports the quadrants, seams and wrap, blind",
+   "name": "Inspect the edges",
    "sizes": {
     "system": 150
    }
@@ -101,19 +101,19 @@
   {
    "id": "j1",
    "type": "join",
-   "x": 1880,
-   "y": 180,
+   "x": 2400,
+   "y": 600,
    "fields": {
     "sep": "\n\nPATTERN READ (a blind inspector reported only what it could see - the four quadrants, the seams and the wrap; it never saw the tile card):\n"
    },
    "w": 200,
-   "name": "Tile card + pattern read"
+   "name": "Plan and observations"
   },
   {
    "id": "checker",
    "type": "llm",
-   "x": 2240,
-   "y": 400,
+   "x": 2740,
+   "y": 370,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You are a pattern auditor. The input gives a TILE CARD (TILE, BACKGROUND, MOTIF, ELEMENTS, CROSSING RIGHT-LEFT, CROSSING TOP-BOTTOM, REPEAT) and then a PATTERN READ from a blind inspector (QUADRANT TL/TR/BL/BR with MOTIF and ELEMENTS, SEAM V, SEAM H, WRAP, EXTRA). Score the read against the card and output EXACTLY this shape:\nCARD: VALID if the card's two crossings and repeat line are present and self-consistent, otherwise INVALID - <one line why>\nCOPIES: <X> of 4 - a quadrant counts as a copy if its reported motif and elements match the card's motif and elements for one tile (near-names for the same element count; a quadrant with the motif rotated or mirrored does NOT count)\nMOTIF: <X> of 4 - quadrants whose motif matches the card's motif at roughly its carded position\nELEMENTS: <X> of 3 - the card's three supporting elements that the read reports in EVERY quadrant\nSEAM V: <CONTINUES if the read's SEAM V says the crossing element runs across the vertical centre seam aligned; OFFSET if it crosses shifted; BREAKS if it stops, is missing its other half, or nothing crosses>\nSEAM H: <CONTINUES, OFFSET or BREAKS, the same rule applied to the read's SEAM H and the card's TOP-BOTTOM crossing>\nWRAP: <MATCH, PARTIAL or BROKEN, copied from the read's WRAP verdict; if the read says NO CUTS, score BROKEN because the card demands cut elements at the outer edges>\nEXTRA: <the read's EXTRA items, or 'none'>\nSummary: copies <X> of 4, motif <X> of 4, elements <X> of 3, seam V <verdict>, seam H <verdict>, wrap <verdict>.\nJudge only from the two texts. If the read is ambiguous about a quadrant or a seam, score it as failing that line and say so in that line. No markdown, no extra lines.",
@@ -121,7 +121,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Tile audit - GLM scores copies, seams and wrap against the card",
+   "name": "Compare with the plan",
    "sizes": {
     "system": 150
    }
@@ -129,19 +129,19 @@
   {
    "id": "j2",
    "type": "join",
-   "x": 2240,
-   "y": 180,
+   "x": 3140,
+   "y": 600,
    "fields": {
     "sep": "\n\nTILE AUDIT:\n"
    },
    "w": 200,
-   "name": "Card, pattern read + tile audit"
+   "name": "Findings and review"
   },
   {
    "id": "audit",
    "type": "decide",
-   "x": 2600,
-   "y": 180,
+   "x": 3480,
+   "y": 40,
    "fields": {
     "model": "perplexity/pplx-decider-v1.2",
     "mode": "choose",
@@ -149,7 +149,7 @@
     "options": "tiles seamlessly\ncopies drifted\nseams broken\nwrap broken\nnot a pattern"
    },
    "w": 280,
-   "name": "Tiles seamlessly - audited",
+   "name": "Rate the first attempt",
    "sizes": {
     "question": 130
    }
@@ -157,8 +157,8 @@
   {
    "id": "editor",
    "type": "llm",
-   "x": 2600,
-   "y": 520,
+   "x": 3480,
+   "y": 690,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You are the pattern editor in a seamless-tile pipeline. The input gives a TILE CARD, a blind PATTERN READ and a TILE AUDIT of the round-1 picture. Write ONE edit instruction for an image editor working on that picture, in at most 90 words.\nIf the audit shows a perfect tile (COPIES 4 of 4, MOTIF 4 of 4, ELEMENTS 3 of 3, SEAM V: CONTINUES, SEAM H: CONTINUES, WRAP: MATCH, EXTRA: none), output exactly this and nothing else: 'Reproduce this pattern exactly, unchanged in every detail.'\nOtherwise: name the final end state the corrected picture must show - the card's background, motif and three elements identical in all four quadrants at their carded positions, the RIGHT-LEFT crossing element continuing unbroken across the vertical centre seam and wrapping at the outer left/right edges, the TOP-BOTTOM crossing element continuing across the horizontal centre seam and wrapping at the top/bottom edges. Name each failing quadrant, seam or wrap from the audit as a concrete demand. Forbid changing the motif, the background colour, or any quadrant the audit passed, and forbid rotation, mirroring, borders, grid lines and text. Output ONLY the instruction.",
@@ -166,7 +166,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Edit notes - GLM turns the tile audit into seam-and-copy fix instructions",
+   "name": "Suggest corrections",
    "sizes": {
     "system": 150
    }
@@ -174,20 +174,20 @@
   {
    "id": "fix",
    "type": "edit",
-   "x": 2960,
-   "y": 520,
+   "x": 3880,
+   "y": 360,
    "fields": {
     "model": "meta/muse-image/edit",
     "size": "auto"
    },
    "w": 280,
-   "name": "Corrected pattern - Muse Edit repairs the copies, seams and wrap"
+   "name": "Revise the image"
   },
   {
    "id": "surveyor2",
    "type": "llm",
-   "x": 3320,
-   "y": 520,
+   "x": 4280,
+   "y": 360,
    "fields": {
     "model": "google/gemini-3.8-flash",
     "system": "You are a pattern inspector examining a flat 2 by 2 repeating pattern (four copies of one tile: top-left TL, top-right TR, bottom-left BL, bottom-right BR). You do not know what was planned - report only what you actually see, in exactly this format:\nQUADRANT TL: MOTIF <the main central motif you see in this quadrant and its position, or NONE>; ELEMENTS <every supporting element you see in this quadrant, comma-separated, or NONE>\nQUADRANT TR: MOTIF <same>; ELEMENTS <same>\nQUADRANT BL: MOTIF <same>; ELEMENTS <same>\nQUADRANT BR: MOTIF <same>; ELEMENTS <same>\nSEAM V: <look at the vertical centre line of the whole picture, where the left tiles meet the right tiles: name any element that crosses that line and say CONTINUES if it runs across aligned and unbroken, OFFSET if it crosses but is shifted or mismatched, BREAKS if an element reaches the line and stops or its other half is missing; if nothing crosses, write NOTHING CROSSES>\nSEAM H: <the same for the horizontal centre line, where the top tiles meet the bottom tiles: CONTINUES, OFFSET, BREAKS, or NOTHING CROSSES, naming the element>\nWRAP: <compare the outer edges: an element cut at the RIGHT edge should match an element cut at the LEFT edge at the same height, and one cut at the TOP edge should match one cut at the BOTTOM edge at the same sideways position. Write MATCH if both pairs match, PARTIAL if only one pair matches, BROKEN if neither matches, or NO CUTS if no element is cut at any outer edge>\nEXTRA: <anything in the pattern that is not a motif or a repeated supporting element - borders, grid lines, text, one-off objects - or 'none'>\nBe literal and brief. Judge each quadrant on its own. Do not invent elements you cannot see.",
@@ -195,7 +195,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Re-read - Gemini reports the corrected pattern's quadrants, seams and wrap, blind",
+   "name": "Read the revision",
    "sizes": {
     "system": 150
    }
@@ -203,19 +203,19 @@
   {
    "id": "j4",
    "type": "join",
-   "x": 3680,
-   "y": 420,
+   "x": 4680,
+   "y": 600,
    "fields": {
     "sep": "\n\nPATTERN READ (a blind inspector reported only what it could see in the corrected picture - the four quadrants, the seams and the wrap; it never saw the tile card):\n"
    },
    "w": 200,
-   "name": "Tile card + re-read"
+   "name": "Plan and new reading"
   },
   {
    "id": "checker2",
    "type": "llm",
-   "x": 4040,
-   "y": 520,
+   "x": 5020,
+   "y": 370,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You are a pattern auditor. The input gives a TILE CARD (TILE, BACKGROUND, MOTIF, ELEMENTS, CROSSING RIGHT-LEFT, CROSSING TOP-BOTTOM, REPEAT) and then a PATTERN READ from a blind inspector (QUADRANT TL/TR/BL/BR with MOTIF and ELEMENTS, SEAM V, SEAM H, WRAP, EXTRA). Score the read against the card and output EXACTLY this shape:\nCARD: VALID if the card's two crossings and repeat line are present and self-consistent, otherwise INVALID - <one line why>\nCOPIES: <X> of 4 - a quadrant counts as a copy if its reported motif and elements match the card's motif and elements for one tile (near-names for the same element count; a quadrant with the motif rotated or mirrored does NOT count)\nMOTIF: <X> of 4 - quadrants whose motif matches the card's motif at roughly its carded position\nELEMENTS: <X> of 3 - the card's three supporting elements that the read reports in EVERY quadrant\nSEAM V: <CONTINUES if the read's SEAM V says the crossing element runs across the vertical centre seam aligned; OFFSET if it crosses shifted; BREAKS if it stops, is missing its other half, or nothing crosses>\nSEAM H: <CONTINUES, OFFSET or BREAKS, the same rule applied to the read's SEAM H and the card's TOP-BOTTOM crossing>\nWRAP: <MATCH, PARTIAL or BROKEN, copied from the read's WRAP verdict; if the read says NO CUTS, score BROKEN because the card demands cut elements at the outer edges>\nEXTRA: <the read's EXTRA items, or 'none'>\nSummary: copies <X> of 4, motif <X> of 4, elements <X> of 3, seam V <verdict>, seam H <verdict>, wrap <verdict>.\nJudge only from the two texts. If the read is ambiguous about a quadrant or a seam, score it as failing that line and say so in that line. No markdown, no extra lines.",
@@ -223,7 +223,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Tile re-audit - GLM scores the corrected pattern against the same card",
+   "name": "Check the revision",
    "sizes": {
     "system": 150
    }
@@ -231,24 +231,24 @@
   {
    "id": "ask",
    "type": "text",
-   "x": 1160,
-   "y": 520,
+   "x": 1600,
+   "y": 820,
    "fields": {
     "text": "Inspect the repeating pattern in the attached picture now, following your instructions exactly."
    },
    "w": 240,
-   "name": "Inspect ask"
+   "name": "First review instructions"
   },
   {
    "id": "ask2",
    "type": "text",
-   "x": 2960,
-   "y": 900,
+   "x": 3880,
+   "y": 830,
    "fields": {
     "text": "Inspect the repeating pattern in the attached picture now, following your instructions exactly."
    },
    "w": 240,
-   "name": "Re-inspect ask"
+   "name": "Second review instructions"
   }
  ],
  "links": [
@@ -498,8 +498,8 @@
  "nid": 32,
  "lid": 40,
  "view": {
-  "panX": 40,
-  "panY": 40,
-  "scale": 0.5
+  "panX": 20,
+  "panY": 20,
+  "scale": 0.236
  }
 }

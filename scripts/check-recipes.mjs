@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Verify every catalog graph has a run-headless recipe whose share link still
 // decodes to the committed graphs/ file. Full-file byte equality is NOT used:
-// Node 20 vs 22 gzip streams differ, so recipe markdown (and README #g= links)
+// Node 20 vs 22 gzip streams differ, so recipe markdown (including #g= links)
 // can differ byte-for-byte while still decoding to the same graph.
 //
 //   node scripts/check-recipes.mjs

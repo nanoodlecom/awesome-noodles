@@ -1,6 +1,6 @@
-# Compositions, with the work visible
+# Saved runs, costs and quality checks
 
-> Pocket mystery was retired from the public catalog (slop). Its archived runs below remain for audit history; it is no longer a gallery card or recipe.
+> These runs describe the September workflows. Pocket mystery has since been retired. See the [current recipes](../recipes/README.md) to open a workflow that is still maintained.
 
 These September 12, 2026 runs test whether a combination makes something worth exploring: an illustrated puzzle, a story that goes through an actual revision, and a miniature film with sound generated from its motion. The [exploration report](../docs/examples-rebuild-2026-09-12.md) explains the historical choices and how the gallery, executors, skills and finished apps fit together.
 
@@ -33,7 +33,7 @@ The default [player handout](pocket-mystery/moon-menders-attic-2026-09-12T14-01-
 
 The alternate [Submarine Bakery illustration](pocket-mystery/submarine-bakery-2026-09-12T14-02-00-934Z/illustration-image.jpg) yields a different activity about a sunken choir. It uses a visible brick dome, bell and spiral shell. Its [complete handout and solution](pocket-mystery/submarine-bakery-2026-09-12T14-02-00-934Z/mystery-text.txt), [order check](pocket-mystery/submarine-bakery-2026-09-12T14-02-00-934Z/puzzle-check.json) and [review](pocket-mystery/submarine-bakery-2026-09-12T14-02-00-934Z/review.json) show that the editable room input changes the content. This is the cleaner handout, although its facilitator hint gives away the middle landmark. Neither case is an interactive game or an external playtest.
 
-Earlier wording introduced an ambiguous “first kind word” clue. Review prompted a constrained format with two explicit `Visit A before B.` statements. The final checks enumerate all six permutations against those actual statements. [Detailed review notes](../docs/pocket-mystery-review-notes.md) preserve the rejected wording and the residual narrative problem.
+Earlier wording introduced an ambiguous “first kind word” clue. Review prompted a constrained format with two explicit `Visit A before B.` statements. The final checks enumerate all six permutations against those actual statements. [Detailed review notes](https://github.com/nanoodlecom/awesome-noodles/blob/63857e34e7d66fdf7d3df8ef7b2818e1e6dbf552/docs/pocket-mystery-review-notes.md) preserve the rejected wording and the residual narrative problem.
 
 ## Storyboard relay
 
@@ -88,9 +88,9 @@ From this repository, with Node 22.23.5+, 24.22.3+, or 26.13.1+, `ffmpeg`, and t
 
 ```bash
 # Inspect only: no key, network request or generation.
-node scripts/capture-example.mjs pocket-mystery --case submarine-bakery
+node scripts/capture-example.mjs storyboard-relay --case salt-lagoon-kite
 
-# Check all six graph compositions with mocked provider responses.
+# Check the two current storyboard cases with simulated provider responses.
 node scripts/check-composition.mjs
 npm test
 

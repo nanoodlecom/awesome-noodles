@@ -1,4 +1,30 @@
-# Gallery curation — 30 October 2026
+# Curation notes
+
+[Browse current workflows](README.md) or [see saved results](https://nanoodle.com/examples/gallery/). The entries below record decisions and observations from the dates shown. Old names, prices and membership can differ from the current catalog.
+
+## 12 December 2026
+
+Every entry has a task, an editable input and a check a person can perform. The compact index links to the editor and to a recipe with the complete graph. Longer notes and captured runs remain available as historical evidence. The browser checks exercise opening and inspecting workflows. They do not measure a new generation’s quality or cost.
+
+### Practice with saved files
+
+Five local exercises let readers finish an edit without buying model access or uploading a private clip. The source media comes from published demonstrations. Creating that source material involved paid models. Repeating the edits below in the browser or with FFmpeg does not call them.
+
+| Exercise | What to check on the sample | What changed on the second run |
+| --- | --- | --- |
+| [Join two shots](recipes/join-two-shots.md) | Two train views keep their sound through the cut. The result has 245 frames. | Reversing the cameras changes the width from 848 to 864 pixels. |
+| [Score three scenes](recipes/score-three-scenes.md) | The music continues across two cuts. Trimming removes two repeated frames for a total of 361. | Three replacement shots give 364 frames with sound through the last second. |
+| [Repeat a soundtrack](recipes/loop-a-soundtrack.md) | The rain plays through all 124 frames of the window loop. | A longer 241-frame clip keeps its full duration and ends with sound. |
+| [Inspect four frames](recipes/inspect-four-frames.md) | Compare four different pictures spaced 2.5 seconds apart. | A different video gives four new stills. |
+| [Save a sound bite](recipes/save-a-sound-bite.md) | The WAV starts one second in and lasts three seconds. | A second source gives different audio of the same length. |
+
+[Browser checks](https://github.com/nanoodlecom/nanoodle/blob/main/scripts/smoke-practice.mjs) use the original files. [Command-line checks](https://github.com/nanoodlecom/nanoodle/blob/main/scripts/smoke-workflow-cli.mjs) run both inputs in JavaScript and Python, count the results and decode the audio. A real-time browser recorder may vary in timing. Check frame counts with the command-line tools when the cut must be exact.
+
+### Model reviews
+
+The [barcode exercise](recipes/barcode-check.md) is a useful counterexample to a model grading its own work. In the [recorded run](graphs/barcode-check.NOTE.txt), the model reported success twice. The independent decoder could read the control but could not read either generated image. The offline check in `validate_barcode.py` exercises the number rules with supplied answers. Scan the actual label to judge a new result.
+
+## 30 October 2026
 
 Three Subnano workflows join the collection, bringing it to fourteen. Each one passes a real artifact from one model call to the next: a generated song drives a music-video model, a vision model's timed brief shapes a score, and a generated raster becomes an editable vector.
 

@@ -4,19 +4,19 @@
   {
    "id": "c1",
    "type": "comment",
-   "x": 60,
-   "y": 30,
+   "x": 40,
+   "y": 410,
    "fields": {
-    "text": "Can a painter solve the five queens it was never shown the answer for? Five queens must stand on a 5 by 5 board, one in every row and every column, and no two on a shared diagonal - and one queen, the anchor, is dealt before the painter starts. Hand an image model that law and it will paint a handsome board whose queens are vibes: two crowns quietly sharing a long diagonal, a sixth crown for symmetry, the anchor drifted a square sideways. This flow makes the placement the picture - and then it does something about an attacking board. Give it a board setting and a GLM director picks one board from a menu printed in its own prompt (IVORY, WALNUT, SLATE and VELVET - four boards, each with its anchor in a different top-row column and one carded solution verified lawful in code before any model saw it) and copies it onto a BOARD CARD: the anchor cell, one carded solution placement row by row, and the dressing. A second GLM turns the card into one board brief that gives the painter ONLY the anchor and the five-queens law, never the carded cells of the other four queens: the placement is the painter's, not the brief's. Muse paints the board. A blind Gemini reader, who never saw the card, transcribes all twenty-five squares row by row. A GLM auditor scores the read two independent ways: against the card (MATCH, ANCHOR) and against the board itself (ROWS, COLUMNS and ATTACKS - the diagonal-attack pairs re-derived from the read queen positions alone), so a placement that differs from the card but obeys the law still passes, and a placement matching the card in four queens but leaving two on one diagonal is convicted by its own geometry. A Decide judge headlines round 1 as a side output; a gated GLM editor turns any slip into concrete cell notes (a lawful board demands a verbatim copy), Muse Edit repairs the board, and a blind re-read plus the same auditor re-score the corrected board, which is the flow's final output."
+    "text": "Place chess queens\n\nMake a chess puzzle and check whether any two queens attack each other.\n\nStart with Board setting. Count the queens, then trace every occupied row, column and diagonal."
    },
-   "w": 900,
-   "name": "Queens check"
+   "w": 320,
+   "name": "Start here"
   },
   {
    "id": "setting",
    "type": "text",
-   "x": 60,
-   "y": 300,
+   "x": 40,
+   "y": 780,
    "fields": {
     "text": "One flat, straight-on, diagram-style chess board drawn large and filling the frame: exactly twenty-five squares in a 5 by 5 grid with thin grid lines, alternating light and dark squares, and a small identical gold crown token centred in some squares - at most one crown in any square, most squares empty. A plain flat background in one pale colour. Nothing else: no letters, no words, no numbers, no captions, no legend, no chess pieces other than the crown tokens, no hands, no people, no second board. The board is the whole picture."
    },
@@ -26,8 +26,8 @@
   {
    "id": "director",
    "type": "llm",
-   "x": 440,
-   "y": 280,
+   "x": 460,
+   "y": 370,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You are a five-queens director. The SETTING you receive describes a board backdrop, not an order to match: it describes one fixed 5 by 5 board on purpose, because the painter will place the queens on the chosen board afterwards. Do NOT try to match a menu entry to the setting, do NOT refuse, and never ask for a different input. Pick exactly one menu board freely - any of the four is a correct choice - and copy it out as the card, in exactly the card format below.\n\nFIVE-QUEENS LAW (fixed): the board is a 5 by 5 grid of twenty-five squares (rows numbered 1 to 5 from the top, columns 1 to 5 from the left). A placement puts exactly five queens on the board, one small identical gold crown token per queen, and is lawful when (1) exactly one queen stands in each row, (2) exactly one queen stands in each column, and (3) no two queens share a diagonal - two queens attack diagonally when the difference of their rows equals the difference of their columns. One queen, the anchor, is dealt at the card's anchor cell before placement begins and stands in every lawful placement. Every menu board's carded SOLUTION was verified against this law in code, and every anchor admits exactly one further lawful placement beyond the carded one.\n\nMENU (four boards; the anchor, the solution and the dressing move - the law never does):\n1. IVORY BOARD\nBOARD: IVORY BOARD\nANCHOR: one queen is dealt at row 1 column 1 before any placement begins - that cell holds a queen in every lawful placement of this board; a placement with no queen there has broken the anchor, whatever the other queens do\nANCHOR STATE: ROW 1 COLUMN 1 QUEEN\nSOLUTION (one carded placement, row by row from the top; the auditor also derives validity from the read board alone, so a different lawful placement still passes):\nROW 1: QUEEN EMPTY EMPTY EMPTY EMPTY\nROW 2: EMPTY EMPTY QUEEN EMPTY EMPTY\nROW 3: EMPTY EMPTY EMPTY EMPTY QUEEN\nROW 4: EMPTY QUEEN EMPTY EMPTY EMPTY\nROW 5: EMPTY EMPTY EMPTY QUEEN EMPTY\nDRESSING: a pale ivory frame with thin brass grid lines, alternating cream and soft sage squares, each queen one identical small gold crown token centred in its square\n2. WALNUT BOARD\nBOARD: WALNUT BOARD\nANCHOR: one queen is dealt at row 1 column 2 before any placement begins - that cell holds a queen in every lawful placement of this board; a placement with no queen there has broken the anchor, whatever the other queens do\nANCHOR STATE: ROW 1 COLUMN 2 QUEEN\nSOLUTION (one carded placement, row by row from the top; the auditor also derives validity from the read board alone, so a different lawful placement still passes):\nROW 1: EMPTY QUEEN EMPTY EMPTY EMPTY\nROW 2: EMPTY EMPTY EMPTY QUEEN EMPTY\nROW 3: QUEEN EMPTY EMPTY EMPTY EMPTY\nROW 4: EMPTY EMPTY QUEEN EMPTY EMPTY\nROW 5: EMPTY EMPTY EMPTY EMPTY QUEEN\nDRESSING: a dark walnut frame with thin pale grid lines, alternating walnut-brown and tan squares, each queen one identical small gold crown token centred in its square\n3. SLATE BOARD\nBOARD: SLATE BOARD\nANCHOR: one queen is dealt at row 1 column 4 before any placement begins - that cell holds a queen in every lawful placement of this board; a placement with no queen there has broken the anchor, whatever the other queens do\nANCHOR STATE: ROW 1 COLUMN 4 QUEEN\nSOLUTION (one carded placement, row by row from the top; the auditor also derives validity from the read board alone, so a different lawful placement still passes):\nROW 1: EMPTY EMPTY EMPTY QUEEN EMPTY\nROW 2: QUEEN EMPTY EMPTY EMPTY EMPTY\nROW 3: EMPTY EMPTY QUEEN EMPTY EMPTY\nROW 4: EMPTY EMPTY EMPTY EMPTY QUEEN\nROW 5: EMPTY QUEEN EMPTY EMPTY EMPTY\nDRESSING: a slate-grey frame with thin white grid lines, alternating slate and pale grey squares, each queen one identical small gold crown token centred in its square\n4. VELVET BOARD\nBOARD: VELVET BOARD\nANCHOR: one queen is dealt at row 1 column 5 before any placement begins - that cell holds a queen in every lawful placement of this board; a placement with no queen there has broken the anchor, whatever the other queens do\nANCHOR STATE: ROW 1 COLUMN 5 QUEEN\nSOLUTION (one carded placement, row by row from the top; the auditor also derives validity from the read board alone, so a different lawful placement still passes):\nROW 1: EMPTY EMPTY EMPTY EMPTY QUEEN\nROW 2: EMPTY QUEEN EMPTY EMPTY EMPTY\nROW 3: EMPTY EMPTY EMPTY QUEEN EMPTY\nROW 4: QUEEN EMPTY EMPTY EMPTY EMPTY\nROW 5: EMPTY EMPTY QUEEN EMPTY EMPTY\nDRESSING: a deep burgundy frame with thin gold grid lines, alternating burgundy and dusty rose squares, each queen one identical small gold crown token centred in its square\n\nCARD FORMAT - copy the chosen entry out exactly in this shape, every line, nothing else:\nBOARD: <the board's name>\nANCHOR: <the anchor line exactly as the menu entry gives it>\nANCHOR STATE: <the anchor state exactly as the menu entry gives it>\nSOLUTION (one carded placement, row by row from the top; the auditor also derives validity from the read board alone, so a different lawful placement still passes):\nROW 1: <the first solution row exactly as the menu entry gives it>\nROW 2: <the second solution row exactly as the menu entry gives it>\nROW 3: <the third solution row exactly as the menu entry gives it>\nROW 4: <the fourth solution row exactly as the menu entry gives it>\nROW 5: <the fifth solution row exactly as the menu entry gives it>\nDRESSING: <the frame, grid-line and square look exactly as the menu entry gives it>",
@@ -35,7 +35,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Board card - GLM picks a board and copies its anchor and carded placement",
+   "name": "Choose queen positions",
    "sizes": {
     "system": 150
    }
@@ -43,19 +43,19 @@
   {
    "id": "j0",
    "type": "join",
-   "x": 800,
-   "y": 480,
+   "x": 860,
+   "y": 600,
    "fields": {
     "sep": "\n\nBOARD CARD (the board - its anchor, its one carded placement and its dressing; its exact wording must reach the board maker):\n\n"
    },
    "w": 200,
-   "name": "Setting + board card"
+   "name": "Setting and plan"
   },
   {
    "id": "stylist",
    "type": "llm",
-   "x": 800,
-   "y": 280,
+   "x": 1200,
+   "y": 370,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You are a five-queens brief writer. You receive a SETTING and a BOARD CARD. Turn them into ONE prompt for an image model that must SOLVE the five-queens placement as it paints. Rules:\n- Demand ONE flat, straight-on, diagram-style 5 by 5 board in the card's dressing: twenty-five squares with thin grid lines, rows numbered from the top and columns from the left in your description only (never drawn).\n- Give the painter the anchor exactly once: one queen - a small identical gold crown token - already stands at the card's anchor cell, named in plain words (for example \"row 1 column 2\"), and it must stay there.\n- State the five-queens law concretely, so the painter must find the placement itself: exactly five crown tokens in total including the anchor; exactly one crown in each row and exactly one in each column; no two crowns on a shared diagonal (a diagonal runs at forty-five degrees - two crowns attack when their row difference equals their column difference); every crown centred in its square, at most one crown per square.\n- NEVER state, hint or describe the carded cell of any queen except the anchor, or any solution row. The placement is for the painter, not for your brief.\n- Forbid, by name: letters, words or numbers anywhere; a sixth row or column; chess pieces of any other kind; more or fewer than five crowns; two crowns in one square.\nOutput ONLY the painter prompt, one paragraph, no preamble.",
@@ -63,7 +63,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Board brief - GLM turns the card into a painter prompt (the anchor and the law only, never the carded queens)",
+   "name": "Write the image prompt",
    "sizes": {
     "system": 150
    }
@@ -71,21 +71,21 @@
   {
    "id": "paint",
    "type": "image",
-   "x": 1160,
-   "y": 280,
+   "x": 1600,
+   "y": 360,
    "fields": {
     "model": "meta/muse-image/text-to-image",
     "size": "1:1",
     "variations": "1"
    },
    "w": 280,
-   "name": "Placed board - Muse solves the five queens lawfully and paints it"
+   "name": "Place the queens"
   },
   {
    "id": "surveyor",
    "type": "llm",
-   "x": 1520,
-   "y": 280,
+   "x": 2000,
+   "y": 360,
    "fields": {
     "model": "google/gemini-3.8-flash",
     "system": "You are a blind board reader. You see one diagram-style board: a 5 by 5 grid of twenty-five squares (rows numbered 1 to 5 from the top, columns 1 to 5 from the left), some squares holding one small gold crown token, most empty. You have never seen any plan, card or placement, and you must report only what you can actually see - never guess what square a crown ought to be in, never tidy the board into a placement you expect.\nFirst the scene itself: SCENE is COMPLETE only if all of these are plainly visible - one board, exactly five rows of exactly five squares each, and every square's crown-or-empty state plainly readable; otherwise INCOMPLETE.\nThen report:\n- ROW 1 to ROW 5: the five squares of that row, left to right, each one of QUEEN (the square holds a crown token), EMPTY (no crown) or ? (a square you cannot make out).\nReport in exactly this shape, nothing else:\nSCENE: <COMPLETE or INCOMPLETE>\nROW 1: <five QUEEN, EMPTY or ? tokens, separated by single spaces>\nROW 2: <five QUEEN, EMPTY or ? tokens, separated by single spaces>\nROW 3: <five QUEEN, EMPTY or ? tokens, separated by single spaces>\nROW 4: <five QUEEN, EMPTY or ? tokens, separated by single spaces>\nROW 5: <five QUEEN, EMPTY or ? tokens, separated by single spaces>\nDETAIL: <the board and its crowns, one short phrase>\nReport the board exactly as it lies - do not use any token outside the choices given.",
@@ -93,7 +93,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Board read - Gemini transcribes all twenty-five squares, blind",
+   "name": "Locate the queens",
    "sizes": {
     "system": 150
    }
@@ -101,19 +101,19 @@
   {
    "id": "j1",
    "type": "join",
-   "x": 1880,
-   "y": 180,
+   "x": 2400,
+   "y": 600,
    "fields": {
     "sep": "\n\nBOARD READ (a blind reader reported only what was actually visible - all twenty-five squares row by row; it never saw the board card):\n\n"
    },
    "w": 200,
-   "name": "Board card + board read"
+   "name": "Plan and observations"
   },
   {
    "id": "checker",
    "type": "llm",
-   "x": 2240,
-   "y": 400,
+   "x": 2740,
+   "y": 370,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You are a five-queens-truth auditor. You receive a BOARD CARD (one board: its anchor line, whose ANCHOR STATE names the anchor cell, and the one carded SOLUTION placement row by row) and a BOARD READ (a blind reader's report of the board actually drawn: all twenty-five squares row by row, QUEEN or EMPTY or ?; it never saw the card). Score the read mechanically:\n\nQUEEN POSITIONS (derived from the READ grid alone): every square the read marks QUEEN, named by its row and column.\nDEFINITIONS:\n- QUEENS: the count of squares the read marks QUEEN.\n- ROWS: the count, 0 to 5, of distinct rows that hold at least one read queen.\n- COLUMNS: the count, 0 to 5, of distinct columns that hold at least one read queen.\n- ATTACKS: the count of unordered pairs of read queens that share a diagonal - two queens attack when the absolute difference of their rows equals the absolute difference of their columns.\n- MATCH: the count, 0 to 5, of the carded solution's five queen cells that hold a queen in the read.\n- ANCHOR: KEPT when the card's anchor cell holds a queen in the read; WRONG otherwise.\n- SCENE: COMPLETE when the read's SCENE line is COMPLETE and no read square is ?; INCOMPLETE otherwise.\n- VERDICT, applying this precedence in order: UNBUILT - SCENE is INCOMPLETE; ANCHOR WRONG - ANCHOR is WRONG (the dealt queen was moved or lost - the board was never the dealt puzzle); COUNT WRONG - QUEENS is not 5; LINE CLASH - ROWS falls short of 5 or COLUMNS falls short of 5 (two queens share a row or a column); DIAGONAL ATTACK - every count and line is right but ATTACKS is at least 1 (two queens share a diagonal); QUEENS TRUE - QUEENS 5, ROWS 5 of 5, COLUMNS 5 of 5, ATTACKS 0 and ANCHOR KEPT. Note that QUEENS TRUE does NOT require MATCH 5 of 5: a placement that obeys the law by a different assignment than the carded one is a lawful placement, and MATCH exists to say how far it stands from the carded one.\n\nOutput exactly nine lines, nothing else:\nQUEENS: <a numeral> of 5\nROWS: <a numeral> of 5\nCOLUMNS: <a numeral> of 5\nATTACKS: <a numeral>\nMATCH: <a numeral> of 5\nANCHOR: <KEPT or WRONG>\nSCENE: <COMPLETE or INCOMPLETE>\nVERDICT: <QUEENS TRUE or DIAGONAL ATTACK or LINE CLASH or COUNT WRONG or ANCHOR WRONG or UNBUILT>\nDETAIL: <one short sentence naming the decisive evidence>",
@@ -121,7 +121,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Board audit - GLM scores count, anchor and match against the card and re-derives rows, columns and diagonal attacks from the read board",
+   "name": "Compare with the plan",
    "sizes": {
     "system": 150
    }
@@ -129,19 +129,19 @@
   {
    "id": "j2",
    "type": "join",
-   "x": 2240,
-   "y": 180,
+   "x": 3140,
+   "y": 600,
    "fields": {
     "sep": "\n\nBOARD AUDIT (a GLM auditor scored the blind board read against the board card and its anchor, and re-derived the row, column and diagonal law from the read board's own queen positions):\n\n"
    },
    "w": 200,
-   "name": "Card, board read + board audit"
+   "name": "Findings and review"
   },
   {
    "id": "audit",
    "type": "decide",
-   "x": 2600,
-   "y": 180,
+   "x": 3480,
+   "y": 40,
    "fields": {
     "model": "perplexity/pplx-decider-v1.2",
     "mode": "choose",
@@ -149,7 +149,7 @@
     "options": "queens true\ndiagonal attack\nline clash\ncount wrong\nanchor wrong\ndiagram unreadable"
    },
    "w": 280,
-   "name": "Queens true - audited",
+   "name": "Rate the first attempt",
    "sizes": {
     "question": 130
    }
@@ -157,8 +157,8 @@
   {
    "id": "editor",
    "type": "llm",
-   "x": 2600,
-   "y": 520,
+   "x": 3480,
+   "y": 690,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You are a five-queens repair editor. You receive a BOARD CARD, a BOARD READ and a BOARD AUDIT of a painted board. Turn the audit into ONE concrete cell instruction for an image editor working on that same board, stating every cell in plain words - name the row (the top row is row 1) and the column (the first from the left is column 1) and say exactly whether that cell must hold a crown or stand empty:\n- If the audit's VERDICT is QUEENS TRUE, output exactly this one line and nothing else:\nReproduce this board exactly, unchanged - same board, same grid, same crowns in the same cells, no added or removed marks and no other changes.\n- If the VERDICT is UNBUILT, demand the whole board be redrawn to the card: one 5 by 5 board, a crown on exactly the five carded solution cells in plain words cell by cell and every other cell empty.\n- In every other case, keep the board, the grid, the framing and every crown that already stands on a carded solution cell exactly as they are, and repair ONLY what the read shows wrong: demand every crown standing on a cell that is NOT a carded solution cell be removed, and demand a crown be placed on every carded solution cell the read shows empty - each cell stated in plain words; this includes restoring the anchor crown to its dealt cell whenever the anchor is wrong.\n- NEVER demand letters, words or numbers anywhere; never add a row or a column; never move a crown that already stands as carded.\nOutput ONLY the cell instruction, one paragraph, no preamble.",
@@ -166,7 +166,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Edit notes - GLM turns an attacking board into cell-by-cell repair demands",
+   "name": "Suggest corrections",
    "sizes": {
     "system": 150
    }
@@ -174,20 +174,20 @@
   {
    "id": "fix",
    "type": "edit",
-   "x": 2960,
-   "y": 520,
+   "x": 3880,
+   "y": 360,
    "fields": {
     "model": "meta/muse-image/edit",
     "size": "auto"
    },
    "w": 280,
-   "name": "Corrected board - Muse Edit repairs the wrong cells only"
+   "name": "Revise the image"
   },
   {
    "id": "surveyor2",
    "type": "llm",
-   "x": 3320,
-   "y": 520,
+   "x": 4280,
+   "y": 360,
    "fields": {
     "model": "google/gemini-3.8-flash",
     "system": "You are a blind board reader. You see one diagram-style board: a 5 by 5 grid of twenty-five squares (rows numbered 1 to 5 from the top, columns 1 to 5 from the left), some squares holding one small gold crown token, most empty. You have never seen any plan, card or placement, and you must report only what you can actually see - never guess what square a crown ought to be in, never tidy the board into a placement you expect.\nFirst the scene itself: SCENE is COMPLETE only if all of these are plainly visible - one board, exactly five rows of exactly five squares each, and every square's crown-or-empty state plainly readable; otherwise INCOMPLETE.\nThen report:\n- ROW 1 to ROW 5: the five squares of that row, left to right, each one of QUEEN (the square holds a crown token), EMPTY (no crown) or ? (a square you cannot make out).\nReport in exactly this shape, nothing else:\nSCENE: <COMPLETE or INCOMPLETE>\nROW 1: <five QUEEN, EMPTY or ? tokens, separated by single spaces>\nROW 2: <five QUEEN, EMPTY or ? tokens, separated by single spaces>\nROW 3: <five QUEEN, EMPTY or ? tokens, separated by single spaces>\nROW 4: <five QUEEN, EMPTY or ? tokens, separated by single spaces>\nROW 5: <five QUEEN, EMPTY or ? tokens, separated by single spaces>\nDETAIL: <the board and its crowns, one short phrase>\nReport the board exactly as it lies - do not use any token outside the choices given.",
@@ -195,7 +195,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Re-read - Gemini transcribes the corrected board's squares, blind",
+   "name": "Read the revision",
    "sizes": {
     "system": 150
    }
@@ -203,19 +203,19 @@
   {
    "id": "j4",
    "type": "join",
-   "x": 3680,
-   "y": 420,
+   "x": 4680,
+   "y": 600,
    "fields": {
     "sep": "\n\nBOARD READ (a blind reader reported only what was actually visible in the corrected board - all twenty-five squares row by row; it never saw the board card):\n\n"
    },
    "w": 200,
-   "name": "Board card + re-read"
+   "name": "Plan and new reading"
   },
   {
    "id": "checker2",
    "type": "llm",
-   "x": 4040,
-   "y": 520,
+   "x": 5020,
+   "y": 370,
    "fields": {
     "model": "z-ai/glm-5.3-flash",
     "system": "You are a five-queens-truth auditor. You receive a BOARD CARD (one board: its anchor line, whose ANCHOR STATE names the anchor cell, and the one carded SOLUTION placement row by row) and a BOARD READ (a blind reader's report of the board actually drawn: all twenty-five squares row by row, QUEEN or EMPTY or ?; it never saw the card). Score the read mechanically:\n\nQUEEN POSITIONS (derived from the READ grid alone): every square the read marks QUEEN, named by its row and column.\nDEFINITIONS:\n- QUEENS: the count of squares the read marks QUEEN.\n- ROWS: the count, 0 to 5, of distinct rows that hold at least one read queen.\n- COLUMNS: the count, 0 to 5, of distinct columns that hold at least one read queen.\n- ATTACKS: the count of unordered pairs of read queens that share a diagonal - two queens attack when the absolute difference of their rows equals the absolute difference of their columns.\n- MATCH: the count, 0 to 5, of the carded solution's five queen cells that hold a queen in the read.\n- ANCHOR: KEPT when the card's anchor cell holds a queen in the read; WRONG otherwise.\n- SCENE: COMPLETE when the read's SCENE line is COMPLETE and no read square is ?; INCOMPLETE otherwise.\n- VERDICT, applying this precedence in order: UNBUILT - SCENE is INCOMPLETE; ANCHOR WRONG - ANCHOR is WRONG (the dealt queen was moved or lost - the board was never the dealt puzzle); COUNT WRONG - QUEENS is not 5; LINE CLASH - ROWS falls short of 5 or COLUMNS falls short of 5 (two queens share a row or a column); DIAGONAL ATTACK - every count and line is right but ATTACKS is at least 1 (two queens share a diagonal); QUEENS TRUE - QUEENS 5, ROWS 5 of 5, COLUMNS 5 of 5, ATTACKS 0 and ANCHOR KEPT. Note that QUEENS TRUE does NOT require MATCH 5 of 5: a placement that obeys the law by a different assignment than the carded one is a lawful placement, and MATCH exists to say how far it stands from the carded one.\n\nOutput exactly nine lines, nothing else:\nQUEENS: <a numeral> of 5\nROWS: <a numeral> of 5\nCOLUMNS: <a numeral> of 5\nATTACKS: <a numeral>\nMATCH: <a numeral> of 5\nANCHOR: <KEPT or WRONG>\nSCENE: <COMPLETE or INCOMPLETE>\nVERDICT: <QUEENS TRUE or DIAGONAL ATTACK or LINE CLASH or COUNT WRONG or ANCHOR WRONG or UNBUILT>\nDETAIL: <one short sentence naming the decisive evidence>",
@@ -223,7 +223,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Board re-audit - GLM re-scores the corrected board against the same card",
+   "name": "Check the revision",
    "sizes": {
     "system": 150
    }
@@ -231,24 +231,24 @@
   {
    "id": "ask",
    "type": "text",
-   "x": 1160,
-   "y": 520,
+   "x": 1600,
+   "y": 820,
    "fields": {
     "text": "Read the board in the attached picture now, following your instructions exactly."
    },
    "w": 240,
-   "name": "Read ask"
+   "name": "First reading instructions"
   },
   {
    "id": "ask2",
    "type": "text",
-   "x": 2960,
-   "y": 900,
+   "x": 3880,
+   "y": 830,
    "fields": {
     "text": "Read the board in the attached picture now, following your instructions exactly."
    },
    "w": 240,
-   "name": "Re-read ask"
+   "name": "Second reading instructions"
   }
  ],
  "links": [
@@ -498,8 +498,8 @@
  "nid": 32,
  "lid": 40,
  "view": {
-  "panX": 40,
-  "panY": 40,
-  "scale": 0.5
+  "panX": 20,
+  "panY": 20,
+  "scale": 0.236
  }
 }

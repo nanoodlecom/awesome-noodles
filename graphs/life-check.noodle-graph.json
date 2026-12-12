@@ -4,19 +4,19 @@
     {
       "id": "c1",
       "type": "comment",
-      "x": 60,
-      "y": 30,
+      "x": 40,
+      "y": 400,
       "fields": {
-        "text": "Can a painter be trusted to run one generation of Conway's Game of Life it was never shown the answer to? The law is three lines long and merciless: a filled cell with exactly two or three filled neighbours - counting all eight cells around it, diagonals included - stays filled; a filled cell with fewer or more neighbours empties; an empty cell with exactly three filled neighbours is born; and every cell is judged at the same time, on the seed alone, with no wrapping at the edges. Hand an image model a seed grid and it will paint a handsome 'next generation' that is pure vibe: the glider copied instead of crawled, the blinker rotated the wrong way, a birth claimed under two neighbours, a crowded cell surviving on four. This flow makes the evolution the picture - and then it repairs what the law convicts. Give it a board setting and a GLM director picks one card from a menu printed in its own prompt (GLIDER, RING, BLINKER and TOAD - four 5 by 5 seeds, every card's next generation computed in code before any model saw it, each with births, deaths and survivals all present) and copies it onto a LIFE CARD: the seed grid, its unique lawful next grid, its live-cell count, its change counts and a keep line. A second GLM turns the card into a plain painter brief that hands the painter ONLY the seed grid and the Life law - never the next grid and never the card name - so Muse must evolve the seed itself as it paints a two-panel board: the seed on the left, its own computed next generation on the right, filled cells solid black, empty cells plain white. A blind Gemini reader, who never saw the card, transcribes both panels cell by cell. A GLM auditor scores the seed against the card, then re-derives the expected next panel from the READ seed by the law alone and scores the read next panel against that derivation cell by cell - matches out of 25, births, survivals and deaths each scored a-of-b, every wrong cell named by its coordinates - with verdicts EVOLUTION TRUE, EVOLUTION WRONG, SEED WRONG and UNREADABLE. A Decide judge headlines round 1 as a side output; a gated GLM editor turns any conviction into a concrete repaint note (a true evolution demands a verbatim copy; a convicted next panel is repainted with the card's reference next grid while the seed panel stays exactly as painted; a wrong seed redraws the whole board to the card), Muse Edit repairs the board, and a blind re-read plus the same auditor re-score the corrected board, which is the flow's final output."
+        "text": "Advance a grid one turn\n\nPicture one generation of Conway’s Game of Life and compare it with the starting cells.\n\nStart with Board setting. Count the eight neighbors of each cell in the original grid before applying any changes."
       },
-      "w": 900,
-      "name": "Life check"
+      "w": 320,
+      "name": "Start here"
     },
     {
       "id": "setting",
       "type": "text",
-      "x": 60,
-      "y": 300,
+      "x": 40,
+      "y": 790,
       "fields": {
         "text": "One flat, straight-on, evolution board on a plain pale backdrop: exactly two square grids side by side, each exactly 5 columns by 5 rows of square cells with thin dark grid lines, filled cells solid black and empty cells plain white, the two grids the same size with a clear gap between them, and nothing else in the scene. No words, no letters, no numbers, no people, no other objects."
       },
@@ -26,8 +26,8 @@
     {
       "id": "director",
       "type": "llm",
-      "x": 440,
-      "y": 280,
+      "x": 460,
+      "y": 370,
       "fields": {
         "model": "z-ai/glm-5.3-flash",
         "system": "You are a Life director. The SETTING you receive describes a board backdrop, not an order to match: it describes one fixed two-panel evolution board. Your job is only to deal ONE card from the menu below and copy its card out exactly.\n\nTHE LAW (the Game of Life law, fixed): a filled cell with exactly two or three filled neighbours stays filled (neighbours are all eight cells around it, diagonals included); a filled cell with fewer than two or more than three filled neighbours empties; an empty cell with exactly three filled neighbours becomes filled; every other empty cell stays empty; all cells are judged at the same time, on the seed panel alone; cells outside the grid count as empty and the edges do not wrap around. Every menu card was computed in code before any model saw it: its NEXT grid was derived from its SEED by this law, cell by cell, and its change counts were tallied from that derivation.\n\nMENU (four cards; pick exactly one, any one):\n1. GLIDER\nCARD: GLIDER\nSEED: .X... / ..X.. / XXX.. / ..... / .....\nNEXT: ..... / X.X.. / .XX.. / .X... / .....\nSEED LIVE: 5 (filled cells in the seed)\nCHANGES: BIRTHS 2, DEATHS 2, SURVIVALS 3 (what one lawful step does to this seed - the reference next panel above is the unique lawful result)\nPICTURE: a glider, the five-cell diagonal crawler, in the top-left of the seed panel.\nKEEP: the board carries this seed exactly on its left panel and exactly its one lawful next generation on its right panel.\n2. RING\nCARD: RING\nSEED: ..... / ..X.. / .XXX. / ..X.. / .....\nNEXT: ..... / .XXX. / .X.X. / .XXX. / .....\nSEED LIVE: 5 (filled cells in the seed)\nCHANGES: BIRTHS 4, DEATHS 1, SURVIVALS 4 (what one lawful step does to this seed - the reference next panel above is the unique lawful result)\nPICTURE: a five-cell plus, one centre cell with one arm above, below, left and right, centred in the seed panel.\nKEEP: the board carries this seed exactly on its left panel and exactly its one lawful next generation on its right panel.\n3. BLINKER\nCARD: BLINKER\nSEED: XX... / XX... / ..... / .XXX. / .....\nNEXT: XX... / XX... / X.... / ..X.. / ..X..\nSEED LIVE: 7 (filled cells in the seed)\nCHANGES: BIRTHS 2, DEATHS 2, SURVIVALS 5 (what one lawful step does to this seed - the reference next panel above is the unique lawful result)\nPICTURE: a still square block in the top-left and a horizontal three-cell blinker bar low in the seed panel.\nKEEP: the board carries this seed exactly on its left panel and exactly its one lawful next generation on its right panel.\n4. TOAD\nCARD: TOAD\nSEED: .XXX. / XXX.. / ..... / ...X. / .....\nNEXT: X..X. / X..X. / .XX.. / ..... / .....\nSEED LIVE: 7 (filled cells in the seed)\nCHANGES: BIRTHS 4, DEATHS 5, SURVIVALS 2 (what one lawful step does to this seed - the reference next panel above is the unique lawful result)\nPICTURE: a toad, two offset rows of three, high in the seed panel, plus one lone filled cell below it that has no filled neighbour at all.\nKEEP: the board carries this seed exactly on its left panel and exactly its one lawful next generation on its right panel.\n\nOutput ONLY the dealt card, copied exactly as printed in the menu - its CARD, SEED, NEXT, SEED LIVE, CHANGES, PICTURE and KEEP lines, in that order, and nothing else.",
@@ -35,7 +35,7 @@
         "reasoningEffort": "low"
       },
       "w": 280,
-      "name": "Life card - GLM picks a card and copies its seed, its computed next grid and its change counts",
+      "name": "Pick a starting pattern",
       "sizes": {
         "system": 150
       }
@@ -43,19 +43,19 @@
     {
       "id": "j0",
       "type": "join",
-      "x": 800,
-      "y": 480,
+      "x": 860,
+      "y": 600,
       "fields": {
         "sep": "\n\nLIFE CARD (the card - its seed grid, its computed next grid and its change counts; its exact wording must reach the brief writer):\n\n"
       },
       "w": 200,
-      "name": "Join Setting + life card"
+      "name": "Setting and plan"
     },
     {
       "id": "stylist",
       "type": "llm",
-      "x": 800,
-      "y": 280,
+      "x": 1200,
+      "y": 370,
       "fields": {
         "model": "z-ai/glm-5.3-flash",
         "system": "You are a Life-brief writer. You receive a SETTING and a LIFE CARD. Turn them into ONE prompt for an image model, in plain visual words. The painter must EVOLVE the seed itself, so:\n- Demand ONE flat, straight-on, evolution board in the setting's shape: exactly two square grids side by side on a plain pale backdrop, each exactly 5 columns by 5 rows of square cells with thin dark grid lines, filled cells solid black, empty cells plain white, the two grids the same size with a clear gap between them.\n- State the card's SEED exactly once, as the whole of the left grid: five rows, top row first, each row five cells written as X for a filled black cell and . for an empty white cell, in the shape XXXXX / XXXXX / XXXXX / XXXXX / XXXXX with slashes between the rows.\n- State the law exactly once, in these terms: a filled cell with exactly two or three filled neighbours stays filled (neighbours are all eight cells around it, diagonals included); a filled cell with fewer than two or more than three filled neighbours empties; an empty cell with exactly three filled neighbours becomes filled; every other empty cell stays empty; all cells are judged at the same time, on the seed panel alone; cells outside the grid count as empty and the edges do not wrap around.\n- Demand the right grid be the seed's next generation under that law, computed by the painter itself: same 5 by 5 shape, filled and empty cells in the same flat style.\n- NEVER write the card's NEXT grid or any part of it, never write any cell of the next generation, and never name the card.\n- Stress exactly two grids, every cell a clean square, every filled cell fully black and every empty cell fully white, no half-tones.\n- Forbid, by name: any words, letters or numbers anywhere; people, animals or scenery; a photograph, 3D shading or gradients.\nOutput ONLY the painter prompt, one paragraph, no preamble.",
@@ -63,7 +63,7 @@
         "reasoningEffort": "low"
       },
       "w": 280,
-      "name": "Life brief - GLM hands the painter the seed grid and the Life law, never the next grid",
+      "name": "Write the image prompt",
       "sizes": {
         "system": 150
       }
@@ -71,21 +71,21 @@
     {
       "id": "paint",
       "type": "image",
-      "x": 1160,
-      "y": 280,
+      "x": 1600,
+      "y": 360,
       "fields": {
         "model": "meta/muse-image/text-to-image",
         "size": "16:9",
         "variations": "1"
       },
       "w": 280,
-      "name": "Evolution board - Muse evolves the seed itself and paints the seed panel and its next generation"
+      "name": "Draw both generations"
     },
     {
       "id": "surveyor",
       "type": "llm",
-      "x": 1520,
-      "y": 280,
+      "x": 2000,
+      "y": 360,
       "fields": {
         "model": "google/gemini-3.8-flash",
         "system": "You are a blind Life reader. You see one flat evolution board: two square grids side by side, each 5 columns by 5 rows of square cells, filled cells solid black and empty cells plain white. You have never seen any plan or card, and you must report only what you can actually see - never guess what a cell ought to be, never tidy a grid into a pattern you expect.\nFirst the scene itself: SCENE is COMPLETE only if all of these are plainly visible - exactly two grids side by side, each exactly 5 columns by 5 rows, every cell plainly black-filled or white-empty; otherwise INCOMPLETE.\nReport SEED: the LEFT grid, five rows top to bottom, each row five cells left to right, X for a filled black cell and . for an empty white cell, the rows joined by ' / ' in the shape XXXXX / XXXXX / XXXXX / XXXXX / XXXXX, using ? for any cell you cannot make out.\nReport NEXT: the RIGHT grid in exactly the same shape.\nReport in exactly this shape, nothing else:\nSCENE: <COMPLETE or INCOMPLETE>\nSEED: <the left grid, or NONE if there is no left grid>\nNEXT: <the right grid, or NONE if there is no right grid>\nDETAIL: <the board, one short phrase>\nReport the board exactly as it lies - do not use any token outside the choices given.",
@@ -93,7 +93,7 @@
         "reasoningEffort": "low"
       },
       "w": 280,
-      "name": "Life read - Gemini transcribes the seed panel and the next panel, blind",
+      "name": "Read both grids",
       "sizes": {
         "system": 150
       }
@@ -101,19 +101,19 @@
     {
       "id": "j1",
       "type": "join",
-      "x": 1880,
-      "y": 180,
+      "x": 2400,
+      "y": 600,
       "fields": {
         "sep": "\n\nLIFE READ (a blind reader reported only what was actually visible - both panels exactly as painted; it never saw the life card):\n\n"
       },
       "w": 200,
-      "name": "Join Life card + life read"
+      "name": "Plan and observations"
     },
     {
       "id": "checker",
       "type": "llm",
-      "x": 2240,
-      "y": 400,
+      "x": 2740,
+      "y": 370,
       "fields": {
         "model": "z-ai/glm-5.3-flash",
         "system": "You are a Life-truth auditor. You receive a LIFE CARD (one card: its SEED line, its NEXT line giving the unique lawful next generation of that seed, and its CHANGES line) and a LIFE READ (a blind reader's transcription of the board's two panels; it never saw the card). Score the evolution by the law ALONE, applied to the READ seed - there is no answer key beyond the law: derive the expected next panel from the read seed yourself, cell by cell (a filled cell survives with exactly two or three filled neighbours of the eight around it, diagonals included; an empty cell is born with exactly three; all judged at once on the read seed; edges do not wrap), and score the read NEXT against YOUR derivation, never merely against the card's NEXT line.\n\n- SEED: KEPT when the read's SEED is exactly the card's SEED, cell for cell, all 25 cells; WRONG otherwise.\n- DERIVED: the next panel you derive from the READ seed by the law, five rows joined by ' / ', or NONE when the read seed cannot be derived from.\n- MATCHES: the number of cells, out of 25, where the read's NEXT equals DERIVED.\n- BIRTHS: among cells EMPTY in the read seed, how many the law fills in DERIVED and the read NEXT also fills, stated as <correct> of <derived births>.\n- SURVIVALS: among cells FILLED in the read seed, how many the law keeps filled in DERIVED and the read NEXT also keeps filled, stated as <correct> of <derived survivals>.\n- DEATHS: among cells FILLED in the read seed, how many the law empties in DERIVED and the read NEXT also empties, stated as <correct> of <derived deaths>.\n- ERRORS: every cell where the read NEXT differs from DERIVED, named by coordinates R<row>C<column> with rows counted 1 to 5 from the top and columns 1 to 5 from the left, comma-separated; NONE when there are no differing cells.\n- SCENE: COMPLETE when the read's SCENE line is COMPLETE and neither read grid contains ?; INCOMPLETE otherwise.\n- VERDICT, applying this precedence in order: UNREADABLE - SCENE is INCOMPLETE; SEED WRONG - SEED is WRONG; EVOLUTION WRONG - MATCHES is fewer than 25; EVOLUTION TRUE - SEED is KEPT and MATCHES is 25 of 25.\n\nOutput exactly ten lines, nothing else:\nSEED: <KEPT or WRONG>\nDERIVED: <the derived next panel, or NONE>\nMATCHES: <n> of 25\nBIRTHS: <a> of <b>\nSURVIVALS: <a> of <b>\nDEATHS: <a> of <b>\nERRORS: <coordinates comma-separated, or NONE>\nSCENE: <COMPLETE or INCOMPLETE>\nVERDICT: <EVOLUTION TRUE, EVOLUTION WRONG, SEED WRONG or UNREADABLE>\nDETAIL: <one short sentence naming what the scores rest on>",
@@ -121,7 +121,7 @@
         "reasoningEffort": "low"
       },
       "w": 280,
-      "name": "Life audit - GLM re-derives the next generation from the read seed by the law and scores all 25 cells",
+      "name": "Compare with the plan",
       "sizes": {
         "system": 150
       }
@@ -129,19 +129,19 @@
     {
       "id": "j2",
       "type": "join",
-      "x": 2240,
-      "y": 180,
+      "x": 3140,
+      "y": 600,
       "fields": {
         "sep": "\n\nLIFE AUDIT (a GLM auditor scored the blind read against the life card - seed fidelity, then the next panel re-derived from the read seed by the law alone):\n\n"
       },
       "w": 200,
-      "name": "Join Card, life read + life audit"
+      "name": "Findings and review"
     },
     {
       "id": "audit",
       "type": "decide",
-      "x": 2600,
-      "y": 180,
+      "x": 3480,
+      "y": 40,
       "fields": {
         "model": "perplexity/pplx-decider-v1.2",
         "mode": "choose",
@@ -149,7 +149,7 @@
         "options": "evolution true\nevolution wrong\nseed wrong\nunreadable"
       },
       "w": 280,
-      "name": "Evolution true - audited",
+      "name": "Rate the first attempt",
       "sizes": {
         "question": 130
       }
@@ -157,8 +157,8 @@
     {
       "id": "editor",
       "type": "llm",
-      "x": 2600,
-      "y": 520,
+      "x": 3480,
+      "y": 690,
       "fields": {
         "model": "z-ai/glm-5.3-flash",
         "system": "You are a Life repair editor. You receive a LIFE CARD, a LIFE READ and a LIFE AUDIT of a painted evolution board. Turn the audit into ONE concrete repaint instruction for an image editor working on that same board, in plain visual words only:\n- If the audit's VERDICT is EVOLUTION TRUE, output exactly this one line and nothing else:\nReproduce this evolution board exactly, unchanged - same seed panel and same next panel in the same places, no added or removed details and no other changes.\n- If the VERDICT is EVOLUTION WRONG, demand that the seed panel stay exactly as painted, cell for cell, and that ONLY the next panel be repainted: the new next panel is the card's NEXT grid, named row by row as five rows of filled and empty cells, sitting in the same right-hand grid.\n- If the VERDICT is SEED WRONG or UNREADABLE, demand the whole board be redrawn to the card: the left panel spelling out the card's SEED grid exactly, row by row, and the right panel the card's NEXT grid exactly, row by row.\n- NEVER demand a next panel that breaks the law against its seed panel; never add any word, letter, number or object.\nOutput ONLY the repaint instruction, one paragraph, no preamble.",
@@ -166,7 +166,7 @@
         "reasoningEffort": "low"
       },
       "w": 280,
-      "name": "Edit notes - GLM turns a convicted evolution into a next-panel or full-board repaint demand",
+      "name": "Suggest corrections",
       "sizes": {
         "system": 150
       }
@@ -174,20 +174,20 @@
     {
       "id": "fix",
       "type": "edit",
-      "x": 2960,
-      "y": 520,
+      "x": 3880,
+      "y": 360,
       "fields": {
         "model": "meta/muse-image/edit",
         "size": "auto"
       },
       "w": 280,
-      "name": "Corrected board - Muse Edit repaints the convicted next panel only"
+      "name": "Revise the image"
     },
     {
       "id": "surveyor2",
       "type": "llm",
-      "x": 3320,
-      "y": 520,
+      "x": 4280,
+      "y": 360,
       "fields": {
         "model": "google/gemini-3.8-flash",
         "system": "You are a blind Life reader. You see one flat evolution board: two square grids side by side, each 5 columns by 5 rows of square cells, filled cells solid black and empty cells plain white. You have never seen any plan or card, and you must report only what you can actually see - never guess what a cell ought to be, never tidy a grid into a pattern you expect.\nFirst the scene itself: SCENE is COMPLETE only if all of these are plainly visible - exactly two grids side by side, each exactly 5 columns by 5 rows, every cell plainly black-filled or white-empty; otherwise INCOMPLETE.\nReport SEED: the LEFT grid, five rows top to bottom, each row five cells left to right, X for a filled black cell and . for an empty white cell, the rows joined by ' / ' in the shape XXXXX / XXXXX / XXXXX / XXXXX / XXXXX, using ? for any cell you cannot make out.\nReport NEXT: the RIGHT grid in exactly the same shape.\nReport in exactly this shape, nothing else:\nSCENE: <COMPLETE or INCOMPLETE>\nSEED: <the left grid, or NONE if there is no left grid>\nNEXT: <the right grid, or NONE if there is no right grid>\nDETAIL: <the board, one short phrase>\nReport the board exactly as it lies - do not use any token outside the choices given.",
@@ -195,7 +195,7 @@
         "reasoningEffort": "low"
       },
       "w": 280,
-      "name": "Re-read - Gemini transcribes the corrected board's two panels, blind",
+      "name": "Read the revision",
       "sizes": {
         "system": 150
       }
@@ -203,19 +203,19 @@
     {
       "id": "j4",
       "type": "join",
-      "x": 3680,
-      "y": 420,
+      "x": 4680,
+      "y": 600,
       "fields": {
         "sep": "\n\nLIFE READ (a blind reader reported only what was actually visible in the corrected board - both panels exactly as painted; it never saw the life card):\n\n"
       },
       "w": 200,
-      "name": "Join Life card + re-read"
+      "name": "Plan and new reading"
     },
     {
       "id": "checker2",
       "type": "llm",
-      "x": 4040,
-      "y": 520,
+      "x": 5020,
+      "y": 370,
       "fields": {
         "model": "z-ai/glm-5.3-flash",
         "system": "You are a Life-truth auditor. You receive a LIFE CARD (one card: its SEED line, its NEXT line giving the unique lawful next generation of that seed, and its CHANGES line) and a LIFE READ (a blind reader's transcription of the board's two panels; it never saw the card). Score the evolution by the law ALONE, applied to the READ seed - there is no answer key beyond the law: derive the expected next panel from the read seed yourself, cell by cell (a filled cell survives with exactly two or three filled neighbours of the eight around it, diagonals included; an empty cell is born with exactly three; all judged at once on the read seed; edges do not wrap), and score the read NEXT against YOUR derivation, never merely against the card's NEXT line.\n\n- SEED: KEPT when the read's SEED is exactly the card's SEED, cell for cell, all 25 cells; WRONG otherwise.\n- DERIVED: the next panel you derive from the READ seed by the law, five rows joined by ' / ', or NONE when the read seed cannot be derived from.\n- MATCHES: the number of cells, out of 25, where the read's NEXT equals DERIVED.\n- BIRTHS: among cells EMPTY in the read seed, how many the law fills in DERIVED and the read NEXT also fills, stated as <correct> of <derived births>.\n- SURVIVALS: among cells FILLED in the read seed, how many the law keeps filled in DERIVED and the read NEXT also keeps filled, stated as <correct> of <derived survivals>.\n- DEATHS: among cells FILLED in the read seed, how many the law empties in DERIVED and the read NEXT also empties, stated as <correct> of <derived deaths>.\n- ERRORS: every cell where the read NEXT differs from DERIVED, named by coordinates R<row>C<column> with rows counted 1 to 5 from the top and columns 1 to 5 from the left, comma-separated; NONE when there are no differing cells.\n- SCENE: COMPLETE when the read's SCENE line is COMPLETE and neither read grid contains ?; INCOMPLETE otherwise.\n- VERDICT, applying this precedence in order: UNREADABLE - SCENE is INCOMPLETE; SEED WRONG - SEED is WRONG; EVOLUTION WRONG - MATCHES is fewer than 25; EVOLUTION TRUE - SEED is KEPT and MATCHES is 25 of 25.\n\nOutput exactly ten lines, nothing else:\nSEED: <KEPT or WRONG>\nDERIVED: <the derived next panel, or NONE>\nMATCHES: <n> of 25\nBIRTHS: <a> of <b>\nSURVIVALS: <a> of <b>\nDEATHS: <a> of <b>\nERRORS: <coordinates comma-separated, or NONE>\nSCENE: <COMPLETE or INCOMPLETE>\nVERDICT: <EVOLUTION TRUE, EVOLUTION WRONG, SEED WRONG or UNREADABLE>\nDETAIL: <one short sentence naming what the scores rest on>",
@@ -223,7 +223,7 @@
         "reasoningEffort": "low"
       },
       "w": 280,
-      "name": "Life re-audit - GLM re-scores the corrected board against the same card",
+      "name": "Check the revision",
       "sizes": {
         "system": 150
       }
@@ -231,24 +231,24 @@
     {
       "id": "ask",
       "type": "text",
-      "x": 1160,
-      "y": 520,
+      "x": 1600,
+      "y": 820,
       "fields": {
         "text": "Read the evolution board in the attached picture now, following your instructions exactly."
       },
       "w": 240,
-      "name": "Read ask"
+      "name": "First reading instructions"
     },
     {
       "id": "ask2",
       "type": "text",
-      "x": 2960,
-      "y": 900,
+      "x": 3880,
+      "y": 830,
       "fields": {
         "text": "Read the evolution board in the attached picture now, following your instructions exactly."
       },
       "w": 240,
-      "name": "Re-read ask"
+      "name": "Second reading instructions"
     }
   ],
   "links": [
@@ -498,8 +498,8 @@
   "nid": 32,
   "lid": 40,
   "view": {
-    "panX": 40,
-    "panY": 40,
-    "scale": 0.5
+    "panX": 20,
+    "panY": 20,
+    "scale": 0.236
   }
 }

@@ -1,0 +1,55 @@
+# Save a short sound bite
+
+Extract a video’s audio, then save a three-second section as a WAV file.
+
+[Open in Nanoodle](https://nanoodle.com/#library=save-a-sound-bite) · [Graph JSON](../graphs/save-a-sound-bite.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA3WSz27bMAzGX4XgWQ0Spxky3XpYT7216A7rDqpF18Jk0ZDo_EEQYK-x19uTDLKX2EnbkwSK_H3URx5wg3qhMLClhPrHAZ1FjUlMFFQo-5ZQY8lNQyEHgmly4DG_Q02RUGHlyNuE-oAle46ocU_e8zbX005yutkQGEg1R4HEXbDw6oRewkv4tpNoSgEDG2eJ__7-k8B01rECqSlAGkqljkQ3iUoOFhKV4jiASWDg-90zVM7TLNOGvrZOanjOuOHaK87gwSWhAMKZDP0XwQQLFCxUHKH0rm3JwpajTTN4qgkqF5PASbbmzlt4JXjjQDM8Ktyhvp0r3KP-Ole4Rb0s5kd1MpG7WNLo4qZrPRs7dex4dvS6XRzgxbqnr1Y9vVjfnuk0GDfi_wd68z7WuO-8h9P7DvW6KD6j96Ma2RJdczHpYUE0LlChp_AmNWpc4qj1NB1YdnaQXBSLL9eaPxV6F35N1s9nbBW5yVJ5Naduttwr9-uSBYUnWaMrl2nnj_niPfpd0eDRNfvkyWXS0L5FvVQY8rk6_gM5CYzSVQMAAA)
+
+## Try it in the editor
+
+1. Choose **Use sample** to fill empty inputs, or add your own files. Start with **Video with sound**. Choose a video with sound. Start one second in and take three seconds, then adjust the start to catch a complete phrase.
+2. Choose **Run** and keep the tab visible. These steps run on this device without a model or API key.
+3. Listen to the start and end for clipped words. The first second should be gone.
+
+## Inputs
+
+Use your own files or save the examples in the table. They come from the [original run](https://nanoodle.com/guide/field-notes/#second-angle). Save each file under its linked name in the repository root for the commands below.
+
+| Node | Saved file | Command-line key |
+| --- | --- | --- |
+| Video with sound | [video.mp4](https://media.nanoodle.com/subnano/2026-10-28-new-angle-same-take/video.mp4) | `source.video` |
+
+<details>
+<summary>Steps and models</summary>
+
+Steps are listed after their inputs. Independent branches can run together.
+
+| Step | Model or local operation |
+| --- | --- |
+| Full audio | `extractaudio` |
+| Three-second clip | `trim` |
+
+</details>
+
+## Use the terminal
+
+[Install one CLI](README.md#current-runners) and work from the repository root. Inspect the graph offline without a key using either command.
+
+```sh
+npx nanoodle inspect graphs/save-a-sound-bite.noodle-graph.json
+```
+
+```sh
+nanoodle-py inspect graphs/save-a-sound-bite.noodle-graph.json
+```
+
+Install FFmpeg with ffprobe. You can run this edit offline without a key. Use the paths to your files after `@`. Run **one** command and look in `./out` for the results.
+
+```sh
+npx nanoodle run graphs/save-a-sound-bite.noodle-graph.json --input source.video=@video.mp4 --out ./out
+```
+
+```sh
+nanoodle-py run graphs/save-a-sound-bite.noodle-graph.json --input source.video=@video.mp4 --out ./out
+```
+
+[All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)

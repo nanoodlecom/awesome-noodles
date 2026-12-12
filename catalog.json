@@ -1,0 +1,1144 @@
+{
+  "Local video editing": {
+    "join-two-shots": {
+      "title": "Join two shots in order",
+      "task": "Cut from one camera angle to another while keeping the sound from each shot.",
+      "first": "take",
+      "edit": "Choose two short videos. Put the side view first and the low angle second. Leave trimming off for independent takes.",
+      "check": "Watch the transition and listen through the second shot. The first clip sets the frame shape.",
+      "practice": {
+        "story": "second-angle",
+        "files": {
+          "take": "https://media.nanoodle.com/subnano/2026-10-28-new-angle-same-take/cam-a-take-grok.mp4",
+          "cam-c": "https://media.nanoodle.com/subnano/2026-10-28-new-angle-same-take/cam-c-h3lite.mp4"
+        }
+      }
+    },
+    "score-three-scenes": {
+      "title": "Score three linked scenes",
+      "task": "Join three clips and play one piece of music over the whole sequence.",
+      "first": "take",
+      "edit": "Add three related clips in order, then a music file. Turn off the trim option if the clips have no repeated opening frame.",
+      "check": "Watch the seat at both cuts. The music should continue across them and replace the original audio.",
+      "practice": {
+        "story": "three-seasons",
+        "files": {
+          "take": "https://media.nanoodle.com/subnano/2026-10-26-change-the-weather/take-summer-grok.mp4",
+          "winter": "https://media.nanoodle.com/subnano/2026-10-26-change-the-weather/winter-flux.mp4",
+          "autumn": "https://media.nanoodle.com/subnano/2026-10-26-change-the-weather/autumn-flux.mp4",
+          "score": "https://media.nanoodle.com/subnano/2026-10-26-change-the-weather/score-mureka-head20s.mp3"
+        }
+      }
+    },
+    "loop-a-soundtrack": {
+      "title": "Repeat a sound under a video",
+      "task": "Replace a video’s sound with an audio track that repeats if it ends early.",
+      "first": "loop",
+      "edit": "Choose a clip and a sound file. Try a sound shorter than the picture to hear the loop.",
+      "check": "Listen for a click or gap when the sound repeats. The video should keep its original length.",
+      "practice": {
+        "story": "rainy-window",
+        "files": {
+          "loop": "https://media.nanoodle.com/subnano/2026-11-07-rain-window-loop/2-loop-pixelcut.mp4",
+          "ambience": "https://media.nanoodle.com/subnano/2026-11-07-rain-window-loop/3-rain-sfx-loop.mp3"
+        }
+      }
+    },
+    "inspect-four-frames": {
+      "title": "Inspect four moments in a video",
+      "task": "Pull stills at 0, 2.5, 5 and 7.5 seconds to compare different parts of a shot.",
+      "first": "take",
+      "edit": "Choose a video longer than 7.5 seconds. Change the gap to sample a different interval.",
+      "check": "Compare the four stills in order. Look for subjects that move or change shape between shots.",
+      "practice": {
+        "story": "lighthouse-cat",
+        "files": {
+          "take": "https://media.nanoodle.com/subnano/2026-11-06-multi-clip-shot-list/1-pixverse-multi-clip.mp4"
+        }
+      }
+    },
+    "save-a-sound-bite": {
+      "title": "Save a short sound bite",
+      "task": "Extract a video’s audio, then save a three-second section as a WAV file.",
+      "first": "source",
+      "edit": "Choose a video with sound. Start one second in and take three seconds, then adjust the start to catch a complete phrase.",
+      "check": "Listen to the start and end for clipped words. The first second should be gone.",
+      "practice": {
+        "story": "second-angle",
+        "files": {
+          "source": "https://media.nanoodle.com/subnano/2026-10-28-new-angle-same-take/video.mp4"
+        }
+      }
+    }
+  },
+  "Photos and design": {
+    "restore-the-photo": {
+      "title": "Restore a damaged photo",
+      "task": "Repair a scan, then compare the repaired face with the original.",
+      "first": "photo",
+      "edit": "Choose a scan with one face, visible scratches and no private information.",
+      "check": "Look closely at the eyes, ears and jewelry. The repair may invent details that the review misses.",
+      "guide": true
+    },
+    "photo-to-editable-layers": {
+      "title": "Separate a photo into layers",
+      "task": "Turn one picture into PNG layers you can move independently.",
+      "first": "src",
+      "edit": "Pick a photo with separated objects. Change the layer instruction to name what you want to move.",
+      "check": "Stack the layers in an editor. Look for halos, missing edges and gaps behind the subject.",
+      "guide": true
+    },
+    "edit-with-references": {
+      "title": "Dress a portrait from references",
+      "task": "Combine a portrait, outfit, accessory and companion in one picture.",
+      "first": "main",
+      "edit": "Provide the portrait first, followed by the jacket, glasses and companion photos. Keep the picture numbers in the instruction in that order.",
+      "check": "Check the face and pose against the portrait. Find each requested addition.",
+      "guide": true
+    },
+    "one-photo-whole-campaign": {
+      "title": "Make a sale poster",
+      "task": "Change a product photo’s background, add props and set the offer text.",
+      "first": "src",
+      "edit": "Choose a product photo. Change one instruction at a time, starting with the backdrop.",
+      "check": "Read every label and price against your brief. Check for stray punctuation.",
+      "guide": true
+    },
+    "subject-anywhere": {
+      "title": "Move a product to a new scene",
+      "task": "Cut out a product and put it into a scene you describe.",
+      "first": "src",
+      "edit": "Choose a product photo, then describe a new location and the light it casts.",
+      "check": "Compare the smallest label text, shadows and reflections with the original.",
+      "guide": true
+    },
+    "adetailer-finisher": {
+      "title": "Retouch a portrait",
+      "task": "Find face and hand defects, guide a targeted edit and upscale the result.",
+      "first": "src",
+      "edit": "Choose a portrait with the hands in view. In Watch for, name one detail to protect and one to inspect.",
+      "check": "Compare eyes and fingers with the original. Check that the face still looks like the same person."
+    },
+    "haircut-preview": {
+      "title": "Preview a haircut",
+      "task": "Try a new hairstyle on a portrait and compare the face before and after.",
+      "first": "src",
+      "edit": "Use a clear front view. Describe the length, part and fringe you want while keeping the face visible.",
+      "check": "Check the hairline, ears and face shape for unintended edits."
+    },
+    "pet-portrait-studio": {
+      "title": "Paint a pet portrait",
+      "task": "Turn a pet photo into a painting and compare the animal’s distinctive markings.",
+      "first": "src",
+      "edit": "Choose a photo with a clear view of the markings. Change the painting style and keep the pose.",
+      "check": "Check which ear, paw or side has each marking. Compare with the original photo."
+    },
+    "palette-transplant": {
+      "title": "Borrow a color palette",
+      "task": "Paint two scenes and carry the first scene’s colors into the second.",
+      "first": "src",
+      "edit": "Replace the forest with a scene that has two dominant colors. Keep the harbor the same for comparison.",
+      "check": "Compare the dominant colors and their proportions. The color readings are approximate."
+    },
+    "words-only-repaint": {
+      "title": "Recreate a photo from words",
+      "task": "Describe a photo, repaint it from the description alone and compare the results.",
+      "first": "src",
+      "edit": "Pick a photo with a clear foreground and background. Note where three objects are before reading the description.",
+      "check": "Look for missing objects and changed positions. Check what the description left out."
+    },
+    "spot-the-difference": {
+      "title": "Make a spot-the-difference puzzle",
+      "task": "Edit five details in one scene and ask a fresh reader to find them.",
+      "first": "brief",
+      "edit": "Describe a new desk with distinct objects that can move or change color. Keep the five-change rule.",
+      "check": "Compare the images yourself before opening the answer list. Look for extra changes."
+    },
+    "hidden-word": {
+      "title": "Hide a word in objects",
+      "task": "Arrange objects so the first letters of their names spell a word.",
+      "first": "word",
+      "edit": "Replace DREAM with another short word, such as PLANT. Avoid punctuation and spaces.",
+      "check": "Name each object from left to right. Check whether another plausible name changes the answer."
+    }
+  },
+  "Everyday tasks": {
+    "fridge-to-feast": {
+      "title": "Cook from a fridge photo",
+      "task": "Read the visible ingredients and turn them into a recipe and a picture of the dish.",
+      "first": "src",
+      "edit": "Photograph the visible ingredients. Update Constraints with the portions, time available and staples you have.",
+      "check": "Check the ingredient list against your fridge, including anything the model guessed."
+    },
+    "menu-to-plate": {
+      "title": "Preview a dish from a menu",
+      "task": "Translate a photographed menu, pick a dish for a brief and picture the plate.",
+      "first": "src",
+      "edit": "Use a sharp, evenly lit menu photo. In Dining brief, describe a price range and a flavor you like.",
+      "check": "Check the dish number and price on the menu. Confirm ingredients with the restaurant."
+    },
+    "bookshelf-next-read": {
+      "title": "Pick a book from your shelf",
+      "task": "Read the spines in a shelf photo and suggest one book to read next.",
+      "first": "src",
+      "edit": "Take a straight-on picture with readable spines. Add a genre or a book you enjoyed to Reading brief.",
+      "check": "Find the suggested title on the shelf and check the author against the spine."
+    },
+    "humanize-comment": {
+      "title": "Rewrite a reply",
+      "task": "Give five writers the same draft and context, then compare their rewrites.",
+      "first": "draft",
+      "edit": "Replace the bookshop reply with a short draft. Give the reader’s question in Context and your preferred tone in Guidance.",
+      "check": "Check the chosen version for new claims and changes in tone before using it."
+    },
+    "bar-chart-audit": {
+      "title": "Check a bar chart",
+      "task": "Turn a short brief into a dataset, draw the bars and read their values back.",
+      "first": "brief",
+      "edit": "Replace Saturday with another day in the title and the brief. Keep five drinks, one unit and a common baseline.",
+      "check": "Match each label, color and height to the table. Recheck the numbers yourself."
+    },
+    "metro-map-audit": {
+      "title": "Check a transit map",
+      "task": "Draw a two-line network and compare the stops with the route plan.",
+      "first": "brief",
+      "edit": "Give the fictional city a theme for its station names. Keep five stops on each route and the transfer in the middle.",
+      "check": "Trace both lines in order. Check that they meet only at the intended station."
+    }
+  },
+  "Stories, motion and 3D": {
+    "storyboard-relay": {
+      "title": "Continue a storyboard",
+      "task": "Make two frames, review their continuity and revise the second frame.",
+      "first": "first-brief",
+      "edit": "Describe the opening scene, one action for the next frame and a detail that must stay the same.",
+      "check": "Compare the draft and revision. Count recurring objects and check their positions.",
+      "guide": true
+    },
+    "clip-to-comic": {
+      "title": "Turn a clip into a comic",
+      "task": "Sample six frames and retell the action as a four-panel comic.",
+      "first": "src",
+      "edit": "Choose a short clip with one action and a clear ending. Preview the six stills before judging the comic.",
+      "check": "Read the panels in order. Check that each caption agrees with the action in the clip."
+    },
+    "act-it-out": {
+      "title": "Animate one action",
+      "task": "Create a still, describe one movement and check which details moved in the clip.",
+      "first": "scene",
+      "edit": "Put one object in a quiet setting. Ask it to move in a single direction and leave the camera still.",
+      "check": "Compare the first and last frames. Watch the camera and the objects meant to stay still."
+    },
+    "permanence-check": {
+      "title": "Follow a hidden object",
+      "task": "Animate an object passing behind an obstacle and check what emerges.",
+      "first": "setting",
+      "edit": "Change the tabletop material. Leave the obstacle and travel path for the planning step to fill in.",
+      "check": "Compare the shape, color and direction just before it disappears and after it returns."
+    },
+    "relay-drift": {
+      "title": "Retell a picture in words",
+      "task": "Pass a scene between writers and painters using only descriptions.",
+      "first": "seed",
+      "edit": "Try a different harbor or street. Include a landmark and a small object to follow through the retellings.",
+      "check": "Track each original detail across generations and note where it first changes."
+    },
+    "idea-to-3d-model": {
+      "title": "Turn an idea into a 3D model",
+      "task": "Describe an object, draw a reference and turn it into a downloadable 3D model.",
+      "first": "idea",
+      "edit": "Name a single object, its material and one feature that should survive the conversion.",
+      "check": "Compare the reference with several angles of the model. Look for missing parts.",
+      "guide": true
+    },
+    "character-to-rigged": {
+      "title": "Make a rigged character",
+      "task": "Turn a character brief into a picture and a 3D model with a skeleton.",
+      "first": "brief",
+      "edit": "Describe an original two-legged figure. Keep its arms and legs apart so you can inspect the joints.",
+      "check": "Check the joints and skin weights in a 3D viewer. Watch how the limbs bend."
+    },
+    "photo-to-3d-splat": {
+      "title": "View a photo as 3D points",
+      "task": "Turn an object photo into a cloud of colored points you can orbit.",
+      "first": "src",
+      "edit": "Use one sharply focused object. Leave a margin around its outline.",
+      "check": "Rotate the point preview. Check the back for gaps. This representation has no polygon surfaces.",
+      "guide": true
+    },
+    "photo-to-game-ready-mesh": {
+      "title": "Make a textured 3D prop",
+      "task": "Rebuild a single object from a photo and inspect the textured GLB.",
+      "first": "src",
+      "edit": "Pick a clean view of the whole object with a plain background.",
+      "check": "Rotate the model and inspect the back, underside and thin edges. A single view leaves these areas uncertain.",
+      "guide": true
+    },
+    "photo-to-scene-mesh": {
+      "title": "Rebuild a scene from a photo",
+      "task": "Estimate depth in a scene photo and turn the visible surfaces into a 3D mesh.",
+      "first": "src",
+      "edit": "Choose a wide picture of one room or street with distinct objects near and far. Avoid faces and addresses.",
+      "check": "Move the camera sideways. Inspect gaps behind objects and along the image edges."
+    },
+    "mesh-diet": {
+      "title": "Simplify a 3D mesh",
+      "task": "Build a textured 3D model from a photo and reduce its face count.",
+      "first": "src",
+      "edit": "Use a well-lit photo of one object. In Mesh diet, choose a target face count.",
+      "check": "Rotate the lighter mesh. Compare the silhouette, thin parts and texture seams with the full version.",
+      "guide": true
+    },
+    "talking-photo": {
+      "title": "Make a photo speak",
+      "task": "Pair a portrait with a short script and generate a talking clip.",
+      "first": "src",
+      "edit": "Use a portrait you have permission to animate and replace the script with one short sentence.",
+      "check": "Listen for dropped words. Compare the mouth movements with the first and last sounds.",
+      "guide": true
+    }
+  },
+  "Sound, speech and music": {
+    "composer-watches-your-film": {
+      "title": "Score a scene two ways",
+      "task": "Compare music written from sampled frames with music written from text alone.",
+      "first": "shot",
+      "edit": "Describe a scene with a visible change of pace. Keep the second music brief broad.",
+      "check": "Listen to both scores over the clip. Note where either one follows the change of pace.",
+      "guide": true
+    },
+    "say-it-back": {
+      "title": "Check a spoken announcement",
+      "task": "Write an announcement, read it aloud and transcribe the recording.",
+      "first": "brief",
+      "edit": "Give the event a new name, opening time and date. Include a number that would matter if it were misheard.",
+      "check": "Compare names, dates and numbers with the brief. Listen to each disputed word."
+    },
+    "clean-voice-rescue": {
+      "title": "Clean speech in a noisy clip",
+      "task": "Make a noisy market scene and compare transcripts before and after isolating the voice.",
+      "first": "brief",
+      "edit": "Change the offer in Filming brief and copy those exact words into The line. The transcripts are compared against it.",
+      "check": "Listen for lost syllables. Check the spoken line against both transcripts."
+    },
+    "cover-version": {
+      "title": "Change a song’s style",
+      "task": "Write and sing an original song, make a cover and compare the words in both recordings.",
+      "first": "brief",
+      "edit": "Choose a subject for an original song. In Cover style, ask for a different tempo or instrumentation.",
+      "check": "Listen to each chorus. Check omissions and repeated lines against the written lyrics."
+    },
+    "hear-it-paint-it": {
+      "title": "Draw a scene from its sound",
+      "task": "Make a soundscape, describe the events by ear and illustrate the description.",
+      "first": "script",
+      "edit": "Describe three sounds in order. Use a distinctive first sound and leave out spoken explanations.",
+      "check": "Listen without looking first. Compare the order of events with the objects in the picture."
+    },
+    "paint-through-music": {
+      "title": "Turn a picture into music and back",
+      "task": "Score a scene, listen to the result and paint a second scene from the music.",
+      "first": "scene",
+      "edit": "Replace the festival with a quieter scene. Choose one mood and a few objects you can check in the final picture.",
+      "check": "Compare the mood, energy and setting of the two pictures. Look for clues the music lost."
+    },
+    "score-the-still": {
+      "title": "Score a still image",
+      "task": "Translate a picture into a music brief and compare the track with the intended mood.",
+      "first": "scene",
+      "edit": "Change the weather around the lighthouse. Keep the framing fixed and listen for the change in mood.",
+      "check": "Listen before reading the ratings. Compare the lead instrument, tempo and ending."
+    },
+    "chord-check": {
+      "title": "Listen for a chord",
+      "task": "Generate a short performance and compare the notes a listener hears with the requested chord.",
+      "first": "setting",
+      "edit": "Try a different room acoustic. Keep one instrument, a simultaneous three-note chord and the single note that follows.",
+      "check": "Check each pitch against a reference instrument. Treat the model’s hearing as an estimate."
+    },
+    "echo-check": {
+      "title": "Measure a recorded echo",
+      "task": "Make a sharp sound in a described space and compare the spacing of its echoes.",
+      "first": "setting",
+      "edit": "Describe a longer, hard-walled space. Keep a single sharp sound so the repeats are easier to separate.",
+      "check": "Listen for separate repeats and compare their spacing with the proposed delay."
+    },
+    "feeling-check": {
+      "title": "Compare voice and emotion",
+      "task": "Voice an announcement and ask listeners what emotion survives delivery.",
+      "first": "setting",
+      "edit": "Set the announcement in a library or school. Keep the words neutral and let the voice carry the feeling.",
+      "check": "Listen before reading the script. Compare the tone with the intended emotion."
+    },
+    "rhyme-check": {
+      "title": "Check a spoken rhyme",
+      "task": "Write a four-line poem, perform it and compare the rhyme pattern with the plan.",
+      "first": "setting",
+      "edit": "Replace the lighthouse keeper’s cat with another subject. Keep four lines so you can compare the rhyme endings.",
+      "check": "Listen to each line ending. Similar spelling can hide a different sound."
+    },
+    "sheet-music-check": {
+      "title": "Read a melody from a score",
+      "task": "Draw a short melody and compare the notes and timing with the original bars.",
+      "first": "setting",
+      "edit": "Change the paper tint. Keep the staff, clef and bar layout unchanged so you can compare the drawn notes.",
+      "check": "Count the beats in each measure and check the pitches against the requested melody."
+    }
+  },
+  "Puzzles and games": {
+    "maze-solve-audit": {
+      "title": "Trace a maze",
+      "task": "Draw a maze from a plan and see whether the pictured path is walkable.",
+      "first": "theme",
+      "edit": "Try a winter garden with dark hedges and snowy paths. Keep the entrance and exit markers distinct.",
+      "check": "Trace the route from entrance to exit. Mark any step through a wall."
+    },
+    "sudoku-check": {
+      "title": "Check a 4×4 Sudoku",
+      "task": "Draw a small Sudoku and test the solution against its clues.",
+      "first": "setting",
+      "edit": "Give the poster a new paper color. Keep the four rows, four columns and heavier lines around each group of four.",
+      "check": "Check that the original clues stayed put. Count each digit in every row, column and box."
+    },
+    "nonogram-check": {
+      "title": "Solve a picture grid",
+      "task": "Turn row and column clues into a filled 5×5 grid and check each run of dark cells.",
+      "first": "setting",
+      "edit": "Try a thicker outer frame around the five-by-five grid. Keep the numbers in the written clues and off the picture.",
+      "check": "Count the runs of filled squares in both directions. A gap starts a new run."
+    },
+    "queens-check": {
+      "title": "Place chess queens",
+      "task": "Make a chess puzzle and check whether any two queens attack each other.",
+      "first": "setting",
+      "edit": "Keep the five-by-five board and change the style of the queens. Use flat, clearly separated symbols.",
+      "check": "Count the queens, then trace every occupied row, column and diagonal."
+    },
+    "knight-check": {
+      "title": "Find a knight’s moves",
+      "task": "Draw a board showing the squares a chess knight can reach in one move.",
+      "first": "setting",
+      "edit": "Try a stronger contrast between the knight and its destination squares. Keep the six-by-six board.",
+      "check": "Check each marked square for a two-by-one move. Look for missing moves near the board edge."
+    },
+    "checkers-check": {
+      "title": "Trace a double jump",
+      "task": "Draw a checkers position and test each jump in the proposed path.",
+      "first": "setting",
+      "edit": "Change the finish of the checkers to matte wood. Keep both sides distinct and all six rows visible.",
+      "check": "Check that the landing squares are empty and each jump clears an opposing piece."
+    },
+    "minesweeper-check": {
+      "title": "Count neighboring mines",
+      "task": "Draw a small minefield and verify the clue numbers against the pictured mines.",
+      "first": "setting",
+      "edit": "Use a pale board with heavy outlines. Leave room for one readable number or symbol in each of the 25 cells.",
+      "check": "Count diagonal neighbors too. Start with a corner, then try an interior square."
+    },
+    "mastermind-check": {
+      "title": "Score a code-breaking guess",
+      "task": "Make a code and guess, then check the feedback for color and position.",
+      "first": "setting",
+      "edit": "Change the frame around the board. Keep the two rows of four positions and leave the colors available for the code.",
+      "check": "Count exact matches first. Use each remaining peg only once when matching colors."
+    },
+    "lights-out-check": {
+      "title": "Toggle a light puzzle",
+      "task": "Show how a button press changes a grid of lights and check the resulting pattern.",
+      "first": "setting",
+      "edit": "Try a plain background around the three panels. Keep the same lamp colors and positions in all three.",
+      "check": "Trace the affected neighbors and compare the lights before and after the move."
+    },
+    "flow-check": {
+      "title": "Connect matching dots",
+      "task": "Draw paths between paired endpoints and check the routes on the grid.",
+      "first": "setting",
+      "edit": "Keep the four-by-four grid. Ask for smaller endpoint dots so the routes remain visible where they join.",
+      "check": "Follow each color from end to end. Watch for crossings and cells left empty."
+    },
+    "domino-check": {
+      "title": "Check a domino chain",
+      "task": "Draw a set of dominoes and check the chain against the puzzle rules.",
+      "first": "setting",
+      "edit": "Make the dominoes a little wider. Keep five tiles, one row and a clear divider through each tile.",
+      "check": "Read both halves of each tile. Check the touching ends and count the pieces."
+    },
+    "map-colouring-check": {
+      "title": "Color a map",
+      "task": "Fill neighboring regions with colors and inspect every shared boundary.",
+      "first": "setting",
+      "edit": "Change the map’s outer frame. Leave the borders between the sixteen cells clear for tracing.",
+      "check": "Check long borders and tiny shared edges. Distinguish a shared edge from a corner."
+    },
+    "jug-check": {
+      "title": "Measure water with two jugs",
+      "task": "Draw a sequence of fills, pours and emptyings to reach a target volume.",
+      "first": "setting",
+      "edit": "Give the jugs a darker outline. Keep the big jug on the left and the small one on the right in all seven panels.",
+      "check": "Track the volume in both jugs after each step. Check capacity and the final amount."
+    },
+    "hanoi-check": {
+      "title": "Move a stack of disks",
+      "task": "Illustrate a Tower of Hanoi solution and check the disks after each move.",
+      "first": "setting",
+      "edit": "Try darker pegs on a pale background. Keep all eight panels visible so you can follow each move.",
+      "check": "Move one top disk at a time. Check that a larger disk never rests on a smaller one."
+    },
+    "river-check": {
+      "title": "Plan a river crossing",
+      "task": "Draw a route across a river with a small boat and passengers who cannot be left together.",
+      "first": "setting",
+      "edit": "Widen the river in the illustration. Keep both bank labels and leave room to trace each trip.",
+      "check": "Trace every trip in order. Check both banks after the boat leaves and after it arrives."
+    },
+    "life-check": {
+      "title": "Advance a grid one turn",
+      "task": "Picture one generation of Conway’s Game of Life and compare it with the starting cells.",
+      "first": "setting",
+      "edit": "Change both grid backgrounds to the same pale tint. Line up the two five-by-five grids cell for cell.",
+      "check": "Count the eight neighbors of each cell in the original grid before applying any changes."
+    },
+    "punch-check": {
+      "title": "Unfold a punched sheet",
+      "task": "Draw a folded paper puzzle and predict where the holes appear after unfolding.",
+      "first": "setting",
+      "edit": "Choose a different paper color. Keep the hole round and both the folded and unfolded views directly overhead.",
+      "check": "Undo one fold at a time and reflect each hole across the crease."
+    },
+    "cube-net-check": {
+      "title": "Fold a paper cube",
+      "task": "Illustrate a flat cube pattern and compare the markings with the folded cube.",
+      "first": "setting",
+      "edit": "Change the backdrop behind the paper. Leave space for the flat pattern on the left and the cube on the right.",
+      "check": "Follow the shared edges. Check opposite faces and which way each picture points."
+    }
+  },
+  "Words, symbols and codes": {
+    "word-square-check": {
+      "title": "Build a word square",
+      "task": "Fill a four-letter grid and compare each row with the matching column.",
+      "first": "setting",
+      "edit": "Try a bold, simple typeface that makes I and L distinct. Keep one letter per cell and four cells per side.",
+      "check": "Read the same word across and down from each position along the first edge."
+    },
+    "ladder-check": {
+      "title": "Build a word ladder",
+      "task": "Connect two words by changing one letter at each step, then check the printed ladder.",
+      "first": "setting",
+      "edit": "Try a monospaced typeface to line up the four letters in each row. Leave space between the words.",
+      "check": "Check the start and end words. Compare each adjacent pair letter by letter."
+    },
+    "element-check": {
+      "title": "Spell with element symbols",
+      "task": "Write a word using chemical symbols and check the letter groups.",
+      "first": "setting",
+      "edit": "Change the background behind the tiles. Keep the capital and lowercase letters easy to distinguish.",
+      "check": "Check each symbol and its capitalization. Read the grouped letters as a word."
+    },
+    "pigpen-check": {
+      "title": "Decode a symbol cipher",
+      "task": "Draw a Pigpen cipher message and compare the symbols with the key.",
+      "first": "setting",
+      "edit": "Use a dark sign with light strokes. Keep five symbols and make the dots easy to see inside the shapes.",
+      "check": "Check open sides and dots in each symbol before reading the decoded word."
+    },
+    "roman-check": {
+      "title": "Write Roman numerals",
+      "task": "Turn a number into a Roman inscription and check its value and spelling.",
+      "first": "setting",
+      "edit": "Try a marble plaque with dark carved letters. Keep one line of plain capitals with space around it.",
+      "check": "Convert it back to digits and check the order of any subtractive pairs."
+    },
+    "morse-check": {
+      "title": "Read dots and dashes",
+      "task": "Draw a Morse message and decode the lengths and gaps.",
+      "first": "setting",
+      "edit": "Keep four rows of signals. Ask for a larger gap between groups so the reader can tell where a letter ends.",
+      "check": "Compare each group with a Morse chart. Check the spacing between letters."
+    },
+    "hamming-check": {
+      "title": "Decode a seven-bit message",
+      "task": "Draw a Hamming code and check the data and parity bits.",
+      "first": "setting",
+      "edit": "Change the backdrop to a neutral midtone. Keep seven discs in one row and use a clear light and dark pair.",
+      "check": "Number the positions from one and recompute each parity group separately."
+    },
+    "luhn-check": {
+      "title": "Verify a check digit",
+      "task": "Picture a numeric code and check its final digit with the Luhn calculation.",
+      "first": "setting",
+      "edit": "Keep the eight fictional digits and the final tile in a different color. Change the border around the row.",
+      "check": "Work from the right with the supplied example digits. Compare each intermediate total."
+    },
+    "braille-check": {
+      "title": "Read a raised-dot word",
+      "task": "Picture a word in Braille and compare its dot patterns with the requested letters.",
+      "first": "setting",
+      "edit": "Change the plaque material and keep the raised dots large. Use this as a drawing exercise only.",
+      "check": "Check the six positions in every cell against a reference. Use this as a drawing exercise only."
+    },
+    "fingerspell-check": {
+      "title": "Read a handshape",
+      "task": "Spell a word with handshapes and compare each pose with the requested letter.",
+      "first": "setting",
+      "edit": "Vary the backdrop behind the four hands. Keep all fingertips and thumbs visible. Check poses with a fluent signer.",
+      "check": "Check the palm direction and thumb. Compare with a reliable sign reference."
+    },
+    "semaphore-check": {
+      "title": "Read flag positions",
+      "task": "Illustrate a semaphore message and check each pair of flag angles.",
+      "first": "setting",
+      "edit": "Give the five figures more space. Keep the viewpoint fixed and leave room for both flags on each figure.",
+      "check": "Check the sender’s left and right before decoding the flags."
+    },
+    "pictogram-check": {
+      "title": "Test a public sign",
+      "task": "Illustrate a sign for a venue and see what a reader thinks it means.",
+      "first": "setting",
+      "edit": "Set the scene in a train station. Leave a blank stretch of wall for the five signs.",
+      "check": "Hide the brief and try to name the action from the icon alone."
+    },
+    "blazon-check": {
+      "title": "Draw a coat of arms",
+      "task": "Paint a shield from a written description and compare the symbols and colors.",
+      "first": "setting",
+      "edit": "Change the color behind the shield. Keep its shape and leave all heraldic details for the description step.",
+      "check": "Count each symbol. Check left and right from the bearer’s perspective."
+    },
+    "dewey-check": {
+      "title": "Sort a library shelf",
+      "task": "Illustrate a row of books and check the order of the spine labels.",
+      "first": "setting",
+      "edit": "Try a cooler light on the shelf. Leave space for six spines with large, legible call numbers.",
+      "check": "Read the printed numbers from left to right. Compare the digits after the decimal point."
+    },
+    "dna-check": {
+      "title": "Check a DNA tile diagram",
+      "task": "Draw two rows of letter tiles and compare the pairs with the diagram brief.",
+      "first": "setting",
+      "edit": "Give the board a new border. Keep the two rows of eight tiles aligned, with one star at the end of each row.",
+      "check": "Read both rows, one tile at a time. Check that the stars are at the requested ends."
+    },
+    "fingerprint-check": {
+      "title": "Inspect a fingerprint drawing",
+      "task": "Illustrate a fingerprint pattern and compare its ridges with the requested features.",
+      "first": "setting",
+      "edit": "Work from the fictional drawing. Try a lighter card and darker ink so the separate ridges are easier to follow.",
+      "check": "Trace the visible loops and forks. Treat the picture as an illustration only."
+    },
+    "barcode-check": {
+      "title": "Can a scanner read the label?",
+      "task": "Draw a product label and compare the printed digits with the barcode.",
+      "first": "setting",
+      "edit": "Change the label border. Keep the bars dark on white with space on both sides.",
+      "check": "Scan both pictures with a UPC-A reader. The model accepted both in the original run, but neither scanned."
+    }
+  },
+  "Numbers, time and notation": {
+    "abacus-check": {
+      "title": "Add on an abacus",
+      "task": "Draw a sum on a Japanese abacus and check the beads against the arithmetic.",
+      "first": "setting",
+      "edit": "Change the frame material. Keep the divider and the gaps between beads clear enough to count.",
+      "check": "Read the beads touching the bar on each rod. Check carries one column at a time."
+    },
+    "alphametic-check": {
+      "title": "Solve a letter sum",
+      "task": "Illustrate a puzzle where letters stand for digits and check the proposed solution.",
+      "first": "setting",
+      "edit": "Give the printed letters a heavier weight. Keep the two lines of the puzzle and all digit columns aligned.",
+      "check": "Substitute every occurrence of each letter and check the addition column by column."
+    },
+    "sort-check": {
+      "title": "Trace a sorting network",
+      "task": "Draw a sequence of pairwise comparisons that sorts four digits.",
+      "first": "setting",
+      "edit": "Try a single color for the grid lines so the tiles stand out. Keep room to follow each of the four starting digits.",
+      "check": "Read from left to right. Track the four digits through every swap and check the final column from top to bottom."
+    },
+    "venn-check": {
+      "title": "Sort objects into sets",
+      "task": "Make a Venn diagram and check which region contains each object.",
+      "first": "setting",
+      "edit": "Pick a new background while keeping the two circles transparent. Leave the shared region clearly visible.",
+      "check": "Name the two rules, then check the overlap and the area outside both sets."
+    },
+    "calendar-check": {
+      "title": "Lay out a month",
+      "task": "Draw a calendar from a starting weekday and month length and check each date.",
+      "first": "setting",
+      "edit": "Ask for a darker header above the weekday names. Keep the seven columns evenly spaced.",
+      "check": "Count forward from day one. Check the week breaks and the final date."
+    },
+    "clock-check": {
+      "title": "Read a clock face",
+      "task": "Draw an analog clock for a requested time and read the hands back.",
+      "first": "setting",
+      "edit": "Change the clock frame to pale wood. Keep one round face with two hands that differ clearly in length.",
+      "check": "Check the minute hand first, then where the hour hand should fall between numbers."
+    },
+    "segment-check": {
+      "title": "Read a digital clock",
+      "task": "Draw a segmented display and check which bars form each digit.",
+      "first": "setting",
+      "edit": "Try a different panel finish. Preserve the straight-on view so every lit segment can be counted.",
+      "check": "Count the lit bars for each digit. Compare the decoded time with the brief."
+    },
+    "fret-check": {
+      "title": "Check a guitar chord chart",
+      "task": "Draw a fingering diagram and work out the pitches from the strings and frets.",
+      "first": "setting",
+      "edit": "Change the paper color. Keep the string lines, fret lines and fingertip dots visually distinct.",
+      "check": "Read from low string to high. Check the tuning, open strings and muted strings."
+    }
+  },
+  "Pictures that play tricks": {
+    "anamorphosis-check": {
+      "title": "Stretch a hidden word",
+      "task": "Paint a word so wide it becomes readable only after squeezing the image.",
+      "first": "setting",
+      "edit": "Start with the wide panel as supplied. Try a different border color while keeping the horizontal squeeze the same.",
+      "check": "Compare the wide and compressed views. Try reading the letters before seeing the answer."
+    },
+    "bistable-check": {
+      "title": "Flip a wireframe cube",
+      "task": "Draw a Necker cube and test whether the same lines suggest two orientations.",
+      "first": "setting",
+      "edit": "Change the background from white to a pale tint. Keep the lines the same weight so either cube face can seem closer.",
+      "check": "Pick one corner as the front, then try the other reading. Look for depth cues that force a choice."
+    },
+    "blend-check": {
+      "title": "Camouflage an animal",
+      "task": "Hide an animal in a habitat and see whether a fresh viewer can find it.",
+      "first": "setting",
+      "edit": "Pick a single habitat, such as a snowy forest. Let the planner choose the animal so the search stays a surprise.",
+      "check": "Look without the answer first. Trace the outline and check the markings after the reveal."
+    },
+    "impossible-loop-check": {
+      "title": "Draw an impossible triangle",
+      "task": "Build a Penrose triangle and check where the depth order reverses.",
+      "first": "setting",
+      "edit": "Give the studio a darker floor. Leave the three corners and their overlaps to the drawing brief.",
+      "check": "Follow one beam all the way around. Inspect how each corner joins its neighbors."
+    },
+    "ishihara-check": {
+      "title": "Hide a number in color",
+      "task": "Design a dotted plate and test how much the number depends on color.",
+      "first": "setting",
+      "edit": "Change the paper surrounding the dots. Compare the same design in color and grayscale. Use it for art only.",
+      "check": "Compare the color and grayscale versions. This is an illustration exercise only."
+    },
+    "kanizsa-check": {
+      "title": "Suggest a shape with gaps",
+      "task": "Arrange cutout disks so an unwritten shape appears between them.",
+      "first": "setting",
+      "edit": "Try a warm white background. Leave the space between the cutout disks empty so the viewer supplies the missing edges.",
+      "check": "Trace the implied edges. Check that the picture did not add a literal outline."
+    },
+    "negative-space-check": {
+      "title": "Make a shape from empty space",
+      "task": "Frame an object with silhouettes so that the gap forms a second shape.",
+      "first": "setting",
+      "edit": "Change the sky behind the silhouettes. Keep it evenly lit so the gaps read as clearly as the solid shapes.",
+      "check": "Look at the empty region first. Check its outline against the requested shape."
+    },
+    "red-reveal-check": {
+      "title": "Reveal a second word",
+      "task": "Layer two words in different colors and inspect what a red filter reveals.",
+      "first": "setting",
+      "edit": "Try a smoother poster surface. Keep the ink colors and both filter instructions unchanged for comparison.",
+      "check": "Read the poster before and after filtering. Check for letters that show through too soon."
+    },
+    "squint-test": {
+      "title": "Read a picture at two sizes",
+      "task": "Design a scene that shows one shape up close and another from a distance.",
+      "first": "surface",
+      "edit": "Swap the linen for another plain tablecloth. Look at a tiny thumbnail before opening the full image.",
+      "check": "Compare the full picture with the small preview. Name each shape before checking the prompt."
+    },
+    "stereo-check": {
+      "title": "Compare a stereo pair",
+      "task": "Draw the same tabletop scene from two slightly different viewpoints.",
+      "first": "setting",
+      "edit": "Change the painted scenery behind the five pieces. Keep the sun on the backdrop and the pieces on the board.",
+      "check": "Compare the horizontal shift of near and far objects. Look for changes in size or height."
+    },
+    "stroop-check": {
+      "title": "Separate words from ink colors",
+      "task": "Print color names in conflicting inks and ask readers to report each independently.",
+      "first": "setting",
+      "edit": "Try a different paper texture. Read all six words, then name the ink color of each word separately.",
+      "check": "Cover the answer and name the ink in order. Check for any text that the image misspelled."
+    },
+    "droste-check": {
+      "title": "Repeat a scene inside itself",
+      "task": "Draw a picture containing a smaller copy of the same scene, then count the repeats.",
+      "first": "setting",
+      "edit": "Change the wall color inside the room. Choose an easy-to-recognize detail to follow into each smaller picture.",
+      "check": "Look one level deeper at a time. Count only copies that still show the requested details."
+    }
+  },
+  "Composition and illustration": {
+    "cutaway-check": {
+      "title": "Show the inside of an object",
+      "task": "Draw a cutaway and compare the visible parts with the requested interior.",
+      "first": "setting",
+      "edit": "Keep a single familiar object in the center. Ask for a clean edge along the cut so you can see what lies inside.",
+      "check": "Trace the outside contour. Check whether each internal part sits inside the object."
+    },
+    "exploded-check": {
+      "title": "Take an object apart",
+      "task": "Illustrate separated parts and compare how they would fit back together.",
+      "first": "setting",
+      "edit": "Leave one object in the studio. Try a darker backdrop to make the gaps between its separate parts easier to see.",
+      "check": "Count the pieces. Reassemble them in order and look for missing or duplicate parts."
+    },
+    "turnaround-check": {
+      "title": "Compare front and back views",
+      "task": "Show the same display from opposite sides and check which details should reverse.",
+      "first": "setting",
+      "edit": "Try a darker toy shelf. Keep all five pieces in a single row so you can compare the views from opposite sides.",
+      "check": "Compare the order, markings and hidden surfaces in the two views."
+    },
+    "metamorphosis-check": {
+      "title": "Show a change over time",
+      "task": "Paint a before-and-after pair for a transformation in one setting.",
+      "first": "setting",
+      "edit": "Use the same light in both panels and change the frame around them. Keep the viewpoint fixed across the gap.",
+      "check": "Separate changes caused by the transformation from accidental changes to the background."
+    },
+    "vanish-check": {
+      "title": "Remove an object and its traces",
+      "task": "Erase one object from a scene and look for signs that it was there.",
+      "first": "setting",
+      "edit": "Change the material of the table. Keep the light direction fixed so leftover shadows are easier to spot.",
+      "check": "Check the surface below it, its reflection and its shadow. Compare nearby objects too."
+    },
+    "focus-check": {
+      "title": "Place the focus in a scene",
+      "task": "Arrange objects at different distances and put one depth in sharp focus.",
+      "first": "setting",
+      "edit": "Choose a different location with one row of objects stretching away from you. Keep the nearest and farthest visible.",
+      "check": "Compare edge sharpness from front to back. Check that the requested object is clearest."
+    },
+    "scale-check": {
+      "title": "Compare object sizes",
+      "task": "Place familiar objects together and check their relative heights.",
+      "first": "setting",
+      "edit": "Add a clearer boundary between the studio floor and wall. Keep every object on that same baseline.",
+      "check": "Compare objects on the same ground line. Check large and small pairs against the size plan."
+    },
+    "stack-check": {
+      "title": "Balance a stack of objects",
+      "task": "Draw a tower and compare the shape and order of its supports.",
+      "first": "setting",
+      "edit": "Change the tabletop color. Use a straight side view so you can see where the pieces meet.",
+      "check": "Work from the bottom up. Look for floating pieces, gaps and unsupported edges."
+    },
+    "perspective-check": {
+      "title": "Test a vanishing point",
+      "task": "Draw a one-point perspective scene and check the direction of its receding edges.",
+      "first": "setting",
+      "edit": "Try a straight corridor with visible floor seams. Keep the camera centered and the horizon level.",
+      "check": "Extend several edges toward the horizon and compare where they meet."
+    },
+    "mirror-check": {
+      "title": "Match a reflection",
+      "task": "Paint a lakeshore and compare the landmarks with their reflections.",
+      "first": "scene",
+      "edit": "Change one landmark along the shore. Leave all five in a row with enough still water below to see each reflection.",
+      "check": "Trace one object at a time across the waterline. Look for missing and extra reflections."
+    },
+    "shadow-check": {
+      "title": "Check the direction of shadows",
+      "task": "Place objects under one sun and compare their cast shadows.",
+      "first": "scene",
+      "edit": "Change the promenade to a level path. Leave room for the shadows on both sides of the objects.",
+      "check": "Trace each shadow back to its base. Compare direction and length with the light source."
+    },
+    "shadow-play-check": {
+      "title": "Make a shadow picture",
+      "task": "Arrange objects so their combined shadow takes a recognizable shape.",
+      "first": "setting",
+      "edit": "Change the tabletop finish. Keep the background pale and clear so the outline of the combined shadow is easy to trace.",
+      "check": "Compare the silhouette with the target. Trace which object could cast each part."
+    },
+    "shutter-check": {
+      "title": "Compare water and rock detail",
+      "task": "Draw a waterfall scene with a chosen exposure and inspect how motion looks.",
+      "first": "setting",
+      "edit": "Try a rocky gorge with fewer trees. Keep a sharp rock next to the falling water to compare still and moving detail.",
+      "check": "Compare moving water with stationary rocks. Check what blurred and what stayed sharp."
+    },
+    "strobe-check": {
+      "title": "Freeze a moving ball",
+      "task": "Show successive positions of a ball at equal time intervals in one picture.",
+      "first": "setting",
+      "edit": "Leave the camera still and darken the studio background. Keep the different ball positions easy to separate.",
+      "check": "Trace the centers. Compare the horizontal and vertical gaps between successive images."
+    }
+  },
+  "Patterns and materials": {
+    "tile-check": {
+      "title": "Test a repeating tile",
+      "task": "Create a repeating pattern and look for visible seams along the edges.",
+      "first": "setting",
+      "edit": "Choose a motif that crosses an edge, such as a curling stem. Leave the pattern borderless so copies can meet.",
+      "check": "Repeat the tile in both directions. Follow motifs across the joins and inspect the corners."
+    },
+    "weave-check": {
+      "title": "Trace a woven pattern",
+      "task": "Draw a close-up of plain weave and check where threads cross.",
+      "first": "setting",
+      "edit": "Try a smoother yarn with little fuzz. Keep the threads wide enough to see which one passes over each crossing.",
+      "check": "Follow one thread across the fabric. Check that over and under alternate in both directions."
+    },
+    "kaleidoscope-check": {
+      "title": "Reflect a radial pattern",
+      "task": "Build a circular design and compare neighboring sectors for mirror symmetry.",
+      "first": "setting",
+      "edit": "Try a darker background outside the medallion. Keep the center easy to locate for comparing adjacent wedges.",
+      "check": "Follow one off-center detail. Check whether it flips at each boundary."
+    },
+    "paint-mix-check": {
+      "title": "Check a paint chart",
+      "task": "Illustrate a mixing chart and compare the painted results with the specified color rules.",
+      "first": "setting",
+      "edit": "Change the paper texture around the paint samples. Leave the swatches evenly lit and in the same four rows.",
+      "check": "Read each pair of starting swatches, then compare the mixture with the chart key."
+    },
+    "glow-check": {
+      "title": "Show fluorescent colors",
+      "task": "Illustrate different materials under ultraviolet light and check the colors they emit.",
+      "first": "setting",
+      "edit": "Make the room darker and keep a single light source. Compare the drawn colors with the written material list.",
+      "check": "Match each item to its requested glow. Look for unrelated surfaces that light up too."
+    },
+    "thermal-check": {
+      "title": "Draw a heat map",
+      "task": "Arrange objects in a thermal illustration and compare their relative temperatures.",
+      "first": "setting",
+      "edit": "Change the worktop texture. Keep the same color scale so you can compare the model’s illustration with the brief.",
+      "check": "Read the legend first. Rank the pictured colors and check the order against the brief."
+    },
+    "settle-check": {
+      "title": "Layer liquids by density",
+      "task": "Draw a jar of liquids and compare the layer order with the density list.",
+      "first": "setting",
+      "edit": "Try a darker backdrop behind the clear cylinder. Keep the view level and leave room to count the layer boundaries.",
+      "check": "Read the layers from the bottom up. Check the boundaries and count each layer once."
+    },
+    "repose-check": {
+      "title": "Compare piles of material",
+      "task": "Illustrate piles of loose material and compare the steepness of their sides.",
+      "first": "setting",
+      "edit": "Keep the four heaps on one level bench. Choose a contrasting wall color so each slope has a clear outline.",
+      "check": "Check the slope of each pile against the proposed order. Look for impossible overhangs."
+    },
+    "tree-ring-check": {
+      "title": "Read a tree’s rings",
+      "task": "Illustrate a cross-section and compare its ring widths with a sequence of growing seasons.",
+      "first": "setting",
+      "edit": "Change the surface behind the tree section. Keep the view directly overhead and the center of the rings visible.",
+      "check": "Trace a radius from the center outward. Check the order of narrow and wide bands."
+    },
+    "phyllotaxis-check": {
+      "title": "Count spirals in a flower",
+      "task": "Illustrate a sunflower head and inspect the opposing families of seed spirals.",
+      "first": "setting",
+      "edit": "Change the color around the sunflower. Keep the head face-on and large enough to trace individual seeds.",
+      "check": "Follow the two spiral directions separately. Check where individual seeds become hard to distinguish."
+    },
+    "knot-check": {
+      "title": "Trace a drawn knot",
+      "task": "Draw a closed strand and compare the crossings with a knot diagram.",
+      "first": "setting",
+      "edit": "Choose a plain background that contrasts with the rope. Keep the top view and trace the same strand through each crossing.",
+      "check": "Start at one point and follow the strand. Record each over and under crossing in order."
+    }
+  },
+  "Science and diagrams": {
+    "balance-check": {
+      "title": "Balance a beam",
+      "task": "Illustrate a beam with weights and check which end should dip.",
+      "first": "setting",
+      "edit": "Ask for a plain background behind the beam. Leave the pivot and both ends fully visible for comparison.",
+      "check": "Compare each weight and its distance from the pivot. Check the tilt against the totals on both sides."
+    },
+    "cradle-check": {
+      "title": "Follow a Newton’s cradle",
+      "task": "Picture a row of swinging balls and check the motion at the opposite end.",
+      "first": "setting",
+      "edit": "Try a darker background. Keep all five balls and their strings visible in both panels.",
+      "check": "Count the raised balls and check the side and height of each swing."
+    },
+    "gear-check": {
+      "title": "Follow a gear train",
+      "task": "Draw two states of a set of gears and inspect how far each has turned.",
+      "first": "setting",
+      "edit": "Keep both drawings at the same scale. Change the color behind the gears so you can see the teeth and position marks.",
+      "check": "Trace the direction at every contact. Compare marked teeth in the two views."
+    },
+    "pulley-check": {
+      "title": "Trace a pulley system",
+      "task": "Illustrate a hoist and compare the movement of the rope and the load.",
+      "first": "setting",
+      "edit": "Give the paired illustrations a plain wall. Keep the support beam at the same height in both panels.",
+      "check": "Trace the continuous rope and count the strands supporting the moving part."
+    },
+    "spring-check": {
+      "title": "Compare stretched springs",
+      "task": "Draw a row of loaded springs and compare their extensions with the plan.",
+      "first": "setting",
+      "edit": "Change the background behind the springs. Keep the attachment points lined up to compare their lengths.",
+      "check": "Measure the change from the unloaded length. Compare loads and spring stiffness separately."
+    },
+    "trajectory-check": {
+      "title": "Trace a ball in flight",
+      "task": "Illustrate a ball crossing a field and compare the arc with its starting direction.",
+      "first": "setting",
+      "edit": "Try a grassy field against a pale sky. Keep the camera level and the whole path of the ball in view.",
+      "check": "Check the rise, highest point and landing against the requested path."
+    },
+    "cycloid-check": {
+      "title": "Trace a rolling wheel",
+      "task": "Picture the path of a point on a wheel as it rolls along a line.",
+      "first": "setting",
+      "edit": "Try a brighter wheel rim on a darker road. Leave space for the complete trail and the line where the wheel meets the ground.",
+      "check": "Follow the mark through one turn and inspect where the curve meets the ground."
+    },
+    "float-check": {
+      "title": "Compare floating objects",
+      "task": "Illustrate objects in a tank and check how much of each sits below the water.",
+      "first": "setting",
+      "edit": "Change the tank’s backdrop. Keep the waterline clear and the same side view for all objects.",
+      "check": "Compare the submerged fractions against the specified densities and the common waterline."
+    },
+    "level-check": {
+      "title": "Compare connected water levels",
+      "task": "Illustrate oddly shaped vessels joined at the bottom and check their water surfaces.",
+      "first": "setting",
+      "edit": "Try a darker backdrop to make the liquid surfaces visible. Leave the full row of connected vessels in view.",
+      "check": "Draw a horizontal line through one water surface and compare the others."
+    },
+    "capillary-check": {
+      "title": "Compare liquid in narrow tubes",
+      "task": "Show liquid rising in tubes and compare the heights with the requested pattern.",
+      "first": "setting",
+      "edit": "Give the diagram a plain background. Keep the tubes parallel so their widths and liquid heights are easy to compare.",
+      "check": "Find the shared reservoir level. Compare each tube’s width and the height above it."
+    },
+    "diffusion-check": {
+      "title": "Track a spreading spot",
+      "task": "Draw a dye stain at several times and compare its size in each view.",
+      "first": "setting",
+      "edit": "Change the bench color and keep the same framing for all four views. Compare the size and center of each illustrated stain.",
+      "check": "Read the times, then compare the radii. Check the expected pattern for the supplied example."
+    },
+    "chladni-check": {
+      "title": "Draw a vibrating plate pattern",
+      "task": "Picture sand on a vibrating plate and compare the lines with the selected pattern.",
+      "first": "setting",
+      "edit": "Pick a darker finish for the square plate. Keep the overhead view and leave the surface clear for the sand pattern.",
+      "check": "Count the lines and inspect their crossings and symmetry against the plan."
+    },
+    "lissajous-check": {
+      "title": "Trace an oscilloscope curve",
+      "task": "Draw a Lissajous figure and compare its loops with the signal settings.",
+      "first": "setting",
+      "edit": "Change the lighting around the oscilloscope. Leave the screen face-on and the entire curve visible.",
+      "check": "Trace one complete curve and count the turns along each axis."
+    },
+    "superposition-check": {
+      "title": "Add two waveforms",
+      "task": "Illustrate two waves and check whether a third line shows their sum.",
+      "first": "setting",
+      "edit": "Keep the three panels aligned. Try stronger grid lines so you can compare the curves at the same horizontal position.",
+      "check": "Pick several horizontal positions. Add the two heights at each one and check the result."
+    },
+    "circuit-check": {
+      "title": "Trace a circuit diagram",
+      "task": "Draw a board of lamps and switches and check which lamps are lit.",
+      "first": "setting",
+      "edit": "Change the illustrated board’s background. Keep all four lamp positions, switches and connections in view.",
+      "check": "Follow each pictured path around the diagram. Compare open switches with the lights shown."
+    },
+    "resistor-check": {
+      "title": "Read color bands",
+      "task": "Picture a row of resistors and decode the colored bands in the illustration.",
+      "first": "setting",
+      "edit": "Try more even lighting across the three components. Keep their colored bands large and distinct.",
+      "check": "Check the reading direction and each stripe against the color key."
+    },
+    "field-check": {
+      "title": "Compare compass directions",
+      "task": "Draw compasses around magnets and check which way the needles point.",
+      "first": "setting",
+      "edit": "Change the board’s surface and keep the overhead view. Leave space to see both ends of every compass needle.",
+      "check": "Locate the poles, then compare the direction of each needle with the field diagram."
+    },
+    "falloff-check": {
+      "title": "Compare light at a distance",
+      "task": "Illuminate a row of cards and check how brightness changes with distance.",
+      "first": "setting",
+      "edit": "Keep the studio dark. Give the cards distinct outlines so you can compare the brightness inside each one.",
+      "check": "Read the distance labels and rank the cards from lightest to darkest."
+    },
+    "refraction-check": {
+      "title": "Draw light bending in glass",
+      "task": "See how a patterned wall looks through transparent objects and check the shift.",
+      "first": "setting",
+      "edit": "Change the stripe colors while keeping their widths and spacing regular. Leave the wall unobstructed in the setup.",
+      "check": "Follow each line across a boundary. Compare the offset with the intended direction."
+    },
+    "lens-check": {
+      "title": "Check a lens diagram",
+      "task": "Illustrate a scene on an optics bench and compare the image with the lens setup.",
+      "first": "setting",
+      "edit": "Try a dark surface beneath the illustrated bench. Keep the object, lens and screen lined up in the side view.",
+      "check": "Check which side the image appears on, its orientation and its relative size."
+    },
+    "spectrum-check": {
+      "title": "Split light with a prism",
+      "task": "Draw a beam passing through a prism and compare the emerging colors.",
+      "first": "setting",
+      "edit": "Darken the background around the prism. Leave room on the exit side to see how the colors spread out.",
+      "check": "Follow the beam through both faces. Check the color order and which end bends farther."
+    },
+    "molecule-check": {
+      "title": "Inspect a ball-and-stick model",
+      "task": "Draw a molecular illustration and compare its atoms and bonds with the supplied key.",
+      "first": "setting",
+      "edit": "Change the studio backdrop. Keep the color key fixed and leave gaps between the spheres so you can count the connections.",
+      "check": "Count each color and trace the visible connections. Look for missing or extra bonds."
+    },
+    "contour-check": {
+      "title": "Read a contour map",
+      "task": "Draw a hill as contour lines and compare the steep and gentle slopes.",
+      "first": "setting",
+      "edit": "Give the contour lines a darker ink. Keep the overhead view and leave the space between neighboring lines clear.",
+      "check": "Trace the nested lines and check where the gaps narrow. Inspect the elevation labels."
+    },
+    "constellation-check": {
+      "title": "Map a constellation",
+      "task": "Draw a star chart and compare the stars and connections with the requested figure.",
+      "first": "setting",
+      "edit": "Change the night sky to a different dark blue. Preserve the six columns and five rows so you can locate each star.",
+      "check": "Count the stars, then follow the connecting lines one at a time."
+    },
+    "moon-phase-check": {
+      "title": "Light a crescent moon",
+      "task": "Draw a night scene and check the moon’s illuminated side against the light direction.",
+      "first": "setting",
+      "edit": "Try a different treeline across the lake. Keep the glow on one side of the horizon and let the next step add the moon.",
+      "check": "Locate the light source and the bright rim. Compare the phase with the brief."
+    },
+    "solstice-check": {
+      "title": "Compare seasons in orbit",
+      "task": "Illustrate a planet at different points in its orbit and compare its tilted axis.",
+      "first": "setting",
+      "edit": "Change the paper color around the two views. Keep the same orientation in both panels to compare the tilted axes.",
+      "check": "Check that the axes stay parallel and that the hemisphere facing the light changes."
+    }
+  }
+}

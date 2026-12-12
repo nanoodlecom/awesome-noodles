@@ -1,0 +1,61 @@
+# Repeat a sound under a video
+
+Replace a video’s sound with an audio track that repeats if it ends early.
+
+[Open in Nanoodle](https://nanoodle.com/#library=loop-a-soundtrack) · [Graph JSON](../graphs/loop-a-soundtrack.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA32SQU7DMBBFrzKatVWVtJWKz4BYFMQGWJh42lh1PJHtNK2qSFyD63ESZCclBSRWkSb_v_n5mTMeUN4IdKwpoHw-o9EoMUTlIwqMp4ZQYsl1TS4NnKrT4CG9h4o8ocCtIasDyjOWbNmjxBNZy13y0zGixA01pCIoCNw6Da3T5EHBwWjiF_fiNtRYVdJl9Pn-EUZpZ2IFyoFqtWGIXpV7iJWK4DMygNmCiUBOByDl7WmWeEO87H1KwBncmRDJwZbT3tKacg_sYaca6CpyECsaF47cGTxWNKSBUHFrNeyJGjAxAHuzM05ZsOR2sZphL_CIcjkXeEJ5OxfYoVwU816MbVrmZirz0DaWlb4urv8uNsfFgVesM3C1ysBivfwGqvrNkCtpgqr_oPfUDV_3C3wz_0OuzXGCZk_ufDCuiyIbi8X6YvwZfKj8smq6i1yAjL6lvn8VaI3bXx2bXSax5zpJ0yFOlTXs0_3k_5BqjnylGbL-lEydr_5Cr2obXfms_gePkiG3RrkQ6NJz1X8Bqga7RzwDAAA)
+
+## Try it in the editor
+
+1. Choose **Use sample** to fill empty inputs, or add your own files. Start with **Video**. Choose a clip and a sound file. Try a sound shorter than the picture to hear the loop.
+2. Choose **Run** and keep the tab visible. These steps run on this device without a model or API key.
+3. Listen for a click or gap when the sound repeats. The video should keep its original length.
+
+## Inputs
+
+Use your own files or save the examples in the table. They come from the [original run](https://nanoodle.com/guide/field-notes/#rainy-window). Save each file under its linked name in the repository root for the commands below.
+
+| Node | Saved file | Command-line key |
+| --- | --- | --- |
+| Video | [2-loop-pixelcut.mp4](https://media.nanoodle.com/subnano/2026-11-07-rain-window-loop/2-loop-pixelcut.mp4) | `loop.video` |
+| New sound | [3-rain-sfx-loop.mp3](https://media.nanoodle.com/subnano/2026-11-07-rain-window-loop/3-rain-sfx-loop.mp3) | `ambience.audio` |
+
+<details>
+<summary>Steps and models</summary>
+
+Steps are listed after their inputs. Independent branches can run together.
+
+| Step | Model or local operation |
+| --- | --- |
+| Video with sound | `soundtrack` |
+
+</details>
+
+## Use the terminal
+
+[Install one CLI](README.md#current-runners) and work from the repository root. Inspect the graph offline without a key using either command.
+
+```sh
+npx nanoodle inspect graphs/loop-a-soundtrack.noodle-graph.json
+```
+
+```sh
+nanoodle-py inspect graphs/loop-a-soundtrack.noodle-graph.json
+```
+
+Install FFmpeg with ffprobe. You can run this edit offline without a key. Use the paths to your files after `@`. Run **one** command and look in `./out` for the results.
+
+```sh
+npx nanoodle run graphs/loop-a-soundtrack.noodle-graph.json \
+  --input loop.video=@2-loop-pixelcut.mp4 \
+  --input ambience.audio=@3-rain-sfx-loop.mp3 \
+  --out ./out
+```
+
+```sh
+nanoodle-py run graphs/loop-a-soundtrack.noodle-graph.json \
+  --input loop.video=@2-loop-pixelcut.mp4 \
+  --input ambience.audio=@3-rain-sfx-loop.mp3 \
+  --out ./out
+```
+
+[All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)
