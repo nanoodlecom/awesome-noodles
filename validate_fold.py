@@ -1,39 +1,37 @@
 #!/usr/bin/env python3
-"""Offline mock-run validation for fold-check (closed loop). No network, no spend.
-The fold states are verified in code from the director's own prompt: four
-cards, each card's FINALMAP, MIRRORMAP and WRONGWAYMAP re-simulated from
-its parsed DOTS by a layer-stack simulator (fold = mirror + over/under +
-reverse layer order + flip facing side). The simulator also proves the
-two order facts the menu rests on: on the under-then-over cards a swapped
-order lands back-up, and on the under-under cards the tucks commute.
-The auditor's classification (FOLD TRUE / DOTS DRIFTED / BACK UP /
-MIRRORED / the card's wrong-way verdict / UNREADABLE) is exercised on
-canned reads. Canned round 1: FIRST EDITION read back with one drifted
-dot, so the gated editor must demand the cell-by-cell repaint; round 2
-reads exactly and re-audits FOLD TRUE. The painter brief is asserted
-blind to the answer: it carries the dots and the law, never any map."""
+"""Check each fold card and two full runs of the fold-check workflow offline.
+
+Run python3 validate_fold.py with the nanoodle-py checkout next to this repo
+or give its location in NANOODLE_PY. Simulate each paper cell using the dots
+and directions in the actual prompt. Mock model replies test the wiring.
+"""
 import json
 import os
 import re
 import sys
-sys.path.insert(0, "nanoodle-py/src")
-sys.path.insert(0, "nanoodle-py")
-sys.path.insert(0, os.path.expanduser("~/workspace/nanoodle-dev/nanoodle-py/src"))
-sys.path.insert(0, os.path.expanduser("~/workspace/nanoodle-dev/nanoodle-py"))
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+SDK = Path(os.environ.get("NANOODLE_PY", HERE.parent / "nanoodle-py")).expanduser()
+sys.path[:0] = [str(SDK), str(SDK / "src")]
+
 from tests.harness import MockNanoGPT, chat_response, image_response
 from nanoodle import Workflow
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-GRAPH_PATH = os.path.join(HERE, "graphs/fold-check.noodle-graph.json")
-GRAPH = json.load(open(GRAPH_PATH))
+GRAPH_PATH = str(HERE / "graphs/fold-check.noodle-graph.json")
+GRAPH = json.loads(Path(GRAPH_PATH).read_text())
 NODES = {n["id"]: n for n in GRAPH["nodes"]}
+assert NODES["audit"]["fields"]["mode"] == "choose"
+assert not any(link["from"]["node"] == "audit" for link in GRAPH["links"])
+assert {link["from"]["node"] for link in GRAPH["links"] if link["to"]["node"] == "editor"} == {"j2"}
 DIRECTOR_SYS = NODES["director"]["fields"]["system"]
 
 def _init():
     return {(r, c): [(r, c, 1)] for r in range(4) for c in range(4)}
 
 def _fold(stacks, axis, side, over):
-    rows = sorted({r for r, c in stacks}); cols = sorted({c for r, c in stacks})
+    rows = sorted({r for r, c in stacks})
+    cols = sorted({c for r, c in stacks})
     r0, r1, c0, c1 = rows[0], rows[-1], cols[0], cols[-1]
     out, moving = {}, {}
     for (r, c), st in stacks.items():
@@ -58,7 +56,8 @@ def _run(dots, folds):
     st = _init()
     for axis, side, over in folds:
         st = _fold(st, axis, side, over)
-    rows = sorted({r for r, c in st}); cols = sorted({c for r, c in st})
+    rows = sorted({r for r, c in st})
+    cols = sorted({c for r, c in st})
     grid = []
     for r in rows:
         row = []
@@ -112,7 +111,17 @@ for block in blocks:
     mir = parse_map(re.search(r"MIRRORMAP: (.+?) \(the packet if both folds", block).group(1))
     wrg = parse_map(re.search(r"WRONGWAYMAP: (.+?) \(the packet if", block).group(1))
     wv = re.search(r"WRONGWAYVERDICT: (.+)", block).group(1).strip()
-    folds = FOLDS[name]
+    # A map can still match a hardcoded fold even after the prompt changes.
+    line = re.search(r"^FOLDS: (.+)$", block, re.MULTILINE).group(1)
+    turns = re.findall(r"\d\. (tuck|fold) the (LEFT|RIGHT|TOP|BOTTOM) half .*? (UNDER|OVER) "
+                       r"the (right|left|top|bottom) half along the (vertical|horizontal) midline", line)
+    folds = []
+    for action, side, placement, target, axis in turns:
+        assert action == ("tuck" if placement == "UNDER" else "fold")
+        assert target == {"LEFT": "right", "RIGHT": "left", "BOTTOM": "top", "TOP": "bottom"}[side]
+        folds.append((axis[0], side.lower(), placement == "OVER"))
+    assert folds == FOLDS[name], (name, line)
+    assert parse_map(re.search(r"BACKMAP: (.+?) \(", block).group(1)) == BACKMAP
     assert fin == _run(dots, folds), (name, "finalmap")
     assert mir == _run(dots, _mirrored(folds)), (name, "mirrormap")
     assert wrg == _run(dots, _wrongway(folds)), (name, "wrongwaymap")
@@ -145,7 +154,17 @@ def audit(fin, mir, wrg, wv, read, scene="COMPLETE"):
         return wv, cells
     return "DOTS DRIFTED", cells
 
+assert set(CARDS) == set(FOLDS)
+for name, (_, _, fin, mir, wrg, wv) in CARDS.items():
+    assert audit(fin, mir, wrg, wv, fin) == ("FOLD TRUE", 4)
+    assert audit(fin, mir, wrg, wv, mir)[0] == "MIRRORED"
+    assert audit(fin, mir, wrg, wv, wrg)[0] == wv
+
 DOTS, FOLDS1, FIN, MIR, WRG, WV = CARDS["FIRST EDITION"]
+# Recount the original first drawing, including the impossible black dot on grey.
+seen = [row[:] for row in BACKMAP]
+seen[1][1] = ("back", "black")
+assert audit(FIN, MIR, WRG, WV, seen) == ("DOTS DRIFTED", 0)
 v, cells = audit(FIN, MIR, WRG, WV, FIN)
 assert (v, cells) == ("FOLD TRUE", 4), (v, cells)
 v, _ = audit(FIN, MIR, WRG, WV, BACKMAP)
@@ -224,65 +243,72 @@ CHECK2 = "\n".join([
 PNG = ("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk"
        "+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==")
 
-mock = MockNanoGPT().start()
-try:
-    mock.script("POST", "/api/v1/chat/completions", [
-        chat_response(CARD), chat_response(BRIEF), chat_response(READ1),
-        chat_response(CHECK1), chat_response(NOTES),
-        chat_response(READ2), chat_response(CHECK2),
-    ])
-    mock.script("POST", "/v1/images/generations", [
-        image_response(b64_list=[PNG]), image_response(b64_list=[PNG])])
-    def decision(probs):
-        return {"status": 200, "json": {"answers": {"answer": {
-            "type": "choice", "choice": max(probs, key=probs.get), "probabilities": probs}},
-            "usage": {"input_tokens": 40, "output_tokens": 0, "cost": 0.00001}}}
-    mock.script("POST", "/api/v1/decisions", [
-        decision({"fold true": 0.05, "dots drifted": 0.7, "back up": 0.05,
-                  "mirrored": 0.05, "folded under": 0.05, "folded over": 0.05,
-                  "unreadable": 0.05}),
-    ])
-    wf = Workflow.load(GRAPH_PATH, base_url=mock.base_url, api_key="<redacted>")
-    assert not wf.warnings, wf.warnings
-    result = wf.run({})
-    for nid, run in result.nodes.items():
-        print(f"  node {nid:12s} status={run.status} cost={run.cost_usd}")
-    assert not result.errors, result.errors
-    chats = mock.requests_to("/api/v1/chat/completions")
-    assert len(chats) == 7, len(chats)
-    models = [r.json["model"] for r in chats]
-    assert models == ["z-ai/glm-5.3-flash", "z-ai/glm-5.3-flash",
-                      "google/gemini-3.8-flash",
-                      "z-ai/glm-5.3-flash", "z-ai/glm-5.3-flash",
-                      "google/gemini-3.8-flash",
-                      "z-ai/glm-5.3-flash"], models
-    cm0 = str(chats[1].json)
-    assert "FOLD CARD" in cm0 and "FIRST EDITION" in cm0, cm0[:600]
-    pp = str(mock.requests_to("/v1/images/generations")[0].json)
-    assert "tuck the LEFT half" in pp and "opaque" in pp, "painter prompt must carry the folds and the law"
-    assert FIN_S not in pp and "FINALMAP" not in pp and "MIRRORMAP" not in pp, "painter prompt must NOT carry any of the card's maps"
-    rd = str(chats[2].json)
-    assert PNG[:40] in rd, "blind reader must carry the picture"
-    assert "FOLD CARD" not in rd and FIN_S not in rd, "reader must be blind to the card"
-    ed = str(chats[4].json)
-    assert "DOTS DRIFTED" in ed, ed[:1200]
-    assert result.nodes["editor"].out["text"] == NOTES, "drifted audit must reach the editor"
-    gens = mock.requests_to("/v1/images/generations")
-    assert len(gens) == 2, len(gens)
-    assert gens[0].json["model"] == "meta/muse-image/text-to-image"
-    assert gens[1].json.get("model") == "meta/muse-image/edit", gens[1].json.get("model")
-    ep = str(gens[1].json)
-    assert FIN_S.split(" / ")[0] in ep and PNG[:40] in ep, "edit must carry the cell-by-cell notes and the round-1 picture"
-    dec = mock.requests_to("/api/v1/decisions")
-    assert len(dec) == 1
-    q = dec[0].json["questions"]["answer"]
-    assert q["type"] == "choice" and list(q["criteria"]) == [
-        "fold true", "dots drifted", "back up", "mirrored",
-        "folded under", "folded over", "unreadable"], q
-    assert result.nodes["audit"].out["text"] == "dots drifted"
-    assert "VERDICT: DOTS DRIFTED" in result.nodes["checker"].out["text"]
-    assert "VERDICT: FOLD TRUE" in result.nodes["checker2"].out["text"]
-    print("outputs:", list(result.outputs))
-    print("MOCK RUN OK: card (FIRST EDITION, menu re-verified in code against the layer-stack simulator) -> blind brief (dots + law only, maps withheld) -> drawn packet -> blind cell read -> fold audit (DOTS DRIFTED, 3 of 4) -> gated editor cell-by-cell repaint -> Muse Edit -> blind re-read -> re-audit (FOLD TRUE), verdict kept as side output")
-finally:
-    mock.stop()
+COPY = next(line for line in NODES["editor"]["fields"]["system"].splitlines()
+            if line.startswith("Reproduce this packet exactly"))
+
+for first_read, first_check, instructions, verdict in [
+    (READ1, CHECK1, NOTES, "dots drifted"),
+    (READ2, CHECK2, COPY, "fold true"),
+]:
+    mock = MockNanoGPT().start()
+    try:
+        mock.script("POST", "/api/v1/chat/completions", [
+            chat_response(CARD), chat_response(BRIEF), chat_response(first_read),
+            chat_response(first_check), chat_response(instructions),
+            chat_response(READ2), chat_response(CHECK2),
+        ])
+        mock.script("POST", "/v1/images/generations", [
+            image_response(b64_list=[PNG]), image_response(b64_list=[PNG])])
+        def decision(probs):
+            return {"status": 200, "json": {"answers": {"answer": {
+                "type": "choice", "choice": max(probs, key=probs.get), "probabilities": probs}},
+                "usage": {"input_tokens": 40, "output_tokens": 0, "cost": 0.00001}}}
+        mock.script("POST", "/api/v1/decisions", [
+            decision({"fold true": 0.7 if verdict == "fold true" else 0.05,
+                      "dots drifted": 0.7 if verdict == "dots drifted" else 0.05, "back up": 0.05,
+                      "mirrored": 0.05, "folded under": 0.05, "folded over": 0.05,
+                      "unreadable": 0.05}),
+        ])
+        wf = Workflow.load(GRAPH_PATH, base_url=mock.base_url, api_key="<redacted>")
+        assert not wf.warnings, wf.warnings
+        result = wf.run({})
+        for nid, run in result.nodes.items():
+            print(f"  node {nid:12s} status={run.status} cost={run.cost_usd}")
+        assert not result.errors, result.errors
+        chats = mock.requests_to("/api/v1/chat/completions")
+        assert len(chats) == 7, len(chats)
+        models = [r.json["model"] for r in chats]
+        assert models == ["z-ai/glm-5.3-flash", "z-ai/glm-5.3-flash",
+                          "google/gemini-3.8-flash",
+                          "z-ai/glm-5.3-flash", "z-ai/glm-5.3-flash",
+                          "google/gemini-3.8-flash",
+                          "z-ai/glm-5.3-flash"], models
+        cm0 = str(chats[1].json)
+        assert "FOLD CARD" in cm0 and "FIRST EDITION" in cm0, cm0[:600]
+        pp = str(mock.requests_to("/v1/images/generations")[0].json)
+        assert "tuck the LEFT half" in pp and "opaque" in pp, "painter prompt must carry the folds and the law"
+        assert FIN_S not in pp and "FINALMAP" not in pp and "MIRRORMAP" not in pp, "painter prompt must NOT carry any of the card's maps"
+        rd = str(chats[2].json)
+        assert PNG[:40] in rd, "blind reader must carry the picture"
+        assert "FOLD CARD" not in rd and FIN_S not in rd, "reader must be blind to the card"
+        ed = str(chats[4].json)
+        assert first_check in chats[4].json["messages"][-1]["content"], ed[:1200]
+        assert result.nodes["editor"].out["text"] == instructions, "first comparison must reach the editor"
+        gens = mock.requests_to("/v1/images/generations")
+        assert len(gens) == 2, len(gens)
+        assert gens[0].json["model"] == "meta/muse-image/text-to-image"
+        assert gens[1].json.get("model") == "meta/muse-image/edit", gens[1].json.get("model")
+        ep = str(gens[1].json)
+        assert instructions in ep and PNG[:40] in ep, "edit must carry the instructions and the first picture"
+        dec = mock.requests_to("/api/v1/decisions")
+        assert len(dec) == 1
+        q = dec[0].json["questions"]["answer"]
+        assert q["type"] == "choice" and list(q["criteria"]) == [
+            "fold true", "dots drifted", "back up", "mirrored",
+            "folded under", "folded over", "unreadable"], q
+        assert result.nodes["audit"].out["text"] == verdict
+        assert first_check in result.nodes["checker"].out["text"]
+        assert "VERDICT: FOLD TRUE" in result.nodes["checker2"].out["text"]
+        print(f"Mock run passed. First verdict {verdict}. The edit and second check both ran.")
+    finally:
+        mock.stop()

@@ -527,11 +527,11 @@
       "check": "Follow the shared edges. Check opposite faces and which way each picture points."
     },
     "fold-check": {
-      "title": "Fold a sheet twice and check the packet",
-      "task": "Draw the packet left by two folds. Compare its four cells with the expected pattern.",
+      "title": "Fold a sheet twice and check the dots",
+      "task": "Predict which dots stay visible on a folded sheet. Compare your answer with two drawings.",
       "first": "setting",
-      "edit": "Change the desk or backdrop. Keep one flat packet, four cells and clear fold lines.",
-      "check": "Work the folds by hand, layer by layer. Only the top layer of each cell can show. In the original run the packet came back all grey with a dot on its back - and the repair made it true.",
+      "edit": "Change the desk or background. Keep the folded square flat and all four cells visible from above.",
+      "check": "For each square, check the paper side and the dot. In the first drawing, the model counted two matches. All four squares showed the wrong side.",
       "caution": "The workflow makes a second image even if the first passes. Compare both with the fold card."
     }
   },

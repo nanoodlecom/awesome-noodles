@@ -105,7 +105,7 @@ Pick one of 155 editable [Nanoodle](https://nanoodle.com/) workflows. Each box d
 | [Advance a grid one turn](https://nanoodle.com/#library=life-check) | Picture one generation of Conway’s Game of Life and compare it with the starting cells. | Sample text | [Recipe](recipes/life-check.md) · [JSON](graphs/life-check.noodle-graph.json) |
 | [Unfold a punched sheet](https://nanoodle.com/#library=punch-check) | Draw a folded paper puzzle and predict where the holes appear after unfolding. | Sample text | [Recipe](recipes/punch-check.md) · [JSON](graphs/punch-check.noodle-graph.json) |
 | [Fold a paper cube](https://nanoodle.com/#library=cube-net-check) | Illustrate a flat cube pattern and compare the markings with the folded cube. | Sample text | [Recipe](recipes/cube-net-check.md) · [JSON](graphs/cube-net-check.noodle-graph.json) |
-| [Fold a sheet twice and check the packet](https://nanoodle.com/#library=fold-check) | Draw the packet left by two folds. Compare its four cells with the expected pattern. | Sample text | [Recipe](recipes/fold-check.md) · [JSON](graphs/fold-check.noodle-graph.json) |
+| [Fold a sheet twice and check the dots](https://nanoodle.com/#library=fold-check) | Predict which dots stay visible on a folded sheet. Compare your answer with two drawings. | Sample text | [Recipe](recipes/fold-check.md) · [JSON](graphs/fold-check.noodle-graph.json) |
 
 ## Words, symbols and codes
 

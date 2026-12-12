@@ -7,7 +7,7 @@
    "x": 40,
    "y": 400,
    "fields": {
-    "text": "Fold a sheet twice and check the packet\n\nDraw the packet left by two folds. Compare its four cells with the expected pattern.\n\nStart with Packet setting. Work the folds by hand, layer by layer. Only the top layer of each cell can show. In the original run the packet came back all grey with a dot on its back - and the repair made it true."
+    "text": "Fold a sheet twice and check the dots\n\nPredict which dots stay visible on a folded sheet. Compare your answer with two drawings.\n\nStart with Paper setting. For each square, check the paper side and the dot. In the first drawing, the model counted two matches. All four squares showed the wrong side."
    },
    "w": 320,
    "name": "Start here"
@@ -21,7 +21,7 @@
     "text": "One finished folded paper packet lying flat on a plain light wooden desk against a soft grey studio backdrop, seen from directly above and filling the frame: a flat square divided by thin dark fold lines into a 2 by 2 grid of four equal cells. The sheet's printed front is white and its back is plain warm grey; the packet's cells show whichever side of the sheet faces up, with a coloured dot where one survives on a front cell. Nothing else in the scene: no hands, no people, no text, no loose sheets or other objects."
    },
    "w": 300,
-   "name": "Packet setting"
+   "name": "Paper setting"
   },
   {
    "id": "director",
@@ -35,7 +35,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Fold card - GLM copies its dots, folds and maps",
+   "name": "Choose a fold card",
    "sizes": {
     "system": 150
    }
@@ -49,7 +49,7 @@
     "sep": "\n\nFOLD CARD (the card - its dot positions, its two folds in words, and its code-simulated final, back-up, mirror and wrong-way maps; its exact wording must reach the brief writer):\n\n"
    },
    "w": 200,
-   "name": "Join Setting + fold card"
+   "name": "Setting and folds"
   },
   {
    "id": "stylist",
@@ -63,7 +63,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Packet brief - GLM gives dots and fold law, never a map",
+   "name": "Write the image prompt",
    "sizes": {
     "system": 150
    }
@@ -79,7 +79,7 @@
     "variations": "1"
    },
    "w": 280,
-   "name": "Packet - Muse simulates both folds and draws it"
+   "name": "Draw the folded sheet"
   },
   {
    "id": "surveyor",
@@ -93,7 +93,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Packet read - Gemini reports the four cells, blind",
+   "name": "Read the four squares",
    "sizes": {
     "system": 150
    }
@@ -107,7 +107,7 @@
     "sep": "\n\nPACKET READ (a blind reader reported only the cells actually drawn - side and visible dot per cell, in the card's map order; it never saw the fold card):\n\n"
    },
    "w": 200,
-   "name": "Join Fold card + packet read"
+   "name": "Plan and observations"
   },
   {
    "id": "checker",
@@ -121,7 +121,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Fold audit - GLM scores cells against the final map",
+   "name": "Check the first reading",
    "sizes": {
     "system": 150
    }
@@ -135,7 +135,7 @@
     "sep": "\n\nFOLD AUDIT (a GLM auditor scored the blind cells against the fold card - cells and sides matched, back-up / mirror / wrong-way match or not):\n\n"
    },
    "w": 200,
-   "name": "Join Card, packet read + fold audit"
+   "name": "Findings and review"
   },
   {
    "id": "audit",
@@ -149,7 +149,7 @@
     "options": "fold true\ndots drifted\nback up\nmirrored\nfolded under\nfolded over\nunreadable"
    },
    "w": 280,
-   "name": "Fold true - audited",
+   "name": "Rate the first attempt",
    "sizes": {
     "question": 130
    }
@@ -166,7 +166,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Edit notes - GLM writes a cell-by-cell repaint demand",
+   "name": "Write repair instructions",
    "sizes": {
     "system": 150
    }
@@ -181,7 +181,7 @@
     "size": "auto"
    },
    "w": 280,
-   "name": "Corrected packet - Muse Edit repaints the cells"
+   "name": "Revise the drawing"
   },
   {
    "id": "surveyor2",
@@ -195,7 +195,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Re-read - Gemini reports the corrected cells, blind",
+   "name": "Read the revised drawing",
    "sizes": {
     "system": 150
    }
@@ -209,7 +209,7 @@
     "sep": "\n\nPACKET READ (a blind reader reported only the cells actually drawn in the corrected packet - side and visible dot per cell, in the card's map order; it never saw the fold card):\n\n"
    },
    "w": 200,
-   "name": "Join Fold card + re-read"
+   "name": "Plan and new reading"
   },
   {
    "id": "checker2",
@@ -223,7 +223,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Fold re-audit - GLM re-scores against the same card",
+   "name": "Check the second reading",
    "sizes": {
     "system": 150
    }
