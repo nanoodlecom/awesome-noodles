@@ -558,13 +558,13 @@
       "revision": "edit"
     },
     "rewrite-check": {
-      "title": "Grow a word by rewriting and check the strip",
-      "task": "Expand a two-letter grammar in parallel and lay the finished word as a row of mosaic tiles.",
+      "title": "Check a mosaic one tile at a time",
+      "task": "Turn a letter pattern into a row of tiles. A means a gold circle and B means a teal square.",
       "revision": "edit",
       "first": "setting",
-      "edit": "Change the wall or the flower bed. Keep one row of tiles and the two tile kinds plainly different in shape and colour.",
-      "check": "Expand the word one round at a time, every letter at once. Letters created in a round wait for the next.",
-      "caution": "The workflow makes a second image even if the first passes. Compare both with the rewrite card."
+      "edit": "Change the wall or the flowers. Keep a single row and the same two shapes and colors.",
+      "check": "Replace all letters at once in each round. On SUN TERRACE, A becomes BBA, then AAAABBA. Read both drawings from the left.",
+      "caution": "In the recorded run, both rows showed four circles, two squares and one circle. Check which card your run chose. Each has its own pattern."
     }
   },
   "Words, symbols and codes": {
