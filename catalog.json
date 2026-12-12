@@ -492,6 +492,13 @@
       "edit": "Widen the river in the illustration. Keep both bank labels and leave room to trace each trip.",
       "check": "Trace every trip in order. Check both banks after the boat leaves and after it arrives."
     },
+    "twist-check": {
+      "title": "Twist a cube by a sequence",
+      "task": "Apply a short turn sequence to a solved cube, draw the result and check every visible sticker.",
+      "first": "setting",
+      "edit": "Change the desk or backdrop. Keep one cube, three faces and a clear 3 by 3 grid on each face.",
+      "check": "Work the sequence by hand from a solved cube and compare all three faces sticker by sticker. In the original run the repair fixed the front and right faces exactly, but the top centre came back green - and a centre can never move."
+    },
     "life-check": {
       "title": "Advance a grid one turn",
       "task": "Picture one generation of Conway’s Game of Life and compare it with the starting cells.",
