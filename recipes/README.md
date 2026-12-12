@@ -6,6 +6,8 @@ Each [workflow](../README.md) has a recipe with its inputs, a result check and t
 2. Open a recipe and try `inspect`. Once installed, the CLI reads the file offline without a key. Review the default prompts, models and file inputs.
 3. The [local video edits](#local-video-editing) run without a key. Install FFmpeg, including ffprobe. For model steps, set `NANOGPT_API_KEY` in your environment. Each `run` can spend balance. Use media you have permission to send to the provider. Keep keys out of graphs, shell history and version control.
 
+[Compare the five sample edits](https://nanoodle.com/guide/local-edits). Try one change in each recipe and save the second version in a new folder.
+
 ### Current runners
 
 For video work, look for `--video-models` in `npx nanoodle --help` or `nanoodle-py inspect --help`. Older versions can cut a soundtrack short or save just the first still. If the flag is missing, use Git to install the current source for your language.

@@ -10,7 +10,7 @@ Extract a video’s audio, then save a three-second section as a WAV file.
 2. Choose **Run** and keep the tab visible. These steps run on this device without a model or API key.
 3. Listen to the start and end for clipped words. The first second should be gone.
 
-**With the sample** The cut stops mid-sentence. In the last step, set start to 1.6 and length to 4.4 seconds to hear the full line about the train.
+**With the sample** The cut stops mid-sentence. In the last step, set start to 1.6 and length to 4.4 seconds to hear the full line about the train. [Listen to both cuts](https://nanoodle.com/guide/local-edits#save-a-sound-bite).
 
 **With your own files** Start with **Video with sound**. Choose a clip with speech. The last step takes three seconds of audio starting one second in.
 
@@ -56,5 +56,11 @@ npx nanoodle run graphs/save-a-sound-bite.noodle-graph.json --input source.video
 ```sh
 nanoodle-py run graphs/save-a-sound-bite.noodle-graph.json --input source.video=@video.mp4 --out ./out
 ```
+
+## Try one change
+
+Use the sample files. Replace `--out ./out` in the same command with `--set short.start=1.6 --set short.length=4.4 --out ./second`.
+
+The second cut keeps the last words, “kitchen table”, and a short pause. Both files are named `Three-second_clip.wav` after the step.
 
 [All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)

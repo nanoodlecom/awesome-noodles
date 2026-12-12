@@ -10,7 +10,7 @@ Join three clips and play one piece of music over the whole sequence.
 2. Choose **Run** and keep the tab visible. These steps run on this device without a model or API key.
 3. Watch the first frame after each cut. Listen for one continuous soundtrack in place of the original audio.
 
-**With the sample** The cable car repeats its trip in summer, winter and autumn. The music should play across both cuts for about 15 seconds.
+**With the sample** The cable car repeats its trip in summer, winter and autumn. The music should play across both cuts for about 15 seconds. [Watch the three trips](https://nanoodle.com/guide/local-edits#score-three-scenes).
 
 **With your own files** Start with **Opening scene**. Add three clips in order, then a music file. Turn off “trim duplicate seam frame” for separate takes.
 
@@ -72,5 +72,11 @@ nanoodle-py run graphs/score-three-scenes.noodle-graph.json \
   --input score.audio=@score-mureka-head20s.mp3 \
   --out ./out
 ```
+
+## Try one change
+
+Use the sample files. Replace `--out ./out` in the same command with `--set combine.dedup=false --out ./second`.
+
+Keeping the first frame after each cut gives you 363 frames instead of 361. Listen for the same piano melody through all three scenes.
 
 [All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)
