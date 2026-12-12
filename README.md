@@ -229,4 +229,4 @@ Pick one of 155 editable [Nanoodle](https://nanoodle.com/) workflows. Each box d
 
 Select **JSON** and download the raw file. Use **Load** in the editor to open it in the current workspace. Save your work first or switch to a blank workspace. For a self-contained link to this revision, use the portable link in its recipe. For scripts, use the JSON file with [JavaScript](https://github.com/nanoodlecom/nanoodle-js) or [Python](https://github.com/nanoodlecom/nanoodle-py).
 
-[Example guides](https://nanoodle.com/guide/examples/) · [Field notes](https://nanoodle.com/guide/field-notes/) · [Evidence and limitations](evidence/README.md)
+[Example guides](https://nanoodle.com/guide/examples/) · [Field notes](https://nanoodle.com/guide/field-notes/) · [Evidence and limitations](evidence/README.md) · [Offline checks](CONTRIBUTING.md#offline-checks)

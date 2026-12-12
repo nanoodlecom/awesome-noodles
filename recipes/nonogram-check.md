@@ -69,6 +69,19 @@ Independent branches can run together. A model’s review can miss mistakes.
 
 </details>
 
+<details>
+<summary>Test the steps without a model</summary>
+
+This [Python test](../test/validate_nonogram.py) sends prepared replies through the workflow and checks which requests each step makes. A real result still needs your review.
+
+Follow the [setup instructions](../CONTRIBUTING.md#offline-checks), then run this command from the repository root.
+
+```sh
+python3 test/validate_nonogram.py
+```
+
+</details>
+
 ## Use the terminal
 
 [Install one CLI](README.md) and work from the repository root. Inspect the graph offline without a key using either command.

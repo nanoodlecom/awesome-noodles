@@ -59,7 +59,7 @@ An uncertain sticker should be marked ?. Even a perfect visible match leaves
 on a verdict. This run gives no evidence of a perfect repair or a reversed
 sequence, or of live results for LEFT HAND, DOUBLE TAP or STAIRCASE.
 
-To check the cards offline, run python3 validate_twist.py with nanoodle-py
+To check the cards offline, run python3 test/validate_twist.py with nanoodle-py
 checked out beside this repository. The script simulates the four sequences
 in both orders, checks the fixed centers and tests the five verdicts with
 known grids. It uses simulated model responses to check the wiring. It cannot

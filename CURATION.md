@@ -32,7 +32,7 @@ Five local exercises let readers finish an edit without buying model access or u
 
 ### Model reviews
 
-The [barcode exercise](recipes/barcode-check.md) is a useful counterexample to a model grading its own work. In the [recorded run](graphs/barcode-check.NOTE.txt), the model reported success twice. The independent decoder could read the control but could not read either generated image. The offline check in `validate_barcode.py` exercises the number rules with supplied answers. Scan the actual label to judge a new result.
+The [barcode exercise](recipes/barcode-check.md) is a useful counterexample to a model grading its own work. In the [recorded run](graphs/barcode-check.NOTE.txt), the model reported success twice. The independent decoder could read the control but could not read either generated image. The [offline barcode check](test/validate_barcode.py) exercises the number rules with supplied answers. Scan the actual label to judge a new result.
 
 ## 30 October 2026
 
