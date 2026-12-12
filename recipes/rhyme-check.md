@@ -69,7 +69,7 @@ Independent branches can run together. A model’s review can miss mistakes.
 
 ## Use the terminal
 
-[Install one CLI](README.md) and work from the repository root. Inspect the graph offline without a key using either command.
+[Install one CLI](README.md#current-runners) and work from the repository root. Inspect the graph offline without a key using either command.
 
 ```sh
 npx nanoodle inspect graphs/rhyme-check.noodle-graph.json
@@ -79,14 +79,45 @@ npx nanoodle inspect graphs/rhyme-check.noodle-graph.json
 nanoodle-py inspect graphs/rhyme-check.noodle-graph.json
 ```
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input setting.text=@input.txt` to one run command. Run **one** command and look in `./out` for the results.
+Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
+
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input setting.text=@input.txt` to one run command.
+
+Run **one** command.
+
+**JavaScript**
 
 ```sh
-npx nanoodle run graphs/rhyme-check.noodle-graph.json --out ./out
+npx nanoodle run graphs/rhyme-check.noodle-graph.json \
+  --save-step director --save-step voice \
+  --save-step hearback --save-step checker \
+  --save-step voice2 --save-step hearback2 \
+  --out ./out
 ```
 
+**Python**
+
 ```sh
-nanoodle-py run graphs/rhyme-check.noodle-graph.json --out ./out
+nanoodle-py run graphs/rhyme-check.noodle-graph.json \
+  --save-step director --save-step voice \
+  --save-step hearback --save-step checker \
+  --save-step voice2 --save-step hearback2 \
+  --out ./out
 ```
+
+### Find your results
+
+Open `./out` and match the start of each filename to the step below. The terminal shows the file paths and final text. To keep these files next time, change `--out ./out` to `--out ./second`.
+
+| Step | Where to look |
+| --- | --- |
+| 2. Choose a rhyme scheme | Text · `step-director.txt` |
+| 5. Read the poem | Audio · `step-voice` |
+| 6. Transcribe take one | Text · `step-hearback.txt` |
+| 9. Check the rhyme scheme | Text · `step-checker.txt` |
+| 11. Rate take one | Read in the terminal |
+| 13. Read the revision | Audio · `step-voice2` |
+| 14. Transcribe take two | Text · `step-hearback2.txt` |
+| 17. Check the revision | Read in the terminal |
 
 [All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)

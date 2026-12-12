@@ -55,7 +55,7 @@ Independent branches can run together. A model’s review can miss mistakes.
 
 ## Use the terminal
 
-[Install one CLI](README.md) and work from the repository root. Inspect the graph offline without a key using either command.
+[Install one CLI](README.md#current-runners) and work from the repository root. Inspect the graph offline without a key using either command.
 
 ```sh
 npx nanoodle inspect graphs/clip-to-comic.noodle-graph.json
@@ -65,14 +65,39 @@ npx nanoodle inspect graphs/clip-to-comic.noodle-graph.json
 nanoodle-py inspect graphs/clip-to-comic.noodle-graph.json
 ```
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. Use the paths to your files after `@`. Run **one** command and look in `./out` for the results.
+Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
+
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. Use the paths to your files after `@`.
+
+Run **one** command.
+
+**JavaScript**
 
 ```sh
-npx nanoodle run graphs/clip-to-comic.noodle-graph.json --input src.video=@clip.mp4 --out ./out
+npx nanoodle run graphs/clip-to-comic.noodle-graph.json \
+  --input src.video=@clip.mp4 \
+  --save-step frames --save-step page \
+  --out ./out
 ```
 
+**Python**
+
 ```sh
-nanoodle-py run graphs/clip-to-comic.noodle-graph.json --input src.video=@clip.mp4 --out ./out
+nanoodle-py run graphs/clip-to-comic.noodle-graph.json \
+  --input src.video=@clip.mp4 \
+  --save-step frames --save-step page \
+  --out ./out
 ```
+
+### Find your results
+
+Open `./out` and match the start of each filename to the step below. The terminal shows the file paths and final text. To keep these files next time, change `--out ./out` to `--out ./second`.
+
+| Step | Where to look |
+| --- | --- |
+| 3. Sample six frames | Stills · `step-frames` |
+| 6. Draw four panels | Picture · `step-page` |
+| 7. Rate the sequence | Read in the terminal |
+| 10. Check the order | Read in the terminal |
 
 [All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)

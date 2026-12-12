@@ -48,7 +48,11 @@ npx nanoodle inspect graphs/join-two-shots.noodle-graph.json
 nanoodle-py inspect graphs/join-two-shots.noodle-graph.json
 ```
 
-Install FFmpeg with ffprobe. You can run this edit offline without a key. Use the paths to your files after `@`. Run **one** command and look in `./out` for the results.
+Install FFmpeg with ffprobe. You can run this edit offline without a key. Use the paths to your files after `@`.
+
+Run **one** command and look in `./out` for the results.
+
+**JavaScript**
 
 ```sh
 npx nanoodle run graphs/join-two-shots.noodle-graph.json \
@@ -56,6 +60,8 @@ npx nanoodle run graphs/join-two-shots.noodle-graph.json \
   --input cam-c.video=@cam-c-h3lite.mp4 \
   --out ./out
 ```
+
+**Python**
 
 ```sh
 nanoodle-py run graphs/join-two-shots.noodle-graph.json \

@@ -123,3 +123,54 @@ test('the wiring distinguishes an independent edit from a gated or parallel pict
   twoViews.nodes.find(n => n.id === 'paintf').type = 'edit';
   assert.equal(independentRevision(twoViews), undefined, 'the other view has no input from the rated picture');
 });
+
+test('run commands and result tables keep the work that was reviewed', () => {
+  // Check the published commands as text. No shell or provider is needed.
+  const media = new Set(['image','edit','resize','vframes','ivideo','tvideo','lipsync',
+    'combine','soundtrack','extractaudio','trim','music','remix','tts','cleanvoice','model3d']);
+  for (const e of entries) {
+    const body = renderRecipe(e).split('## Use the terminal')[1];
+    const commands = [...body.matchAll(/\x60\x60\x60sh\n((?:npx nanoodle|nanoodle-py) run [^\x60]+)\n\x60\x60\x60/g)]
+      .map(m => m[1].replaceAll('\\\n',' ').trim().split(/\s+/));
+    assert.equal(commands.length, 2, e.slug);
+    const [js, py] = commands;
+    assert.deepEqual(js.slice(2), py.slice(1), e.slug);
+    assert.equal(js[3], e.graphRel);
+    assert.deepEqual(js.slice(-2), ['--out','./out']);
+    const flags = js.flatMap((arg, i) => arg === '--save-step' ? [js[i + 1]] : []);
+    const selected = new Set(flags);
+    assert.equal(selected.size, flags.length, e.slug + ' duplicate selection');
+    if (e.practice) {
+      assert.equal(flags.length, 0, e.slug + ' keep the practice command simple');
+      continue;
+    }
+    const steps = orderedSteps(e.graph, e.first.nodeId);
+    const table = body.split('### Find your results')[1];
+    assert(table, e.slug);
+    if (flags.length) {
+      assert(body.indexOf('lists `--save-step`') >= 0 && body.indexOf('lists `--save-step`') < body.indexOf('npx nanoodle run '));
+      assert(body.includes('README.md#current-runners'));
+    }
+    const rows = table.split('\n').filter(line => /^\| \d+\./.test(line));
+    const expected = [];
+    for (const [i, n] of steps.entries()) {
+      const final = !e.graph.links.some(l => l.from.node === n.id);
+      const label = e.slug + ' ' + n.id;
+      const needsFile = media.has(n.type) || n.type === 'transcribe' ||
+        (e.slug === 'humanize-comment' && n.type === 'llm') || (e.revision && ['director', 'checker'].includes(n.id));
+      if (final) assert(!selected.has(n.id), label + ' already a final result');
+      else if (needsFile) assert(selected.has(n.id), label + ' omitted from the command');
+      if (!final && !selected.has(n.id)) continue;
+      const row = rows[expected.length];
+      assert(row?.startsWith('| ' + (i + 1) + '. ' + n.name.replaceAll('|','\\|') + ' | '), label);
+      if (final) {
+        const prefix = n.name.split(/[^a-zA-Z0-9._-]+/).join('_');
+        assert(row.endsWith(media.has(n.type) ? '· `' + prefix + '` |' : 'Read in the terminal |'), label);
+      }
+      else assert(row.endsWith('`step-' + n.id + (media.has(n.type) ? '' : '.txt') + '` |'), label);
+      expected.push(n.id);
+    }
+    assert.equal(rows.length, expected.length, e.slug + ' stale row');
+    assert.deepEqual(flags, expected.filter(id => selected.has(id)), e.slug + ' unknown or unordered flag');
+  }
+});

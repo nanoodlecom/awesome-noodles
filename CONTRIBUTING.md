@@ -50,6 +50,14 @@ Use **Connections** to follow each branch. In a Join, input a comes before b.
 The preview shows the beginning of each text input on one line. The graph
 keeps the full text.
 
+Read **Find your results** as someone trying to check the work. Can you find
+the assignment, the pictures or recordings being compared and the verdict?
+The generator adds `--save-step` for intermediate media and selected text
+results. Final media is saved automatically. Check that the step numbers,
+file names and printed results match the commands. For an example, follow
+[the two drawings of a folded sheet](docs/check-a-revision.md#keep-both-drawings).
+The offline tests below let you check the requests before spending credit.
+
 Commit the generated README, recipe and recipes index with the graph and catalog. Tests check every row, decode the portable links, compare each graph and check the instructions for stale commands.
 
 The portable link works immediately. To publish the short editor link, sync the reviewed revision in the [site repository](https://github.com/nanoodlecom/nanoodle) with `node scripts/sync-examples.mjs --graphs ../awesome-noodles/graphs` and run its browser checks. Open the public link after deployment.
