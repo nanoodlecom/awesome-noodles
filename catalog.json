@@ -556,6 +556,15 @@
       "edit": "Change the desk or background. Keep the folded square flat and all four cells visible from above.",
       "check": "For each square, check the paper side and the dot. In the first drawing, the model counted two matches. All four squares showed the wrong side.",
       "revision": "edit"
+    },
+    "rewrite-check": {
+      "title": "Grow a word by rewriting and check the strip",
+      "task": "Expand a two-letter grammar in parallel and lay the finished word as a row of mosaic tiles.",
+      "revision": "edit",
+      "first": "setting",
+      "edit": "Change the wall or the flower bed. Keep one row of tiles and the two tile kinds plainly different in shape and colour.",
+      "check": "Expand the word one round at a time, every letter at once. Letters created in a round wait for the next.",
+      "caution": "The workflow makes a second image even if the first passes. Compare both with the rewrite card."
     }
   },
   "Words, symbols and codes": {
