@@ -19,3 +19,31 @@ jobs:
       # recipe share link, round-trips it, compares it to graphs/, and checks
       # that recipes/ were generated from those graphs.
       - run: npm test
+
+  simulations:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: nanoodlecom/nanoodle-py
+          path: nanoodle-py
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the image and video dependencies
+        run: |
+          python -m pip install "Pillow>=11.3"
+          if ! command -v ffmpeg || ! command -v ffprobe; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+      - name: Check the recipe logic with local responses
+        env:
+          NANOODLE_PY: nanoodle-py
+        run: python scripts/check-simulations.py

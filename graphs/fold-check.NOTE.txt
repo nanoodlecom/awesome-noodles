@@ -63,7 +63,7 @@ The four squares hide twelve more layers. Even a perfect drawing only
 shows the visible face. The other three cards and the alternative
 failure patterns have only been checked in simulation.
 
-Run python3 validate_fold.py with the nanoodle-py checkout next to this
+Run python3 test/validate_fold.py with the nanoodle-py checkout next to this
 repository. It reads the printed dots and fold directions from the graph,
 simulates all four cards and compares their maps. It also recounts the
 first drawing above from the reported cells. Two simulated runs check

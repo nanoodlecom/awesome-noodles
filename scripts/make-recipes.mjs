@@ -55,7 +55,9 @@ export function collectRecipes(root = ROOT) {
       if (missing) throw new Error(slug + " needs a default for " + missing.cli);
       const noteRel = "graphs/" + slug + ".NOTE.txt";
       const note = existsSync(join(root, noteRel)) ? noteRel : null;
-      entries.push({ ...copy, group, slug, graphRel, graph, inputs, first, note, shareUrl: makeLink(graph) });
+      const testFile = "test/validate_" + slug.replace(/-check$/, "").replaceAll("-", "_") + ".py";
+      const simulation = existsSync(join(root, testFile)) ? testFile : null;
+      entries.push({ ...copy, group, slug, graphRel, graph, inputs, first, note, simulation, shareUrl: makeLink(graph) });
     }
   }
   if (remaining.size) throw new Error("Missing from catalog.json: " + [...remaining].join(", "));
@@ -187,7 +189,7 @@ ${table}
 
 Select **JSON** and download the raw file. Use **Load** in the editor to open it in the current workspace. Save your work first or switch to a blank workspace. For a self-contained link to this revision, use the portable link in its recipe. For scripts, use the JSON file with [JavaScript](https://github.com/nanoodlecom/nanoodle-js) or [Python](https://github.com/nanoodlecom/nanoodle-py).
 
-[Example guides](https://nanoodle.com/guide/examples/) · [Field notes](https://nanoodle.com/guide/field-notes/) · [Evidence and limitations](evidence/README.md)
+[Example guides](https://nanoodle.com/guide/examples/) · [Field notes](https://nanoodle.com/guide/field-notes/) · [Evidence and limitations](evidence/README.md) · [Offline checks](CONTRIBUTING.md#offline-checks)
 `;
 }
 
@@ -277,6 +279,18 @@ ${models.map(n => "| " + (steps.indexOf(n) + 1) + ". " + cell(n.name) + " | " + 
 </details>
 
 ` : "");
+  const simulation = e.simulation ? `<details>
+<summary>Test the steps without a model</summary>
+
+This [Python test](../${e.simulation}) sends prepared replies through the workflow and checks which requests each step makes. A real result still needs your review.
+
+Follow the [setup instructions](../CONTRIBUTING.md#offline-checks), then run this command from the repository root.
+
+${block("python3 " + e.simulation)}
+
+</details>
+
+` : "";
   const example = files.length
     ? "Use the paths to your files after " + code("@") + "."
     : "To change just the first input, put your text in " + code("input.txt") +
@@ -301,7 +315,7 @@ ${previews ? "An ellipsis marks a shortened sample. In the editor, choose **Read
 | --- | --- | --- |
 ${inputRows}
 
-${details}## Use the terminal
+${details}${simulation}## Use the terminal
 
 [Install one CLI](README.md${e.practice ? "#current-runners" : ""}) and work from the repository root. Inspect the graph offline without a key using either command.
 

@@ -5,4 +5,5 @@ nanoodle-out/
 .env
 .env.*
 test/fixtures-generated/
+__pycache__/
 *.tmp

@@ -1,4 +1,5 @@
 import test from 'node:test';
+import { readdirSync, readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { collectRecipes, orderedSteps, renderRecipe } from '../scripts/make-recipes.mjs';
 
@@ -76,4 +77,25 @@ test('the reply comparison keeps the caller’s speaker and labels the five draf
   assert.doesNotMatch(judge, /Nano Maxi|Subnano|bookshop|bike rack/i);
   for (const key of ['winner', 'text', 'why', 'ranked']) assert(judge.includes('"' + key + '"'), key);
   assert.match(renderRecipe(entry), /covered bike rack by the side door on Saturday/);
+});
+
+test('each offline test appears in one recipe and loads that recipe’s graph', () => {
+  const root = new URL('../', import.meta.url);
+  const simulations = new Set(readdirSync(new URL('test/', root))
+    .filter(name => /^validate_.*\.py$/.test(name)).map(name => 'test/' + name));
+  assert.ok(simulations.size);
+  assert.deepEqual(readdirSync(root).filter(name => /^validate_.*\.py$/.test(name)), [],
+    'put workflow simulations under test/ so CI runs them');
+  for (const e of entries) {
+    const recipe = renderRecipe(e);
+    assert.equal(recipe.includes('Test the steps without a model'), Boolean(e.simulation), e.slug);
+    if (!e.simulation) continue;
+    assert.ok(simulations.delete(e.simulation), e.simulation);
+    const script = readFileSync(new URL(e.simulation, root), 'utf8');
+    assert.ok(script.includes('graph_path("' + e.slug + '")'), e.slug);
+    assert.ok(recipe.includes('](../' + e.simulation + ')') &&
+      recipe.includes('python3 ' + e.simulation + '\n') &&
+      recipe.includes('../CONTRIBUTING.md#offline-checks'), e.slug);
+  }
+  assert.deepEqual([...simulations], []);
 });
