@@ -6,9 +6,13 @@ Replace a video’s sound with an audio track that repeats if it ends early.
 
 ## Try it in the editor
 
-1. Choose **Use sample** to fill empty inputs, or add your own files. Start with **Video**. Choose a clip and a sound file. Try a sound shorter than the picture to hear the loop.
+1. Choose **Use sample** to fill the empty inputs.
 2. Choose **Run** and keep the tab visible. These steps run on this device without a model or API key.
 3. Listen for a click or gap when the sound repeats. The video should keep its original length.
+
+**With the sample** The rain should last until the window scene ends. The sound repeats just before the end, around 5 seconds.
+
+**With your own files** Start with **Video**. Choose a clip and a sound file. Try a sound shorter than the picture to hear the loop.
 
 ## Inputs
 

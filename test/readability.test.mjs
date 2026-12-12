@@ -51,6 +51,9 @@ test('local edits pair each saved file with the correct input and require no pai
     const body = renderRecipe(e);
     assert.doesNotMatch(body, /NANOGPT_API_KEY|spends balance/);
     assert.match(body, /offline without a key/);
+    assert(e.practice.result?.trim() && e.practice.result !== e.check, e.slug + ' needs a check specific to the saved files');
+    assert(body.includes('**With the sample** ' + e.practice.result), e.slug + ' sample check missing');
+    assert(body.indexOf('**With the sample**') < body.indexOf('## Inputs'), e.slug + ' sample check buried');
     for (const i of e.inputs) {
       const sample = e.practice.files[i.nodeId];
       assert.ok(body.includes("](" + sample + ")"), e.slug);

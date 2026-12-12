@@ -2,13 +2,17 @@
 
 Join three clips and play one piece of music over the whole sequence.
 
-[Open in Nanoodle](https://nanoodle.com/#library=score-three-scenes) · [Graph JSON](../graphs/score-three-scenes.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA5WTwW7bMAyGX4Xg2QgSJ00TPcKwYYcV2GHdQZWYWogsepKcNAj87oNsx3bgYmtPBqifH2ny5xVPKFYZOtYUUPy6otEoMETpI2YYLxWhQMVlSS4FnCxT4Ed6h4I8YYYHQ1YHFFdUbNmjwAtZy-eUT28xyRV7glh4IrDGHUlDUOQoPLtn94WN69-UNVUA6TRUVl6AHUFlSBHwAco6GAV8Ig-xIDgXbAkC_anJKVokUNfU2cQCvlfkjHvtqizgp4yqaNMCyQgywgvHAlQdwwKeCurhoeDaalDsonE1gVSeQ0h5ZduUp8pKRS2IvXk1TlqQtTa8wCbDNxSbZYYXFPtlhmcU63zZZP1EozzSONBTXVmWejq8ZhjuXfPYcfNdC354aMH5bjOAz8ZF8h9EfzNap7HNyZu-5yla1rEu3QfRX2WI74H3-bznkPwwcuU_W06r6ZC7PO-Q280Mqbh8MY7uPNsHJpnrbX7LHAo8tdbr_HjnZk26rlBEX1Mz1DmkpY9VAtdORy_VsSu0ylfbbp6P61ml9gw0nIwmvqtkmSsUB2kDNc3vDNONTK7RbpPac5m06VJHP1Xs04F1yCbDyBPNOIJRtsLxX-zjnDvY6dPkfErezcmDmz5NXk_J-zn5vZx30LfV3YtG8mo5R9-c2ue0x_4_cC_qFqlRbDN06btr_gJuPFBsbgUAAA)
+[Open in Nanoodle](https://nanoodle.com/#library=score-three-scenes) · [Graph JSON](../graphs/score-three-scenes.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA5WTwW7bMAyGX4Xg2QgSJ00TPcLQYYcN2GHdQZPoWogsepKcNAj87oNsJ3bgomtPAiTy-yny5wWPKFYZOtYUUPy6oNEoMETpI2YYzzWhQMVVRS5dOFmli-_pHUryhBkWhqwOKC6o2LJHgWeylk8pn15jClfsCWLpicAadyANQZGj8Oye3Rc2bnhT1tQBpNNQW3kGdgS1IUXABVRNMAr4SB5iSXAq2RIE-tuQU7RIoL6ok4klfKvJGffSqyzgp4yq7NIK40OEwsuKQBaRPJBUJagmLuDJhEgOCvadsmIXjWu4CRC4cTp6qQ5gXKqtLykB2ZsX46QF2WjDC2wzfEWxWWZ4RrFfZnhCsc6XbTZ0NsoDjY09NrVlqadNbG9NvvsE9tx814EfHjpwvtvcwCfjIvkPor8arVP75uTNUPMULZvYVO6D6CcZ4lvgfT6vOSRfjFz5bslp_j1yl-c9cruZIRVXf4yjO-8OF5PM9Ta_Zt4EfnQW7H1552pNuqlRRN9Qe9Mp0tBHldEhvdAqX237fj6uZ0rdOmg4Gk18p2SZaxSFtIHa9neGaVcmW2m3KdpzlWLTxo5-qtmnReuRbYaRJzFjC8awFY5_sY9z7s1OnybnU_JuTr656dPk9ZS8n5PfynkDfR3dfdBIXi3n6KtTh5xu2f8HHoL6QWoU2wxdOnftP8J-_cB2BQAA)
 
 ## Try it in the editor
 
-1. Choose **Use sample** to fill empty inputs, or add your own files. Start with **Opening scene**. Add three related clips in order, then a music file. Turn off the trim option if the clips have no repeated opening frame.
+1. Choose **Use sample** to fill the empty inputs.
 2. Choose **Run** and keep the tab visible. These steps run on this device without a model or API key.
-3. Watch the seat at both cuts. The music should continue across them and replace the original audio.
+3. Watch the first frame after each cut. Listen for one continuous soundtrack in place of the original audio.
+
+**With the sample** The cable car repeats its trip in summer, winter and autumn. The music should play across both cuts for about 15 seconds.
+
+**With your own files** Start with **Opening scene**. Add three clips in order, then a music file. Turn off “trim duplicate seam frame” for separate takes.
 
 ## Inputs
 

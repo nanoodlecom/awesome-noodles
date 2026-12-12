@@ -4,22 +4,23 @@
       "title": "Join two shots in order",
       "task": "Cut from one camera angle to another while keeping the sound from each shot.",
       "first": "take",
-      "edit": "Choose two short videos. Put the side view first and the low angle second. Leave trimming off for independent takes.",
+      "edit": "Add two short clips in the order you want them to play. Leave “trim duplicate seam frame” off for separate takes.",
       "check": "Watch the transition and listen through the second shot. The first clip sets the frame shape.",
       "practice": {
         "story": "second-angle",
         "files": {
           "take": "https://media.nanoodle.com/subnano/2026-10-28-new-angle-same-take/cam-a-take-grok.mp4",
           "cam-c": "https://media.nanoodle.com/subnano/2026-10-28-new-angle-same-take/cam-c-h3lite.mp4"
-        }
+        },
+        "result": "The toy train crosses the kitchen table. Around 5 seconds, the view drops to track level. Listen for the wheels in both shots."
       }
     },
     "score-three-scenes": {
       "title": "Score three linked scenes",
       "task": "Join three clips and play one piece of music over the whole sequence.",
       "first": "take",
-      "edit": "Add three related clips in order, then a music file. Turn off the trim option if the clips have no repeated opening frame.",
-      "check": "Watch the seat at both cuts. The music should continue across them and replace the original audio.",
+      "edit": "Add three clips in order, then a music file. Turn off “trim duplicate seam frame” for separate takes.",
+      "check": "Watch the first frame after each cut. Listen for one continuous soundtrack in place of the original audio.",
       "practice": {
         "story": "three-seasons",
         "files": {
@@ -27,7 +28,8 @@
           "winter": "https://media.nanoodle.com/subnano/2026-10-26-change-the-weather/winter-flux.mp4",
           "autumn": "https://media.nanoodle.com/subnano/2026-10-26-change-the-weather/autumn-flux.mp4",
           "score": "https://media.nanoodle.com/subnano/2026-10-26-change-the-weather/score-mureka-head20s.mp3"
-        }
+        },
+        "result": "The cable car repeats its trip in summer, winter and autumn. The music should play across both cuts for about 15 seconds."
       }
     },
     "loop-a-soundtrack": {
@@ -41,33 +43,36 @@
         "files": {
           "loop": "https://media.nanoodle.com/subnano/2026-11-07-rain-window-loop/2-loop-pixelcut.mp4",
           "ambience": "https://media.nanoodle.com/subnano/2026-11-07-rain-window-loop/3-rain-sfx-loop.mp3"
-        }
+        },
+        "result": "The rain should last until the window scene ends. The sound repeats just before the end, around 5 seconds."
       }
     },
     "inspect-four-frames": {
       "title": "Inspect four moments in a video",
-      "task": "Pull stills at 0, 2.5, 5 and 7.5 seconds to compare different parts of a shot.",
+      "task": "Save pictures at 0, 2.5, 5 and 7.5 seconds to see how a video changes.",
       "first": "take",
-      "edit": "Choose a video longer than 7.5 seconds. Change the gap to sample a different interval.",
+      "edit": "Choose a video longer than 7.5 seconds. To compare closer moments, try a gap of 1 second.",
       "check": "Compare the four stills in order. Look for subjects that move or change shape between shots.",
       "practice": {
         "story": "lighthouse-cat",
         "files": {
           "take": "https://media.nanoodle.com/subnano/2026-11-06-multi-clip-shot-list/1-pixverse-multi-clip.mp4"
-        }
+        },
+        "result": "Look for the dark lighthouse, a breaking wave, a cat at the switch and the bright beam, in that order."
       }
     },
     "save-a-sound-bite": {
       "title": "Save a short sound bite",
       "task": "Extract a video’s audio, then save a three-second section as a WAV file.",
       "first": "source",
-      "edit": "Choose a video with sound. Start one second in and take three seconds, then adjust the start to catch a complete phrase.",
+      "edit": "Choose a clip with speech. The last step takes three seconds of audio starting one second in.",
       "check": "Listen to the start and end for clipped words. The first second should be gone.",
       "practice": {
         "story": "second-angle",
         "files": {
           "source": "https://media.nanoodle.com/subnano/2026-10-28-new-angle-same-take/video.mp4"
-        }
+        },
+        "result": "The cut stops mid-sentence. In the last step, set start to 1.6 and length to 4.4 seconds to hear the full line about the train."
       }
     }
   },

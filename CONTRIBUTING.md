@@ -30,7 +30,7 @@ For a damaged scan, show what to look for even if the model says the repair succ
 }
 ```
 
-For an edit that runs entirely on the device, see [Join two shots](recipes/join-two-shots.md). Its `practice` entry pairs each upload ID with a public example file. Use the slug of the [field note](https://nanoodle.com/guide/field-notes/) in `story`. Add the corresponding files and their source hashes to the site so **Use sample** works there too.
+For an edit that runs entirely on the device, see [Join two shots](recipes/join-two-shots.md). In `practice.files`, pair each upload ID with a public example file. In `practice.result`, describe something you can see or hear in the actual output. Try the saved files before writing this check. Keep `edit` and `check` useful to someone bringing their own files. Use the slug of the [field note](https://nanoodle.com/guide/field-notes/) in `story`. Add the corresponding files and their source hashes to the site so **Use sample** works there too.
 
 ## 3. Generate and verify the links
 

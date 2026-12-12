@@ -1,14 +1,18 @@
 # Inspect four moments in a video
 
-Pull stills at 0, 2.5, 5 and 7.5 seconds to compare different parts of a shot.
+Save pictures at 0, 2.5, 5 and 7.5 seconds to see how a video changes.
 
-[Open in Nanoodle](https://nanoodle.com/#library=inspect-four-frames) · [Graph JSON](../graphs/inspect-four-frames.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA12SzarcMAyFX0WctQlTd0Kn3hYKhS4KhW56u_CNlRt3HCvYnj-GvHtxZsjM7cogS5-OjnTFEeaDQhTHGeb3Fd7BIBebChTKZWIYdDKOHGsg2rEGftZ_GjgxFHrPwWWYKzoJkmBw4RDkVOv5XGDwLeaJu0K9HBKNUlmZfCRLR-9YXuJL_HEIgXLxIWSyhTaKdNMqaslGR5-aljJ3El2mItTJONnE5Hzfc-JYaLKpZJKeLOVBSlOJN40nXwb6Vbs09OVeVwa-Sbn385EkOU4NfRfZUy-J8uH1L3clUxlsoVGOTJKoG2x8Y8qDnZheuZyY49IwN5gVzjDbjcIF5vNG4QTzUW9mdbe02D0_HD0epiDWPbs3r-4ucnHj6d0CbNsFqHfbFdgnO3J-Qq6BM8xO6__qVvrXx-TvlncvN9hC4c1OMNBNCwXn03oS8_xHIfi4fzqWoCsnyVgp9ZAe006S6v6XLVeHijzlrHrfZ906OBitEOu7nf8B23tilqYCAAA)
+[Open in Nanoodle](https://nanoodle.com/#library=inspect-four-frames) · [Graph JSON](../graphs/inspect-four-frames.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA12ST4vbMBDFv8rwzsKkbkxTXQuFQm8Le9ntQWtN1trIGiMpdkLwdy9yUifbk2D-_PTmzVwwQn9RCGI5Qb9c4Cw0UjYxQyGfB4ZGK33PoQSC6UvgqeSp48hQ2Dv2NkFf0IqXCI0zey9T6edThsavkAZuM-3lGKmXwkrkAhkanWV5Da_hyYxMg2vzMXIik2mjqK4aRQ2ZYOlb1VDiVoJNlIUSM3Uy_QNQ25nwzqlaSIu2yeWOnkuyoh_SDyYy5Y6vElJ23i8KJFqOFf0WOdBeIqXj2we3OVHuTKZeRiaJNzylzgxMb5wn5kCpk5wqzAon6O1G4Qz9faMwQX-tN7O6WZnNge9OjsfBi7GPrs2rq4tcXHn1bgE2zQKsd9sVuI-m5_SAXAMn6F1d_9e30n_eJ_-0tFu7xhYK72aARl01ULAurqcwz38UvAuHhyPxdeFE6QulHNB92kFi2fuynOJQloeaVe_nqusPFrpWCOXdzn8BjfLjX54CAAA)
 
 ## Try it in the editor
 
-1. Choose **Use sample** to fill empty inputs, or add your own files. Start with **Video**. Choose a video longer than 7.5 seconds. Change the gap to sample a different interval.
+1. Choose **Use sample** to fill the empty inputs.
 2. Choose **Run** and keep the tab visible. These steps run on this device without a model or API key.
 3. Compare the four stills in order. Look for subjects that move or change shape between shots.
+
+**With the sample** Look for the dark lighthouse, a breaking wave, a cat at the switch and the bright beam, in that order.
+
+**With your own files** Start with **Video**. Choose a video longer than 7.5 seconds. To compare closer moments, try a gap of 1 second.
 
 ## Inputs
 

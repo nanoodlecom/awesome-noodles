@@ -6,9 +6,13 @@ Cut from one camera angle to another while keeping the sound from each shot.
 
 ## Try it in the editor
 
-1. Choose **Use sample** to fill empty inputs, or add your own files. Start with **First shot**. Choose two short videos. Put the side view first and the low angle second. Leave trimming off for independent takes.
+1. Choose **Use sample** to fill the empty inputs.
 2. Choose **Run** and keep the tab visible. These steps run on this device without a model or API key.
 3. Watch the transition and listen through the second shot. The first clip sets the frame shape.
+
+**With the sample** The toy train crosses the kitchen table. Around 5 seconds, the view drops to track level. Listen for the wheels in both shots.
+
+**With your own files** Start with **First shot**. Add two short clips in the order you want them to play. Leave “trim duplicate seam frame” off for separate takes.
 
 ## Inputs
 

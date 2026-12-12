@@ -17,7 +17,7 @@ Pick one of 155 editable [Nanoodle](https://nanoodle.com/) workflows. Each box d
 | [Join two shots in order](https://nanoodle.com/#library=join-two-shots) | Cut from one camera angle to another while keeping the sound from each shot. | 2 videos | [Recipe](recipes/join-two-shots.md) · [JSON](graphs/join-two-shots.noodle-graph.json) |
 | [Score three linked scenes](https://nanoodle.com/#library=score-three-scenes) | Join three clips and play one piece of music over the whole sequence. | 3 videos + audio | [Recipe](recipes/score-three-scenes.md) · [JSON](graphs/score-three-scenes.noodle-graph.json) |
 | [Repeat a sound under a video](https://nanoodle.com/#library=loop-a-soundtrack) | Replace a video’s sound with an audio track that repeats if it ends early. | 1 video + audio | [Recipe](recipes/loop-a-soundtrack.md) · [JSON](graphs/loop-a-soundtrack.noodle-graph.json) |
-| [Inspect four moments in a video](https://nanoodle.com/#library=inspect-four-frames) | Pull stills at 0, 2.5, 5 and 7.5 seconds to compare different parts of a shot. | Your clip | [Recipe](recipes/inspect-four-frames.md) · [JSON](graphs/inspect-four-frames.noodle-graph.json) |
+| [Inspect four moments in a video](https://nanoodle.com/#library=inspect-four-frames) | Save pictures at 0, 2.5, 5 and 7.5 seconds to see how a video changes. | Your clip | [Recipe](recipes/inspect-four-frames.md) · [JSON](graphs/inspect-four-frames.noodle-graph.json) |
 | [Save a short sound bite](https://nanoodle.com/#library=save-a-sound-bite) | Extract a video’s audio, then save a three-second section as a WAV file. | Your clip | [Recipe](recipes/save-a-sound-bite.md) · [JSON](graphs/save-a-sound-bite.noodle-graph.json) |
 
 ## Photos and design
