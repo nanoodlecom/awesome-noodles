@@ -112,6 +112,7 @@ Check the help again. The version number can stay the same even when you get the
 | [Advance a grid one turn](life-check.md) | Board setting | Sample text |
 | [Unfold a punched sheet](punch-check.md) | Fold-and-punch plate setting | Sample text |
 | [Fold a paper cube](cube-net-check.md) | Backdrop setting | Sample text |
+| [Fold a sheet twice and check the packet](fold-check.md) | Packet setting | Sample text |
 
 ## Words, symbols and codes
 
