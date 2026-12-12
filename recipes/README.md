@@ -124,6 +124,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Unfold a punched sheet](punch-check.md) | Fold-and-punch plate setting | Sample text |
 | [Fold a paper cube](cube-net-check.md) | Backdrop setting | Sample text |
 | [Fold a sheet twice and check the dots](fold-check.md) | Paper setting | Sample text |
+| [Grow a word by rewriting and check the strip](rewrite-check.md) | Strip setting | Sample text |
 
 ## Words, symbols and codes
 
