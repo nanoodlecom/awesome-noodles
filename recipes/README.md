@@ -16,6 +16,7 @@ Do not hand-edit these files — run `node scripts/make-recipes.mjs` after chang
 | [Anamorphosis check, squeeze-audited](anamorphosis-check.md) | [`graphs/anamorphosis-check.noodle-graph.json`](../graphs/anamorphosis-check.noodle-graph.json) | defaults in graph |
 | [Balance check, torque-audited](balance-check.md) | [`graphs/balance-check.noodle-graph.json`](../graphs/balance-check.noodle-graph.json) | defaults in graph |
 | [Bar chart, number-checked](bar-chart-audit.md) | [`graphs/bar-chart-audit.noodle-graph.json`](../graphs/bar-chart-audit.noodle-graph.json) | defaults in graph |
+| [Barcode check, width-decoded-audited](barcode-check.md) | [`graphs/barcode-check.noodle-graph.json`](../graphs/barcode-check.noodle-graph.json) | defaults in graph |
 | [Bistable check, ambiguity-audited](bistable-check.md) | [`graphs/bistable-check.noodle-graph.json`](../graphs/bistable-check.noodle-graph.json) | defaults in graph |
 | [Blazon check, counterchange-audited](blazon-check.md) | [`graphs/blazon-check.noodle-graph.json`](../graphs/blazon-check.noodle-graph.json) | defaults in graph |
 | [Blend check, camouflage-audited](blend-check.md) | [`graphs/blend-check.noodle-graph.json`](../graphs/blend-check.noodle-graph.json) | defaults in graph |
