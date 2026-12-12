@@ -1,6 +1,6 @@
 # Awesome Noodles
 
-Pick one of 153 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. Follow the wires to see where its result goes.
+Pick one of 154 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. Follow the wires to see where its result goes.
 
 - **First visit?** [Join two train shots](recipes/join-two-shots.md) or [animate a pixel fox](https://nanoodle.com/guide/examples/slice-3d) in your browser without a key. You can also [compare saved storyboard frames](evidence/README.md#storyboard-relay) or [try rewriting a short reply](recipes/humanize-comment.md).
 - **Try a workflow.** Open a title and select the first step. Use **Connections** to follow one branch and **Read text** to see a long prompt. Each recipe shows the inputs, numbered steps and a result check. “Sample text” means you can keep the supplied inputs.
@@ -101,6 +101,7 @@ Pick one of 153 editable [Nanoodle](https://nanoodle.com/) workflows. Each box d
 | [Measure water with two jugs](https://nanoodle.com/#library=jug-check) | Draw a sequence of fills, pours and emptyings to reach a target volume. | Sample text | [Recipe](recipes/jug-check.md) · [JSON](graphs/jug-check.noodle-graph.json) |
 | [Move a stack of disks](https://nanoodle.com/#library=hanoi-check) | Illustrate a Tower of Hanoi solution and check the disks after each move. | Sample text | [Recipe](recipes/hanoi-check.md) · [JSON](graphs/hanoi-check.noodle-graph.json) |
 | [Plan a river crossing](https://nanoodle.com/#library=river-check) | Draw a route across a river with a small boat and passengers who cannot be left together. | Sample text | [Recipe](recipes/river-check.md) · [JSON](graphs/river-check.noodle-graph.json) |
+| [Twist a cube by a sequence](https://nanoodle.com/#library=twist-check) | Apply a short turn sequence to a solved cube, draw the result and check every visible sticker. | Sample text | [Recipe](recipes/twist-check.md) · [JSON](graphs/twist-check.noodle-graph.json) |
 | [Advance a grid one turn](https://nanoodle.com/#library=life-check) | Picture one generation of Conway’s Game of Life and compare it with the starting cells. | Sample text | [Recipe](recipes/life-check.md) · [JSON](graphs/life-check.noodle-graph.json) |
 | [Unfold a punched sheet](https://nanoodle.com/#library=punch-check) | Draw a folded paper puzzle and predict where the holes appear after unfolding. | Sample text | [Recipe](recipes/punch-check.md) · [JSON](graphs/punch-check.noodle-graph.json) |
 | [Fold a paper cube](https://nanoodle.com/#library=cube-net-check) | Illustrate a flat cube pattern and compare the markings with the folded cube. | Sample text | [Recipe](recipes/cube-net-check.md) · [JSON](graphs/cube-net-check.noodle-graph.json) |
