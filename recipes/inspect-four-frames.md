@@ -10,7 +10,7 @@ Save pictures at 0, 2.5, 5 and 7.5 seconds to see how a video changes.
 2. Choose **Run** and keep the tab visible. These steps run on this device without a model or API key.
 3. Compare the four stills in order. Look for subjects that move or change shape between shots.
 
-**With the sample** Look for the dark lighthouse, a breaking wave, a cat at the switch and the bright beam, in that order.
+**With the sample** Look for the dark lighthouse, a breaking wave, a cat at the switch and the bright beam, in that order. [Compare all four pictures](https://nanoodle.com/guide/local-edits#inspect-four-frames).
 
 **With your own files** Start with **Video**. Choose a video longer than 7.5 seconds. To compare closer moments, try a gap of 1 second.
 
@@ -46,6 +46,8 @@ npx nanoodle inspect graphs/inspect-four-frames.noodle-graph.json
 nanoodle-py inspect graphs/inspect-four-frames.noodle-graph.json
 ```
 
+Look for `frames.stride` in Settings. If it is missing, [update the runner](README.md#current-runners) before continuing. Older versions save only the first picture.
+
 Install FFmpeg with ffprobe. You can run this edit offline without a key. Use the paths to your files after `@`. Run **one** command and look in `./out` for the results.
 
 ```sh
@@ -55,5 +57,11 @@ npx nanoodle run graphs/inspect-four-frames.noodle-graph.json --input take.video
 ```sh
 nanoodle-py run graphs/inspect-four-frames.noodle-graph.json --input take.video=@1-pixverse-multi-clip.mp4 --out ./out
 ```
+
+## Try one change
+
+Use the sample files. Replace `--out ./out` in the same command with `--set frames.dir=end --set frames.stride=60 --set frames.startSec=2.5 --set frames.endSec=7.5 --out ./second`.
+
+At 24 frames per second, a stride of 60 gives you a picture every 2.5 seconds. Reading backward in this range gives you three pictures. Look for the beam, the paw and the wave.
 
 [All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)

@@ -179,7 +179,7 @@ Pick one of ${entries.length} editable [Nanoodle](https://nanoodle.com/) workflo
 - **Try a workflow.** Open a title and select the first step. Use **Connections** to follow one branch and **Read text** to see a long prompt. Each recipe shows the inputs, numbered steps and a result check. “Sample text” means you can keep the supplied inputs.
 - **Run with care.** Opening a workflow doesn’t run it. Generating new results sends the relevant inputs to the provider and can spend NanoGPT balance. Review the models and estimate first. A model’s own review can miss mistakes.
 
-[Search all workflows](https://nanoodle.com/examples/library/) · [Run from a terminal](recipes/) · [Contribute](CONTRIBUTING.md) · [Curation notes](CURATION.md)
+[Five free edits with previews](https://nanoodle.com/guide/local-edits) · [Search all workflows](https://nanoodle.com/examples/library/) · [Run from a terminal](recipes/) · [Contribute](CONTRIBUTING.md) · [Curation notes](CURATION.md)
 
 ${contents}
 
@@ -205,6 +205,8 @@ Each [workflow](../README.md) has a recipe with its inputs, a result check and t
 2. Open a recipe and try ${code("inspect")}. Once installed, the CLI reads the file offline without a key. Review the default prompts, models and file inputs.
 3. The [local video edits](#local-video-editing) run without a key. Install FFmpeg, including ffprobe. For model steps, set ${code("NANOGPT_API_KEY")} in your environment. Each ${code("run")} can spend balance. Use media you have permission to send to the provider. Keep keys out of graphs, shell history and version control.
 
+[Compare the five sample edits](https://nanoodle.com/guide/local-edits). Try one change in each recipe and save the second version in a new folder.
+
 ### Current runners
 
 For video work, look for ${code("--video-models")} in ${code("npx nanoodle --help")} or ${code("nanoodle-py inspect --help")}. Older versions can cut a soundtrack short or save just the first still. If the flag is missing, use Git to install the current source for your language.
@@ -220,7 +222,38 @@ ${table}
 `;
 }
 
+// The examples and settings match the five exercises in the guide.
+const exercises = {
+  "join-two-shots": {
+    link: "Watch the cut at five seconds",
+    settings: "--set combine.dedup=true",
+    check: "The second shot loses its first frame. At 24 frames per second, the video is about 0.04 seconds shorter. Keep this option off for different camera angles.",
+  },
+  "inspect-four-frames": {
+    link: "Compare all four pictures",
+    settings: "--set frames.dir=end --set frames.stride=60 --set frames.startSec=2.5 --set frames.endSec=7.5",
+    check: "At 24 frames per second, a stride of 60 gives you a picture every 2.5 seconds. Reading backward in this range gives you three pictures. Look for the beam, the paw and the wave.",
+  },
+  "save-a-sound-bite": {
+    link: "Listen to both cuts",
+    settings: "--set short.start=1.6 --set short.length=4.4",
+    check: "The second cut keeps the last words, “kitchen table”, and a short pause. Both files are named " + code("Three-second_clip.wav") + " after the step.",
+  },
+  "loop-a-soundtrack": {
+    link: "Hear the two endings",
+    settings: "--set mix.loop=false",
+    check: "The rain stops at five seconds. Listen for a brief silence before the picture ends.",
+  },
+  "score-three-scenes": {
+    link: "Watch the three trips",
+    settings: "--set combine.dedup=false",
+    check: "Keeping the first frame after each cut gives you 363 frames instead of 361. Listen for the same piano melody through all three scenes.",
+  },
+};
+
 export function renderRecipe(e) {
+  const exercise = exercises[e.slug];
+  if (!!exercise !== !!e.practice) throw new Error("Missing practice edit or exercise for " + e.slug);
   const files = e.inputs.filter(i => i.required);
   const hasVideo = e.graph.nodes.some(node => ["tvideo", "ivideo", "vedit", "lipsync"].includes(node.type));
   const separator = files.length > 1 || (hasVideo && files.length) ? " \\\n  " : " ";
@@ -291,6 +324,11 @@ ${block("python3 " + e.simulation)}
 </details>
 
 ` : "";
+  const comparison = exercise ? " [" + exercise.link + "](https://nanoodle.com/guide/local-edits#" + e.slug + ")." : "";
+  const again = exercise ? "## Try one change\n\nUse the sample files. Replace " + code("--out ./out") +
+    " in the same command with " + code(exercise.settings + " --out ./second") + ".\n\n" + exercise.check + "\n\n" : "";
+  const runner = e.slug === "inspect-four-frames" ? "Look for " + code("frames.stride") +
+    " in Settings. If it is missing, [update the runner](README.md#current-runners) before continuing. Older versions save only the first picture.\n\n" : "";
   const example = files.length
     ? "Use the paths to your files after " + code("@") + "."
     : "To change just the first input, put your text in " + code("input.txt") +
@@ -308,7 +346,7 @@ ${e.task}
 ${costNote}1. ${first}
 2. ${run}
 3. ${e.check}
-${e.practice ? "\n**With the sample** " + e.practice.result + "\n\n**With your own files** " + own + "\n" : ""}${e.caution ? "\n" + e.caution + "\n" : ""}
+${e.practice ? "\n**With the sample** " + e.practice.result + comparison + "\n\n**With your own files** " + own + "\n" : ""}${e.caution ? "\n" + e.caution + "\n" : ""}
 ## Inputs
 ${practice}
 ${previews ? "An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.\n\n" : ""}| Input | ${e.practice ? "Saved file" : "Sample or file"} | Command-line key |
@@ -323,13 +361,13 @@ ${block("npx nanoodle inspect " + e.graphRel)}
 
 ${block("nanoodle-py inspect " + e.graphRel)}
 
-${settings}${cost} ${example} Run **one** command and look in ${code("./out")} for the results.
+${runner}${settings}${cost} ${example} Run **one** command and look in ${code("./out")} for the results.
 
 ${block("npx nanoodle run " + e.graphRel + flags + separator + "--out ./out")}
 
 ${block("nanoodle-py run " + e.graphRel + flags + separator + "--out ./out")}
 
-[All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)
+${again}[All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)
 `;
 }
 

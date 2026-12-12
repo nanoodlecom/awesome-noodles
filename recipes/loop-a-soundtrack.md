@@ -10,7 +10,7 @@ Replace a video’s sound with an audio track that repeats if it ends early.
 2. Choose **Run** and keep the tab visible. These steps run on this device without a model or API key.
 3. Listen for a click or gap when the sound repeats. The video should keep its original length.
 
-**With the sample** The rain should last until the window scene ends. The sound repeats just before the end, around 5 seconds.
+**With the sample** The rain should last until the window scene ends. The sound repeats just before the end, around 5 seconds. [Hear the two endings](https://nanoodle.com/guide/local-edits#loop-a-soundtrack).
 
 **With your own files** Start with **Video**. Choose a clip and a sound file. Try a sound shorter than the picture to hear the loop.
 
@@ -63,5 +63,11 @@ nanoodle-py run graphs/loop-a-soundtrack.noodle-graph.json \
   --input ambience.audio=@3-rain-sfx-loop.mp3 \
   --out ./out
 ```
+
+## Try one change
+
+Use the sample files. Replace `--out ./out` in the same command with `--set mix.loop=false --out ./second`.
+
+The rain stops at five seconds. Listen for a brief silence before the picture ends.
 
 [All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)

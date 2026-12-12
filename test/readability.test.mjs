@@ -62,6 +62,36 @@ test('local edits pair each saved file with the correct input and require no pai
   }
 });
 
+test('a practice recipe opens the matching preview and gives a repeatable edit in a separate folder', () => {
+  const expected = {
+    'join-two-shots': {'combine.dedup':'true'},
+    'score-three-scenes': {'combine.dedup':'false'},
+    'loop-a-soundtrack': {'mix.loop':'false'},
+    'inspect-four-frames': {'frames.dir':'end','frames.stride':'60','frames.startSec':'2.5','frames.endSec':'7.5'},
+    'save-a-sound-bite': {'short.start':'1.6','short.length':'4.4'},
+  };
+  for (const entry of entries) {
+    const recipe = renderRecipe(entry);
+    const url = 'https://nanoodle.com/guide/local-edits#';
+    assert.equal(recipe.includes(url), !!entry.practice, entry.slug);
+    if (!entry.practice) continue;
+    const target = recipe.indexOf(url + entry.slug + ')');
+    assert(target > recipe.indexOf('**With the sample**') && target < recipe.indexOf('**With your own files**'), entry.slug);
+    const [setup, exercise] = recipe.split('## Try one change\n\n');
+    assert.equal(setup.split('--out ./out').length, 3);
+    const parts = exercise.match(/Replace `--out \.\/out` in the same command with `(.*?) --out \.\/second`\./);
+    assert(parts, entry.slug);
+    const flags = expected[entry.slug];
+    assert.equal(parts[1], Object.entries(flags).map(([k, v]) => '--set ' + k + '=' + v).join(' '));
+    for (const [setting, value] of Object.entries(flags)) {
+      const [id, key] = setting.split('.');
+      const node = entry.graph.nodes.find(n => n.id === id);
+      assert(node && String(node.fields[key] ?? '') !== value, entry.slug + ' should change ' + setting);
+    }
+    if (entry.slug === 'inspect-four-frames') assert(setup.includes('Look for `frames.stride` in Settings'));
+  }
+});
+
 test('the price reminder identifies a second request even when the first attempt passes', () => {
   const types = { edit:'an image edit', music:'a second music track', tts:'a second reading', ivideo:'a second video' };
   const seen = new Set();

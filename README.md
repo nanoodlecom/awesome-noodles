@@ -6,7 +6,7 @@ Pick one of 155 editable [Nanoodle](https://nanoodle.com/) workflows. Each box d
 - **Try a workflow.** Open a title and select the first step. Use **Connections** to follow one branch and **Read text** to see a long prompt. Each recipe shows the inputs, numbered steps and a result check. “Sample text” means you can keep the supplied inputs.
 - **Run with care.** Opening a workflow doesn’t run it. Generating new results sends the relevant inputs to the provider and can spend NanoGPT balance. Review the models and estimate first. A model’s own review can miss mistakes.
 
-[Search all workflows](https://nanoodle.com/examples/library/) · [Run from a terminal](recipes/) · [Contribute](CONTRIBUTING.md) · [Curation notes](CURATION.md)
+[Five free edits with previews](https://nanoodle.com/guide/local-edits) · [Search all workflows](https://nanoodle.com/examples/library/) · [Run from a terminal](recipes/) · [Contribute](CONTRIBUTING.md) · [Curation notes](CURATION.md)
 
 [Local video editing](#local-video-editing) · [Photos and design](#photos-and-design) · [Everyday tasks](#everyday-tasks) · [Stories, motion and 3D](#stories-motion-and-3d) · [Sound, speech and music](#sound-speech-and-music) · [Puzzles and games](#puzzles-and-games) · [Words, symbols and codes](#words-symbols-and-codes) · [Numbers, time and notation](#numbers-time-and-notation) · [Pictures that play tricks](#pictures-that-play-tricks) · [Composition and illustration](#composition-and-illustration) · [Patterns and materials](#patterns-and-materials) · [Science and diagrams](#science-and-diagrams)
 

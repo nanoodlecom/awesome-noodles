@@ -10,7 +10,7 @@ Cut from one camera angle to another while keeping the sound from each shot.
 2. Choose **Run** and keep the tab visible. These steps run on this device without a model or API key.
 3. Watch the transition and listen through the second shot. The first clip sets the frame shape.
 
-**With the sample** The toy train crosses the kitchen table. Around 5 seconds, the view drops to track level. Listen for the wheels in both shots.
+**With the sample** The toy train crosses the kitchen table. Around 5 seconds, the view drops to track level. Listen for the wheels in both shots. [Watch the cut at five seconds](https://nanoodle.com/guide/local-edits#join-two-shots).
 
 **With your own files** Start with **First shot**. Add two short clips in the order you want them to play. Leave “trim duplicate seam frame” off for separate takes.
 
@@ -63,5 +63,11 @@ nanoodle-py run graphs/join-two-shots.noodle-graph.json \
   --input cam-c.video=@cam-c-h3lite.mp4 \
   --out ./out
 ```
+
+## Try one change
+
+Use the sample files. Replace `--out ./out` in the same command with `--set combine.dedup=true --out ./second`.
+
+The second shot loses its first frame. At 24 frames per second, the video is about 0.04 seconds shorter. Keep this option off for different camera angles.
 
 [All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)
