@@ -7,7 +7,7 @@
    "x": 40,
    "y": 400,
    "fields": {
-    "text": "Twist a cube by a sequence\n\nApply a short turn sequence to a solved cube, draw the result and check every visible sticker.\n\nStart with Cube setting. Work the sequence by hand from a solved cube and compare all three faces sticker by sticker. In the original run the repair fixed the front and right faces exactly, but the top centre came back green - and a centre can never move."
+    "text": "Turn a cube and check the stickers\n\nDraw a cube after a few turns. Compare the 27 visible stickers with the expected pattern.\n\nStart with Cube setting. Check the centers first. White stays on top, green in front and red on the right. In the original run, the repair turned the top center green."
    },
    "w": 320,
    "name": "Start here"
@@ -35,7 +35,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Twist card - GLM picks a card and copies its sequence, end map and reversed map",
+   "name": "Choose a turn sequence",
    "sizes": {
     "system": 150
    }
@@ -49,7 +49,7 @@
     "sep": "\n\nTWIST CARD (the card - its sequence, its turns in words, its code-simulated end map and its reversed-order map; its exact wording must reach the brief writer):\n\n"
    },
    "w": 200,
-   "name": "Join Setting + twist card"
+   "name": "Setting and turns"
   },
   {
    "id": "stylist",
@@ -63,7 +63,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Cube brief - GLM hands the painter the sequence and the full turn law, never the end map",
+   "name": "Write the image prompt",
    "sizes": {
     "system": 150
    }
@@ -79,7 +79,7 @@
     "variations": "1"
    },
    "w": 280,
-   "name": "Cube - Muse simulates the turns itself under the law and draws the end state"
+   "name": "Draw the cube"
   },
   {
    "id": "surveyor",
@@ -93,7 +93,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Cube read - Gemini reports the three sticker grids, blind",
+   "name": "Read the stickers",
    "sizes": {
     "system": 150
    }
@@ -107,7 +107,7 @@
     "sep": "\n\nCUBE READ (a blind reader reported only the stickers actually drawn - the three faces as colour grids in the card's orientation; it never saw the twist card):\n\n"
    },
    "w": 200,
-   "name": "Join Twist card + cube read"
+   "name": "Plan and observations"
   },
   {
    "id": "checker",
@@ -121,7 +121,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Twist audit - GLM scores the grids against the end map, the centres and the reversed map",
+   "name": "Check the first reading",
    "sizes": {
     "system": 150
    }
@@ -135,7 +135,7 @@
     "sep": "\n\nTWIST AUDIT (a GLM auditor scored the blind grids against the twist card - faces matched, centres kept or moved, reversed-order match or not):\n\n"
    },
    "w": 200,
-   "name": "Join Card, cube read + twist audit"
+   "name": "Findings and review"
   },
   {
    "id": "audit",
@@ -149,7 +149,7 @@
     "options": "twist true\nstickers drifted\nscheme wrong\nsequence reversed\nunreadable"
    },
    "w": 280,
-   "name": "Twist true - audited",
+   "name": "Rate the first attempt",
    "sizes": {
     "question": 130
    }
@@ -166,7 +166,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Edit notes - GLM turns a convicted cube into a face-by-face repaint demand",
+   "name": "Write repair instructions",
    "sizes": {
     "system": 150
    }
@@ -181,7 +181,7 @@
     "size": "auto"
    },
    "w": 280,
-   "name": "Corrected cube - Muse Edit repaints the convicted stickers only"
+   "name": "Revise the cube"
   },
   {
    "id": "surveyor2",
@@ -195,7 +195,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Re-read - Gemini reports the corrected cube's three grids, blind",
+   "name": "Read the revised cube",
    "sizes": {
     "system": 150
    }
@@ -209,7 +209,7 @@
     "sep": "\n\nCUBE READ (a blind reader reported only the stickers actually drawn in the corrected cube - the three faces as colour grids in the card's orientation; it never saw the twist card):\n\n"
    },
    "w": 200,
-   "name": "Join Twist card + re-read"
+   "name": "Plan and new reading"
   },
   {
    "id": "checker2",
@@ -223,7 +223,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Twist re-audit - GLM re-scores the corrected cube against the same card",
+   "name": "Check the second reading",
    "sizes": {
     "system": 150
    }

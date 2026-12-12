@@ -1,33 +1,30 @@
 #!/usr/bin/env python3
-"""Offline mock-run validation for twist-check (closed loop). No network, no spend.
-The cube states are verified in code from the director's own prompt: four
-cards, each card's ENDMAP and REVERSED map re-simulated from its SEQUENCE
-by a facelet model that must first pass the group identities
-(R^4 = U^4 = (R U R' U')^6 = identity, R U != U R, centres invariant).
-The auditor's classification (TWIST TRUE / STICKERS DRIFTED / SCHEME WRONG /
-SEQUENCE REVERSED / UNREADABLE) is exercised on canned reads, including the
-signature splits: a read that is exactly the reversed-order end state scores
-SEQUENCE REVERSED - a verdict no commutative flow can return; a moved centre
-scores SCHEME WRONG even at a kept sequence. Canned round 1: SEXY read back
-with one drifted sticker, so the gated editor must demand the face-by-face
-repaint; round 2 reads exactly and re-audits TWIST TRUE. The painter brief
-is asserted blind to the answer: it carries the sequence and the law, never
-the card's end map."""
+"""Verify the four turn cards and both outcomes of the first comparison offline.
+
+Run python3 validate_twist.py with nanoodle-py checked out beside this repo,
+or set NANOODLE_PY to the checkout. The card simulator and verdict checks
+do not use models. The two mock runs exercise the real graph, including the
+separate rating and second image when the first reading already matches.
+"""
 import json
 import os
 import re
 import sys
-sys.path.insert(0, "nanoodle-py/src")
-sys.path.insert(0, "nanoodle-py")
-sys.path.insert(0, os.path.expanduser("~/workspace/nanoodle-dev/nanoodle-py/src"))
-sys.path.insert(0, os.path.expanduser("~/workspace/nanoodle-dev/nanoodle-py"))
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+SDK = Path(os.environ.get("NANOODLE_PY", HERE.parent / "nanoodle-py")).expanduser()
+sys.path[:0] = [str(SDK), str(SDK / "src")]
+
 from tests.harness import MockNanoGPT, chat_response, image_response
 from nanoodle import Workflow
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-GRAPH_PATH = os.path.join(HERE, "graphs/twist-check.noodle-graph.json")
-GRAPH = json.load(open(GRAPH_PATH))
+GRAPH_PATH = str(HERE / "graphs/twist-check.noodle-graph.json")
+GRAPH = json.loads(Path(GRAPH_PATH).read_text())
 NODES = {n["id"]: n for n in GRAPH["nodes"]}
+assert NODES["audit"]["fields"]["mode"] == "choose"
+assert not any(link["from"]["node"] == "audit" for link in GRAPH["links"])
+assert {link["from"]["node"] for link in GRAPH["links"] if link["to"]["node"] == "editor"} == {"j2"}
 DIRECTOR_SYS = NODES["director"]["fields"]["system"]
 
 FACES = {(0, 1, 0): "white", (0, -1, 0): "yellow", (0, 0, 1): "green",
@@ -215,66 +212,73 @@ CHECK2 = "\n".join([
 PNG = ("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk"
        "+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==")
 
-mock = MockNanoGPT().start()
-try:
-    mock.script("POST", "/api/v1/chat/completions", [
-        chat_response(CARD), chat_response(BRIEF), chat_response(READ1),
-        chat_response(CHECK1), chat_response(NOTES),
-        chat_response(READ2), chat_response(CHECK2),
-    ])
-    mock.script("POST", "/v1/images/generations", [
-        image_response(b64_list=[PNG]), image_response(b64_list=[PNG])])
-    def decision(probs):
-        return {"status": 200, "json": {"answers": {"answer": {
-            "type": "choice", "choice": max(probs, key=probs.get), "probabilities": probs}},
-            "usage": {"input_tokens": 40, "output_tokens": 0, "cost": 0.00001}}}
-    mock.script("POST", "/api/v1/decisions", [
-        decision({"twist true": 0.06, "stickers drifted": 0.7, "scheme wrong": 0.1,
-                  "sequence reversed": 0.08, "unreadable": 0.06}),
-    ])
-    wf = Workflow.load(GRAPH_PATH, base_url=mock.base_url, api_key="<redacted>")
-    assert not wf.warnings, wf.warnings
-    result = wf.run({})
-    for nid, run in result.nodes.items():
-        print(f"  node {nid:12s} status={run.status} cost={run.cost_usd}")
-    assert not result.errors, result.errors
-    chats = mock.requests_to("/api/v1/chat/completions")
-    assert len(chats) == 7, len(chats)
-    models = [r.json["model"] for r in chats]
-    assert models == ["z-ai/glm-5.3-flash", "z-ai/glm-5.3-flash",
-                      "google/gemini-3.8-flash",
-                      "z-ai/glm-5.3-flash", "z-ai/glm-5.3-flash",
-                      "google/gemini-3.8-flash",
-                      "z-ai/glm-5.3-flash"], models
-    cm0 = str(chats[1].json)
-    assert "TWIST CARD" in cm0 and "SEXY" in cm0, cm0[:600]
-    pp = str(mock.requests_to("/v1/images/generations")[0].json)
-    assert "R U R' U'" in pp and "do not commute" in pp, "painter prompt must carry the sequence and the law"
-    assert EL["TOP"] not in pp and "ENDMAP" not in pp and "REVERSED:" not in pp, "painter prompt must NOT carry the card's end map"
-    rd = str(chats[2].json)
-    assert PNG[:40] in rd, "blind reader must carry the picture"
-    assert "TWIST CARD" not in rd and EL["TOP"] not in rd, "reader must be blind to the card"
-    cm = str(chats[3].json)
-    assert "CUBE READ" in cm or "FRONT:" in cm, cm[:1500]
-    ed = str(chats[4].json)
-    assert "STICKERS DRIFTED" in ed, ed[:1200]
-    assert result.nodes["editor"].out["text"] == NOTES, "drifted audit must reach the editor"
-    gens = mock.requests_to("/v1/images/generations")
-    assert len(gens) == 2, len(gens)
-    assert gens[0].json["model"] == "meta/muse-image/text-to-image"
-    assert gens[1].json.get("model") == "meta/muse-image/edit", gens[1].json.get("model")
-    ep = str(gens[1].json)
-    assert EL["TOP"] in ep and PNG[:40] in ep, "edit must carry the face-by-face notes and the round-1 picture"
-    dec = mock.requests_to("/api/v1/decisions")
-    assert len(dec) == 1
-    q = dec[0].json["questions"]["answer"]
-    assert q["type"] == "choice" and list(q["criteria"]) == [
-        "twist true", "stickers drifted", "scheme wrong",
-        "sequence reversed", "unreadable"], q
-    assert result.nodes["audit"].out["text"] == "stickers drifted"
-    assert "VERDICT: STICKERS DRIFTED" in result.nodes["checker"].out["text"]
-    assert "VERDICT: TWIST TRUE" in result.nodes["checker2"].out["text"]
-    print("outputs:", list(result.outputs))
-    print("MOCK RUN OK: card (SEXY R U R' U', menu re-verified in code against the cube group) -> blind brief (sequence + law only, end map withheld) -> drawn cube -> blind grid read -> twist audit (STICKERS DRIFTED, 26 of 27, centres kept, not reversed) -> gated editor face-by-face repaint -> Muse Edit -> blind re-read -> re-audit (TWIST TRUE), verdict kept as side output")
-finally:
-    mock.stop()
+COPY = next(line for line in NODES["editor"]["fields"]["system"].splitlines()
+            if line.startswith("Reproduce this cube exactly"))
+
+for first_read, first_check, instructions, verdict in [
+    (READ1, CHECK1, NOTES, "stickers drifted"),
+    (READ2, CHECK2, COPY, "twist true"),
+]:
+    mock = MockNanoGPT().start()
+    try:
+        mock.script("POST", "/api/v1/chat/completions", [
+            chat_response(CARD), chat_response(BRIEF), chat_response(first_read),
+            chat_response(first_check), chat_response(instructions),
+            chat_response(READ2), chat_response(CHECK2),
+        ])
+        mock.script("POST", "/v1/images/generations", [
+            image_response(b64_list=[PNG]), image_response(b64_list=[PNG])])
+        def decision(probs):
+            return {"status": 200, "json": {"answers": {"answer": {
+                "type": "choice", "choice": max(probs, key=probs.get), "probabilities": probs}},
+                "usage": {"input_tokens": 40, "output_tokens": 0, "cost": 0.00001}}}
+        mock.script("POST", "/api/v1/decisions", [
+            decision({"twist true": 0.7 if verdict == "twist true" else 0.06,
+                      "stickers drifted": 0.7 if verdict == "stickers drifted" else 0.06, "scheme wrong": 0.1,
+                      "sequence reversed": 0.08, "unreadable": 0.06}),
+        ])
+        wf = Workflow.load(GRAPH_PATH, base_url=mock.base_url, api_key="<redacted>")
+        assert not wf.warnings, wf.warnings
+        result = wf.run({})
+        for nid, run in result.nodes.items():
+            print(f"  node {nid:12s} status={run.status} cost={run.cost_usd}")
+        assert not result.errors, result.errors
+        chats = mock.requests_to("/api/v1/chat/completions")
+        assert len(chats) == 7, len(chats)
+        models = [r.json["model"] for r in chats]
+        assert models == ["z-ai/glm-5.3-flash", "z-ai/glm-5.3-flash",
+                          "google/gemini-3.8-flash",
+                          "z-ai/glm-5.3-flash", "z-ai/glm-5.3-flash",
+                          "google/gemini-3.8-flash",
+                          "z-ai/glm-5.3-flash"], models
+        cm0 = str(chats[1].json)
+        assert "TWIST CARD" in cm0 and "SEXY" in cm0, cm0[:600]
+        pp = str(mock.requests_to("/v1/images/generations")[0].json)
+        assert "R U R' U'" in pp and "do not commute" in pp, "painter prompt must carry the sequence and the law"
+        assert EL["TOP"] not in pp and "ENDMAP" not in pp and "REVERSED:" not in pp, "painter prompt must NOT carry the card's end map"
+        rd = str(chats[2].json)
+        assert PNG[:40] in rd, "blind reader must carry the picture"
+        assert "TWIST CARD" not in rd and EL["TOP"] not in rd, "reader must be blind to the card"
+        cm = str(chats[3].json)
+        assert "CUBE READ" in cm or "FRONT:" in cm, cm[:1500]
+        ed = str(chats[4].json)
+        assert first_check in chats[4].json["messages"][-1]["content"], ed[:1200]
+        assert result.nodes["editor"].out["text"] == instructions, "first comparison must reach the editor"
+        gens = mock.requests_to("/v1/images/generations")
+        assert len(gens) == 2, len(gens)
+        assert gens[0].json["model"] == "meta/muse-image/text-to-image"
+        assert gens[1].json.get("model") == "meta/muse-image/edit", gens[1].json.get("model")
+        ep = str(gens[1].json)
+        assert instructions in ep and PNG[:40] in ep, "edit must carry the instructions and the first picture"
+        dec = mock.requests_to("/api/v1/decisions")
+        assert len(dec) == 1
+        q = dec[0].json["questions"]["answer"]
+        assert q["type"] == "choice" and list(q["criteria"]) == [
+            "twist true", "stickers drifted", "scheme wrong",
+            "sequence reversed", "unreadable"], q
+        assert result.nodes["audit"].out["text"] == verdict
+        assert first_check in result.nodes["checker"].out["text"]
+        assert "VERDICT: TWIST TRUE" in result.nodes["checker2"].out["text"]
+        print(f"Mock run passed. First verdict {verdict}. The edit and second check both ran.")
+    finally:
+        mock.stop()

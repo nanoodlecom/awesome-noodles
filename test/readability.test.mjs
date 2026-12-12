@@ -14,6 +14,7 @@ test('every guide leads to an editable input, the next step and a result check',
     assert.equal(new Set(steps.map(n => n.name)).size, steps.length, e.slug + ' has ambiguous step names');
     for (const n of steps) {
       assert(n.name?.trim() && Number.isFinite(n.x) && Number.isFinite(n.y), e.slug + ' unnamed or unplaced ' + n.id);
+      assert(n.name.length <= 60, e.slug + ' step exceeds the editor’s 60-character name limit: ' + n.id);
       assert(e.graph.links.some(l => l.from.node === n.id || l.to.node === n.id), e.slug + ' isolated ' + n.id);
     }
     assert(e.graph.links.some(l => l.from.node === e.first.nodeId), e.slug + ' first edit is unused');

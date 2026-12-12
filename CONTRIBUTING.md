@@ -4,7 +4,7 @@
 
 Build it in [Nanoodle](https://nanoodle.com/). Use **Save** and put the downloaded graph in `graphs/<slug>.noodle-graph.json`. Use lowercase letters, numbers and hyphens in the slug. Give every text input a useful starting value. Check the blank state for each upload. Keep node IDs stable so existing scripts can still supply inputs by ID.
 
-Leave enough room for the editor’s controls on a narrow screen. Add a comment named **Start here** beside the first input. The recipe generator fills it from the catalog. Put any custom instructions in a separate comment. Keep longer observations, model settings, dates and measured costs in `graphs/<slug>.NOTE.txt`. The recipe will link to it.
+Give each step a short, distinct name like **Read the stickers**. The editor accepts up to 60 characters. Put directions in the prompt or a comment. Leave enough room for the editor’s controls on a narrow screen. Add a comment named **Start here** beside the first input. The recipe generator fills it from the catalog. Put any custom instructions in a separate comment. Keep longer observations, model settings, dates and measured costs in `graphs/<slug>.NOTE.txt`. The recipe will link to it.
 
 Check the full prompt under **Read text**, including any instructions between
 the two inputs in a Join. Keep the speaker, subject and goal consistent with
