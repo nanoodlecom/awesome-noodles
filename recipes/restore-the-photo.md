@@ -12,22 +12,38 @@ Repair a scan, then compare the repaired face with the original.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
 | Damaged photo | Your image, e.g. `damaged-photo.jpg` | `photo.image` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 6 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Damaged photo | Supply a picture | — |
+| 2. Damage survey | Read a picture | 1 |
+| 3. Repair the photo | Edit a picture | 1 |
+| 4. Enlarge the repair | Edit a picture | 3 |
+| 5. Identity guard + repair ledger | Write a response | 1, 4, 2 |
+| 6. Guide — your restored photo | Write a response | 5 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Damage survey | `google/gemini-3.1-flash-lite` |
-| Repair the photo | `bytedance/seedream-v5.5/edit` |
-| Enlarge the repair | `pruna-ai/p-image/upscale` |
-| Identity guard + repair ledger | `google/gemini-3.1-flash-lite` |
-| Guide — your restored photo | `z-ai/glm-4.6` |
+| 2. Damage survey | `google/gemini-3.1-flash-lite` |
+| 3. Repair the photo | `bytedance/seedream-v5.5/edit` |
+| 4. Enlarge the repair | `pruna-ai/p-image/upscale` |
+| 5. Identity guard + repair ledger | `google/gemini-3.1-flash-lite` |
+| 6. Guide — your restored photo | `z-ai/glm-4.6` |
 
 </details>
 

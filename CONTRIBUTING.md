@@ -6,6 +6,11 @@ Build it in [Nanoodle](https://nanoodle.com/). Use **Save** and put the download
 
 Leave enough room for the editor’s controls on a narrow screen. Add a comment named **Start here** beside the first input. The recipe generator fills it from the catalog. Put any custom instructions in a separate comment. Keep longer observations, model settings, dates and measured costs in `graphs/<slug>.NOTE.txt`. The recipe will link to it.
 
+Check the full prompt under **Read text**, including any instructions between
+the two inputs in a Join. Keep the speaker, subject and goal consistent with
+the example. Try different inputs to catch an instruction that assumes a
+particular person or project.
+
 ## 2. Add the task to the catalog
 
 Add the slug under the most relevant heading in [catalog.json](catalog.json). Use the ID of an editable, unwired input for `first`. Give the reader a specific change to try in `edit` and an observable test in `check`. Add `caution` for any extra constraint. Only add `"guide": true` if there’s a saved result under the same slug on the site. Keep the title, task, instructions and check in sync with the matching editor card.
@@ -33,6 +38,11 @@ For an edit that runs entirely on the device, see [Join two shots](recipes/join-
 npm run recipes
 npm test
 ```
+
+Check **How the steps connect** against the numbered menu in the editor.
+Use **Connections** to follow each branch. In a Join, input a comes before b.
+The preview shows the beginning of each text input on one line. The graph
+keeps the full text.
 
 Commit the generated README, recipe and recipes index with the graph and catalog. Tests check every row, decode the portable links, compare each graph and check the instructions for stale commands.
 

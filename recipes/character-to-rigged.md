@@ -12,22 +12,41 @@ Turn a character brief into a picture and a 3D model with a skeleton.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Character brief | Sample text included | `brief.text` |
-| Rig-ready reference rules | Sample text included | `style.text` |
+| Character brief | A cheerful robot gardener with a round watering-can belly, brass trowel hands, a wide sun hat and big… | `brief.text` |
+| Rig-ready reference rules | Full-body character reference, the character standing in a strict T-pose with both arms stretched straight… | `style.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 7 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Character brief | Supply text | — |
+| 2. Rig-ready reference rules | Supply text | — |
+| 3. Design the character | Write a response | 1 |
+| 4. Pose and appearance | Join text | 3, 2 |
+| 5. Draw the character | Make a picture | 4 |
+| 6. Build a 3D model | Build a 3D model | 5 |
+| 7. Add a skeleton | Rig a character | 6 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Design the character | `z-ai/glm-5.3-flash` |
-| Draw the character | `nano-banana` |
-| Build a 3D model | `tripo3d/v2.5` |
-| Add a skeleton | `hyper3d/rigging` |
+| 3. Design the character | `z-ai/glm-5.3-flash` |
+| 5. Draw the character | `nano-banana` |
+| 6. Build a 3D model | `tripo3d/v2.5` |
+| 7. Add a skeleton | `hyper3d/rigging` |
 
 </details>
 

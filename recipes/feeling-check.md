@@ -12,30 +12,64 @@ Voice an announcement and ask listeners what emotion survives delivery.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Announcement setting | Sample text included | `setting.text` |
-| Listening instructions | Sample text included | `ask.text` |
+| Announcement setting | A short spoken public announcement for a community noticeboard: one plain, factual bulletin sentence with no… | `setting.text` |
+| Listening instructions | Listen to this short spoken announcement and report the feeling you hear in the voice. | `ask.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 22 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Announcement setting | Supply text | — |
+| 2. Listening instructions | Supply text | — |
+| 3. Choose a feeling | Write a response | 1 |
+| 4. Setting and delivery | Join text | 1, 3 |
+| 5. Write the line | Write a response | 4 |
+| 6. Perform the line | Read aloud | 5 |
+| 7. Transcribe take one | Transcribe audio | 6 |
+| 8. Listen for emotion | Write a response | 2, 6 |
+| 9. Script and transcript | Join text | 5, 7 |
+| 10. Add listening notes | Join text | 9, 8 |
+| 11. Plan and first report | Join text | 3, 10 |
+| 12. Compare tone and wording | Write a response | 11 |
+| 13. First review | Join text | 11, 12 |
+| 14. Rate take one | Choose a label | 13 |
+| 15. Revise the direction | Write a response | 13 |
+| 16. Perform it again | Read aloud | 15 |
+| 17. Transcribe take two | Transcribe audio | 16 |
+| 18. Listen to take two | Write a response | 2, 16 |
+| 19. Revised text and reading | Join text | 15, 17 |
+| 20. Add second listening notes | Join text | 19, 18 |
+| 21. Plan and second report | Join text | 3, 20 |
+| 22. Compare take two | Write a response | 21 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Choose a feeling | `z-ai/glm-5.3-flash` |
-| Write the line | `z-ai/glm-5.3-flash` |
-| Perform the line | `Elevenlabs-V3` |
-| Transcribe take one | `whisper-1` |
-| Listen for emotion | `qwen/qwen3.8-omni-flash` |
-| Compare tone and wording | `z-ai/glm-5.3-flash` |
-| Rate take one | `perplexity/pplx-decider-v1.2` |
-| Revise the direction | `z-ai/glm-5.3-flash` |
-| Perform it again | `Elevenlabs-V3` |
-| Transcribe take two | `whisper-1` |
-| Listen to take two | `qwen/qwen3.8-omni-flash` |
-| Compare take two | `z-ai/glm-5.3-flash` |
+| 3. Choose a feeling | `z-ai/glm-5.3-flash` |
+| 5. Write the line | `z-ai/glm-5.3-flash` |
+| 6. Perform the line | `Elevenlabs-V3` |
+| 7. Transcribe take one | `whisper-1` |
+| 8. Listen for emotion | `qwen/qwen3.8-omni-flash` |
+| 12. Compare tone and wording | `z-ai/glm-5.3-flash` |
+| 14. Rate take one | `perplexity/pplx-decider-v1.2` |
+| 15. Revise the direction | `z-ai/glm-5.3-flash` |
+| 16. Perform it again | `Elevenlabs-V3` |
+| 17. Transcribe take two | `whisper-1` |
+| 18. Listen to take two | `qwen/qwen3.8-omni-flash` |
+| 22. Compare take two | `z-ai/glm-5.3-flash` |
 
 </details>
 

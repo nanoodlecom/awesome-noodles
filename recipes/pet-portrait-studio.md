@@ -12,25 +12,48 @@ Turn a pet photo into a painting and compare the animal’s distinctive markings
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
 | Pet photo | Your image, e.g. `pet-photo.jpg` | `src.image` |
-| Portrait brief | Sample text included | `prefs.text` |
+| Portrait brief | A dignified formal portrait to hang over the fireplace: rich colour, painterly and flattering, but honest -… | `prefs.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 11 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Pet photo | Supply a picture | — |
+| 2. Portrait brief | Supply text | — |
+| 3. Describe the pet | Read a picture | 1 |
+| 4. Request and markings | Join text | 2, 3 |
+| 5. Choose a painting style | Write a response | 4 |
+| 6. Write the edit | Write a response | 5 |
+| 7. Paint the portrait | Edit a picture | 1, 6 |
+| 8. Rate the portrait | Choose a label | 3, 7 |
+| 9. Describe the painting | Read a picture | 7 |
+| 10. Before and after | Join text | 3, 9 |
+| 11. Compare the markings | Write a response | 10 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Describe the pet | `google/gemini-3.8-flash` |
-| Choose a painting style | `z-ai/glm-5.3-flash` |
-| Write the edit | `z-ai/glm-5.3-flash` |
-| Paint the portrait | `meta/muse-image/edit` |
-| Rate the portrait | `perplexity/pplx-decider-v1.2` |
-| Describe the painting | `google/gemini-3.8-flash` |
-| Compare the markings | `z-ai/glm-5.3-flash` |
+| 3. Describe the pet | `google/gemini-3.8-flash` |
+| 5. Choose a painting style | `z-ai/glm-5.3-flash` |
+| 6. Write the edit | `z-ai/glm-5.3-flash` |
+| 7. Paint the portrait | `meta/muse-image/edit` |
+| 8. Rate the portrait | `perplexity/pplx-decider-v1.2` |
+| 9. Describe the painting | `google/gemini-3.8-flash` |
+| 11. Compare the markings | `z-ai/glm-5.3-flash` |
 
 </details>
 

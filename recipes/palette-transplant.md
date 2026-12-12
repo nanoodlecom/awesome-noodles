@@ -12,25 +12,48 @@ Paint two scenes and carry the first scene’s colors into the second.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Source scene brief | Sample text included | `src.text` |
-| Target scene brief | Sample text included | `tgt.text` |
+| Source scene brief | An autumn maple forest at peak colour, photorealistic, wide view. A winding path through crimson and… | `src.text` |
+| Target scene brief | A small fishing harbour at dawn, photorealistic, wide view: three fishing boats tied to a wooden pier, a… | `tgt.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 11 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Source scene brief | Supply text | — |
+| 2. Target scene brief | Supply text | — |
+| 3. Draw the first scene | Make a picture | 1 |
+| 4. Read its colors | Read a picture | 3 |
+| 5. Colors and new scene | Join text | 4, 2 |
+| 6. Write the new prompt | Write a response | 5 |
+| 7. Paint the second scene | Make a picture | 6 |
+| 8. Read the new colors | Read a picture | 7 |
+| 9. Both palettes | Join text | 4, 8 |
+| 10. Compare the colors | Write a response | 9 |
+| 11. Rate the match | Choose a label | 9, 7 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Draw the first scene | `meta/muse-image/text-to-image` |
-| Read its colors | `google/gemini-3.8-flash` |
-| Write the new prompt | `z-ai/glm-5.3-flash` |
-| Paint the second scene | `meta/muse-image/text-to-image` |
-| Read the new colors | `google/gemini-3.8-flash` |
-| Compare the colors | `z-ai/glm-5.3-flash` |
-| Rate the match | `perplexity/pplx-decider-v1.2` |
+| 3. Draw the first scene | `meta/muse-image/text-to-image` |
+| 4. Read its colors | `google/gemini-3.8-flash` |
+| 6. Write the new prompt | `z-ai/glm-5.3-flash` |
+| 7. Paint the second scene | `meta/muse-image/text-to-image` |
+| 8. Read the new colors | `google/gemini-3.8-flash` |
+| 10. Compare the colors | `z-ai/glm-5.3-flash` |
+| 11. Rate the match | `perplexity/pplx-decider-v1.2` |
 
 </details>
 

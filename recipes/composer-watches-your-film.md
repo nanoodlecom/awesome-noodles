@@ -12,26 +12,45 @@ Compare music written from sampled frames with music written from text alone.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Shot | Sample text included | `shot.text` |
-| Task for the composer | Sample text included | `ask.text` |
-| Music brief without pictures | Sample text included | `blind-text.text` |
+| Shot | Night on a perfectly still mountain lake, deep blue darkness, stars reflected in the water. A single small… | `shot.text` |
+| Task for the composer | Score this 10-second clip. | `ask.text` |
+| Music brief without pictures | An instrumental film score cue, exactly 10 seconds long, no vocals, for this scene: night on a still… | `blind-text.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 10 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Shot | Supply text | — |
+| 2. Task for the composer | Supply text | — |
+| 3. Music brief without pictures | Supply text | — |
+| 4. Make a silent clip | Make a video | 1 |
+| 5. Compose from text only | Make music | 3 |
+| 6. 10 frames, one per second | Take stills | 4 |
+| 7. Film with the text-only score | Add a soundtrack | 4, 5 |
+| 8. Describe music for the clip | Write a response | 2, 6 |
+| 9. Compose from the pictures | Make music | 8 |
+| 10. Film with the fitted score | Add a soundtrack | 4, 9 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Make a silent clip | `minimax/h3-max-turbo` |
-| Compose from text only | `elevenlabs/music` |
-| 10 frames, one per second | `vframes` |
-| Film with the text-only score | `soundtrack` |
-| Describe music for the clip | `elorian/glimpse` |
-| Compose from the pictures | `elevenlabs/music` |
-| Film with the fitted score | `soundtrack` |
+| 4. Make a silent clip | `minimax/h3-max-turbo` |
+| 5. Compose from text only | `elevenlabs/music` |
+| 8. Describe music for the clip | `elorian/glimpse` |
+| 9. Compose from the pictures | `elevenlabs/music` |
 
 </details>
 

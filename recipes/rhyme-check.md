@@ -12,27 +12,56 @@ Write a four-line poem, perform it and compare the rhyme pattern with the plan.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Poem setting | Sample text included | `setting.text` |
+| Poem setting | A four-line spoken poem for a children's poetry corner, about a lighthouse keeper's cat who watches the… | `setting.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 17 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Poem setting | Supply text | — |
+| 2. Choose a rhyme scheme | Write a response | 1 |
+| 3. Setting and verse form | Join text | 1, 2 |
+| 4. Write four lines | Write a response | 3 |
+| 5. Read the poem | Read aloud | 4 |
+| 6. Transcribe take one | Transcribe audio | 5 |
+| 7. Poem and transcript | Join text | 4, 6 |
+| 8. Plan and first report | Join text | 2, 7 |
+| 9. Check the rhyme scheme | Write a response | 8 |
+| 10. First review | Join text | 8, 9 |
+| 11. Rate take one | Choose a label | 10 |
+| 12. Revise the poem | Write a response | 10 |
+| 13. Read the revision | Read aloud | 12 |
+| 14. Transcribe take two | Transcribe audio | 13 |
+| 15. New poem and transcript | Join text | 12, 14 |
+| 16. Plan and second report | Join text | 2, 15 |
+| 17. Check the revision | Write a response | 16 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Choose a rhyme scheme | `z-ai/glm-5.3-flash` |
-| Write four lines | `z-ai/glm-5.3-flash` |
-| Read the poem | `Minimax-Speech-2.8-HD` |
-| Transcribe take one | `whisper-1` |
-| Check the rhyme scheme | `z-ai/glm-5.3-flash` |
-| Rate take one | `perplexity/pplx-decider-v1.2` |
-| Revise the poem | `z-ai/glm-5.3-flash` |
-| Read the revision | `Minimax-Speech-2.8-HD` |
-| Transcribe take two | `whisper-1` |
-| Check the revision | `z-ai/glm-5.3-flash` |
+| 2. Choose a rhyme scheme | `z-ai/glm-5.3-flash` |
+| 4. Write four lines | `z-ai/glm-5.3-flash` |
+| 5. Read the poem | `Minimax-Speech-2.8-HD` |
+| 6. Transcribe take one | `whisper-1` |
+| 9. Check the rhyme scheme | `z-ai/glm-5.3-flash` |
+| 11. Rate take one | `perplexity/pplx-decider-v1.2` |
+| 12. Revise the poem | `z-ai/glm-5.3-flash` |
+| 13. Read the revision | `Minimax-Speech-2.8-HD` |
+| 14. Transcribe take two | `whisper-1` |
+| 17. Check the revision | `z-ai/glm-5.3-flash` |
 
 </details>
 

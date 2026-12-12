@@ -12,33 +12,68 @@ Print color names in conflicting inks and ask readers to report each independent
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Poster backdrop setting | Sample text included | `setting.text` |
-| First impression prompt | Sample text included | `ask.text` |
-| Shape reading prompt | Sample text included | `askL.text` |
-| Revised image prompt | Sample text included | `ask2.text` |
-| Revised shape prompt | Sample text included | `askL2.text` |
+| Poster backdrop setting | A plain flat backdrop for a square printed poster, evenly lit, empty: a smooth untextured off-white ground… | `setting.text` |
+| First impression prompt | Look at this poster. Report ONLY the words. For each of the six cells in reading order (1 top-left, 2… | `ask.text` |
+| Shape reading prompt | Look at this poster. Report ONLY the ink colours - the colour the letters themselves are printed in. IGNORE… | `askL.text` |
+| Revised image prompt | Look at this poster. Report ONLY the words. For each of the six cells in reading order (1 top-left, 2… | `ask2.text` |
+| Revised shape prompt | Look at this poster. Report ONLY the ink colours - the colour the letters themselves are printed in. IGNORE… | `askL2.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 23 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Poster backdrop setting | Supply text | — |
+| 2. First impression prompt | Supply text | — |
+| 3. Shape reading prompt | Supply text | — |
+| 4. Revised image prompt | Supply text | — |
+| 5. Revised shape prompt | Supply text | — |
+| 6. Choose words and inks | Write a response | 1 |
+| 7. Setting and plan | Join text | 1, 6 |
+| 8. Write the image prompt | Write a response | 7 |
+| 9. Print the words | Make a picture | 8 |
+| 10. Read only the words | Write a response | 9, 2 |
+| 11. Read only the inks | Write a response | 9, 3 |
+| 12. Plan and words | Join text | 6, 10 |
+| 13. Add the second reading | Join text | 12, 11 |
+| 14. Compare with the plan | Write a response | 13 |
+| 15. Findings and review | Join text | 13, 14 |
+| 16. Rate the first attempt | Choose a label | 15, 9 |
+| 17. Suggest corrections | Write a response | 15 |
+| 18. Revise the image | Edit a picture | 17, 9 |
+| 19. Read revised words | Write a response | 18, 4 |
+| 20. Read revised inks | Write a response | 18, 5 |
+| 21. Plan and new words | Join text | 6, 19 |
+| 22. Add new second reading | Join text | 21, 20 |
+| 23. Check the revision | Write a response | 22 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Choose words and inks | `z-ai/glm-5.3-flash` |
-| Write the image prompt | `z-ai/glm-5.3-flash` |
-| Print the words | `meta/muse-image/text-to-image` |
-| Read only the words | `google/gemini-3.8-flash` |
-| Read only the inks | `google/gemini-3.8-flash` |
-| Compare with the plan | `z-ai/glm-5.3-flash` |
-| Rate the first attempt | `perplexity/pplx-decider-v1.2` |
-| Suggest corrections | `z-ai/glm-5.3-flash` |
-| Revise the image | `meta/muse-image/edit` |
-| Read revised words | `google/gemini-3.8-flash` |
-| Read revised inks | `google/gemini-3.8-flash` |
-| Check the revision | `z-ai/glm-5.3-flash` |
+| 6. Choose words and inks | `z-ai/glm-5.3-flash` |
+| 8. Write the image prompt | `z-ai/glm-5.3-flash` |
+| 9. Print the words | `meta/muse-image/text-to-image` |
+| 10. Read only the words | `google/gemini-3.8-flash` |
+| 11. Read only the inks | `google/gemini-3.8-flash` |
+| 14. Compare with the plan | `z-ai/glm-5.3-flash` |
+| 16. Rate the first attempt | `perplexity/pplx-decider-v1.2` |
+| 17. Suggest corrections | `z-ai/glm-5.3-flash` |
+| 18. Revise the image | `meta/muse-image/edit` |
+| 19. Read revised words | `google/gemini-3.8-flash` |
+| 20. Read revised inks | `google/gemini-3.8-flash` |
+| 23. Check the revision | `z-ai/glm-5.3-flash` |
 
 </details>
 

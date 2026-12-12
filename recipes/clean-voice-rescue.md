@@ -12,25 +12,47 @@ Make a noisy market scene and compare transcripts before and after isolating the
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Filming brief | Sample text included | `brief.text` |
-| The line | Sample text included | `line.text` |
+| Filming brief | Handheld phone video, close-up of a cheerful baker in a striped apron at a busy farmers-market bread stall… | `brief.text` |
+| The line | Fresh sourdough, still warm from the oven - two loaves for five dollars, today only at stall twelve! | `line.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 11 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Filming brief | Supply text | — |
+| 2. The line | Supply text | — |
+| 3. Film the noisy take | Make a video | 1 |
+| 4. Extract the audio | Extract audio | 3 |
+| 5. Isolate the voice | Isolate a voice | 3 |
+| 6. Transcribe the original | Transcribe audio | 4 |
+| 7. Transcribe the clean take | Transcribe audio | 5 |
+| 8. Line and first transcript | Join text | 2, 6 |
+| 9. Add second transcript | Join text | 8, 7 |
+| 10. Compare the words | Write a response | 9 |
+| 11. Rate the change | Choose a label | 9 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Film the noisy take | `bytedance/seedance-2.5` |
-| Extract the audio | `extractaudio` |
-| Isolate the voice | `elevenlabs/audio-isolation` |
-| Transcribe the original | `whisper-1` |
-| Transcribe the clean take | `whisper-1` |
-| Compare the words | `z-ai/glm-5.3-flash` |
-| Rate the change | `perplexity/pplx-decider-v1.2` |
+| 3. Film the noisy take | `bytedance/seedance-2.5` |
+| 5. Isolate the voice | `elevenlabs/audio-isolation` |
+| 6. Transcribe the original | `whisper-1` |
+| 7. Transcribe the clean take | `whisper-1` |
+| 10. Compare the words | `z-ai/glm-5.3-flash` |
+| 11. Rate the change | `perplexity/pplx-decider-v1.2` |
 
 </details>
 

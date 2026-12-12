@@ -12,36 +12,74 @@ Design a dotted plate and test how much the number depends on color.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Plate setting | Sample text included | `setting.text` |
-| First review instructions | Sample text included | `ask.text` |
-| Second review instructions | Sample text included | `ask2.text` |
-| Greyscale instruction | Sample text included | `grayask.text` |
-| Grayscale review prompt | Sample text included | `gask.text` |
-| Grayscale follow-up prompt | Sample text included | `gask2.text` |
+| Plate setting | A colour-vision test plate on a plain off-white background, seen straight on: one large circle filled with… | `setting.text` |
+| First review instructions | Inspect the colour dot plate in the attached picture now, following your instructions exactly. | `ask.text` |
+| Second review instructions | Inspect the colour dot plate in the attached picture now, following your instructions exactly. | `ask2.text` |
+| Greyscale instruction | Convert this image into an exact greyscale version: the same picture with all colour removed, every dot,… | `grayask.text` |
+| Grayscale review prompt | Inspect the greyscale image in the attached picture now, following your instructions exactly. | `gask.text` |
+| Grayscale follow-up prompt | Inspect the greyscale image in the attached picture now, following your instructions exactly. | `gask2.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 26 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Plate setting | Supply text | — |
+| 2. First review instructions | Supply text | — |
+| 3. Second review instructions | Supply text | — |
+| 4. Greyscale instruction | Supply text | — |
+| 5. Grayscale review prompt | Supply text | — |
+| 6. Grayscale follow-up prompt | Supply text | — |
+| 7. Choose a hidden number | Write a response | 1 |
+| 8. Setting and plan | Join text | 1, 7 |
+| 9. Write the image prompt | Write a response | 8 |
+| 10. Draw the dots | Make a picture | 9 |
+| 11. Read in color | Write a response | 10, 2 |
+| 12. Remove the colors | Edit a picture | 10, 4 |
+| 13. Plan and observations | Join text | 7, 11 |
+| 14. Read in grayscale | Write a response | 12, 5 |
+| 15. Add grayscale reading | Join text | 13, 14 |
+| 16. Compare with the plan | Write a response | 15 |
+| 17. Findings and review | Join text | 15, 16 |
+| 18. Rate the first attempt | Choose a label | 17, 10 |
+| 19. Suggest corrections | Write a response | 17 |
+| 20. Revise the image | Edit a picture | 19, 10 |
+| 21. Read the color revision | Write a response | 20, 3 |
+| 22. Make revision grayscale | Edit a picture | 20, 4 |
+| 23. Plan and new reading | Join text | 7, 21 |
+| 24. Read the gray revision | Write a response | 22, 6 |
+| 25. Add new grayscale reading | Join text | 23, 24 |
+| 26. Check the revision | Write a response | 25 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Choose a hidden number | `z-ai/glm-5.3-flash` |
-| Write the image prompt | `z-ai/glm-5.3-flash` |
-| Draw the dots | `meta/muse-image/text-to-image` |
-| Read in color | `google/gemini-3.8-flash` |
-| Remove the colors | `meta/muse-image/edit` |
-| Read in grayscale | `google/gemini-3.8-flash` |
-| Compare with the plan | `z-ai/glm-5.3-flash` |
-| Rate the first attempt | `perplexity/pplx-decider-v1.2` |
-| Suggest corrections | `z-ai/glm-5.3-flash` |
-| Revise the image | `meta/muse-image/edit` |
-| Read the color revision | `google/gemini-3.8-flash` |
-| Make revision grayscale | `meta/muse-image/edit` |
-| Read the gray revision | `google/gemini-3.8-flash` |
-| Check the revision | `z-ai/glm-5.3-flash` |
+| 7. Choose a hidden number | `z-ai/glm-5.3-flash` |
+| 9. Write the image prompt | `z-ai/glm-5.3-flash` |
+| 10. Draw the dots | `meta/muse-image/text-to-image` |
+| 11. Read in color | `google/gemini-3.8-flash` |
+| 12. Remove the colors | `meta/muse-image/edit` |
+| 14. Read in grayscale | `google/gemini-3.8-flash` |
+| 16. Compare with the plan | `z-ai/glm-5.3-flash` |
+| 18. Rate the first attempt | `perplexity/pplx-decider-v1.2` |
+| 19. Suggest corrections | `z-ai/glm-5.3-flash` |
+| 20. Revise the image | `meta/muse-image/edit` |
+| 21. Read the color revision | `google/gemini-3.8-flash` |
+| 22. Make revision grayscale | `meta/muse-image/edit` |
+| 24. Read the gray revision | `google/gemini-3.8-flash` |
+| 26. Check the revision | `z-ai/glm-5.3-flash` |
 
 </details>
 

@@ -12,28 +12,54 @@ Score a scene, listen to the result and paint a second scene from the music.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Scene brief | Sample text included | `scene.text` |
-| Listening instructions | Sample text included | `ask.text` |
+| Scene brief | A small harbour town festival at golden hour, photorealistic, wide view. Colourful fishing boats with bright… | `scene.text` |
+| Listening instructions | Listen to this music and report only what you hear, then say what scene it could be the soundtrack to. | `ask.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 14 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Scene brief | Supply text | — |
+| 2. Listening instructions | Supply text | — |
+| 3. Draw the first scene | Make a picture | 1 |
+| 4. Plan the sound | Read a picture | 3 |
+| 5. Write a music prompt | Write a response | 4 |
+| 6. Compose the music | Make music | 5 |
+| 7. Describe the music | Write a response | 2, 6 |
+| 8. Write a new image prompt | Write a response | 7 |
+| 9. Plan and music reading | Join text | 4, 7 |
+| 10. Draw from the music | Make a picture | 8 |
+| 11. Describe the new picture | Read a picture | 10 |
+| 12. Add the new scene | Join text | 9, 11 |
+| 13. Compare the scenes | Write a response | 12 |
+| 14. Rate the match | Choose a label | 12, 3, 10 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Draw the first scene | `meta/muse-image/text-to-image` |
-| Plan the sound | `google/gemini-3.8-flash` |
-| Write a music prompt | `z-ai/glm-5.3-flash` |
-| Compose the music | `elevenlabs/music` |
-| Describe the music | `qwen/qwen3.8-omni-flash` |
-| Write a new image prompt | `z-ai/glm-5.3-flash` |
-| Draw from the music | `meta/muse-image/text-to-image` |
-| Describe the new picture | `google/gemini-3.8-flash` |
-| Compare the scenes | `z-ai/glm-5.3-flash` |
-| Rate the match | `perplexity/pplx-decider-v1.2` |
+| 3. Draw the first scene | `meta/muse-image/text-to-image` |
+| 4. Plan the sound | `google/gemini-3.8-flash` |
+| 5. Write a music prompt | `z-ai/glm-5.3-flash` |
+| 6. Compose the music | `elevenlabs/music` |
+| 7. Describe the music | `qwen/qwen3.8-omni-flash` |
+| 8. Write a new image prompt | `z-ai/glm-5.3-flash` |
+| 10. Draw from the music | `meta/muse-image/text-to-image` |
+| 11. Describe the new picture | `google/gemini-3.8-flash` |
+| 13. Compare the scenes | `z-ai/glm-5.3-flash` |
+| 14. Rate the match | `perplexity/pplx-decider-v1.2` |
 
 </details>
 

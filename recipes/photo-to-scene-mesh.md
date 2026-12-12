@@ -12,20 +12,34 @@ Estimate depth in a scene photo and turn the visible surfaces into a 3D mesh.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
 | Scene photo | Your image, e.g. `scene-photo.jpg` | `src.image` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 4 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Scene photo | Supply a picture | — |
+| 2. Describe the scene | Read a picture | 1 |
+| 3. Build the scene model | Build a 3D model | 1 |
+| 4. Write a viewing guide | Write a response | 2 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Describe the scene | `google/gemini-3.8-flash` |
-| Build the scene model | `microsoft/moge-3` |
-| Write a viewing guide | `z-ai/glm-5.3-flash` |
+| 2. Describe the scene | `google/gemini-3.8-flash` |
+| 3. Build the scene model | `microsoft/moge-3` |
+| 4. Write a viewing guide | `z-ai/glm-5.3-flash` |
 
 </details>
 

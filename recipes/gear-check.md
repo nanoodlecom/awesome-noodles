@@ -12,33 +12,68 @@ Draw two states of a set of gears and inspect how far each has turned.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Gear board setting | Sample text included | `setting.text` |
-| Start panel instructions | Sample text included | `ask.text` |
-| End panel instructions | Sample text included | `askL.text` |
-| Revised start panel prompt | Sample text included | `ask2.text` |
-| Revised end panel prompt | Sample text included | `askL2.text` |
+| Gear board setting | One gear board shown twice, side by side in a single wide picture: the same three meshing gears on the same… | `setting.text` |
+| Start panel instructions | Look at the LEFT panel of this two-panel picture only - ignore the right panel completely. Report exactly… | `ask.text` |
+| End panel instructions | Look at the RIGHT panel of this two-panel picture only - ignore the left panel completely. Report exactly… | `askL.text` |
+| Revised start panel prompt | Look at the LEFT panel of this two-panel picture only - ignore the right panel completely. Report exactly… | `ask2.text` |
+| Revised end panel prompt | Look at the RIGHT panel of this two-panel picture only - ignore the left panel completely. Report exactly… | `askL2.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 23 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Gear board setting | Supply text | — |
+| 2. Start panel instructions | Supply text | — |
+| 3. End panel instructions | Supply text | — |
+| 4. Revised start panel prompt | Supply text | — |
+| 5. Revised end panel prompt | Supply text | — |
+| 6. Choose the gear motion | Write a response | 1 |
+| 7. Setting and plan | Join text | 1, 6 |
+| 8. Write the image prompt | Write a response | 7 |
+| 9. Draw both states | Make a picture | 8 |
+| 10. Read the start positions | Write a response | 9, 2 |
+| 11. Read the end positions | Write a response | 9, 3 |
+| 12. Plan and start positions | Join text | 6, 10 |
+| 13. Add the second reading | Join text | 12, 11 |
+| 14. Compare with the plan | Write a response | 13 |
+| 15. Findings and review | Join text | 13, 14 |
+| 16. Rate the first attempt | Choose a label | 15, 9 |
+| 17. Suggest corrections | Write a response | 15 |
+| 18. Revise the image | Edit a picture | 17, 9 |
+| 19. Read new start positions | Write a response | 18, 4 |
+| 20. Read revised end positions | Write a response | 18, 5 |
+| 21. Plan and new start positions | Join text | 6, 19 |
+| 22. Add new second reading | Join text | 21, 20 |
+| 23. Check the revision | Write a response | 22 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Choose the gear motion | `z-ai/glm-5.3-flash` |
-| Write the image prompt | `z-ai/glm-5.3-flash` |
-| Draw both states | `meta/muse-image/text-to-image` |
-| Read the start positions | `google/gemini-3.8-flash` |
-| Read the end positions | `google/gemini-3.8-flash` |
-| Compare with the plan | `z-ai/glm-5.3-flash` |
-| Rate the first attempt | `perplexity/pplx-decider-v1.2` |
-| Suggest corrections | `z-ai/glm-5.3-flash` |
-| Revise the image | `meta/muse-image/edit` |
-| Read new start positions | `google/gemini-3.8-flash` |
-| Read revised end positions | `google/gemini-3.8-flash` |
-| Check the revision | `z-ai/glm-5.3-flash` |
+| 6. Choose the gear motion | `z-ai/glm-5.3-flash` |
+| 8. Write the image prompt | `z-ai/glm-5.3-flash` |
+| 9. Draw both states | `meta/muse-image/text-to-image` |
+| 10. Read the start positions | `google/gemini-3.8-flash` |
+| 11. Read the end positions | `google/gemini-3.8-flash` |
+| 14. Compare with the plan | `z-ai/glm-5.3-flash` |
+| 16. Rate the first attempt | `perplexity/pplx-decider-v1.2` |
+| 17. Suggest corrections | `z-ai/glm-5.3-flash` |
+| 18. Revise the image | `meta/muse-image/edit` |
+| 19. Read new start positions | `google/gemini-3.8-flash` |
+| 20. Read revised end positions | `google/gemini-3.8-flash` |
+| 23. Check the revision | `z-ai/glm-5.3-flash` |
 
 </details>
 

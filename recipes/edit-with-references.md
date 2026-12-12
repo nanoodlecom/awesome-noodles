@@ -12,25 +12,48 @@ Combine a portrait, outfit, accessory and companion in one picture.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
 | Main photo | Your image, e.g. `main-photo.jpg` | `main.image` |
 | Reference 1 · outfit | Your image, e.g. `reference-1-outfit.jpg` | `refjacket.image` |
 | Reference 2 · accessory | Your image, e.g. `reference-2-accessory.jpg` | `refshades.image` |
 | Reference 3 · companion | Your image, e.g. `reference-3-companion.jpg` | `refdog.image` |
-| How to use each photo | Sample text included | `instruction.text` |
+| How to use each photo | Picture 1 is the main photo. Keep the person in Picture 1 exactly as they are — same face, same long dark… | `instruction.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 11 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Main photo | Supply a picture | — |
+| 2. Reference 1 · outfit | Supply a picture | — |
+| 3. Reference 2 · accessory | Supply a picture | — |
+| 4. Reference 3 · companion | Supply a picture | — |
+| 5. How to use each photo | Supply text | — |
+| 6. List identifying details | Read a picture | 1 |
+| 7. Combine the photos | Edit a picture | 1, 2, 3, 4, 5 |
+| 8. Instructions and details | Join text | 5, 6 |
+| 9. Describe the result | Read a picture | 7 |
+| 10. Plan and observed details | Join text | 8, 9 |
+| 11. Verify the details | Write a response | 10 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| List identifying details | `google/gemini-3.8-flash` |
-| Combine the photos | `minimax-h3-image` |
-| Describe the result | `google/gemini-3.8-flash` |
-| Verify the details | `z-ai/glm-5.3-flash` |
+| 6. List identifying details | `google/gemini-3.8-flash` |
+| 7. Combine the photos | `minimax-h3-image` |
+| 9. Describe the result | `google/gemini-3.8-flash` |
+| 11. Verify the details | `z-ai/glm-5.3-flash` |
 
 </details>
 

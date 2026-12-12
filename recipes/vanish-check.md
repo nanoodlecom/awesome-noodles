@@ -12,33 +12,67 @@ Erase one object from a scene and look for signs that it was there.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Stage setting | Sample text included | `setting.text` |
-| First reading instructions | Sample text included | `ask.text` |
-| Second reading instructions | Sample text included | `ask2.text` |
-| Inventory instructions | Sample text included | `ask0.text` |
+| Stage setting | One still-life photograph of a polished dark mahogany table against a pale plaster wall, soft daylight… | `setting.text` |
+| First reading instructions | Read the emptied scene in the attached picture now, following your instructions exactly. | `ask.text` |
+| Second reading instructions | Read the emptied scene in the attached picture now, following your instructions exactly. | `ask2.text` |
+| Inventory instructions | Inventory the lit object and every trace it causes in the attached picture now, following your instructions… | `ask0.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 22 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Stage setting | Supply text | — |
+| 2. First reading instructions | Supply text | — |
+| 3. Second reading instructions | Supply text | — |
+| 4. Inventory instructions | Supply text | — |
+| 5. Pick the object to erase | Write a response | 1 |
+| 6. Setting and plan | Join text | 1, 5 |
+| 7. Write the image prompt | Write a response | 6 |
+| 8. Draw the still life | Make a picture | 7 |
+| 9. Look for traces | Write a response | 8, 4 |
+| 10. Plan and visible traces | Join text | 5, 9 |
+| 11. Plan the removal | Write a response | 10 |
+| 12. Erase the object | Edit a picture | 11, 8 |
+| 13. Look for leftover traces | Write a response | 2, 12 |
+| 14. Plan and observations | Join text | 5, 13 |
+| 15. Compare with the plan | Write a response | 14 |
+| 16. Findings and review | Join text | 14, 15 |
+| 17. Rate the first attempt | Choose a label | 16, 12 |
+| 18. Suggest corrections | Write a response | 16 |
+| 19. Revise the image | Edit a picture | 18, 12 |
+| 20. Read the revision | Write a response | 19, 3 |
+| 21. Plan and new reading | Join text | 5, 20 |
+| 22. Check the revision | Write a response | 21 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Pick the object to erase | `z-ai/glm-5.3-flash` |
-| Write the image prompt | `z-ai/glm-5.3-flash` |
-| Draw the still life | `meta/muse-image/text-to-image` |
-| Look for traces | `google/gemini-3.8-flash` |
-| Plan the removal | `z-ai/glm-5.3-flash` |
-| Erase the object | `meta/muse-image/edit` |
-| Look for leftover traces | `google/gemini-3.8-flash` |
-| Compare with the plan | `z-ai/glm-5.3-flash` |
-| Rate the first attempt | `perplexity/pplx-decider-v1.2` |
-| Suggest corrections | `z-ai/glm-5.3-flash` |
-| Revise the image | `meta/muse-image/edit` |
-| Read the revision | `google/gemini-3.8-flash` |
-| Check the revision | `z-ai/glm-5.3-flash` |
+| 5. Pick the object to erase | `z-ai/glm-5.3-flash` |
+| 7. Write the image prompt | `z-ai/glm-5.3-flash` |
+| 8. Draw the still life | `meta/muse-image/text-to-image` |
+| 9. Look for traces | `google/gemini-3.8-flash` |
+| 11. Plan the removal | `z-ai/glm-5.3-flash` |
+| 12. Erase the object | `meta/muse-image/edit` |
+| 13. Look for leftover traces | `google/gemini-3.8-flash` |
+| 15. Compare with the plan | `z-ai/glm-5.3-flash` |
+| 17. Rate the first attempt | `perplexity/pplx-decider-v1.2` |
+| 18. Suggest corrections | `z-ai/glm-5.3-flash` |
+| 19. Revise the image | `meta/muse-image/edit` |
+| 20. Read the revision | `google/gemini-3.8-flash` |
+| 22. Check the revision | `z-ai/glm-5.3-flash` |
 
 </details>
 

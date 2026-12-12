@@ -12,24 +12,46 @@ Cut out a product and put it into a scene you describe.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
 | Product photo | Your image, e.g. `product-photo.jpg` | `src.image` |
-| New scene | Sample text included | `scene.text` |
-| Placement brief | Sample text included | `brief.text` |
+| New scene | A sunlit alpine cafe terrace at golden hour: the product standing on a weathered wooden table, a small cup… | `scene.text` |
+| Placement brief | Place the cut-out subject from the input image into the scene described after the line break. The input… | `brief.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 10 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Product photo | Supply a picture | — |
+| 2. New scene | Supply text | — |
+| 3. Placement brief | Supply text | — |
+| 4. List product details | Read a picture | 1 |
+| 5. Remove the background | Edit a picture | 1 |
+| 6. Brief + scene | Join text | 3, 2 |
+| 7. Place the product | Edit a picture | 6, 5 |
+| 8. Read the product in context | Read a picture | 7 |
+| 9. Before and after | Join text | 4, 8 |
+| 10. Check the product details | Write a response | 9 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| List product details | `google/gemini-3.8-flash` |
-| Remove the background | `bria/rmbg-3` |
-| Place the product | `nano-banana-edit` |
-| Read the product in context | `google/gemini-3.8-flash` |
-| Check the product details | `z-ai/glm-5.3-flash` |
+| 4. List product details | `google/gemini-3.8-flash` |
+| 5. Remove the background | `bria/rmbg-3` |
+| 7. Place the product | `nano-banana-edit` |
+| 8. Read the product in context | `google/gemini-3.8-flash` |
+| 10. Check the product details | `z-ai/glm-5.3-flash` |
 
 </details>
 

@@ -12,33 +12,68 @@ Arrange cutout disks so an unwritten shape appears between them.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Backdrop setting | Sample text included | `setting.text` |
-| First impression prompt | Sample text included | `ask.text` |
-| Shape reading prompt | Sample text included | `askL.text` |
-| Revised image prompt | Sample text included | `ask2.text` |
-| Revised shape prompt | Sample text included | `askL2.text` |
+| Backdrop setting | A plain flat backdrop for a square optical-illusion diagram, evenly lit, empty: a smooth untextured ground… | `setting.text` |
+| First impression prompt | Glance at the diagram picture in the attached image now and report your first impression, following your… | `ask.text` |
+| Shape reading prompt | Inspect the diagram picture in the attached image now, disc by disc, following your instructions exactly. | `askL.text` |
+| Revised image prompt | Glance at the diagram picture in the attached image now and report your first impression, following your… | `ask2.text` |
+| Revised shape prompt | Inspect the diagram picture in the attached image now, disc by disc, following your instructions exactly. | `askL2.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 23 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Backdrop setting | Supply text | — |
+| 2. First impression prompt | Supply text | — |
+| 3. Shape reading prompt | Supply text | — |
+| 4. Revised image prompt | Supply text | — |
+| 5. Revised shape prompt | Supply text | — |
+| 6. Plan the missing shape | Write a response | 1 |
+| 7. Setting and plan | Join text | 1, 6 |
+| 8. Write the image prompt | Write a response | 7 |
+| 9. Draw the cutout disks | Make a picture | 8 |
+| 10. Describe the illusion | Write a response | 9, 2 |
+| 11. Inspect the cutouts | Write a response | 9, 3 |
+| 12. Plan and illusion | Join text | 6, 10 |
+| 13. Add the second reading | Join text | 12, 11 |
+| 14. Compare with the plan | Write a response | 13 |
+| 15. Findings and review | Join text | 13, 14 |
+| 16. Rate the first attempt | Choose a label | 15, 9 |
+| 17. Suggest corrections | Write a response | 15 |
+| 18. Revise the image | Edit a picture | 17, 9 |
+| 19. Recheck the illusion | Write a response | 18, 4 |
+| 20. Inspect revised cutouts | Write a response | 18, 5 |
+| 21. Plan and new illusion | Join text | 6, 19 |
+| 22. Add new second reading | Join text | 21, 20 |
+| 23. Check the revision | Write a response | 22 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Plan the missing shape | `z-ai/glm-5.3-flash` |
-| Write the image prompt | `z-ai/glm-5.3-flash` |
-| Draw the cutout disks | `meta/muse-image/text-to-image` |
-| Describe the illusion | `google/gemini-3.8-flash` |
-| Inspect the cutouts | `google/gemini-3.8-flash` |
-| Compare with the plan | `z-ai/glm-5.3-flash` |
-| Rate the first attempt | `perplexity/pplx-decider-v1.2` |
-| Suggest corrections | `z-ai/glm-5.3-flash` |
-| Revise the image | `meta/muse-image/edit` |
-| Recheck the illusion | `google/gemini-3.8-flash` |
-| Inspect revised cutouts | `google/gemini-3.8-flash` |
-| Check the revision | `z-ai/glm-5.3-flash` |
+| 6. Plan the missing shape | `z-ai/glm-5.3-flash` |
+| 8. Write the image prompt | `z-ai/glm-5.3-flash` |
+| 9. Draw the cutout disks | `meta/muse-image/text-to-image` |
+| 10. Describe the illusion | `google/gemini-3.8-flash` |
+| 11. Inspect the cutouts | `google/gemini-3.8-flash` |
+| 14. Compare with the plan | `z-ai/glm-5.3-flash` |
+| 16. Rate the first attempt | `perplexity/pplx-decider-v1.2` |
+| 17. Suggest corrections | `z-ai/glm-5.3-flash` |
+| 18. Revise the image | `meta/muse-image/edit` |
+| 19. Recheck the illusion | `google/gemini-3.8-flash` |
+| 20. Inspect revised cutouts | `google/gemini-3.8-flash` |
+| 23. Check the revision | `z-ai/glm-5.3-flash` |
 
 </details>
 

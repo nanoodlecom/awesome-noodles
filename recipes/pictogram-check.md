@@ -12,27 +12,54 @@ Illustrate a sign for a venue and see what a reader thinks it means.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Venue | Sample text included | `setting.text` |
+| Venue | A public venue photographed straight-on in even, bright light: one plain pale wall, empty and uncluttered,… | `setting.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 15 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Venue | Supply text | — |
+| 2. Choose a set of signs | Write a response | 1 |
+| 3. Setting and plan | Join text | 1, 2 |
+| 4. Write the image prompt | Write a response | 3 |
+| 5. Draw the wall of signs | Make a picture | 4 |
+| 6. Interpret the signs | Read a picture | 5 |
+| 7. Plan and observations | Join text | 2, 6 |
+| 8. Compare with the plan | Write a response | 7 |
+| 9. Findings and review | Join text | 7, 8 |
+| 10. Rate the first attempt | Choose a label | 9, 5 |
+| 11. Suggest corrections | Write a response | 9 |
+| 12. Revise the image | Edit a picture | 11, 5 |
+| 13. Read the revision | Read a picture | 12 |
+| 14. Plan and new reading | Join text | 2, 13 |
+| 15. Check the revision | Write a response | 14 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Choose a set of signs | `z-ai/glm-5.3-flash` |
-| Write the image prompt | `z-ai/glm-5.3-flash` |
-| Draw the wall of signs | `meta/muse-image/text-to-image` |
-| Interpret the signs | `google/gemini-3.8-flash` |
-| Compare with the plan | `z-ai/glm-5.3-flash` |
-| Rate the first attempt | `perplexity/pplx-decider-v1.2` |
-| Suggest corrections | `z-ai/glm-5.3-flash` |
-| Revise the image | `meta/muse-image/edit` |
-| Read the revision | `google/gemini-3.8-flash` |
-| Check the revision | `z-ai/glm-5.3-flash` |
+| 2. Choose a set of signs | `z-ai/glm-5.3-flash` |
+| 4. Write the image prompt | `z-ai/glm-5.3-flash` |
+| 5. Draw the wall of signs | `meta/muse-image/text-to-image` |
+| 6. Interpret the signs | `google/gemini-3.8-flash` |
+| 8. Compare with the plan | `z-ai/glm-5.3-flash` |
+| 10. Rate the first attempt | `perplexity/pplx-decider-v1.2` |
+| 11. Suggest corrections | `z-ai/glm-5.3-flash` |
+| 12. Revise the image | `meta/muse-image/edit` |
+| 13. Read the revision | `google/gemini-3.8-flash` |
+| 15. Check the revision | `z-ai/glm-5.3-flash` |
 
 </details>
 

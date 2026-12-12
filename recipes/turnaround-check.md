@@ -12,26 +12,52 @@ Show the same display from opposite sides and check which details should reverse
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Setting | Sample text included | `setting.text` |
+| Setting | A display shelf in a toy shop window: a long pale wooden shelf against a soft cream wall, bright even… | `setting.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 14 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Setting | Supply text | — |
+| 2. Plan the display | Write a response | 1 |
+| 3. Setting and display | Join text | 1, 2 |
+| 4. Predict the back view | Write a response | 2 |
+| 5. Describe the front | Write a response | 3 |
+| 6. Setting and prediction | Join text | 1, 4 |
+| 7. Draw the front view | Make a picture | 5 |
+| 8. Describe the back | Write a response | 6 |
+| 9. Draw the back view | Make a picture | 8 |
+| 10. Read the back view | Read a picture | 9 |
+| 11. Prediction and reading | Join text | 4, 10 |
+| 12. Compare the views | Write a response | 11 |
+| 13. Findings and review | Join text | 11, 12 |
+| 14. Rate the arrangement | Choose a label | 13, 9 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Plan the display | `z-ai/glm-5.3-flash` |
-| Predict the back view | `z-ai/glm-5.3-flash` |
-| Describe the front | `z-ai/glm-5.3-flash` |
-| Draw the front view | `meta/muse-image/text-to-image` |
-| Describe the back | `z-ai/glm-5.3-flash` |
-| Draw the back view | `meta/muse-image/text-to-image` |
-| Read the back view | `google/gemini-3.8-flash` |
-| Compare the views | `z-ai/glm-5.3-flash` |
-| Rate the arrangement | `perplexity/pplx-decider-v1.2` |
+| 2. Plan the display | `z-ai/glm-5.3-flash` |
+| 4. Predict the back view | `z-ai/glm-5.3-flash` |
+| 5. Describe the front | `z-ai/glm-5.3-flash` |
+| 7. Draw the front view | `meta/muse-image/text-to-image` |
+| 8. Describe the back | `z-ai/glm-5.3-flash` |
+| 9. Draw the back view | `meta/muse-image/text-to-image` |
+| 10. Read the back view | `google/gemini-3.8-flash` |
+| 12. Compare the views | `z-ai/glm-5.3-flash` |
+| 14. Rate the arrangement | `perplexity/pplx-decider-v1.2` |
 
 </details>
 

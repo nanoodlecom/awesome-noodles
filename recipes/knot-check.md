@@ -12,28 +12,56 @@ Draw a closed strand and compare the crossings with a knot diagram.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Strand setting | Sample text included | `setting.text` |
-| Tracing instructions | Sample text included | `ask.text` |
+| Strand setting | One single thick rope lying flat on a plain neutral studio background, seen directly from above, evenly lit,… | `setting.text` |
+| Tracing instructions | Trace the knot in the attached picture now, following your instructions exactly. | `ask.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 16 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Strand setting | Supply text | — |
+| 2. Tracing instructions | Supply text | — |
+| 3. Plan the rope crossings | Write a response | 1 |
+| 4. Setting and plan | Join text | 1, 3 |
+| 5. Write the image prompt | Write a response | 4 |
+| 6. Draw the knot | Make a picture | 5 |
+| 7. Follow the strand | Write a response | 6, 2 |
+| 8. Plan and observations | Join text | 3, 7 |
+| 9. Compare with the plan | Write a response | 8 |
+| 10. Findings and review | Join text | 8, 9 |
+| 11. Rate the first attempt | Choose a label | 10, 6 |
+| 12. Suggest corrections | Write a response | 10 |
+| 13. Revise the image | Edit a picture | 12, 6 |
+| 14. Read the revision | Write a response | 13, 2 |
+| 15. Plan and new reading | Join text | 3, 14 |
+| 16. Check the revision | Write a response | 15 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Plan the rope crossings | `z-ai/glm-5.3-flash` |
-| Write the image prompt | `z-ai/glm-5.3-flash` |
-| Draw the knot | `meta/muse-image/text-to-image` |
-| Follow the strand | `google/gemini-3.8-flash` |
-| Compare with the plan | `z-ai/glm-5.3-flash` |
-| Rate the first attempt | `perplexity/pplx-decider-v1.2` |
-| Suggest corrections | `z-ai/glm-5.3-flash` |
-| Revise the image | `meta/muse-image/edit` |
-| Read the revision | `google/gemini-3.8-flash` |
-| Check the revision | `z-ai/glm-5.3-flash` |
+| 3. Plan the rope crossings | `z-ai/glm-5.3-flash` |
+| 5. Write the image prompt | `z-ai/glm-5.3-flash` |
+| 6. Draw the knot | `meta/muse-image/text-to-image` |
+| 7. Follow the strand | `google/gemini-3.8-flash` |
+| 9. Compare with the plan | `z-ai/glm-5.3-flash` |
+| 11. Rate the first attempt | `perplexity/pplx-decider-v1.2` |
+| 12. Suggest corrections | `z-ai/glm-5.3-flash` |
+| 13. Revise the image | `meta/muse-image/edit` |
+| 14. Read the revision | `google/gemini-3.8-flash` |
+| 16. Check the revision | `z-ai/glm-5.3-flash` |
 
 </details>
 

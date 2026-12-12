@@ -12,26 +12,48 @@ Find face and hand defects, guide a targeted edit and upscale the result.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Watch for | Sample text included | `focus.text` |
+| Watch for | faces and hands first; also eyes, teeth, ears, hairlines, jewellery, glasses, and any text or logos | `focus.text` |
 | Portrait | Your image, e.g. `portrait.jpg` | `src.image` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 12 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Portrait | Supply a picture | — |
+| 2. Watch for | Supply text | — |
+| 3. Find face and hand issues | Read a picture | 1 |
+| 4. Focus and findings | Join text | 2, 3 |
+| 5. Plan the first edit | Write a response | 4 |
+| 6. Retouch the portrait | Edit a picture | 1, 5 |
+| 7. Inspect the first edit | Read a picture | 6 |
+| 8. Remaining issues | Join text | 2, 7 |
+| 9. Plan a second edit | Write a response | 8 |
+| 10. Retouch again | Edit a picture | 6, 1, 9 |
+| 11. Choose a version | Choose a picture | 3, 1, 6, 10 |
+| 12. Enlarge the selection | Edit a picture | 11 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Find face and hand issues | `google/gemini-3.8-flash` |
-| Plan the first edit | `z-ai/glm-5.3-flash` |
-| Retouch the portrait | `meta/muse-image/edit` |
-| Inspect the first edit | `google/gemini-3.8-flash` |
-| Plan a second edit | `z-ai/glm-5.3-flash` |
-| Retouch again | `nano-banana-edit` |
-| Choose a version | `perplexity/pplx-decider-v1.2` |
-| Enlarge the selection | `topaz-image-upscale` |
+| 3. Find face and hand issues | `google/gemini-3.8-flash` |
+| 5. Plan the first edit | `z-ai/glm-5.3-flash` |
+| 6. Retouch the portrait | `meta/muse-image/edit` |
+| 7. Inspect the first edit | `google/gemini-3.8-flash` |
+| 9. Plan a second edit | `z-ai/glm-5.3-flash` |
+| 10. Retouch again | `nano-banana-edit` |
+| 11. Choose a version | `perplexity/pplx-decider-v1.2` |
+| 12. Enlarge the selection | `topaz-image-upscale` |
 
 </details>
 

@@ -57,28 +57,84 @@ export function collectRecipes(root = ROOT) {
   return entries;
 }
 
-// Sort by dependencies, not file order. A solver can be appended to an
-// existing graph even though it is needed by the first drawing stage.
-export function orderedSteps(graph) {
-  const pending = new Map(graph.nodes.map(n => [n.id, n]));
-  if (pending.size !== graph.nodes.length) throw new Error("Duplicate node ID");
-  const needs = new Map(graph.nodes.map(n => [n.id, new Set()]));
+// Match the editor's step menu. Independent inputs start in file order.
+// When a step finishes, its outgoing wires decide which steps are ready
+// next. A single source can supply several ports, such as four stills.
+export function orderedSteps(graph, firstId) {
+  const nodes = new Map(graph.nodes.map(n => [n.id, n]));
+  if (nodes.size !== graph.nodes.length) throw new Error("Duplicate node ID");
+  const needs = new Map(graph.nodes.map(n => [n.id, 0]));
+  const sends = new Map(graph.nodes.map(n => [n.id, []]));
   for (const { from, to } of graph.links) {
-    if (!pending.has(from.node) || !pending.has(to.node) || !from.port || !to.port)
+    if (!nodes.has(from.node) || !nodes.has(to.node) || !from.port || !to.port)
       throw new Error("Missing connection endpoint");
-    needs.get(to.node).add(from.node);
+    sends.get(from.node).push(to.node);
+    needs.set(to.node, needs.get(to.node) + 1);
   }
-  const steps = [];
-  while (pending.size) {
-    const ready = [...pending.values()].filter(n => !needs.get(n.id).size);
-    if (!ready.length) throw new Error("Cycle in workflow");
-    for (const node of ready) {
-      pending.delete(node.id);
-      for (const deps of needs.values()) deps.delete(node.id);
-      if (node.type !== "comment") steps.push(node);
+  const queue = graph.nodes.filter(n => !needs.get(n.id));
+  if (firstId && !queue.some(n => n.id === firstId && n.type !== "comment"))
+    throw new Error("First step must be an independent input");
+  for (const node of queue) {
+    for (const id of sends.get(node.id)) {
+      needs.set(id, needs.get(id) - 1);
+      if (needs.get(id) === 0) queue.push(nodes.get(id));
     }
   }
-  return steps;
+  if (queue.length !== nodes.size) throw new Error("Cycle in workflow");
+  const rest = queue.filter(n => n.type !== "comment" && n.id !== firstId);
+  return firstId ? [nodes.get(firstId), ...rest] : rest;
+}
+
+function sampleText(value) {
+  const text = value.trim().replace(/\s+/g, " ");
+  const chars = Array.from(text);
+  const preview = chars.length <= 110 ? text
+    : chars.slice(0, 109).join("").replace(/\s+\S*$/, "") + "…";
+  // A prompt can include markup. Display it as text inside the input table.
+  return preview.replace(/[&<>\\`*_~\[\]]/g, c => "&#" + c.codePointAt(0) + ";");
+}
+
+const actions = {
+  text: "Supply text", choice: "Pick an option", upload: "Supply a picture",
+  aupload: "Supply audio", vupload: "Supply a video", join: "Join text",
+  llm: "Write a response", vision: "Read a picture", image: "Make a picture",
+  edit: "Edit a picture", inpaint: "Replace a region", resize: "Resize a picture",
+  combine: "Join clips", soundtrack: "Add a soundtrack", vframes: "Take stills",
+  extractaudio: "Extract audio", trim: "Trim audio", music: "Make music",
+  tts: "Read aloud", transcribe: "Transcribe audio", cleanvoice: "Isolate a voice",
+  remix: "Remix audio", lipsync: "Sync speech to a face", tvideo: "Make a video",
+  ivideo: "Animate a picture", vedit: "Edit a video", model3d: "Build a 3D model",
+};
+function action(n) {
+  if (n.type === "model3d" && n.fields.model === "hyper3d/lowpoly") return "Reduce mesh detail";
+  if (n.type === "model3d" && n.fields.model === "hyper3d/rigging") return "Rig a character";
+  if (n.type === "decide") {
+    if (n.fields.branch || n.fields.mode === "yesno") return "Answer yes or no";
+    if (n.fields.mode === "choose") return "Choose a label";
+    if (n.fields.mode === "score") return "Give a score";
+    return "Choose a picture";
+  }
+  if (!Object.hasOwn(actions, n.type)) throw new Error("Describe this step in the recipe: " + n.type);
+  return actions[n.type];
+}
+
+function connections(graph, steps) {
+  const numbers = new Map(steps.map((n, i) => [n.id, i + 1]));
+  return steps.map(n => {
+    const incoming = graph.links.filter(l => l.to.node === n.id);
+    if (n.type === "join") {
+      if (!["a", "b"].every(port => incoming.some(l => l.to.port === port)))
+        throw new Error("Join needs both texts: " + n.id);
+      incoming.sort((x, y) => x.to.port.localeCompare(y.to.port, "en"));
+    }
+    if (n.type === "combine") incoming.sort((x, y) =>
+      x.to.port.localeCompare(y.to.port, "en", { numeric: true }));
+    const sources = incoming.map(l => numbers.get(l.from.node));
+    if (sources.includes(undefined)) throw new Error("Missing step for input of " + n.id);
+    const from = ["join", "combine"].includes(n.type) ? sources : [...new Set(sources)];
+    return "| " + numbers.get(n.id) + ". " + cell(n.name) + " | " +
+      action(n) + " | " + (from.join(", ") || "—") + " |";
+  }).join("\n");
 }
 
 function filename(input) {
@@ -113,7 +169,7 @@ export function renderReadme(entries) {
 Pick one of ${entries.length} editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. Follow the wires to see where its result goes.
 
 - **First visit?** [Join two train shots](recipes/join-two-shots.md) or [animate a pixel fox](https://nanoodle.com/guide/examples/slice-3d) in your browser without a key. You can also [compare saved storyboard frames](evidence/README.md#storyboard-relay) or [try rewriting a short reply](recipes/humanize-comment.md).
-- **Try a workflow.** Open a title below and select the first step. The recipe tells you what to change and how to judge the result. “Sample text” means you can leave the supplied inputs in place.
+- **Try a workflow.** Open a title and select the first step. Use **Connections** to follow one branch and **Read text** to see a long prompt. Each recipe shows the inputs, numbered steps and a result check. “Sample text” means you can keep the supplied inputs.
 - **Run with care.** Opening a workflow doesn’t run it. Generating new results sends the relevant inputs to the provider and can spend NanoGPT balance. Review the models and estimate first. A model’s own review can miss mistakes.
 
 [Search all workflows](https://nanoodle.com/examples/library/) · [Run from a terminal](recipes/) · [Contribute](CONTRIBUTING.md) · [Curation notes](CURATION.md)
@@ -133,7 +189,7 @@ Select **JSON** and download the raw file. Use **Load** in the editor to open it
 export function renderIndex(entries) {
   const table = sections(entries, e =>
     `| [${e.title}](${e.slug}.md) | ${cell(e.first.key)} | ${needs(e)} |`,
-    "| Recipe | First node to edit | What you need |\n| --- | --- | --- |");
+    "| Recipe | First input to edit | What you need |\n| --- | --- | --- |");
   return `# Run a workflow from a terminal
 
 Each [workflow](../README.md) has a recipe with its inputs, a result check and two ways to run it. Choose **one** command per step. The examples assume your terminal is at the root of a local copy of this repository.
@@ -167,12 +223,15 @@ export function renderRecipe(e) {
     code("video-models.json") + " in the repository root. This lets both commands use the selected model’s settings, including resolution. " +
     "If your CLI lacks " + code("--video-models") + ", [install the current source](README.md#current-runners). " +
     "Check the price in the editor first. The provider can charge more for a higher resolution.\n\n" : "";
+  const samples = new Map(e.graph.nodes.filter(n => n.type === "text" && n.fields?.text)
+    .map(n => [n.id, sampleText(n.fields.text)]));
+  const previews = e.inputs.some(i => samples.get(i.nodeId)?.endsWith("…"));
   const inputRows = e.inputs.map(i => {
     const how = i.sample ? "[" + filename(i) + "](" + i.sample + ")" : i.required ? "Your " + i.kind + ", e.g. " + code(filename(i)) : i.kind === "choice"
-      ? "Pick " + i.options.map(code).join(" or ") : "Sample text included";
+      ? "Pick " + i.options.map(code).join(" or ") : samples.get(i.nodeId);
     return `| ${cell(i.key)} | ${cell(how)} | ${code(i.cli)} |`;
   }).join("\n");
-  const steps = orderedSteps(e.graph);
+  const steps = orderedSteps(e.graph, e.first.nodeId);
   const models = steps.filter(n => n.fields?.model && n.type !== "mupload");
   const review = models.length ? "This workflow has " + models.length + " model " + (models.length === 1 ? "step" : "steps") + ". " : "";
   const first = e.practice ? "Choose **Use sample** to fill empty inputs, or add your own files. " : "";
@@ -182,20 +241,31 @@ export function renderRecipe(e) {
   const cost = e.practice ? "Install FFmpeg with ffprobe. You can run this edit offline without a key." :
     "Generating results sends the relevant inputs to the provider and **spends balance**. Set " + code("NANOGPT_API_KEY") + " in your environment.";
   const practice = e.practice ? "\nUse your own files or save the examples in the table. They come from the [original run](https://nanoodle.com/guide/field-notes/#" + e.practice.story + "). Save each file under its linked name in the repository root for the commands below.\n" : "";
-  const path = steps.filter(n => !["join", "text", "upload", "aupload", "vupload", "choice"].includes(n.type))
-    .map(n => "| " + cell(n.name || n.id) + " | " + code(n.fields?.model || n.type) + " |").join("\n");
-  const details = path ? `<details>
-<summary>Steps and models</summary>
+  const joinTip = steps.some(n => n.type === "join")
+    ? " For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions." : "";
+  const details = `<details>
+<summary>${steps.length === 1 ? "The only step" : "How the " + steps.length + " steps connect"}</summary>
 
-Steps are listed after their inputs. Independent branches can run together.${e.practice ? "" : " Any review in the graph is a model’s opinion and can miss mistakes."}
+Numbers match the editor’s step menu.${steps.length > 2 ? " Use **Connections** to trace the inputs of a step." : ""}${joinTip}
 
-| Step | Model or local operation |
-| --- | --- |
-${path}
+| Step | Action | Receives from |
+| --- | --- | --- |
+${connections(e.graph, steps)}
 
 </details>
 
-` : "";
+` + (models.length ? `<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
+| --- | --- |
+${models.map(n => "| " + (steps.indexOf(n) + 1) + ". " + cell(n.name) + " | " + code(n.fields.model) + " |").join("\n")}
+
+</details>
+
+` : "");
   const example = files.length
     ? "Use the paths to your files after " + code("@") + "."
     : "To change just the first input, put your text in " + code("input.txt") +
@@ -216,7 +286,7 @@ ${e.task}
 ${e.caution ? "\n" + e.caution + "\n" : ""}
 ## Inputs
 ${practice}
-| Node | ${e.practice ? "Saved file" : "Starting value"} | Command-line key |
+${previews ? "An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.\n\n" : ""}| Input | ${e.practice ? "Saved file" : "Sample or file"} | Command-line key |
 | --- | --- | --- |
 ${inputRows}
 

@@ -12,27 +12,50 @@ Make two frames, review their continuity and revise the second frame.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| First scene | Sample text included | `first-brief.text` |
-| Next beat | Sample text included | `next-beat.text` |
-| Continuity rules | Sample text included | `rules.text` |
+| First scene | First frame of an original two-scene story. A tiny postal robot has a rounded cream enamel body, one round… | `first-brief.text` |
+| Next beat | Create the next story beat inside the greenhouse. The robot is now crouched beside a circular soil tray,… | `next-beat.text` |
+| Continuity rules | Keep the same robot's rounded cream body, single round amber eye, dark-blue legs, orange satchel and… | `rules.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 14 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. First scene | Supply text | — |
+| 2. Next beat | Supply text | — |
+| 3. Continuity rules | Supply text | — |
+| 4. Draw the opening scene | Make a picture | 1 |
+| 5. Opening brief + next beat | Join text | 1, 2 |
+| 6. Frame 1 | Resize a picture | 4 |
+| 7. Next beat + continuity rules | Join text | 5, 3 |
+| 8. Draw the next scene | Edit a picture | 7, 4 |
+| 9. Draft continuity check | Write a response | 7, 4, 8 |
+| 10. Draft frame 2 | Resize a picture | 8 |
+| 11. Story + observed repair notes | Join text | 7, 9 |
+| 12. Repair the second scene | Edit a picture | 11, 8, 4 |
+| 13. Frame 2 | Resize a picture | 12 |
+| 14. Continuity notes | Write a response | 7, 4, 12 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Draw the opening scene | `meta/muse-image/text-to-image` |
-| Frame 1 | `resize` |
-| Draw the next scene | `nano-banana-edit` |
-| Draft continuity check | `google/gemini-3.8-flash` |
-| Draft frame 2 | `resize` |
-| Repair the second scene | `meta/muse-image/edit` |
-| Frame 2 | `resize` |
-| Continuity notes | `google/gemini-3.8-flash` |
+| 4. Draw the opening scene | `meta/muse-image/text-to-image` |
+| 8. Draw the next scene | `nano-banana-edit` |
+| 9. Draft continuity check | `google/gemini-3.8-flash` |
+| 12. Repair the second scene | `meta/muse-image/edit` |
+| 14. Continuity notes | `google/gemini-3.8-flash` |
 
 </details>
 

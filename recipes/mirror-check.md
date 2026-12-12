@@ -12,23 +12,44 @@ Paint a lakeshore and compare the landmarks with their reflections.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Shore brief | Sample text included | `scene.text` |
+| Shore brief | Five landmarks in a row along the shore of a still lake, left to right: 1) a red-and-white striped… | `scene.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 9 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Shore brief | Supply text | — |
+| 2. Describe the lakeshore | Write a response | 1 |
+| 3. Paint the lake | Make a picture | 2 |
+| 4. Read above the water | Read a picture | 3 |
+| 5. Read the reflection | Read a picture | 3 |
+| 6. Both readings | Join text | 4, 5 |
+| 7. Compare landmarks | Write a response | 6 |
+| 8. Findings and review | Join text | 6, 7 |
+| 9. Rate the reflection | Choose a label | 8, 3 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Describe the lakeshore | `z-ai/glm-5.3-flash` |
-| Paint the lake | `meta/muse-image/text-to-image` |
-| Read above the water | `google/gemini-3.8-flash` |
-| Read the reflection | `google/gemini-3.8-flash` |
-| Compare landmarks | `z-ai/glm-5.3-flash` |
-| Rate the reflection | `perplexity/pplx-decider-v1.2` |
+| 2. Describe the lakeshore | `z-ai/glm-5.3-flash` |
+| 3. Paint the lake | `meta/muse-image/text-to-image` |
+| 4. Read above the water | `google/gemini-3.8-flash` |
+| 5. Read the reflection | `google/gemini-3.8-flash` |
+| 7. Compare landmarks | `z-ai/glm-5.3-flash` |
+| 9. Rate the reflection | `perplexity/pplx-decider-v1.2` |
 
 </details>
 

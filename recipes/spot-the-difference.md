@@ -12,26 +12,50 @@ Edit five details in one scene and ask a fresh reader to find them.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Scene brief | Sample text included | `brief.text` |
-| Comparison instructions | Sample text included | `diffask.text` |
+| Scene brief | A cluttered wizard's desk by a round window at dusk, photorealistic, wide view: an open spellbook with… | `brief.text` |
+| Comparison instructions | Two images follow. The first image is BEFORE and the second image is AFTER. List every difference you can… | `diffask.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 12 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Scene brief | Supply text | — |
+| 2. Comparison instructions | Supply text | — |
+| 3. Draw the scene | Make a picture | 1 |
+| 4. List visible objects | Read a picture | 3 |
+| 5. Plan five changes | Write a response | 4 |
+| 6. Write the edit | Write a response | 5 |
+| 7. Change the scene | Edit a picture | 6, 3 |
+| 8. Find the differences | Write a response | 2, 3, 7 |
+| 9. Plan and discoveries | Join text | 5, 8 |
+| 10. Compare the lists | Write a response | 9 |
+| 11. Findings and review | Join text | 9, 10 |
+| 12. Rate the puzzle | Choose a label | 11, 7, 3 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Draw the scene | `meta/muse-image/text-to-image` |
-| List visible objects | `google/gemini-3.8-flash` |
-| Plan five changes | `z-ai/glm-5.3-flash` |
-| Write the edit | `z-ai/glm-5.3-flash` |
-| Change the scene | `meta/muse-image/edit` |
-| Find the differences | `google/gemini-3.8-flash` |
-| Compare the lists | `z-ai/glm-5.3-flash` |
-| Rate the puzzle | `perplexity/pplx-decider-v1.2` |
+| 3. Draw the scene | `meta/muse-image/text-to-image` |
+| 4. List visible objects | `google/gemini-3.8-flash` |
+| 5. Plan five changes | `z-ai/glm-5.3-flash` |
+| 6. Write the edit | `z-ai/glm-5.3-flash` |
+| 7. Change the scene | `meta/muse-image/edit` |
+| 8. Find the differences | `google/gemini-3.8-flash` |
+| 10. Compare the lists | `z-ai/glm-5.3-flash` |
+| 12. Rate the puzzle | `perplexity/pplx-decider-v1.2` |
 
 </details>
 

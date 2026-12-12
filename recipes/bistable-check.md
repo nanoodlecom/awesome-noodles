@@ -12,37 +12,78 @@ Draw a Necker cube and test whether the same lines suggest two orientations.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Figure backdrop setting | Sample text included | `setting.text` |
-| First impression prompt | Sample text included | `ask.text` |
-| Try the lower left face | Sample text included | `askL.text` |
-| Revised image prompt | Sample text included | `ask2.text` |
-| Try lower left on revision | Sample text included | `askL2.text` |
-| Try the top right face | Sample text included | `askB.text` |
-| Try top right on revision | Sample text included | `askB2.text` |
+| Figure backdrop setting | A plain flat backdrop for a single line drawing, evenly lit, empty: a smooth untextured white ground with… | `setting.text` |
+| First impression prompt | Look at this line drawing of a wireframe cube. First line: which square face appears IN FRONT - closer to… | `ask.text` |
+| Try the lower left face | Look at this line drawing of a wireframe cube. Try to see it as a solid cube whose BOTTOM-LEFT square is the… | `askL.text` |
+| Revised image prompt | Look at this line drawing of a wireframe cube. First line: which square face appears IN FRONT - closer to… | `ask2.text` |
+| Try lower left on revision | Look at this line drawing of a wireframe cube. Try to see it as a solid cube whose BOTTOM-LEFT square is the… | `askL2.text` |
+| Try the top right face | Look at this line drawing of a wireframe cube. Try to see it as a solid cube whose TOP-RIGHT square is the… | `askB.text` |
+| Try top right on revision | Look at this line drawing of a wireframe cube. Try to see it as a solid cube whose TOP-RIGHT square is the… | `askB2.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 29 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Figure backdrop setting | Supply text | — |
+| 2. First impression prompt | Supply text | — |
+| 3. Try the lower left face | Supply text | — |
+| 4. Revised image prompt | Supply text | — |
+| 5. Try lower left on revision | Supply text | — |
+| 6. Try the top right face | Supply text | — |
+| 7. Try top right on revision | Supply text | — |
+| 8. Choose the cube view | Write a response | 1 |
+| 9. Setting and plan | Join text | 1, 8 |
+| 10. Write the image prompt | Write a response | 9 |
+| 11. Draw the wireframe | Make a picture | 10 |
+| 12. Report the first view | Write a response | 11, 2 |
+| 13. Check the lower left face | Write a response | 11, 3 |
+| 14. Check the top right face | Write a response | 11, 6 |
+| 15. Plan and first view | Join text | 8, 12 |
+| 16. Add the second reading | Join text | 15, 13 |
+| 17. Add the third reading | Join text | 16, 14 |
+| 18. Compare with the plan | Write a response | 17 |
+| 19. Findings and review | Join text | 17, 18 |
+| 20. Rate the first attempt | Choose a label | 19, 11 |
+| 21. Suggest corrections | Write a response | 19 |
+| 22. Revise the image | Edit a picture | 21, 11 |
+| 23. Report the new first view | Write a response | 22, 4 |
+| 24. Try lower left again | Write a response | 22, 5 |
+| 25. Try top right again | Write a response | 22, 7 |
+| 26. Plan and new first view | Join text | 8, 23 |
+| 27. Add new second reading | Join text | 26, 24 |
+| 28. Add new third reading | Join text | 27, 25 |
+| 29. Check the revision | Write a response | 28 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Choose the cube view | `z-ai/glm-5.3-flash` |
-| Write the image prompt | `z-ai/glm-5.3-flash` |
-| Draw the wireframe | `meta/muse-image/text-to-image` |
-| Report the first view | `google/gemini-3.8-flash` |
-| Check the lower left face | `google/gemini-3.8-flash` |
-| Check the top right face | `google/gemini-3.8-flash` |
-| Compare with the plan | `z-ai/glm-5.3-flash` |
-| Rate the first attempt | `perplexity/pplx-decider-v1.2` |
-| Suggest corrections | `z-ai/glm-5.3-flash` |
-| Revise the image | `meta/muse-image/edit` |
-| Report the new first view | `google/gemini-3.8-flash` |
-| Try lower left again | `google/gemini-3.8-flash` |
-| Try top right again | `google/gemini-3.8-flash` |
-| Check the revision | `z-ai/glm-5.3-flash` |
+| 8. Choose the cube view | `z-ai/glm-5.3-flash` |
+| 10. Write the image prompt | `z-ai/glm-5.3-flash` |
+| 11. Draw the wireframe | `meta/muse-image/text-to-image` |
+| 12. Report the first view | `google/gemini-3.8-flash` |
+| 13. Check the lower left face | `google/gemini-3.8-flash` |
+| 14. Check the top right face | `google/gemini-3.8-flash` |
+| 18. Compare with the plan | `z-ai/glm-5.3-flash` |
+| 20. Rate the first attempt | `perplexity/pplx-decider-v1.2` |
+| 21. Suggest corrections | `z-ai/glm-5.3-flash` |
+| 22. Revise the image | `meta/muse-image/edit` |
+| 23. Report the new first view | `google/gemini-3.8-flash` |
+| 24. Try lower left again | `google/gemini-3.8-flash` |
+| 25. Try top right again | `google/gemini-3.8-flash` |
+| 29. Check the revision | `z-ai/glm-5.3-flash` |
 
 </details>
 

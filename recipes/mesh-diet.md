@@ -12,21 +12,36 @@ Build a textured 3D model from a photo and reduce its face count.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
 | Object photo | Your image, e.g. `object-photo.jpg` | `src.image` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 5 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Object photo | Supply a picture | — |
+| 2. Survey the object | Read a picture | 1 |
+| 3. Build the mesh | Build a 3D model | 1 |
+| 4. Guide | Write a response | 2 |
+| 5. Simplify the mesh | Reduce mesh detail | 3 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Survey the object | `google/gemini-3.8-flash` |
-| Build the mesh | `speridlabs/idol/max/turbo` |
-| Simplify the mesh | `hyper3d/lowpoly` |
-| Guide | `z-ai/glm-5.3-flash` |
+| 2. Survey the object | `google/gemini-3.8-flash` |
+| 3. Build the mesh | `speridlabs/idol/max/turbo` |
+| 4. Guide | `z-ai/glm-5.3-flash` |
+| 5. Simplify the mesh | `hyper3d/lowpoly` |
 
 </details>
 

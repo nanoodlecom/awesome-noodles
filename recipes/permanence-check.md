@@ -12,35 +12,71 @@ Animate an object passing behind an obstacle and check what emerges.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Stage shape | Sample text included | `setting.text` |
-| First reading instructions | Sample text included | `ask.text` |
-| Second reading instructions | Sample text included | `ask2.text` |
+| Stage shape | A photorealistic tabletop stage in one wide locked-off view: a flat surface running the full width of the… | `setting.text` |
+| First reading instructions | Read the eight frames in order and report the traveller's journey. | `ask.text` |
+| Second reading instructions | Read the eight frames in order and report the traveller's journey. | `ask2.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 26 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Stage shape | Supply text | — |
+| 2. First reading instructions | Supply text | — |
+| 3. Second reading instructions | Supply text | — |
+| 4. Plan the crossing | Write a response | 1 |
+| 5. Setting and plan | Join text | 1, 4 |
+| 6. Describe the first frame | Write a response | 5 |
+| 7. Draw the first frame | Make a picture | 6 |
+| 8. Describe the stage | Read a picture | 7 |
+| 9. Stage and plan | Join text | 8, 4 |
+| 10. Describe the motion | Write a response | 9 |
+| 11. Animate the crossing | Animate a picture | 10, 7 |
+| 12. Sample eight frames | Take stills | 11 |
+| 13. Track the object | Write a response | 12, 2 |
+| 14. Plan and observations | Join text | 4, 13 |
+| 15. Check the crossing | Write a response | 14 |
+| 16. First review | Join text | 4, 15 |
+| 17. Issues for the next take | Join text | 14, 15 |
+| 18. Rate the first crossing | Choose a label | 16, 12 |
+| 19. Suggest motion changes | Write a response | 17 |
+| 20. Stage and corrections | Join text | 8, 19 |
+| 21. Revise the motion | Write a response | 20 |
+| 22. Animate a second take | Animate a picture | 21, 7 |
+| 23. Sample the new frames | Take stills | 22 |
+| 24. Track the object again | Write a response | 23, 3 |
+| 25. Plan and second take | Join text | 4, 24 |
+| 26. Check the revision | Write a response | 25 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Plan the crossing | `z-ai/glm-5.3-flash` |
-| Describe the first frame | `z-ai/glm-5.3-flash` |
-| Draw the first frame | `meta/muse-image/text-to-image` |
-| Describe the stage | `google/gemini-3.8-flash` |
-| Describe the motion | `z-ai/glm-5.3-flash` |
-| Animate the crossing | `minimax-h3-singularity/image-to-video` |
-| Sample eight frames | `vframes` |
-| Track the object | `google/gemini-3.8-flash` |
-| Check the crossing | `z-ai/glm-5.3-flash` |
-| Rate the first crossing | `perplexity/pplx-decider-v1.2` |
-| Suggest motion changes | `z-ai/glm-5.3-flash` |
-| Revise the motion | `z-ai/glm-5.3-flash` |
-| Animate a second take | `minimax-h3-singularity/image-to-video` |
-| Sample the new frames | `vframes` |
-| Track the object again | `google/gemini-3.8-flash` |
-| Check the revision | `z-ai/glm-5.3-flash` |
+| 4. Plan the crossing | `z-ai/glm-5.3-flash` |
+| 6. Describe the first frame | `z-ai/glm-5.3-flash` |
+| 7. Draw the first frame | `meta/muse-image/text-to-image` |
+| 8. Describe the stage | `google/gemini-3.8-flash` |
+| 10. Describe the motion | `z-ai/glm-5.3-flash` |
+| 11. Animate the crossing | `minimax-h3-singularity/image-to-video` |
+| 13. Track the object | `google/gemini-3.8-flash` |
+| 15. Check the crossing | `z-ai/glm-5.3-flash` |
+| 18. Rate the first crossing | `perplexity/pplx-decider-v1.2` |
+| 19. Suggest motion changes | `z-ai/glm-5.3-flash` |
+| 21. Revise the motion | `z-ai/glm-5.3-flash` |
+| 22. Animate a second take | `minimax-h3-singularity/image-to-video` |
+| 24. Track the object again | `google/gemini-3.8-flash` |
+| 26. Check the revision | `z-ai/glm-5.3-flash` |
 
 </details>
 

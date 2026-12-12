@@ -12,30 +12,60 @@ Make a sharp sound in a described space and compare the spacing of its echoes.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Echo setting | Sample text included | `setting.text` |
-| First reading instructions | Sample text included | `ask.text` |
-| Second reading instructions | Sample text included | `ask2.text` |
+| Echo setting | One short recording in a hard-walled space with two parallel walls, nothing else: one single sharp strike -… | `setting.text` |
+| First reading instructions | Listen to this recording and report only what you hear. | `ask.text` |
+| Second reading instructions | Listen to this recording and report only what you hear. | `ask2.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 18 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Echo setting | Supply text | — |
+| 2. First reading instructions | Supply text | — |
+| 3. Second reading instructions | Supply text | — |
+| 4. Choose the sound and room | Write a response | 1 |
+| 5. Setting and echo plan | Join text | 1, 4 |
+| 6. Describe the echoes | Write a response | 5 |
+| 7. Make the echoes | Make music | 6 |
+| 8. Listen for repeats | Write a response | 7, 2 |
+| 9. Plan and listening notes | Join text | 4, 8 |
+| 10. Compare echo spacing | Write a response | 9 |
+| 11. First review | Join text | 9, 10 |
+| 12. Rate the first take | Choose a label | 11 |
+| 13. Suggest corrections | Write a response | 11 |
+| 14. Rewrite the sound prompt | Write a response | 13 |
+| 15. Make a second recording | Make music | 14 |
+| 16. Listen to take two | Write a response | 15, 3 |
+| 17. Plan and new reading | Join text | 4, 16 |
+| 18. Compare take two | Write a response | 17 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Choose the sound and room | `z-ai/glm-5.3-flash` |
-| Describe the echoes | `z-ai/glm-5.3-flash` |
-| Make the echoes | `elevenlabs/sound-effects/v3` |
-| Listen for repeats | `qwen/qwen3.8-omni-flash` |
-| Compare echo spacing | `z-ai/glm-5.3-flash` |
-| Rate the first take | `perplexity/pplx-decider-v1.2` |
-| Suggest corrections | `z-ai/glm-5.3-flash` |
-| Rewrite the sound prompt | `z-ai/glm-5.3-flash` |
-| Make a second recording | `elevenlabs/sound-effects/v3` |
-| Listen to take two | `qwen/qwen3.8-omni-flash` |
-| Compare take two | `z-ai/glm-5.3-flash` |
+| 4. Choose the sound and room | `z-ai/glm-5.3-flash` |
+| 6. Describe the echoes | `z-ai/glm-5.3-flash` |
+| 7. Make the echoes | `elevenlabs/sound-effects/v3` |
+| 8. Listen for repeats | `qwen/qwen3.8-omni-flash` |
+| 10. Compare echo spacing | `z-ai/glm-5.3-flash` |
+| 12. Rate the first take | `perplexity/pplx-decider-v1.2` |
+| 13. Suggest corrections | `z-ai/glm-5.3-flash` |
+| 14. Rewrite the sound prompt | `z-ai/glm-5.3-flash` |
+| 15. Make a second recording | `elevenlabs/sound-effects/v3` |
+| 16. Listen to take two | `qwen/qwen3.8-omni-flash` |
+| 18. Compare take two | `z-ai/glm-5.3-flash` |
 
 </details>
 

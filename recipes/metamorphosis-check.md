@@ -12,33 +12,68 @@ Paint a before-and-after pair for a transformation in one setting.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Diptych setting | Sample text included | `setting.text` |
-| Left panel instructions | Sample text included | `ask.text` |
-| Right panel instructions | Sample text included | `askL.text` |
-| Revised left panel prompt | Sample text included | `ask2.text` |
-| Revised right panel prompt | Sample text included | `askL2.text` |
+| Diptych setting | One scene shown twice, side by side in a single wide picture: the same subject in the same place, from the… | `setting.text` |
+| Left panel instructions | Look at the LEFT panel of this two-panel picture only - ignore the right panel completely. Report exactly… | `ask.text` |
+| Right panel instructions | Look at the RIGHT panel of this two-panel picture only - ignore the left panel completely. Report exactly… | `askL.text` |
+| Revised left panel prompt | Look at the LEFT panel of this two-panel picture only - ignore the right panel completely. Report exactly… | `ask2.text` |
+| Revised right panel prompt | Look at the RIGHT panel of this two-panel picture only - ignore the left panel completely. Report exactly… | `askL2.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 23 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Diptych setting | Supply text | — |
+| 2. Left panel instructions | Supply text | — |
+| 3. Right panel instructions | Supply text | — |
+| 4. Revised left panel prompt | Supply text | — |
+| 5. Revised right panel prompt | Supply text | — |
+| 6. Choose a transformation | Write a response | 1 |
+| 7. Setting and plan | Join text | 1, 6 |
+| 8. Write the image prompt | Write a response | 7 |
+| 9. Draw the two stages | Make a picture | 8 |
+| 10. Read the left panel | Write a response | 9, 2 |
+| 11. Read the right panel | Write a response | 9, 3 |
+| 12. Plan and left panel | Join text | 6, 10 |
+| 13. Add the second reading | Join text | 12, 11 |
+| 14. Compare with the plan | Write a response | 13 |
+| 15. Findings and review | Join text | 13, 14 |
+| 16. Rate the first attempt | Choose a label | 15, 9 |
+| 17. Suggest corrections | Write a response | 15 |
+| 18. Revise the image | Edit a picture | 17, 9 |
+| 19. Read revised left panel | Write a response | 18, 4 |
+| 20. Read revised right panel | Write a response | 18, 5 |
+| 21. Plan and new left panel | Join text | 6, 19 |
+| 22. Add new second reading | Join text | 21, 20 |
+| 23. Check the revision | Write a response | 22 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Choose a transformation | `z-ai/glm-5.3-flash` |
-| Write the image prompt | `z-ai/glm-5.3-flash` |
-| Draw the two stages | `meta/muse-image/text-to-image` |
-| Read the left panel | `google/gemini-3.8-flash` |
-| Read the right panel | `google/gemini-3.8-flash` |
-| Compare with the plan | `z-ai/glm-5.3-flash` |
-| Rate the first attempt | `perplexity/pplx-decider-v1.2` |
-| Suggest corrections | `z-ai/glm-5.3-flash` |
-| Revise the image | `meta/muse-image/edit` |
-| Read revised left panel | `google/gemini-3.8-flash` |
-| Read revised right panel | `google/gemini-3.8-flash` |
-| Check the revision | `z-ai/glm-5.3-flash` |
+| 6. Choose a transformation | `z-ai/glm-5.3-flash` |
+| 8. Write the image prompt | `z-ai/glm-5.3-flash` |
+| 9. Draw the two stages | `meta/muse-image/text-to-image` |
+| 10. Read the left panel | `google/gemini-3.8-flash` |
+| 11. Read the right panel | `google/gemini-3.8-flash` |
+| 14. Compare with the plan | `z-ai/glm-5.3-flash` |
+| 16. Rate the first attempt | `perplexity/pplx-decider-v1.2` |
+| 17. Suggest corrections | `z-ai/glm-5.3-flash` |
+| 18. Revise the image | `meta/muse-image/edit` |
+| 19. Read revised left panel | `google/gemini-3.8-flash` |
+| 20. Read revised right panel | `google/gemini-3.8-flash` |
+| 23. Check the revision | `z-ai/glm-5.3-flash` |
 
 </details>
 

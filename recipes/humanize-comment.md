@@ -2,35 +2,64 @@
 
 Give five writers the same draft and context, then compare their rewrites.
 
-[Open in Nanoodle](https://nanoodle.com/#library=humanize-comment) · [Graph JSON](../graphs/humanize-comment.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1cbXPbOJL-K338EquKkl-TTJTbrfMkmSnfziZzm9zNbI1StRDZFBGBAAcALWuT_K77fr_sqhvgmy3HmdTdN_qDS6TARqPR6O7ngYiPyXWyPE0TbXJ0yfK3j4nMk2WijcckTfy-xmSZZKaqUPskTbSo6MZbL6yHEi01KiSq3CXLj4nHG58sk7_hzkqPIMBirfYrvdI_ymuEgv7xV9aBLxGcqBByKwoPQueQGU0SUvpOQ2aqWlikC2nBBpluQdJC9zvpS3hJTy_gRYnZlmVmpXGo4Rqtk0ZDYSxo3EGmhKxc6KYUeoMOpAZvNMIaC2MRGif1BqRfJJ_TZJcsz89O0uQmWV6cpMk-WZ6ePT35nEbzsM69fXjcnXFexi_v2OVdKfQW9qZhrdgAzWaDzkujF_ALwk4qBSLPQUBmrtFiDmu5RbAi28J6Hx6ROUJujAWj4a3wjc3FnnUe6Prkotc1WvU-bV90X9_R9xI0yk25NhaE22IOprGwNmbrSlPzGATkdg-1EhmCN1ALuwURdM4bS_YklS2KnD5vrGnq26o-e9yrumlkLnSG9-n6Y__9HWUFFFaiztU-BVdjJguZBf8bd3h29qTv8MM82_SdfTBS3zEMuwz5yahTh3WyTMgX_0R_9KHt5kkc2NOnw35Y8j39VLVCH1YGmWltJRZf2dt3J-2Mn_W97eai70ypqu_rEv7nv-GHaKdRF5XJUSXLpEIv5kqJShzz__nFvBLXaGW2TdKkEjfvzBa1S5bJk5OTJE3c3nmskmXyd9O0ixRivHDsI6vktdAG_ipu5CpJQWgwNWq1h8srEBvUHkSWmUZ7duhmran1kYBa7Oc12nltnIe1MpsNGceR_B1FHiibSuiwpFtRDupmraQr-W4t9oAiK8H4Ei2td9Lk-NfXb2YL6JQC6chxPZiCb5pcIRzp-GmRmWrG0qSD3sfC44XQHI_agEfOHsJZYU0FLrPCZyXf3ok9x0OhwOKmUcLCzjQqB5omijrw0uhHHraIdS_nkQOH2qPOEJy3TeYbi2AsSO_A2BztAk7nF10jl4IrjfVI4UXoXtACXlpTQyW1sZCjF1I5sILtwi0zKypqXoHUMca23UkHhUVccuTKDbx-8w5Kcc0rnqYyBGIBO1SZqVg9wdFbSfKClK134FnUefvo700bBS-vjcxZb49VrYRHWCVDYZwbqj3gTY00GRnGe62MVbKAS4pJUkNtZFAAhHY7tClw3MRhhBAZPUWjNIVHDWv0nuz6F5qJXjUw5LOyAEmzQgqycPKaftqPZDGavIqVaGxtHNvRG4qk4EyFvpR6k7bzLXzX0WzRrlCp0TmyJLrgUJyuyJp8hXojeE2wETk3xFG5FLSJTlhbIR3Cztg8JM8fhPRl0SgWflTR6pJVbawX2s-WKz0PI8drtHsoROZT0E21JuNRFOH-ldRbwBuReQq3Umeq4Qj_eyOULCTl96NVQtpSotsZWvirRKxN41cJLT6SDpTinBceF3CZ58ALKvOu7c-lMWun8G8099Jocnru3AWbCYu0aOTA06lFTHmLbjC70kAuc9bdCZnDrhS-VaMy18gTbTym8MFsMYXoFOQttdT0kaYOclkUaClm1Wid0XCEi82CvIKmlMaLymHoYpVoSWnR7lcJP61BeC-yLVmyjz5V4zzPlhP7O8_wIKPo2QKuCmi0ozVJA6JwUlHGXaMyekPelYJCWl3Sg2nC-EdxTuguVC5B8-hlVZNfk7dyQIUjbWBt8n0KhagkzW9migIxBacQ61kbqUoqRFhBfpiGR3Jbq7Kv0KyYGq3wZEkLQu9DDIzmo3EPJ48d9HuhNeZw5Evk1jkIR2pzGdKPh1ZhDBGzJWB1jBpy4Up0z2GVbCwO1lTwvxzVNcaPVIpK7aNnenRekI_FS1Gj40mgK4vOaOHRhcuNqHAeakgbm9tG7VsXd0Y1HtvrDepG6u7yChQ5W2l24ZrG_4Ec4FdYNx7-vkp63b1psjI2Y6for11F-Wp4o8kojG6MyeMNM7i4elTBRgkOwo9stADf8CZE471p4t3Ydbh9JHRInTyzx3vTzLjoD21Z8Z3ROVKlN7iXNVaaJpprLTecYbbxOnwGZ6Dq1CejdBZjDTJKnOGGdFQXd-NSMgfbKGwHXqOFTKGIcxw_kqeEyEc3K7FFWh5eKEqVLj7s1-VAawElitzNm7pVlAoZo9C1XmFMqN6bGlqXkrRqNq0ylTGUzhxNpm-9o6RcnSnKAGRXU2Evn3MKlQbegJKtc1qkQO6peopeVdcWMyl8O3eGSyFvhdyUnv2YUiKBtmjljFK60YW0FeXD1xRKLOJceqxAScdR1kC5rzF8EK70YhPuYmU-SDgK8UE4cHKj56YoZikID5wxONTdZFQhcqCkOMTh5i0teyX0phEbpIcHJQiHYmqZmx2pl1PGohJOEWD4hy-l-8dipd9uZQ1ZCALtHNLq4FTJ0WMnbEUpz-yEDcVCiCdL8EJtQ-DEKg3JPV5K21cDeZAlYGMRueY2NjopDDM4mYWGuljpN42vGx8mLGAaKvl8wKkUOSBAV1owJJDyAEez_zK0eAPgk64tkZdQoXMhfbepg1yLLLEAgh42pCBHo1DiBvOx8deSSw_FDuDI4JRx9UaF-S-EjL5jSqDwsUpmoXiBQtLkk0G1sVVYEaHCzIQL6b1udOabMLNHmailF0r-E4e1qLDsQoJqE3rkaraAd73x2wCfS4tUJMDR3jQUQGwopjcUf2kcVOTQM5SQgSO-oK6V2lPCZgteabJ8Qcr6JQtvHKVtNiDyHLFzE0jIKLRgLazwBJ73LJ8qO1glATslacg4MhbQSzidAWGMYxIiOhYCjhjgZlljRbbniU8h58zHlQKZUig1S-Fs1mnfOYMrubjPTQrns4FDedN6wAJa1MBqwzl3sSDgJis0jf-rS5ZPTk4I4Bn9ylpjk2XitrJO0oSewDxZettgAIKnpxHfXgxx4PoeHPg940BjmypC5ENQMEesHeL2uP0wv75YnM4LJVw5Pz05fZqkiUXhjJZ686oojPXMHDFUnpDihBQnpDghxQkpTkhxQooTUpyQ4oQUJ6T4TUiRtkv5PlfrXBEu4AfchUydwga966c44i_XrJ0XXPMw1OMZyozKRyPvklOLzsLwyAQUlWe9BbgUooJxsLtGxg0AjpTuERzlz6NgpBQyi7n0odRrS6jZYduR8zlPYKhWKJzQ3kqK0SL03JWN0sGbv3RVVi-H6-5uohjYLCgBwHlf9k6I8g8jyqfPhpAyuwdSviBI-TOi_QKi9CXmtqkqtMfCeqykm5-frufXp4uzCTJOkHGCjBNknCDjBBknyDhBxgkyTpBxgozfChnjIoGa6nEK5-tGqpyMXUmqDp1viiJu2NGPOZf9aMj4mdGZpZ8khmKO6r74S1zajMRroT1vQIa6oRuQcBAw5E6PKiiqSoaFS1f1BHOEKtBoTENhRajttRkUeY48Qyg1Ybc_jN1OH4_2A_N7wNtLBm9c1bbL6zCAownV_rjcX4R9wGkLcMJzE56b8NyE5yY8N-G5Cc9NeG7CcxOe-z_Hc6FAIV3CDyoX8BOFui6Xx-oivFQYqhcKzX6w59bt-BnnZwtgu3GtGQsxfs0tYJZYPgGlUYtqD41WlP9HO22t7mRszwnyF9oO9KU1zaaENdKXJaq6aFRIpbHeeM7JKxqQ8m_YIBxvSErdQ0muRsamzg26Bfynw3ErqTdLyEy9p74rw5BV6PjeaZCiySRmdxu6MqZw5IICCiEV5h0ym0DnHwWdZ2ejHUO8B3S-ItD5H43Mtl_aMpwQ54Q4J8Q5Ic4JcU6Ic0KcE-KcEOeEOCfE-f-OOH_v6_JYLcYMUsl87jJrlFrAmy6Dxl9odoUecDINWV_qjcIwL1J7tBTzyD9iNRB3_dpfs2rTD5tMoU03wXGK7ttKlEODTJjtj2G285PBRuH29L7Dat5YuZFaqOF5TQ8dVfPbm79d_Xj1-vKn93ePrXk2OLZme3Zfr1dcwbXGuHyww8v38IVzbDotaHP07lk92_OvU-P7B9X4_j08-A5lr8x33x1S5uLrlHnxoDIv3sMXfn7bqXF2dnZIjcdfp8bLB9V4-R7uQPq-88eHDk_aPvm6zl892PmrL3b-7OTQyU1NvrmPwHjRn1DGkVKiO8hh_HMu5PFGVfPHi_OD9IUyu1vsxekB-qLtKsdM5mg5aA_LzTaIdEel3Smuv4bZaDmIMcFBvMYsHRyxdZuSWKz0u0MhFrkE-MYQy12PT4UjA7THgMHR_QH0OfDMRZzYMj9iI6SmPEQh1cyizD5AcVUf3Kn9srUm_Hb5PoXfvqd_L-jfS_r36v3zwOFkQucyF11cDm_IB-xLFZYSa1ThZQnuQzGM7wYlfDwYj1A5uU14_4Kogko6Ppnut1_fR9kVUlUyeChSlozARC8otJauE2EsYFV7OiHN01FzVGmRLaQGKzSd8CYcfAzPE74KSHxZCEVFTi5dC6BzTiFcwVBds0piD6vkc0q1cytN7cTesR88JjaZXuegCspjDad9BwHqZ3yEHxvz9nS18zPMOrNl9_yfWMFYArSn-7WY2tgeUhOfcE3Fydeg6YgtQunGzIzIc4vOsYCIbSNrvbNGb2LT59CC7oFjoo2MeIgTDG0ehuGis0SgFPv17Miuo2fXdEZgi8n7XqWDRreGogo5zx3jXOIyjpnAOA58xjF53HFLZRwzhxIBcGf_nrxIO0OLyIfQlx3BkrLP1agUcyLeNjojjEqtRSDhqN6LBMUq6XYh6hZSOOlWCce4y5-v3s7Sno5xKeTW1O4uldWTYXw0oXSEaxqLPHvEJEh046DInMKi8yQmwWyDHZsWwgebKYVMNI5Vx6LAnnhirxTeW7luQi2qBzU4glDOgKhrFNbdywXBpd7T5GBO1KESmoELvdyl0dLpG6IdWHeaZSg18UbQ-YHwiH6jxywXgStXii0SyQKFEts9EIPgHs0gQE366d5ocS_gF4pDgb1JGQSFRvzdC5ppZvIGfA8zkja862UJhqa85IpG55gfr2kTyB-Ti89SsqKmkE_Rvy6toGgycsw2KJwNokwontkD-oYUKlJYB_RFS5tfF7u8giDWpRFIcnqKQDKgyLWl3AobK6pK2Oh4AjbCrmm3J1M8uQz1VgkrLCmYFgSxc6j4ABW2vrDza7Rr4WXV7TWZolsjC3jFPhOih_N7RaZyDdEVTAClfGqmqWvMh5x0C3o4NhON1-5opYOdrEO4luS1AT7sDraBagbK7NqzVikkM06lvTNe2L2lOWZ3a6DLeM7TrsC1kEqsFaPlQihFgaaL4udpEBz83cVdwEPgt91iIxy4HES2wCHWKLbuj7yUSAfIMNZjtD14KZFTbECfX_dGohq8lmgZY4t1oFyZXrEpMeS0Cyp1AJPSEABi9rjoflHLlqTMysFgPLq70apVZQjwx3MXVdmhUkB8xALecTXCs7gnio4JKlqlzjQ6jyyFGPGXVLTmMcGLrkZam5vl7Xc5AyMvOspyAT9bJCc8cEYQ77JSnlJqzg7G5wa1Iw56E-e7o0b4ezjMh-i-KEzt5_REHt75_GlwglFP32SkAepw7JBwTtLLrB6uma1gmpwXfmBalpGHmTuh852kHbWawqZLD23OfGFnpht-x_Qd3-E2b1OZB9nLQ9zjbabxl7j2vYFf_wWuyC3G9OaI3RwQm7dIW_oibvkwt9PTd1upczAF3fAy34NrKPRJipKBQ2uJFRfcdggmdsbqOS2iGFhpw-SLVOc3MZsjfvI2jTgiCeNPFmqmhdrZ76Pn4FcLtB8oNT7nt51TYnt5rVsCiuF3C51zt5uRgedk54juSo61WOnL8UIm51SEJmoU3vVlEZcyRVvThE76ILAMq1Z6UMKF84QDd1kTxUZ7q7e6IfbPxZUw3rDr-bW2M0ZKYfOXUxNlpOUwicp-uCSJpRYWXan28zC3-Z3Qv1jpq-IWdJJuBABS2EmtQ9dd6lvpV1y-h-qfCv49F_-d_CPeQWN7z8aAAo76uqs9HTuUBBFk8JBjngspINxfwN_Iuqxs4DbDpo8jym3UQyGt889DFxSZWD0GaCNkE8AEOd-O95pfGp5OMmyo6Fuk5x4xqeoCwR0GvQyYilFMxGbrfQCADPgCWwcvSFhH1gZL8oYRFdaGQ5PUvPFz41fJgrbwfWMpiEc29d_fvnkNZv2BMsbH8HwaH9-V-zRq8zmNFGowjGk8nx5OLsEvWOQIRXgrHt6WosYlfFwlQdoqWa6Sf21n9tPlp-8_vfj08tOrP6-StNWLWrT680-BCG_GYbBhKX6MwS_t1tWSi9y4O5uVgo66i3xGd_WcLdOtMBYpiwNOFxTalfugD--ex1USvgqmWNHZ9qskzEloemtMrZOuAj_6KaBe2ovrneP2d8EFg7iiPZHhz4yCF4sFZcjRofecZed3nTKFNdKypM_vPx8kas_Phm90vE8T3mbuD-xXRNkSUU_EEx3mPzr5vQ48E199ThNvBq3iGeixiUg-d9yXOrsrc3BE-9cLXQ-Fnt8VOm59j0Am_g5peXFXYHs-_9dLHKn4-JCKw9YHBYZj12OL2pqq9kOhT75R6PpLQp9-o9DsS0K_-0ah-ZeEnj77pnnnrYiDvnnybdM-FDia9LMDK2jY-LC0s_vUO7B2Rg7yoLixcgdWzbDxYWnn9yl3YMmMHO1BcWPlDqyXYePD0i7uU-7AQhk57IPixsodWCLDxoelPb5PuQNrY-T4D4obx8IDTvxVSw2_tNTOD3ny44d0fHLPkM8PevJDCWAobjzkQ5785AFp7S7M7SG_T5Obi5Mzatm4PFmeLE4eP7v47vTx2efP_wulv7X-2mYAAA) · [Original notes and limitations](../graphs/humanize-comment.NOTE.txt)
+[Open in Nanoodle](https://nanoodle.com/#library=humanize-comment) · [Graph JSON](../graphs/humanize-comment.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1ZwXLbOBL9lS6cdqooRpJlO9ZNsb0p784ms0mm5hDnABFNEUMS4ACgZG7KVfmNrcp-x973U_IlWw2SEmmTtit7yiYXlUiCrxvd_V6DwEe2ZctZwJQWaNny_UcmBVsypR2ygLmqQLZkkc5zVI4FTPGcbrx13DhI0NCgWGImLFt-ZA5vHFuyN7gz0iFwMFhk1bW6Vi_lFiGmH__IWHAJguU5gjA8dsCVgEgrQgjomYJI5wU3SBfSgKkxbUhotfmddAlc0NshXCkP-Je3r1-BQVtmLgCDXMCXT58J88unf9UmEoxS2CUapIXC6FxaqTawS7gLYEcT8sN2CaqQ3QZsx5ZH82nAbthyMQ1YxZaz-en0NmjC5H0_xMnPfx-ki-bhvfi8S7hKodIlxNrUgSg3G7ROahXCbwg7mWXAhQAOkd6iQQFrmSIYHqWwrupXpEAQWhvQCt5yVxrBK-9zx9eTxcHXJrpj3p7vH9_zdwUK5SZZawPcpihAlwbWWqc20YWfAwdhKigyHiE4DQU3KfDaZ1EaijC5TAmh_xujy-Kuq2fHB1c3pRRcRTjm68vD83vOcoiNRCWyKgBbYCRjGdV12Dc4n58cDP4-iTYHY79rqe4FxteF06pv1GLBloxq8v3LX68uVq_OLz9cq9bSSTO309OuKQ8-YiovMnQ1SShSayMxHjP4-s3Vy6tXq58PBp9P27zPDwZ3E36wl2X5wdwK_vNv-HMTrZ6VXAvM2JLl6Pgky3jOn_nfyWKS8y0aGaUsYDm_eadTVJYt2cl0ygJmK-sw70iAVlgHP4R3CYIuUPlqoIBu5BZrHWhKM4RDEEGgjYxcNyMo8D4DGaqNS0I4zJ6YXFdXkVVUfY1UeKX41ZIM7bjJA8AtmkrwyoOFsIpSpXcZio3XGCjQWK2-fPqn7dbNHyVaBzIGoclxq4mXFqzO0SVSbbyVvyIWHkMbuZGKZ4TAUzTeZV4KiSrCEH4xaNFsESgBNgBV5ms0NgDBHV17AtmA4iEkqYENoFQRGselclUjknkuHcmxDcEb_vLp81Wrb18-fd4hXQhpnVSRC4FC0AkyRahUAo11vqJ95PwsQ1gJAUqDwh3EPHLkkZdItKANCOQikwptCFdx90UUYF2VeRNxJiNna23mUVQaHlUBpG2AcuSqjdobdKVRoFVWNWiUN4eqTmUAshb1jKtNyTcIOu4HuVQZ2jr5rWKQQNlakpR2CZoQXueSWpWXHrsPISrHTRUSM2SOunR_s2x5Mp0Sg7S6NEYbtmQ2lQULWKajFAVbOlNizbTZrJGRRZdo6xGivfBE06bMGyUa4ppALCxi-qz9M9kuwtkkzrhNJrPp7JQFzCC3mgJ4GcfaON-ovSJ9A1T8mdqxrwsawpXdoekQDyJaDMTaNFVd41gHNtHGASpdbpIakwsqDU41HpXWSk11Qrd_kPH7JuPpWZeN0Qgbz4mNvyCaB8joEhSmzHM0z7hxmEs7OZqtJ9tZOP822PZbvQK33pGGYZ4H3gt9yMgbjImHul5Uto1PWltim_N9jj2BtlpSiekohSIx3DZr8h-0-25pNzvudUExwrsLz7uMS7WfzjD3qFCUe5ZUi7r7feON7zzR2qKPuFaw00bUKeCRow_iLZp1W8bIowQsKh8CiHVUWvrcUn4OUiD_QbXvm2rzea_F4QjVLolqfy9llD7U4_7PeNZWXow7WjfWRHMJd1C0ROjlsy0OWMnc55Ds7skn4zuZzjK9syDdDwp-3xQ8mna6XTob28t53V00RQOba0_byTnr7OSk8zFjVyrKStHupa7G7KwOBqhn39-cSo-eZuHFmIUXHQvPnw9ZWDzNwvmYhfODhfl8PmTh-GkWLsYsXHQsHA9t4aUnT7NwOWahs0c4P5sObRKWYjOm7eeHfXFPG4l2UN7_MeHy2SbLJ8fh0aCyZ3p3R9hnd5S9Wbl0FJfUlKhdc7Dey_dbZg3NfbWvSX5jXQtml6teBP6n3nBHf4Z6g6hPBN6vPtCugN81eH_5AXLak464EpKkt41cCO8Mckfq3t6ij6ZWNpsziHoZ18Tdr9EOQPsdjVakQjjvHjK0H11Be4MLYdBaFIE_doAdb08iUBwOHxqQu23jfr_wr9RdhvsbIawgSrjaIMRG5_tm4fS-VwTAveS3-g7NFr4uChQQ8S2FpMawPRGHC2n_KHkm4wpyaf3ZyT5s1PhUUyNSbVH5M5hcbz1-41LOHRrJs7rdhPCGjkJiLl0Sl4cUrCuIMm5k0wFj6Q5x3hdT3Qvb_FPDVn6ZnBdGU0U1rXrfdJrjIb3-HaMaT5cOIi1oyaAi3-Ua_roELZ1XEafCazWBa7aTSqG5ZpTCvc1m0ZChc2jqcK8o0JfNS1RH9SueLlKpNmIVRLqQKABveOSo97UOSWch42vMWsNJVUP0lid4U9CXVHu0EiVaen7RG4arFMU1g0xaZ31t-6O3fdHaoOGoNLaJrGgTK_0HB5IPtEC4pGpH5UwFCbfkjuf8NYM_1bP-KYBr1iaQbq-1zpArf7-L2n3ms3rdaBI94M02X72j8FM42IKP5t0Pzg8By6RKO4eWGTVjSgLJIB1o9k69ilr1_NVtwJzujGrOf5ohnN3ulTib38fsHE89HXTdBT26D9ofPQLoe82Ql4v7gO3Z5NMRey4eD7nYHT0IWB82NSNI1QrXBT35StD1Q6CnXwkaPQT6_CtBxUOgs7OvyrtfZA7W5vTr0t4F7CV9PsCg7uBhtPmYewPc6RXIo3B95wZY0x08jHY05twAZXqF9ihc37kBvnQHD6MtxpwbIEqvYB-F6zs3QJHu4GG04zHnBrjRK_xH4fpaOFDET6IaPkS1o6FKPn7Mx5ORKR8NVvJjDaAL15_yUCWfPILWfhPcnfKHgN0spnMaWVrBltNweny2eD47nt_e_hc5cSHG3iMAAA) · [Original notes and limitations](../graphs/humanize-comment.NOTE.txt)
 
 ## Try it in the editor
 
 1. Start with **Draft**. Replace the bookshop reply with a short draft. Give the reader’s question in Context and your preferred tone in Guidance.
 2. This workflow has 6 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
-3. Check the chosen version for new claims and changes in tone before using it.
+3. In the JSON result, read “text” and check who is promising what, where and when.
+
+“winner” can be A to E or ORIGINAL. “why” explains the choice. “ranked” gives a reason for each candidate. Nothing is posted automatically.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Draft | Sample text included | `draft.text` |
-| Context | Sample text included | `context.text` |
-| Guidance | Sample text included | `guidance.text` |
+| Draft | Thank you for the suggestion. We will add a covered bike rack by the side door on Saturday. | `draft.text` |
+| Context | A neighbor asked our bookshop for a dry place to park a bike during the reading group. | `context.text` |
+| Guidance | a friendly, specific reply | `guidance.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 17 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Draft | Supply text | — |
+| 2. Context | Supply text | — |
+| 3. Guidance | Supply text | — |
+| 4. Context and tone | Join text | 2, 3 |
+| 5. Complete writing brief | Join text | 4, 1 |
+| 6. Original and context | Join text | 4, 1 |
+| 7. A · Friendly | Write a response | 5 |
+| 8. B · Forum reply | Write a response | 5 |
+| 9. C · Peer reply | Write a response | 5 |
+| 10. D · Plain language | Write a response | 5 |
+| 11. E · Quick reply | Write a response | 5 |
+| 12. Include draft A | Join text | 6, 7 |
+| 13. Include draft B | Join text | 12, 8 |
+| 14. Include draft C | Join text | 13, 9 |
+| 15. Include draft D | Join text | 14, 10 |
+| 16. Include draft E | Join text | 15, 11 |
+| 17. Compare the replies | Write a response | 16 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| A · Friendly | `meta-llama/llama-4-maverick` |
-| B · Forum reply | `deepseek/deepseek-v4.1-flash-1017` |
-| C · Peer reply | `thedrummer/artemis-31b-v1.2` |
-| D · Plain language | `tencent/hy4-flash` |
-| E · Quick reply | `tencent/hy4-flash` |
-| Compare the replies | `z-ai/glm-5.3` |
+| 7. A · Friendly | `meta-llama/llama-4-maverick` |
+| 8. B · Forum reply | `deepseek/deepseek-v4.1-flash-1017` |
+| 9. C · Peer reply | `thedrummer/artemis-31b-v1.2` |
+| 10. D · Plain language | `tencent/hy4-flash` |
+| 11. E · Quick reply | `tencent/hy4-flash` |
+| 17. Compare the replies | `z-ai/glm-5.3` |
 
 </details>
 

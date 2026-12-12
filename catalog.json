@@ -189,7 +189,8 @@
       "task": "Give five writers the same draft and context, then compare their rewrites.",
       "first": "draft",
       "edit": "Replace the bookshop reply with a short draft. Give the reader’s question in Context and your preferred tone in Guidance.",
-      "check": "Check the chosen version for new claims and changes in tone before using it."
+      "check": "In the JSON result, read “text” and check who is promising what, where and when.",
+      "caution": "“winner” can be A to E or ORIGINAL. “why” explains the choice. “ranked” gives a reason for each candidate. Nothing is posted automatically."
     },
     "bar-chart-audit": {
       "title": "Check a bar chart",

@@ -12,23 +12,43 @@ Turn a short brief into a dataset, draw the bars and read their values back.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Chart brief | Sample text included | `brief.text` |
+| Chart brief | One clean flat-design vertical bar chart poster for a fictional neighbourhood cafe, titled 'Saturday in… | `brief.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 8 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Chart brief | Supply text | — |
+| 2. Choose the figures | Write a response | 1 |
+| 3. Write the chart prompt | Write a response | 2 |
+| 4. Draw the bars | Make a picture | 3 |
+| 5. Rate the chart | Choose a label | 2, 4 |
+| 6. Read the chart | Read a picture | 4 |
+| 7. Table and chart reading | Join text | 2, 6 |
+| 8. Compare every bar | Write a response | 7 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Choose the figures | `z-ai/glm-5.3-flash` |
-| Write the chart prompt | `z-ai/glm-5.3-flash` |
-| Draw the bars | `meta/muse-image/text-to-image` |
-| Rate the chart | `perplexity/pplx-decider-v1.2` |
-| Read the chart | `google/gemini-3.8-flash` |
-| Compare every bar | `z-ai/glm-5.3-flash` |
+| 2. Choose the figures | `z-ai/glm-5.3-flash` |
+| 3. Write the chart prompt | `z-ai/glm-5.3-flash` |
+| 4. Draw the bars | `meta/muse-image/text-to-image` |
+| 5. Rate the chart | `perplexity/pplx-decider-v1.2` |
+| 6. Read the chart | `google/gemini-3.8-flash` |
+| 8. Compare every bar | `z-ai/glm-5.3-flash` |
 
 </details>
 

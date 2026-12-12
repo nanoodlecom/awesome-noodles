@@ -12,25 +12,48 @@ Make a soundscape, describe the events by ear and illustrate the description.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Sound script | Sample text included | `script.text` |
-| Listening instructions | Sample text included | `ask.text` |
+| Sound script | Sound effects only, no music, no speech, no voices: a small village at dawn. The sounds happen one at a… | `script.text` |
+| Listening instructions | Listen to this soundscape and report only what you hear. | `ask.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 11 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Sound script | Supply text | — |
+| 2. Listening instructions | Supply text | — |
+| 3. Make the soundscape | Make music | 1 |
+| 4. Identify the sounds | Write a response | 2, 3 |
+| 5. Describe a scene | Write a response | 4 |
+| 6. Script and sounds | Join text | 1, 4 |
+| 7. Draw what was heard | Make a picture | 5 |
+| 8. Describe the drawing | Read a picture | 7 |
+| 9. Add picture description | Join text | 6, 8 |
+| 10. Compare words and image | Write a response | 9 |
+| 11. Rate the match | Choose a label | 9, 7 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Make the soundscape | `elevenlabs/sound-effects/v3` |
-| Identify the sounds | `qwen/qwen3.8-omni-flash` |
-| Describe a scene | `z-ai/glm-5.3-flash` |
-| Draw what was heard | `meta/muse-image/text-to-image` |
-| Describe the drawing | `google/gemini-3.8-flash` |
-| Compare words and image | `z-ai/glm-5.3-flash` |
-| Rate the match | `perplexity/pplx-decider-v1.2` |
+| 3. Make the soundscape | `elevenlabs/sound-effects/v3` |
+| 4. Identify the sounds | `qwen/qwen3.8-omni-flash` |
+| 5. Describe a scene | `z-ai/glm-5.3-flash` |
+| 7. Draw what was heard | `meta/muse-image/text-to-image` |
+| 8. Describe the drawing | `google/gemini-3.8-flash` |
+| 10. Compare words and image | `z-ai/glm-5.3-flash` |
+| 11. Rate the match | `perplexity/pplx-decider-v1.2` |
 
 </details>
 

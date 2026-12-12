@@ -14,19 +14,20 @@ Extract a video’s audio, then save a three-second section as a WAV file.
 
 Use your own files or save the examples in the table. They come from the [original run](https://nanoodle.com/guide/field-notes/#second-angle). Save each file under its linked name in the repository root for the commands below.
 
-| Node | Saved file | Command-line key |
+| Input | Saved file | Command-line key |
 | --- | --- | --- |
 | Video with sound | [video.mp4](https://media.nanoodle.com/subnano/2026-10-28-new-angle-same-take/video.mp4) | `source.video` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 3 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
 
-| Step | Model or local operation |
-| --- | --- |
-| Full audio | `extractaudio` |
-| Three-second clip | `trim` |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Video with sound | Supply a video | — |
+| 2. Full audio | Extract audio | 1 |
+| 3. Three-second clip | Trim audio | 2 |
 
 </details>
 

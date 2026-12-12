@@ -12,25 +12,49 @@ Read the spines in a shelf photo and suggest one book to read next.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
 | Shelf photo | Your image, e.g. `shelf-photo.jpg` | `src.image` |
-| Reading brief | Sample text included | `prefs.text` |
+| Reading brief | Rainy weekend ahead. I just finished a long, dense history book and my brain is tired. Pick ONE book from my… | `prefs.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 12 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Shelf photo | Supply a picture | — |
+| 2. Reading brief | Supply text | — |
+| 3. Read the spines | Read a picture | 1 |
+| 4. Books and preferences | Join text | 2, 3 |
+| 5. Recommend one book | Write a response | 4 |
+| 6. Describe a reading scene | Write a response | 5 |
+| 7. Shelf and suggestion | Join text | 3, 5 |
+| 8. Draw the scene | Make a picture | 6 |
+| 9. Rate the illustration | Choose a label | 7, 8 |
+| 10. Read the drawn cover | Read a picture | 8 |
+| 11. Suggested and drawn books | Join text | 7, 10 |
+| 12. Compare the titles | Write a response | 11 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Read the spines | `google/gemini-3.8-flash` |
-| Recommend one book | `z-ai/glm-5.3-flash` |
-| Describe a reading scene | `z-ai/glm-5.3-flash` |
-| Draw the scene | `meta/muse-image/text-to-image` |
-| Rate the illustration | `perplexity/pplx-decider-v1.2` |
-| Read the drawn cover | `google/gemini-3.8-flash` |
-| Compare the titles | `z-ai/glm-5.3-flash` |
+| 3. Read the spines | `google/gemini-3.8-flash` |
+| 5. Recommend one book | `z-ai/glm-5.3-flash` |
+| 6. Describe a reading scene | `z-ai/glm-5.3-flash` |
+| 8. Draw the scene | `meta/muse-image/text-to-image` |
+| 9. Rate the illustration | `perplexity/pplx-decider-v1.2` |
+| 10. Read the drawn cover | `google/gemini-3.8-flash` |
+| 12. Compare the titles | `z-ai/glm-5.3-flash` |
 
 </details>
 
