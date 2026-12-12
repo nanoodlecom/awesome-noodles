@@ -1,18 +1,18 @@
-# Grow a word by rewriting and check the strip
+# Check a mosaic one tile at a time
 
-Expand a two-letter grammar in parallel and lay the finished word as a row of mosaic tiles.
+Turn a letter pattern into a row of tiles. A means a gold circle and B means a teal square.
 
-[Open in Nanoodle](https://nanoodle.com/#library=rewrite-check) · [Graph JSON](../graphs/rewrite-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1cb2_bONL_KgO9aYOT3cTJdrtO0YOdum3u0mTPcW938fhe0BZtcyuTXlKK4y763Q8zQ0mULSdtt8UVD3LA4lxHHA7n__yG8p_RTdQ9iiNtEumi7v_9Gakk6kbToyiOss1K4mezXEqdRXF0G3VPDuNog_93GEczJdPERd0_o0zeZlE3em3NGgSsjU1gsgEr11ZlSs9B6ASmCzl9D9lCgsusWo31WA9uV_gXAdnatFKZZdLC3IrlUlhQGlbCijSVKS1PxYYWz5RWbiET3kU4EIC7mhksjRNqCplKpWsj-etM2AzWKlvANW4JTmbIThv8xkiPyBgtwZocecmQHbWUMcgbaTfg2RIZGD2VbbigfzuYWikymSCfwq9dC5XBzFiiq-Vt1o4-xtE66h53DuNIiyVKk5laSCujj7GXtuerEjnJM5T3jz81yftKS0iNnsPCWPXB6EykhRRmVskPEk8MSmcGBKxEiqLHo86FTaSGtUhTEBNzI0GAFhblOEvNWlqYyCQGJ6VGZQk1X2Qto0kPM5WmqFLShRVL2QUBTul5KgtFTBe5fr-p6YPF5BYiTc0arJxK52QCK6FlGoMU0wU9B1JlC5S2l6jLdWtu0gQS5aZg8A_uj1xYCYmUq1YmRUrrSFk63YBbiSkrBc-ZKi3bcG1mGSRik-IxYlilQmkvCMHb4FmIlTZcmmyBx5Opk0iG7HUqteyCNrCSZoW7aQMLoRNHn9hC-HOi5irjj6gj-uDk1OikEA6bZ2EYh6FhBCZa2UairJxmxlbGkaZLbxtP2TiOf6wZx9IkMo260YeWUE_m6bL1Q_u4NUuFW0Rx5DYuk8uoG_1mckBBCljlHz6kEoqN2jBaSLgejEbnl69hY3JSl7pBmbupVROJPheaEMkHj5qB0GBsIi1kBpYimy66oLJgIQo9sAsOBWwcM3UrE6bVht9MbuF3MwGFa9IN0ktQ21eXA5gKm8DMmiVpZyl1DhOJdkVhxqw2oDLHT5k8A3krplm6oZAwejOAi94v8BhXVvEpFeuYGTjoFgFMBaGlVHGP9ui34aqMGExFOo4mC5P6mNIbwdXl2aBbjyPepKa5tVJn5U5WrlKy3Akzb_NUPnLI_irPYkAp-0cwFDtYiNVK6jBIxsCh1O9ThKfJBk9RLcXNLq9GnutMahBz9IdcZyotAxcfrQ29GdIihlHfCeh8OZEWRUJPuCqEKleG5jaM1gbQrBOQ1hqMlguh55KeFtqtpe2iB65WKPwq-EphU5SUuPHidAtjkYOVlTfK5I62OqWTJqaIQqlwnmEmlaeyCuPQgpmy-ADJgFyb9NFjG-gXuoVsYZysS5mFSG6SLVBUqTOVqtb4FdOgPdFgVqtUyQSttbIGK12eZgcx09jmo88mITL_XAzrBXpGr2QsUKXfLeTRZWIDLZhbs0aDTdRsJtG0YsoM0pLI2jCUIinDdi2FTsT0_VrYxMFcodzR_JYK1UZ_j0OiPumixbTH-pyPv1LTLGcRlaaQCkXJGd01SE4NmbqLMaNXeNtu0Kcwwabd56caMwBGbi-xmKMwpguMwbgIRQ2JFWsNLR9PFhKrDib_XlEs5xxVprIYrBRBoPHnfOQglbMMdUyeilmlPdYD0iYFI4o8a-HgRlo1U5yPpiaRMJEzgzFXY3ZMZApOrEFlXaI0U1qkMdpwiwTRIuvHNPxHLnWmBBdCgW4crKWVMDXLVR44exHVpJ4r7YVnMcMpu1YOI73LlJ5iReONEDmm-Ph2cPkOHs8w-uJ37hRP_b4IochbTNwbLQ-6Y33Uhut3lzAaDIe9s8FYn_WGL7v1r3q_nl-97Rbu5rD6Qd4KQ6EvWeQ-cvUOxnr47mJwjYsmcmqW0kG_3zuFfvnPXg8e18PqbggNY6ev3nylQdLFXa7eXb687kJnrF-dX_YufrlC7nu9Xq_f9_yyvVMU7FT1KMe-uBJ8qd8mBZzCj2zqB2N9_eZqOOJ9mvYg0zzyftCqimVQM1-kKI3PUeyUyXboxA0G_6qOQf8LNvFUgoCJVpogld3IicmOQyfFrX6M_szL10FGb-0NOgdj_fZ8OLwaeob6_YqdUt7sY2UMOhjrfw4GP3frcYplgE-60hRrVDj5YaVhpKNChMjiM6XEY_4nywd8lV4x2B7rThve9Ib9qyFcjwY_XxfmXP_O23P_k-2532TPvX7dnPvf0J77vT5t8I3tuWmPr2vPff6v_71YNPLS63_PFn3chqvh2Zve8CX80ru4KCy6_t1XitC9WoTuf8MIzQbd-6oh-lljiG7Y4yuadL-w6O8nRrNk-9-xSZ-04fL89ZsRvO0N_zkYFSZd_-5rmXQ9Sn_TIN2v5P4ti45vHKT7NQP63xs0SfW7DtFjfYaIBfXY2IHqHeDCwxrLVSozmW5KYFJxMZ7g1iVm1Y7iaCluR-a91C7qHh0hwmSlcEYrPR_MZsYicpiatYegOs8qCGrIUAZz0ILXF28RTlG-KRS3yixjUpijfakFQUxJfZCEPBXg0tEPhx9LAOv3wwq6-t0ozdjVM49dPa0DyU6uom6EUhkOfhmejwaA7s3q81wFrOBHbOKYJaWZI_6eTW1qcjQQVpQjf2mVDvQFDdcpkSHF0Bco9mVO8AJhmAsJE6vkDEiQFnuksS4kHYB9_zBKwzVjffC3AkOiIwawcLZJlcsakL8jovXXoT-_byvkmcC3EvMTJRLIPXioljaMcksYwJJBZuz2V9YsVwyDCw1qKeaSe13qrxl8vVEuFylLlOHGIsaQLAe__ty7fEnCLKcBmZPpDHKdeDyKEDtnumPdgpdyiczh7qX3eoihxBcpqrG8H7kCsdwGuOM70e1dHGMv0P2FAPdjhEIO7sC54bGA_kFcHMhDrTuQDgE5nwdftOA6Q6yrcLRHDiiJbmVQznwHletR0qwilSsJeDQJjaPyvwo-5DS4tTEGeaVhlqdsLd6dK_RhKrtB-tmHvPrECy24L13XYNYvRFM58N-Ppp76dPvZaGpdRmQGqZxLnVTQGUNb4pMwNLEXQ6NQyA-vpC3Obma7FhYXExZyBE3geumHYc0gtwZtzB3OBj1eCyuBe1HOjyGzYvq-8L9QoyS5qo5i9eCp4ery4rddBtHHyfVbpJ8GGy7nFcToUiYKJewRT06qOBtJRe7UBCUicJWmg14O_j0YcrhkNGwW-k2ZXxiiexwUDEFd4GuCOKgGDmLQhFQ60vbCrGGJ5DmwNBQnC-EwWKwRPcYHV8apTBkNC5Oi49A5iCKmnZJHOsMrYycqiVEXmuJcOePgGVYJnwq9WeO4EpVVGKArShmc_5yiPZUzrlOQt5kV-MBSOUfKxBWnxcIZsZotlE0IeMUnpyY1uT3luGw3MJEb482mmNmO9RV7aanwwsY447Dxov_OrVgtaPK2slIsJ-lfK4p4LscZkmsijmw75RClJBY3j5DuLY3oBFV6p2TpE_zTIsE_bUzwS5mJJ8vcyRYteoKaamWmVZDAfaNudPS0-1MURzfCKoGG4fC7vWdswdvcSe-zrpZ__QTeVRYQlCm5vZGbxgll5_DuY8yNmafyyVwulVat4_azu4qVSYrWUpXlRaniJHcSxRwCLWx_zt5N1pSju0GOxoHBnWl6iu2dyu7L1cVj_QNmdCFuZOHhWHmQy6ZCx-SVMVsUUiSbwpnNylgOXsh8kGRVBqnCFN-Q3S8Gr0ZFdh9SV9zym2Yq2ZTUMoO9D_PAoY1mvUusB2CeS1eLH6nMquTgh3kbnBJY5pG82qDM2mP9qmjg2J998daF67PB5QCle3b19ueLwWjAraeaUbvMQdTxuI3qxHSDlSJF31Y4giirquCrcLrOjHPu52zmqVHPOStnPzT2OQVimwYj55cFZ-2xDqRfGgsXXMLV0QMHTmLg8RWC_xtdRXBtOJ9Rb0uFBsW7qdCYXCYSMpMmsc8jf_c3R0TGPBdKI1W04ezq3eWowC6quoE54yE9slvxrXTQtSqHdy9WPKQve8XuWJNKuvC80ogNpPBirK9Hw_Ofu_CcyrMiQ9DRWuWhY2Jd3gpsUaEHfehD78VYE89deC6QYWlF-mKsXw5GvfMLT5B8mQM3tV6wWljh5Iua8Nnhd40fWpAYStNTY_HqQlw2yZxS9I20lL7oxFs54OTw83MA1dMteE3Rygu8ioi-dqAodX9TfNTUFHdODu_pikkdMBz0XmIrwBGRY6Hnh_CZYr5JxiGmWS7SdBPMP0vYa0VRASu_okXCg_oWAfMJtQds9tj6FtFLrKG6QMFFxd2tbg1Z-FsQxKs0QvfDZGMW-fHkq3a7mc2zBYg8UXTdpd7u1nEHlBXyzBNa6oi496G-x3-kVoY_VxBTqyp6G2ayZY240xP4TsDMAuSvXM3oxxa6tHWDjUA55qasMcvHtpC4PSgcllRJPi0iKZKqqtS4qER9B78NpvlGY7-lPnJB1qg8vG6nLHDfp9NZiF51FycIx55FCjcNVkrW2YZ_5Im_gUIMF1ACXVZY062L6YL7rluZ1NtM6vdc44XAeOeaxl0XAlmeAcLqmJmiIy-6cSzQR-cER9MJEMUqpFUU-XxhgUQQIzd8gOJ85MPEqPwjF2nVlz8KjbQ6C_GETUJBPiYI0u9ZriCyep4tTgtcl_hHITIGa2xxaSeuOK3V8_5KD5kOK4ouilFTcjG4fD160w1PwYnPJxDuhdH8u_C2Nzp7U13C8Y9z0-jPxUDeVDbIoPShIrOcwuVVVQrwRoN_vRtcjs57F395Nw8A79-L_Wvw8q_uVPnpXQfjrF8m_e3NuFBDgLlWrXFbXFhsgan8_TSoGLY2-vdg-PL8bBTTxagNN_bKYV82lQmdoDDhLry7xGDR618MoFWVihXpU8YFr8-vLmE0fDfwEZa4CeRQGXd5fgQGKUiz1sGbEJJnYT9uGnOI2pDjNLAGCE1ji8qnjTkOTkuFQ6X7LVIcIpAK3aaqIuwpxwZ4OTx_NSIKRZHDIwCMH75ZLsomSXkcNep2akAfaIIyDd3-eV2Y7PUvxrpw0VpV513yOXNvLFxevaCxUOk_W3-qzH17zX0FqTepLjyvm0O8reY4UFJcyjjekp2xgeGF9WlVlDqpM7JVLZY0RVwU8XJqrMQI7jAXvNgCGY6_ZPJCRYmHGTx5X8Uhrui7qir33l9ndprqzOOjk0-cvvTevTwfYQJHhnzFxIxxNOe87jFJzoMhp7Y-UOKjULiXHmZjET8JZy5PiokLPYga0ia7u7w8o_65qiqDkQoxXVWZ_M9SJomcqsRjLscnz4qXG5qqzJW0q1TeqmzzZLVKb1u81LZujtooZHyMqlhjHBL8I5cOk1_UjUbBJUm3MHmaYPMXXIX2l_Xxhn14sfpTZg--4SXw4uvMFuh9iepa-w4OyAObsppEdtxKpqmjUIX3UDXDEoIma0WJQdgGXmHFeV1Z0Hr0zF-bnTF3GdVR2-D41gsZJZRfoP3Y8JYAMTPJ3uRbGzqE96mdgnSvBQd17l1lfFHkeSAHfUI63xySQYY0twaOvnFksLP0Atry8f21-kFZUgZzyvZ2riwz_L6pdnXO3XxJi1XWsKq8l00sPiruZwfZcf_arbMGGXH_mkAbZTrczoa02pll2f8SJDiDSZ6hWQfX0n0kcqdh7bElqQqsYTW6Gtq0c4m4DWcUAAo9QyomMmVYZ4J5YqYKqyADOCoCA8ITZlVgtATBOkTyM5vLsa6aEbKYsa6EN9asd5mMNR84sWqW4T9zjTyLSSobMs6gtgXWEOgsspZSqhh2dBwkFUlpoKFRLyPo05--RqOOPi6UBXlvox7XG876qJpzGKHCDIGEs-Fqhl1GCz_Inho9tbLgAmd92mU2n9KApTbeZv7QLN_z-wysb2qn2Iq8kveMwAmxoUn2-azi5JErymesC7eLHVOv76isLl552rkU0iVAjXt6jwaGoFoMuWZMF5M0s117oatsDksgtPzG95_0GQfmxdt-vnP3LQN1BR43dsX4iUdn9JeyT0iqESKzOCnlX71WwYAMJR1qUhtbW_LJiQeAPcehBh9_ymA8Lmq-ajiwd8jqTaJ3V4rlBNf3pU810zWY2LdQ3YO6NLa0EuqA4PBtqfu14ftpxctp_GYaj-nKaV41wQtGnJ5IMYT0gIvJM6cS2Sj3cGggkqR8Y86_LkdJ2Kvezwknv8tp1jDea3C7z5jx_fQ51fcAHV-bjEBlrHT9vQIWT2uyadHpC45YKvfW3jN1W8VIyWUnBslnzz5rtOdX-omeyDPTcIIzhsDLybAf5dHBrGzdN7rrNL1d2Lmbz4fZ3cPs7mF29zC7-95nd0PZ2j-4m5Zx8_NHeCdN0MrJ02fffIRXvEO8E_O_g8meZWnvjPWaMswPh52Hud7DXO9hrvcw13uY6z3M9R7meg9zvf-vcz0rW-Foz8pWMYkI5gIUp-kVoPtqT-HeN_1YVHlr-Fmn6eeihsXrabW3YkSWCZzHlT24xp--mBn8pSYUC7WKAQhTIvLFjxh1TqrzvvK_tcI_NhKuikLmO03cl8DIs-P_EffXHgNrZP8_cZQq_T74kbQUL_FhF49cap7_VT_ltWK7IO4_xlFmgqeCH3Xyj_El9qhScdrZJb67rJE6vXHnH5iEJI8aaH4awyFJUSN5vEsyfLiRWvVi297TN5DdWdVIu7hTv5fyyS7lrTV8iX6H6eqae_nc_Cik_OOXa-xoj3ifNYhhh497SdaNoMFqw4cbqVWXM_fK9ahBsPfSpfsJjXb1wy61HSbuJVk_-NMGBjv3UCvuC9SeCWg26PyTrGmL7rYpHTUo_l5ey7ncfh39tEt2e1Ujacay98eqwy8UQ42ufyQg22CqTSv2eGpnv3w7fyG6nuwx2U5TzNpl5V6iNaPtNHnVyad5a-fOANtgClxW3Bm5d4JPQ4BtMAaf8z-FdBPX_4kjjcSPO5iEE76ic6PkGtevhP4VgakYP_3Gn9xUpDLqHrY7x08_fvwvw4FXN-VUAAA) · [Original notes and limitations](../graphs/rewrite-check.NOTE.txt)
+[Open in Nanoodle](https://nanoodle.com/#library=rewrite-check) · [Graph JSON](../graphs/rewrite-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1c7W8bN9L_Vwb7JTGwUvzWNJWDHCRHbXzn2DlZubR4dB-oXUpisyJVcteyUuR_fzAz5L5IqzhpE7TPAx9wqCIvh8N5n99w9Xt0G_WO4kibVLqo9z-_RyqNelFyFMVRvllJ_GyWS6nzKI7uot7pYRxt8D-HcTRTMktd1Ps9yuVdHvWi84VM3oOApXFCJWC0hFxlEkQOAnK1lBM90ePCahCQyTyXFlYC_6NB6dyAAGvWYGa0ynWhD0sptAMBc5OlkCibIDWdwqD8Sy5FBu63QljZRfI3ubA5rFW-gHciy8DJPFd63oWRXGUikYBf8uYOGTM6kaA0SJEswJpCp1241nDz9grGw9Gofz6MoQ9TmZildDAY9GPIF1JDv9_vDwZ9pCtSmJp8AakVa6XnDmbWLPEpyOQs70Yf42gd9U6OD-NIiyWKlJlcSCujj7EXuWe0kjsJtS70739oE_q1lpAZPYeFseqD0bnIggJmVskPEkUQ5LsSmQSXo2bmwqZSwxrlIabmVoIALSxqYJaZtbQwlWkMTkoNLrdCzRd5x2gS_0xlmdJzOuPMiqXsgQCn9DyTQYXJotDvN4ETUiiKWYBbiCwza7Aykc7JFFZCyyxmBZC5SJUvpCVrKHQKrtAd0n-qXAIG_8D6hlTKVYcMANfFIG-lzjbgViKRKe6G58yUll24MbMcUrHJ8BgxrDKhtBeE4G3wLMRKF65MvsDjycyRbeCfXCK17IE2sJJmhbtpAwuhU0efvEXR51TNVc4fUUf0wcnE6LRp38EwDivDqJtsZRqpsjLJja1sI8uW3jSesm2cfN-wjaVJZRb1og8doZ7Ms2Xnu-5JZ5YJt4jiyG1cLpdRL_rFFIByFLAqPnzIJISNujBeSLgZjscXVz_BxhSkLXWLIneJVVNJTlmzIBIPnjQHocHYVFrIDSxFnix6oPLaQpR5zSzQuNSKbWOm7mTKtLrwiyks_GqmoHBNtkF6KSr7-moIibBp5WdLqQuYSjQrNM_ErDagcsdPmSIHeSeSPNtQhBi_GsJl_x08xpVWrq1CaUMm1jEzcIDWvDY2xZ3LmFRquM8RCMOE9CbKVKQjZtYLk0le3x_D9dX5sIeWaTch5nmLSgprpc7LnSwHqBSmzLwtMvnIIfurIo8pbvlHMBw7WIjVSmLkhJWwIsvQiZCzMrYmVoqc6Yn6Utzs6nrsuc6lBjFHdyh0rjJiTcu7PATD_gxpEcOo7xR0sZxKiyKhJ_yh_SFmSiu3kGkXxmsDaNUpSGuNdZAshJ5Lelpot5a2hw64WqHwTSlKKWyGkhK3XpxuYSxlCitvlSkcbXVGJ01NCEKZcJ5hJlXUsw50YKYsPkAyIM8mffTZBgZlPsgXxsmmlFmI5CYU90XmTKWqNX7FNGhPNJjVKlMyRWutrMFKV2T5gc8d23wM2CRE7p-LYb1Az-iXjNVU6Xer8-hysYEOzK1Zo8GmajaTaFoxJQZpSWScqcqo7fXEipuK5P1a2NTBXKHc0fyWCtVGf4_rRHkFWUx3oi_4-CuV5AWLqDSFTKgUhCN3reUm7071xNDDmNEP3rYb87mIINMe8FOtCQADt5dYzEEYswWGYFyEoqYUraHj48lCQr42TP69olDOKarMZDFYTO9loPHnfOQotaOOyVMxqXQnekjapGBEkWctHNxKq2aK01FiUglTOTMYczUmx1Rm4MQaVN4jSjOlRRajDXdIEB2yfszCvxVS50pkJIeabhyspZWQmOWqqDl7iGpSz5X2wrOY4JRdK4eR3uVKJ1j_eCNEjik-vh5evYXHM4y--J07w1O_DyEUeYuJe6PlQW-ij7r1Ymmiz_ujl73mV_2fL65f94K7OSx-kLdgKPQli9xHrv7BRI_eXg5ves3a6wwG5T_7fXjcDKu7IbQeO32tF9cqPdzl-u3Vy5seHE_0jxdX_ct318i9L-6YX7Z3ioLHZaj1sS-uBF_qt00BZ_A9m_rBRN-8uh6NeZ-2Pcg0j7wfdFg4nCFnvkZRGp-j2CnT7dCJGwz_XR2D_lfbxFOpBUy00hSp7EZOTHYcOiluDWL0Z16-rmX0zt6gczDRry9Go-uRZ2gwqNgp5c0-Vsagg4n-13D4pteMUywDfNKVptigwskPKw0jHRUiRBafKSUe8z9ZPhQcFhIqBrsTfdyFV_3R4HoEN-Phm5tgzs3vvD0PPtueB2323B80zXnwDe150B_QBt_Yntv2-Lr2POD_D_4uFo289Ad_Z4s-6cL16PxVf_QS3vUvL4NFN7_7ShG634jQg28Yodmg-181RD9rDdEte3xFkx4Ei_77xGiW7OBvbNKnXbi6-OnVGF73R_8ajoNJN7_7WibdjNLfNEgPKrl_y6LjGwfpQcOA_nqDJqn-rUP0RJ8jYkE9Nnagege48LDGcpXJXGabOAAKiovxFLcuIatuFEdLcTc276V2Ue_oCAEmK4UzWun5cDYzFoHDzKw9AnX8rEKgzhcGe2DBSkE-EDFSHyThSgE6Ovru8GMJT_16WAFTvxqlGZl65pGpp02o2MlV1IvwzKPhu9HFeAjovKwcOnWHnEjcKbOM6SO2aMgM4YfU8vD3bEiJKVD9rAZH3tAp3eMPtFNnRIbETl-gUJcFgQcEUC4kTK2SMyDEx2IHNNFBjjUk74ZBPKJP3NeQ3nyTKZe3oHlHROHPw3kej-rUOSVArcTxRInucV9dV0YXCKPPF3LJuDF28CtrlqscZoi_alBLMZfcv1LPzHjqrXKFyFiODCGGuEESHP78pn_1kkQ4t2K5FBZlLbMZFDr1GBOhcM70JroDL-USmcPdS4_0sEGJGVKkYlE_cgGF3Mas408C1rvYxF7s-g9i1o8R3jj4BHQNjwUMDuJwIA-f7sA0BM58GSTRgZsc8avgXo8cUGLcyoqczQ4qh6NEWEUfVxLwCBEaR-V1FSTIqW1rYwzcSsOsyNhavBNXiEIie7WUsg9NDdOaDtyXghvQ6R9ESDmY34-QnvkU-sUIaVNGZAaZnEudVnAYw1Xis3AxsRcXi6tJ3EracHYz27WwOAxNyBE0AealH9brAHm3Cl_RuZi76abEYGElcC_K4zHkViTvg__VNUqSq2ojVg-eGq6vLn_ZZRB9nFy_Q_ppseFyBkGMLmWqUMIexeREifOOTBROTVEiPICkg14N_zMccbhkhGtW95syqzDs9rhWBNRyvc_zcS3DH8SgCX10pO2FWcMSyXNgaSk4FsJhsFgjIowProxTuTIaFiZDx6FzEEVMNiWPdIYfjZ2qNEZdaIpz5dyCx1IlJCr0Zo0TSFRWMEAXyhOc6ZyhPZVjqzOQd7kV-MBSOUfKxBVnYeGMWM0XyqYEpuKTiclMYc84LtsNTOXGeLMJc9mJvmYvLRUebIwzDhsv-u_citWChmkrK8Vymv25QucdqRk35GTG291b7BB3VeqmtT55Pw3J-2lr8l7KXDxZFk52aNET1EInN51AAveNetHR094PURzdCqsEKt3hdy38v0QvoeEXpalaeVHYW7lpnRYeH36axbkx80w-mcul0qpz0n32qSJjmqGWqxI5lBhOclUfZgJoGftz7W6Spdzaq-VWBO8_mV4TbLVUfl-ODY8NDpjRhbiVwTOxYiBXy4SOyZtirkGRItVvdIPAWA46yHwtOaocMoWpuSUrXw5_HIesPKIOteM3zVW6KanlBvsQ5sHficC56xLzOMwL6Rp-n8m8Cup-sLZBxN4yj-SNBmXWnegfQzPFfuiLrh7cnA-vhijd8-vXby6H4yG3gWpGrSsHP8ejL6rvsg1WeBQ1O_VxQFkN1b6qD7qZcc7ZnIU8Ner_ZuUchkYwZ0Bs05Di4ipw1p3omvRLY-FCSbhmJ-_ASQwYPrP7v9GtANeFixn1mVQgUJxKhMakMJWQmyyNffz_B5W6NJQjnoPSSBVdOL9-ezUOOEKV75kzHpgjuxXfeMWk7CCVw2sQKx6Yl31bb6JJJT14XmnE1qTwYqJvxqOLNz14zrdLfGSno3XKQ8fEurwT2C5CHwYwgP6LiSaee_BcIMPSiuzFRL8cjvsXl54g-TIHXGqUYLWwwskXDeGzw-8aP3QgNZReE2PxGkFcNqycCvSttJR26MRbsfv08Eti9yg02STv-xvUo7YG9fj08J4OlYQNo2H_JRboHO840nn1EhISJomkepHkhciyTW3SWAJMK_J5rMdC44Ki9IU7ZgIq2tmosQ0NscnHeV8WU3Da23a-yQRf0TFTJ-2tzyClJBK8oSVbU8P3p1-19cxtkS9AFKmi-yTN3rPZ-qOI8FA8AqX2hBsRakL8R-or-HOF4XSqCrRl6FkWbDsFui_LzawGrZWrGYDYgm9ojy3Ui7kpC77ysS2oaw_MhQVHWiQhPCKpqmSMQ1no2-lttMpX_fsN9JGrpYLKbZvmyQL3TTOdhehVl11qMdazSDGkxTjJKLvwzyL1VzyI4dDX022ANV1rSBbcBN3JtNnzUfPlmq1dCZ9u34PgbtwjiSr3sZrbMpZnDcJ0zExoj0NrjNXy-ILwXjoBAklBWqHi5hsBJIIYueEDhPOR6xKj8rdCZFWT_KhupNVZiCes2AP5mDA-v2e5gsjqeb44C8Ap8Y9CZJDT2HArJq44bRTX_s4MmQ4rim5iUYdwObz6afyqVz8FZzOfFbgxRfPvwev--PxVdcvFP84dnD8XY2mJbJFB6UMhXZzB1XWV33mj4b_fDq_GF_3LP72bR1j378X-NXz5Z3eq_PRTB-NUXmby7c24-kIEt1GCcY8aLDYAHP84q5UBWxv9Zzh6eXE-junm0Ya7bOWwSUpkKv31VjLhHry9wmDRH1wOoVPVfxXpMwbpbi6ur2A8ejv0EZa4qcmhMu7y_IjSUZBmrYM3ISTPwn7cNkcQjSnCWc0aoG4aW1Q-b45wcFYqHCrdb5HiEIFU6LpSFWHPODbAy9HFj2OiECoXxtgxfvjONdRCktI3atTtFHY-0NRqL3T7501hste_mOjgoo1Szbvkc-beWLi6fkFzl9J_tv5Umfv2mvuqTG9SPXjeNId4W81xTUlxKeN4S3bG1gyvXnRWlaaTOidb1WJJY7pFiJeJsRIjuMNc8GKr4z_5stEGXk_nxMrXAek-3P3l43Fb-XhydPqZA47-25cXY0zQP12-DhURn4ujNedtDwD6i-kIN_qmrV73oT9SnUnhXHpMi0X4pD7WeBKGGvQgakCbfG_V-KPSKd1cp2mFvFVyXdWMxHElgVQmKvWQx8nps_A-QFvNuJJ2lck7lW-erFbZXYeX2s7tURdFio9RTYoTpyiOfiukw1QW9aJx7U6hW5giS7E_q90c9lfb8T56_R7y58D6viclfOHrwPb0tkF1CXwHYuNZSFkbIjtuJbPMUeDBa5uakQNBo6pQMBD8gDc-cQBWlqc8Cgu3TGfMXU5V0TbuHDerqRIl3_PaAzJJyg79CR3CO-BOebnXXmtV66eK8lCyeawFPUC63FX5pk5za4Ln8VzGEUubpy0f3195H5QFYm3w193OfGW-3jcErs65m_1oscpbVpXXmInFR-E6cy3X7V-7ddZaftu_pqaNMrlt5zZa7cyybGIJtZvBtMjRrGu3uH3ccWf1SmJLUhWewmp0DUBo585tF_zI2esZMjGVGSMvU4z6MxWsggzgKAQGRBDMKkCkNJFwCJLntpATXbUWZDETXQlvolnvMp1oPnBq1SzHfxYaeRbTTLahDmFWw-kDUbotxLiKYEcntQQiKeS3NN1l_Hz6w9doutHDhbIg722642bz2JwBc74i2JZRjPrQtRoOl7HCT4gToxMrAxc4RNMut0VCk4vG3Jj5Q6N8z5f_WdvUGrENeRXvmS0T6EIj4otZxckjF0phrPG2CxfTrNWoRA6vB-3coOgR4sX9uYfr6qhXDIVm0BUTMrPdePmpbPRKpLL8xveS9Bkn0eGOgO_CfflPFb4Hdl2Y6_BMiv5S1vxpNZtjFqel_Kt3EBhcoZRDDWdrm0oeOfUIree4rsHHnzNxjkP9VqH3e6eX3iT6n0qwnN4GvsyphqUG0_oW7HrQlMaWVuo6ILx6W-p-bf1drvAiF7_FxfOvckxWjcZqs0NPJEz3PHhiitypVLbKvY7qizQt3y7zr5ZRCvaq9wO46a8yyVvmZi1u9wXDsx--fHbmo01tv_uh2Jm6q-Kg5MISA-GzZ180O_Mr_chMFLlpRYlvlc8r-2Zkx22v1B1_mpeHIdnDkOxhSPYwJPs_MySzFAfT8H76_XjHaRvecfr02Tcfl4U3Y1k25X2Yv26KpuW6hIm2h2htueO7w-OHKdrDFO1hivYwRXuYoj1M0R6maA9TtP-_U7SAgHzmGE24920_blRem3123PbzRmUV23jlQ-S5wPlX2T9r_K2GmcFfFsKDU5tXBybKX4AJJzqtT79q08AmnFFn_riN-xK4eHbyF3F_09DCFvv_jaNM6fe1X_bK8C4cduDIpeYJXPXTUyvWPHH_MY5yU3uq9itE_jF_ZbpScXa8S3x3WSt1eonMPzCtkzxqofl5DNdJigbJk12S9YdbqVVvbe09fQvZnVWttMOl8r2UT3cpb63hW-Q7TFd3wcvn5kd1yt__cY0d7RHvsxYx7PBxL8mmEbRYbf3hVmrVZce9cj1qEey9dOk-QKtdfbdLbYeJe0k2D_60hcHje6iFiX3jmRrNFp1_ljVt0d02paMWxd_Lazkb26-jH3bJbq9qJc1Y8_5YdfgHxdCg6x-pkW0x1bYVezz1eL98j_9EdD3dY7LHbTFrl5V7iTaM9rjNq04_z1uPPxlgW0yBy4pPRu6d4NMSYFuMwef8zyHdxvV_40gj8ZNjTMIpX5KhqzW936OV0D8j5hTjp1_4k0tEJqPeYff45OnHj_8L8ftwKJpTAAA) · [Original notes and limitations](../graphs/rewrite-check.NOTE.txt)
 
 ## Try it in the editor
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Strip setting**. Change the wall or the flower bed. Keep one row of tiles and the two tile kinds plainly different in shape and colour.
+1. Start with **Wall setting**. Change the wall or the flowers. Keep a single row and the same two shapes and colors.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
-3. Expand the word one round at a time, every letter at once. Letters created in a round wait for the next.
+3. Replace all letters at once in each round. On SUN TERRACE, A becomes BBA, then AAAABBA. Read both drawings from the left.
 
-The workflow makes a second image even if the first passes. Compare both with the rewrite card.
+In the recorded run, both rows showed four circles, two squares and one circle. Check which card your run chose. Each has its own pattern.
 
 ## Inputs
 
@@ -20,7 +20,7 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Strip setting | One long horizontal mosaic frieze set into a pale stone garden wall above a narrow flower bed, seen… | `setting.text` |
+| Wall setting | One long horizontal mosaic frieze set into a pale stone garden wall above a narrow flower bed, seen… | `setting.text` |
 | First reading instructions | Read the strip in the attached picture now, following your instructions exactly. | `ask.text` |
 | Second reading instructions | Read the strip in the attached picture now, following your instructions exactly. | `ask2.text` |
 
@@ -31,23 +31,23 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 
 | Step | Action | Receives from |
 | --- | --- | --- |
-| 1. Strip setting | Supply text | — |
+| 1. Wall setting | Supply text | — |
 | 2. First reading instructions | Supply text | — |
 | 3. Second reading instructions | Supply text | — |
-| 4. Rewrite card - GLM copies its axiom, rules and words | Write a response | 1 |
-| 5. Join Setting + rewrite card | Join text | 1, 4 |
-| 6. Strip brief - GLM gives axiom, rules and law, never a word | Write a response | 5 |
-| 7. Strip - Muse expands the grammar and lays the tiles | Make a picture | 6 |
-| 8. Strip read - Gemini reports the tile word, blind | Write a response | 7, 2 |
-| 9. Join Rewrite card + strip read | Join text | 4, 8 |
-| 10. Rewrite audit - GLM scores tiles against the final word | Write a response | 9 |
-| 11. Join Card, strip read + rewrite audit | Join text | 9, 10 |
-| 12. Expansion true - audited | Choose a label | 11, 7 |
-| 13. Edit notes - GLM writes a tile-by-tile repaint demand | Write a response | 11 |
-| 14. Corrected strip - Muse Edit re-lays the tiles | Edit a picture | 13, 7 |
-| 15. Re-read - Gemini reports the corrected tile word, blind | Write a response | 14, 3 |
-| 16. Join Rewrite card + re-read | Join text | 4, 15 |
-| 17. Rewrite re-audit - GLM re-scores against the same card | Write a response | 16 |
+| 4. Choose a rule card | Write a response | 1 |
+| 5. Setting and rules | Join text | 1, 4 |
+| 6. Write the image prompt | Write a response | 5 |
+| 7. Draw the mosaic | Make a picture | 6 |
+| 8. Read the tiles | Write a response | 7, 2 |
+| 9. Plan and observations | Join text | 4, 8 |
+| 10. Check the first reading | Write a response | 9 |
+| 11. Findings and review | Join text | 9, 10 |
+| 12. Rate the first attempt | Choose a label | 11, 7 |
+| 13. Write repair instructions | Write a response | 11 |
+| 14. Revise the mosaic | Edit a picture | 13, 7 |
+| 15. Read the revised drawing | Write a response | 14, 3 |
+| 16. Plan and new reading | Join text | 4, 15 |
+| 17. Check the second reading | Write a response | 16 |
 
 </details>
 
@@ -58,16 +58,16 @@ Independent branches can run together. A model’s review can miss mistakes.
 
 | Step | Model |
 | --- | --- |
-| 4. Rewrite card - GLM copies its axiom, rules and words | `z-ai/glm-5.3-flash` |
-| 6. Strip brief - GLM gives axiom, rules and law, never a word | `z-ai/glm-5.3-flash` |
-| 7. Strip - Muse expands the grammar and lays the tiles | `meta/muse-image/text-to-image` |
-| 8. Strip read - Gemini reports the tile word, blind | `google/gemini-3.8-flash` |
-| 10. Rewrite audit - GLM scores tiles against the final word | `z-ai/glm-5.3-flash` |
-| 12. Expansion true - audited | `perplexity/pplx-decider-v1.2` |
-| 13. Edit notes - GLM writes a tile-by-tile repaint demand | `z-ai/glm-5.3-flash` |
-| 14. Corrected strip - Muse Edit re-lays the tiles | `meta/muse-image/edit` |
-| 15. Re-read - Gemini reports the corrected tile word, blind | `google/gemini-3.8-flash` |
-| 17. Rewrite re-audit - GLM re-scores against the same card | `z-ai/glm-5.3-flash` |
+| 4. Choose a rule card | `z-ai/glm-5.3-flash` |
+| 6. Write the image prompt | `z-ai/glm-5.3-flash` |
+| 7. Draw the mosaic | `meta/muse-image/text-to-image` |
+| 8. Read the tiles | `google/gemini-3.8-flash` |
+| 10. Check the first reading | `z-ai/glm-5.3-flash` |
+| 12. Rate the first attempt | `perplexity/pplx-decider-v1.2` |
+| 13. Write repair instructions | `z-ai/glm-5.3-flash` |
+| 14. Revise the mosaic | `meta/muse-image/edit` |
+| 15. Read the revised drawing | `google/gemini-3.8-flash` |
+| 17. Check the second reading | `z-ai/glm-5.3-flash` |
 
 </details>
 
@@ -126,11 +126,11 @@ Open `./out` and match the start of each filename to the step below. The termina
 
 | Step | Where to look |
 | --- | --- |
-| 4. Rewrite card - GLM copies its axiom, rules and words | Text · `step-director.txt` |
-| 7. Strip - Muse expands the grammar and lays the tiles | Picture · `step-paint` |
-| 10. Rewrite audit - GLM scores tiles against the final word | Text · `step-checker.txt` |
-| 12. Expansion true - audited | Read in the terminal |
-| 14. Corrected strip - Muse Edit re-lays the tiles | Picture · `step-fix` |
-| 17. Rewrite re-audit - GLM re-scores against the same card | Read in the terminal |
+| 4. Choose a rule card | Text · `step-director.txt` |
+| 7. Draw the mosaic | Picture · `step-paint` |
+| 10. Check the first reading | Text · `step-checker.txt` |
+| 12. Rate the first attempt | Read in the terminal |
+| 14. Revise the mosaic | Picture · `step-fix` |
+| 17. Check the second reading | Read in the terminal |
 
 [All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)

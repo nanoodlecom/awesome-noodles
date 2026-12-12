@@ -7,7 +7,7 @@
    "x": 40,
    "y": 400,
    "fields": {
-    "text": "Grow a word by rewriting and check the strip\n\nExpand a two-letter grammar in parallel and lay the finished word as a row of mosaic tiles.\n\nStart with Strip setting. Expand the word one round at a time, every letter at once. Letters created in a round wait for the next."
+    "text": "Check a mosaic one tile at a time\n\nTurn a letter pattern into a row of tiles. A means a gold circle and B means a teal square.\n\nStart with Wall setting. Replace all letters at once in each round. On SUN TERRACE, A becomes BBA, then AAAABBA. Read both drawings from the left."
    },
    "w": 320,
    "name": "Start here"
@@ -21,7 +21,7 @@
     "text": "One long horizontal mosaic frieze set into a pale stone garden wall above a narrow flower bed, seen straight-on and filling the frame: a single row of chunky mosaic tiles in a shallow recessed panel, each tile either a round sun-gold disc or a square deep-teal tile, evenly spaced in one line. Soft daylight, plain stone around the panel. Nothing else in the scene: no people, no hands, no letters, no digits, no text, no second row of tiles."
    },
    "w": 300,
-   "name": "Strip setting"
+   "name": "Wall setting"
   },
   {
    "id": "director",
@@ -35,7 +35,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Rewrite card - GLM copies its axiom, rules and words",
+   "name": "Choose a rule card",
    "sizes": {
     "system": 150
    }
@@ -49,7 +49,7 @@
     "sep": "\n\nREWRITE CARD (the card - its axiom, its two rules in words, its round count, and its code-computed final, one-round-short, sequential and mirror words; its exact wording must reach the brief writer):\n\n"
    },
    "w": 200,
-   "name": "Join Setting + rewrite card"
+   "name": "Setting and rules"
   },
   {
    "id": "stylist",
@@ -63,7 +63,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Strip brief - GLM gives axiom, rules and law, never a word",
+   "name": "Write the image prompt",
    "sizes": {
     "system": 150
    }
@@ -79,7 +79,7 @@
     "variations": "1"
    },
    "w": 280,
-   "name": "Strip - Muse expands the grammar and lays the tiles"
+   "name": "Draw the mosaic"
   },
   {
    "id": "surveyor",
@@ -93,7 +93,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Strip read - Gemini reports the tile word, blind",
+   "name": "Read the tiles",
    "sizes": {
     "system": 150
    }
@@ -107,7 +107,7 @@
     "sep": "\n\nSTRIP READ (a blind reader reported only the tiles actually drawn - one letter per tile, in the strip's left-to-right order; it never saw the rewrite card):\n\n"
    },
    "w": 200,
-   "name": "Join Rewrite card + strip read"
+   "name": "Plan and observations"
   },
   {
    "id": "checker",
@@ -121,7 +121,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Rewrite audit - GLM scores tiles against the final word",
+   "name": "Check the first reading",
    "sizes": {
     "system": 150
    }
@@ -135,7 +135,7 @@
     "sep": "\n\nREWRITE AUDIT (a GLM auditor scored the blind tile letters against the rewrite card - tiles matched, and short / sequential / mirror match or not):\n\n"
    },
    "w": 200,
-   "name": "Join Card, strip read + rewrite audit"
+   "name": "Findings and review"
   },
   {
    "id": "audit",
@@ -149,7 +149,7 @@
     "options": "expansion true\none round short\nsequential\nmirrored\ntiles drifted\nunreadable"
    },
    "w": 280,
-   "name": "Expansion true - audited",
+   "name": "Rate the first attempt",
    "sizes": {
     "question": 130
    }
@@ -166,7 +166,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Edit notes - GLM writes a tile-by-tile repaint demand",
+   "name": "Write repair instructions",
    "sizes": {
     "system": 150
    }
@@ -181,7 +181,7 @@
     "size": "auto"
    },
    "w": 280,
-   "name": "Corrected strip - Muse Edit re-lays the tiles"
+   "name": "Revise the mosaic"
   },
   {
    "id": "surveyor2",
@@ -195,7 +195,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Re-read - Gemini reports the corrected tile word, blind",
+   "name": "Read the revised drawing",
    "sizes": {
     "system": 150
    }
@@ -209,7 +209,7 @@
     "sep": "\n\nSTRIP READ (a blind reader reported only the tiles actually drawn in the corrected strip - one letter per tile, in the strip's left-to-right order; it never saw the rewrite card):\n\n"
    },
    "w": 200,
-   "name": "Join Rewrite card + re-read"
+   "name": "Plan and new reading"
   },
   {
    "id": "checker2",
@@ -223,7 +223,7 @@
     "reasoningEffort": "low"
    },
    "w": 280,
-   "name": "Rewrite re-audit - GLM re-scores against the same card",
+   "name": "Check the second reading",
    "sizes": {
     "system": 150
    }

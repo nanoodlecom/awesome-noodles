@@ -106,7 +106,7 @@ Pick one of 156 editable [Nanoodle](https://nanoodle.com/) workflows. Each box d
 | [Unfold a punched sheet](https://nanoodle.com/#library=punch-check) | Draw a folded paper puzzle and predict where the holes appear after unfolding. | Sample text | [Recipe](recipes/punch-check.md) · [JSON](graphs/punch-check.noodle-graph.json) |
 | [Fold a paper cube](https://nanoodle.com/#library=cube-net-check) | Illustrate a flat cube pattern and compare the markings with the folded cube. | Sample text | [Recipe](recipes/cube-net-check.md) · [JSON](graphs/cube-net-check.noodle-graph.json) |
 | [Fold a sheet twice and check the dots](https://nanoodle.com/#library=fold-check) | Predict which dots stay visible on a folded sheet. Compare your answer with two drawings. | Sample text | [Recipe](recipes/fold-check.md) · [JSON](graphs/fold-check.noodle-graph.json) |
-| [Grow a word by rewriting and check the strip](https://nanoodle.com/#library=rewrite-check) | Expand a two-letter grammar in parallel and lay the finished word as a row of mosaic tiles. | Sample text | [Recipe](recipes/rewrite-check.md) · [JSON](graphs/rewrite-check.noodle-graph.json) |
+| [Check a mosaic one tile at a time](https://nanoodle.com/#library=rewrite-check) | Turn a letter pattern into a row of tiles. A means a gold circle and B means a teal square. | Sample text | [Recipe](recipes/rewrite-check.md) · [JSON](graphs/rewrite-check.noodle-graph.json) |
 
 ## Words, symbols and codes
 
