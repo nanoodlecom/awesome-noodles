@@ -525,6 +525,14 @@
       "first": "setting",
       "edit": "Change the backdrop behind the paper. Leave space for the flat pattern on the left and the cube on the right.",
       "check": "Follow the shared edges. Check opposite faces and which way each picture points."
+    },
+    "fold-check": {
+      "title": "Fold a sheet twice and check the packet",
+      "task": "Draw the packet left by two folds. Compare its four cells with the expected pattern.",
+      "first": "setting",
+      "edit": "Change the desk or backdrop. Keep one flat packet, four cells and clear fold lines.",
+      "check": "Work the folds by hand, layer by layer. Only the top layer of each cell can show. In the original run the packet came back all grey with a dot on its back - and the repair made it true.",
+      "caution": "The workflow makes a second image even if the first passes. Compare both with the fold card."
     }
   },
   "Words, symbols and codes": {

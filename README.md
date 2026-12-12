@@ -1,6 +1,6 @@
 # Awesome Noodles
 
-Pick one of 154 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. Follow the wires to see where its result goes.
+Pick one of 155 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. Follow the wires to see where its result goes.
 
 - **First visit?** [Join two train shots](recipes/join-two-shots.md) or [animate a pixel fox](https://nanoodle.com/guide/examples/slice-3d) in your browser without a key. You can also [compare saved storyboard frames](evidence/README.md#storyboard-relay) or [try rewriting a short reply](recipes/humanize-comment.md).
 - **Try a workflow.** Open a title and select the first step. Use **Connections** to follow one branch and **Read text** to see a long prompt. Each recipe shows the inputs, numbered steps and a result check. “Sample text” means you can keep the supplied inputs.
@@ -105,6 +105,7 @@ Pick one of 154 editable [Nanoodle](https://nanoodle.com/) workflows. Each box d
 | [Advance a grid one turn](https://nanoodle.com/#library=life-check) | Picture one generation of Conway’s Game of Life and compare it with the starting cells. | Sample text | [Recipe](recipes/life-check.md) · [JSON](graphs/life-check.noodle-graph.json) |
 | [Unfold a punched sheet](https://nanoodle.com/#library=punch-check) | Draw a folded paper puzzle and predict where the holes appear after unfolding. | Sample text | [Recipe](recipes/punch-check.md) · [JSON](graphs/punch-check.noodle-graph.json) |
 | [Fold a paper cube](https://nanoodle.com/#library=cube-net-check) | Illustrate a flat cube pattern and compare the markings with the folded cube. | Sample text | [Recipe](recipes/cube-net-check.md) · [JSON](graphs/cube-net-check.noodle-graph.json) |
+| [Fold a sheet twice and check the packet](https://nanoodle.com/#library=fold-check) | Draw the packet left by two folds. Compare its four cells with the expected pattern. | Sample text | [Recipe](recipes/fold-check.md) · [JSON](graphs/fold-check.noodle-graph.json) |
 
 ## Words, symbols and codes
 
