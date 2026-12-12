@@ -6,6 +6,8 @@ Draw a sequence of fills, pours and emptyings to reach a target volume.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Bench setting**. Give the jugs a darker outline. Keep the big jug on the left and the small one on the right in all seven panels.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Track the volume in both jugs after each step. Check capacity and the final amount.

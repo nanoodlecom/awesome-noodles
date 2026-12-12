@@ -6,6 +6,8 @@ Layer two words in different colors and inspect what a red filter reveals.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Poster setting**. Try a smoother poster surface. Keep the ink colors and both filter instructions unchanged for comparison.
 2. This workflow has 14 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Read the poster before and after filtering. Check for letters that show through too soon.

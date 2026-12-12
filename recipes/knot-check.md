@@ -6,6 +6,8 @@ Draw a closed strand and compare the crossings with a knot diagram.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Strand setting**. Choose a plain background that contrasts with the rope. Keep the top view and trace the same strand through each crossing.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Start at one point and follow the strand. Record each over and under crossing in order.

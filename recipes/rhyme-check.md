@@ -6,6 +6,8 @@ Write a four-line poem, perform it and compare the rhyme pattern with the plan.
 
 ## Try it in the editor
 
+**Before running** A full run requests a second reading even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Poem setting**. Replace the lighthouse keeper’s cat with another subject. Keep four lines so you can compare the rhyme endings.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Listen to each line ending. Similar spelling can hide a different sound.

@@ -6,6 +6,8 @@ Arrange objects in a thermal illustration and compare their relative temperature
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Bench setting**. Change the worktop texture. Keep the same color scale so you can compare the model’s illustration with the brief.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Read the legend first. Rank the pictured colors and check the order against the brief.

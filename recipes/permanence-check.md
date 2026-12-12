@@ -6,6 +6,8 @@ Animate an object passing behind an obstacle and check what emerges.
 
 ## Try it in the editor
 
+**Before running** A full run requests a second video even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Stage shape**. Change the tabletop material. Leave the obstacle and travel path for the planning step to fill in.
 2. This workflow has 14 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the shape, color and direction just before it disappears and after it returns.

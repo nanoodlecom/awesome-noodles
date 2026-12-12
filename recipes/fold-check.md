@@ -6,11 +6,11 @@ Predict which dots stay visible on a folded sheet. Compare your answer with two 
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Paper setting**. Change the desk or background. Keep the folded square flat and all four cells visible from above.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. For each square, check the paper side and the dot. In the first drawing, the model counted two matches. All four squares showed the wrong side.
-
-The workflow makes a second image even if the first passes. Compare both with the fold card.
 
 ## Inputs
 

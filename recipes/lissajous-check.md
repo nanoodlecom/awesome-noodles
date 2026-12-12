@@ -6,6 +6,8 @@ Draw a Lissajous figure and compare its loops with the signal settings.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Scope setting**. Change the lighting around the oscilloscope. Leave the screen face-on and the entire curve visible.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Trace one complete curve and count the turns along each axis.

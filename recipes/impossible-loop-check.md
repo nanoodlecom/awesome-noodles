@@ -6,6 +6,8 @@ Build a Penrose triangle and check where the depth order reverses.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Studio setting**. Give the studio a darker floor. Leave the three corners and their overlaps to the drawing brief.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Follow one beam all the way around. Inspect how each corner joins its neighbors.

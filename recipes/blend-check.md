@@ -6,6 +6,8 @@ Hide an animal in a habitat and see whether a fresh viewer can find it.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Habitat setting**. Pick a single habitat, such as a snowy forest. Let the planner choose the animal so the search stays a surprise.
 2. This workflow has 12 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Look without the answer first. Trace the outline and check the markings after the reveal.

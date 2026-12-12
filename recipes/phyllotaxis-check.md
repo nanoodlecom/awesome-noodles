@@ -6,6 +6,8 @@ Illustrate a sunflower head and inspect the opposing families of seed spirals.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Flower setting**. Change the color around the sunflower. Keep the head face-on and large enough to trace individual seeds.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Follow the two spiral directions separately. Check where individual seeds become hard to distinguish.

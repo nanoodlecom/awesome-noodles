@@ -6,6 +6,8 @@ Show successive positions of a ball at equal time intervals in one picture.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Studio setting**. Leave the camera still and darken the studio background. Keep the different ball positions easy to separate.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Trace the centers. Compare the horizontal and vertical gaps between successive images.

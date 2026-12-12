@@ -6,11 +6,11 @@ Draw a cube after a few turns. Compare the 27 visible stickers with the expected
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Cube setting**. Change the desk or backdrop. Keep one cube, three faces and a clear 3 by 3 grid on each face.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check the centers first. White stays on top, green in front and red on the right. In the original run, the repair turned the top center green.
-
-The workflow makes a second image even if the first passes. Compare both with the turn card.
 
 ## Inputs
 

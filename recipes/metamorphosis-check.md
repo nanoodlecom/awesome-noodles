@@ -6,6 +6,8 @@ Paint a before-and-after pair for a transformation in one setting.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Diptych setting**. Use the same light in both panels and change the frame around them. Keep the viewpoint fixed across the gap.
 2. This workflow has 12 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Separate changes caused by the transformation from accidental changes to the background.

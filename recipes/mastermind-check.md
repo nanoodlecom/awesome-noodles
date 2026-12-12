@@ -6,6 +6,8 @@ Make a code and guess, then check the feedback for color and position.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Board setting**. Change the frame around the board. Keep the two rows of four positions and leave the colors available for the code.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Count exact matches first. Use each remaining peg only once when matching colors.

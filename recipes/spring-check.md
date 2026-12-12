@@ -6,6 +6,8 @@ Draw a row of loaded springs and compare their extensions with the plan.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Bench setting**. Change the background behind the springs. Keep the attachment points lined up to compare their lengths.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Measure the change from the unloaded length. Compare loads and spring stiffness separately.

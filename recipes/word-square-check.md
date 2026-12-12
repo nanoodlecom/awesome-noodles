@@ -6,6 +6,8 @@ Fill a four-letter grid and compare each row with the matching column.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Poster setting**. Try a bold, simple typeface that makes I and L distinct. Keep one letter per cell and four cells per side.
 2. This workflow has 11 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Read the same word across and down from each position along the first edge.

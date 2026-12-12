@@ -6,6 +6,8 @@ Make a chess puzzle and check whether any two queens attack each other.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Board setting**. Keep the five-by-five board and change the style of the queens. Use flat, clearly separated symbols.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Count the queens, then trace every occupied row, column and diagonal.

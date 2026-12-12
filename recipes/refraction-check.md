@@ -6,6 +6,8 @@ See how a patterned wall looks through transparent objects and check the shift.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Backdrop setting**. Change the stripe colors while keeping their widths and spacing regular. Leave the wall unobstructed in the setup.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Follow each line across a boundary. Compare the offset with the intended direction.

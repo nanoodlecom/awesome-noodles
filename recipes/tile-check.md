@@ -6,6 +6,8 @@ Create a repeating pattern and look for visible seams along the edges.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Pattern setting**. Choose a motif that crosses an edge, such as a curling stem. Leave the pattern borderless so copies can meet.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Repeat the tile in both directions. Follow motifs across the joins and inspect the corners.

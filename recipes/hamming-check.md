@@ -6,6 +6,8 @@ Draw a Hamming code and check the data and parity bits.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Poster setting**. Change the backdrop to a neutral midtone. Keep seven discs in one row and use a clear light and dark pair.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Number the positions from one and recompute each parity group separately.

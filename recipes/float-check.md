@@ -6,6 +6,8 @@ Illustrate objects in a tank and check how much of each sits below the water.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Tank setting**. Change the tank’s backdrop. Keep the waterline clear and the same side view for all objects.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the submerged fractions against the specified densities and the common waterline.

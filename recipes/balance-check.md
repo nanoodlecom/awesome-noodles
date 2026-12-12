@@ -6,6 +6,8 @@ Illustrate a beam with weights and check which end should dip.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Rig setting**. Ask for a plain background behind the beam. Leave the pivot and both ends fully visible for comparison.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare each weight and its distance from the pivot. Check the tilt against the totals on both sides.

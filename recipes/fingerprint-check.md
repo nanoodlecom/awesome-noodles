@@ -6,6 +6,8 @@ Illustrate a fingerprint pattern and compare its ridges with the requested featu
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Print setting**. Work from the fictional drawing. Try a lighter card and darker ink so the separate ridges are easier to follow.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Trace the visible loops and forks. Treat the picture as an illustration only.

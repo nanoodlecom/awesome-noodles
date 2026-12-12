@@ -6,6 +6,8 @@ Illustrate a planet at different points in its orbit and compare its tilted axis
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Solstice plate setting**. Change the paper color around the two views. Keep the same orientation in both panels to compare the tilted axes.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check that the axes stay parallel and that the hemisphere facing the light changes.

@@ -6,6 +6,8 @@ Draw a short melody and compare the notes and timing with the original bars.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Score setting**. Change the paper tint. Keep the staff, clef and bar layout unchanged so you can compare the drawn notes.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Count the beats in each measure and check the pitches against the requested melody.

@@ -6,6 +6,8 @@ Draw a molecular illustration and compare its atoms and bonds with the supplied 
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Model setting**. Change the studio backdrop. Keep the color key fixed and leave gaps between the spheres so you can count the connections.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Count each color and trace the visible connections. Look for missing or extra bonds.

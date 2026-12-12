@@ -30,6 +30,12 @@ For a damaged scan, show what to look for even if the model says the repair succ
 }
 ```
 
+If a rating ends a branch and another branch revises the same work, add
+`revision` with the type of the extra step (`edit`, `tts`, `music` or
+`ivideo`). The recipe tells readers what a full run will request. The
+generator checks both paths. [Trace a real revision](docs/check-a-revision.md)
+before describing a decision as a gate.
+
 For an edit that runs entirely on the device, see [Join two shots](recipes/join-two-shots.md). In `practice.files`, pair each upload ID with a public example file. In `practice.result`, describe something you can see or hear in the actual output. Try the saved files before writing this check. Keep `edit` and `check` useful to someone bringing their own files. Use the slug of the [field note](https://nanoodle.com/guide/field-notes/) in `story`. Add the corresponding files and their source hashes to the site so **Use sample** works there too.
 
 ## 3. Generate and verify the links

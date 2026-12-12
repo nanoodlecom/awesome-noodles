@@ -6,6 +6,8 @@ Draw a small Sudoku and test the solution against its clues.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Poster setting**. Give the poster a new paper color. Keep the four rows, four columns and heavier lines around each group of four.
 2. This workflow has 11 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check that the original clues stayed put. Count each digit in every row, column and box.

@@ -6,6 +6,8 @@ Picture a word in Braille and compare its dot patterns with the requested letter
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Plaque setting**. Change the plaque material and keep the raised dots large. Use this as a drawing exercise only.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check the six positions in every cell against a reference. Use this as a drawing exercise only.

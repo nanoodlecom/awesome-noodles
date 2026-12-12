@@ -6,6 +6,8 @@ Spell a word with handshapes and compare each pose with the requested letter.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Panel setting**. Vary the backdrop behind the four hands. Keep all fingertips and thumbs visible. Check poses with a fluent signer.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check the palm direction and thumb. Compare with a reliable sign reference.

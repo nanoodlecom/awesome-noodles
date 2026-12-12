@@ -6,6 +6,8 @@ Draw a waterfall scene with a chosen exposure and inspect how motion looks.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Falls setting**. Try a rocky gorge with fewer trees. Keep a sharp rock next to the falling water to compare still and moving detail.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare moving water with stationary rocks. Check what blurred and what stayed sharp.

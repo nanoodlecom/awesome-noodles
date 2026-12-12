@@ -6,6 +6,8 @@ Draw a dye stain at several times and compare its size in each view.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Bench setting**. Change the bench color and keep the same framing for all four views. Compare the size and center of each illustrated stain.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Read the times, then compare the radii. Check the expected pattern for the supplied example.

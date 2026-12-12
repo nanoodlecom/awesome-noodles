@@ -6,6 +6,8 @@ Illustrate a row of books and check the order of the spine labels.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Shelf setting**. Try a cooler light on the shelf. Leave space for six spines with large, legible call numbers.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Read the printed numbers from left to right. Compare the digits after the decimal point.

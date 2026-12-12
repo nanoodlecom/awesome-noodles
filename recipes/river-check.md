@@ -6,6 +6,8 @@ Draw a route across a river with a small boat and passengers who cannot be left 
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Chart setting**. Widen the river in the illustration. Keep both bank labels and leave room to trace each trip.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Trace every trip in order. Check both banks after the boat leaves and after it arrives.

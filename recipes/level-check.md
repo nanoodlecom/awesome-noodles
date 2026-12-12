@@ -6,6 +6,8 @@ Illustrate oddly shaped vessels joined at the bottom and check their water surfa
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Bench setting**. Try a darker backdrop to make the liquid surfaces visible. Leave the full row of connected vessels in view.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Draw a horizontal line through one water surface and compare the others.

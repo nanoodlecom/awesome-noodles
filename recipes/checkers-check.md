@@ -6,6 +6,8 @@ Draw a checkers position and test each jump in the proposed path.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Checkers setting**. Change the finish of the checkers to matte wood. Keep both sides distinct and all six rows visible.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check that the landing squares are empty and each jump clears an opposing piece.

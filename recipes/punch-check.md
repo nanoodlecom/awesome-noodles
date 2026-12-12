@@ -6,6 +6,8 @@ Draw a folded paper puzzle and predict where the holes appear after unfolding.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Fold-and-punch plate setting**. Choose a different paper color. Keep the hole round and both the folded and unfolded views directly overhead.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Undo one fold at a time and reflect each hole across the crease.

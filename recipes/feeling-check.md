@@ -6,6 +6,8 @@ Voice an announcement and ask listeners what emotion survives delivery.
 
 ## Try it in the editor
 
+**Before running** A full run requests a second reading even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Announcement setting**. Set the announcement in a library or school. Keep the words neutral and let the voice carry the feeling.
 2. This workflow has 12 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Listen before reading the script. Compare the tone with the intended emotion.

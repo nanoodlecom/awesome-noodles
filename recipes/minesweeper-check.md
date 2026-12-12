@@ -6,6 +6,8 @@ Draw a small minefield and verify the clue numbers against the pictured mines.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Board setting**. Use a pale board with heavy outlines. Leave room for one readable number or symbol in each of the 25 cells.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Count diagonal neighbors too. Start with a corner, then try an interior square.

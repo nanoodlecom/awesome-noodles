@@ -6,6 +6,8 @@ Show how a button press changes a grid of lights and check the resulting pattern
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Panel setting**. Try a plain background around the three panels. Keep the same lamp colors and positions in all three.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Trace the affected neighbors and compare the lights before and after the move.

@@ -6,6 +6,8 @@ Draw a close-up of plain weave and check where threads cross.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Swatch setting**. Try a smoother yarn with little fuzz. Keep the threads wide enough to see which one passes over each crossing.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Follow one thread across the fabric. Check that over and under alternate in both directions.

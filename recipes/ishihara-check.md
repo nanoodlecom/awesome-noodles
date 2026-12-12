@@ -6,6 +6,8 @@ Design a dotted plate and test how much the number depends on color.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Plate setting**. Change the paper surrounding the dots. Compare the same design in color and grayscale. Use it for art only.
 2. This workflow has 14 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the color and grayscale versions. This is an illustration exercise only.

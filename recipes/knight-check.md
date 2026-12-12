@@ -6,6 +6,8 @@ Draw a board showing the squares a chess knight can reach in one move.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Board setting**. Try a stronger contrast between the knight and its destination squares. Keep the six-by-six board.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check each marked square for a two-by-one move. Look for missing moves near the board edge.

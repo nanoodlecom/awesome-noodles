@@ -6,6 +6,8 @@ Illustrate a cross-section and compare its ring widths with a sequence of growin
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Section setting**. Change the surface behind the tree section. Keep the view directly overhead and the center of the rings visible.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Trace a radius from the center outward. Check the order of narrow and wide bands.
