@@ -12,30 +12,60 @@ Generate a short performance and compare the notes a listener hears with the req
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Performance setting | Sample text included | `setting.text` |
-| First reading instructions | Sample text included | `ask.text` |
-| Second reading instructions | Sample text included | `ask2.text` |
+| Performance setting | One short studio recording, nothing else: a single solo instrument strikes one three-note chord once, all… | `setting.text` |
+| First reading instructions | Listen to this recording and report only what you hear. | `ask.text` |
+| Second reading instructions | Listen to this recording and report only what you hear. | `ask2.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 18 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Performance setting | Supply text | — |
+| 2. First reading instructions | Supply text | — |
+| 3. Second reading instructions | Supply text | — |
+| 4. Choose a chord | Write a response | 1 |
+| 5. Room and chord | Join text | 1, 4 |
+| 6. Describe the performance | Write a response | 5 |
+| 7. Play the notes | Make music | 6 |
+| 8. Identify the notes | Write a response | 7, 2 |
+| 9. Plan and listening notes | Join text | 4, 8 |
+| 10. Compare the pitches | Write a response | 9 |
+| 11. First review | Join text | 9, 10 |
+| 12. Rate the first take | Choose a label | 11 |
+| 13. Suggest corrections | Write a response | 11 |
+| 14. Rewrite the music prompt | Write a response | 13 |
+| 15. Play the revised chord | Make music | 14 |
+| 16. Listen to take two | Write a response | 15, 3 |
+| 17. Plan and new reading | Join text | 4, 16 |
+| 18. Compare take two | Write a response | 17 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Choose a chord | `z-ai/glm-5.3-flash` |
-| Describe the performance | `z-ai/glm-5.3-flash` |
-| Play the notes | `elevenlabs/sound-effects/v3` |
-| Identify the notes | `qwen/qwen3.8-omni-flash` |
-| Compare the pitches | `z-ai/glm-5.3-flash` |
-| Rate the first take | `perplexity/pplx-decider-v1.2` |
-| Suggest corrections | `z-ai/glm-5.3-flash` |
-| Rewrite the music prompt | `z-ai/glm-5.3-flash` |
-| Play the revised chord | `elevenlabs/sound-effects/v3` |
-| Listen to take two | `qwen/qwen3.8-omni-flash` |
-| Compare take two | `z-ai/glm-5.3-flash` |
+| 4. Choose a chord | `z-ai/glm-5.3-flash` |
+| 6. Describe the performance | `z-ai/glm-5.3-flash` |
+| 7. Play the notes | `elevenlabs/sound-effects/v3` |
+| 8. Identify the notes | `qwen/qwen3.8-omni-flash` |
+| 10. Compare the pitches | `z-ai/glm-5.3-flash` |
+| 12. Rate the first take | `perplexity/pplx-decider-v1.2` |
+| 13. Suggest corrections | `z-ai/glm-5.3-flash` |
+| 14. Rewrite the music prompt | `z-ai/glm-5.3-flash` |
+| 15. Play the revised chord | `elevenlabs/sound-effects/v3` |
+| 16. Listen to take two | `qwen/qwen3.8-omni-flash` |
+| 18. Compare take two | `z-ai/glm-5.3-flash` |
 
 </details>
 

@@ -12,25 +12,47 @@ Translate a picture into a music brief and compare the track with the intended m
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Scene brief | Sample text included | `scene.text` |
-| Listening instructions | Sample text included | `ask.text` |
+| Scene brief | A lone lighthouse on black rocks at dusk in a heavy storm, photorealistic, wide view. Huge waves crash and… | `scene.text` |
+| Listening instructions | Listen to this music and report only what you hear. | `ask.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 10 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Scene brief | Supply text | — |
+| 2. Listening instructions | Supply text | — |
+| 3. Draw the scene | Make a picture | 1 |
+| 4. Plan its sound | Read a picture | 3 |
+| 5. Write a music prompt | Write a response | 4 |
+| 6. Compose a track | Make music | 5 |
+| 7. Describe the music | Write a response | 2, 6 |
+| 8. Intent and listening notes | Join text | 4, 7 |
+| 9. Compare the mood | Write a response | 8 |
+| 10. Rate the match | Choose a label | 8, 3 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Draw the scene | `meta/muse-image/text-to-image` |
-| Plan its sound | `google/gemini-3.8-flash` |
-| Write a music prompt | `z-ai/glm-5.3-flash` |
-| Compose a track | `elevenlabs/music` |
-| Describe the music | `qwen/qwen3.8-omni-flash` |
-| Compare the mood | `z-ai/glm-5.3-flash` |
-| Rate the match | `perplexity/pplx-decider-v1.2` |
+| 3. Draw the scene | `meta/muse-image/text-to-image` |
+| 4. Plan its sound | `google/gemini-3.8-flash` |
+| 5. Write a music prompt | `z-ai/glm-5.3-flash` |
+| 6. Compose a track | `elevenlabs/music` |
+| 7. Describe the music | `qwen/qwen3.8-omni-flash` |
+| 9. Compare the mood | `z-ai/glm-5.3-flash` |
+| 10. Rate the match | `perplexity/pplx-decider-v1.2` |
 
 </details>
 

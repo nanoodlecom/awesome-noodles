@@ -12,32 +12,66 @@ Layer two words in different colors and inspect what a red filter reveals.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Poster setting | Sample text included | `setting.text` |
-| Red filter instructions | Sample text included | `filtertext.text` |
+| Poster setting | A flat vintage magic-shop poster, seen straight-on, filling the frame, evenly lit, on off-white paper. It is… | `setting.text` |
+| Red filter instructions | Transform this picture to show exactly how it would look viewed through a transparent sheet of RED acetate… | `filtertext.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 22 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Poster setting | Supply text | — |
+| 2. Red filter instructions | Supply text | — |
+| 3. Pick the two words | Write a response | 1 |
+| 4. Setting and plan | Join text | 1, 3 |
+| 5. Write the print prompt | Write a response | 4 |
+| 6. Draw the poster | Make a picture | 5 |
+| 7. Read the original | Read a picture | 6 |
+| 8. Simulate a red filter | Edit a picture | 2, 6 |
+| 9. Plan and first reading | Join text | 3, 7 |
+| 10. Read through the filter | Read a picture | 8 |
+| 11. Add filtered reading | Join text | 9, 10 |
+| 12. Compare the words | Write a response | 11 |
+| 13. Findings and review | Join text | 11, 12 |
+| 14. Rate the first attempt | Choose a label | 13, 6 |
+| 15. Write revision notes | Write a response | 13 |
+| 16. Revise the poster | Edit a picture | 15, 6 |
+| 17. Filter the revision | Edit a picture | 2, 16 |
+| 18. Read the revision | Read a picture | 16 |
+| 19. Read filtered revision | Read a picture | 17 |
+| 20. Plan and new reading | Join text | 3, 18 |
+| 21. Add filtered revision | Join text | 20, 19 |
+| 22. Check the revision | Write a response | 21 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Pick the two words | `z-ai/glm-5.3-flash` |
-| Write the print prompt | `z-ai/glm-5.3-flash` |
-| Draw the poster | `meta/muse-image/text-to-image` |
-| Read the original | `google/gemini-3.8-flash` |
-| Simulate a red filter | `meta/muse-image/edit` |
-| Read through the filter | `google/gemini-3.8-flash` |
-| Compare the words | `z-ai/glm-5.3-flash` |
-| Rate the first attempt | `perplexity/pplx-decider-v1.2` |
-| Write revision notes | `z-ai/glm-5.3-flash` |
-| Revise the poster | `meta/muse-image/edit` |
-| Filter the revision | `meta/muse-image/edit` |
-| Read the revision | `google/gemini-3.8-flash` |
-| Read filtered revision | `google/gemini-3.8-flash` |
-| Check the revision | `z-ai/glm-5.3-flash` |
+| 3. Pick the two words | `z-ai/glm-5.3-flash` |
+| 5. Write the print prompt | `z-ai/glm-5.3-flash` |
+| 6. Draw the poster | `meta/muse-image/text-to-image` |
+| 7. Read the original | `google/gemini-3.8-flash` |
+| 8. Simulate a red filter | `meta/muse-image/edit` |
+| 10. Read through the filter | `google/gemini-3.8-flash` |
+| 12. Compare the words | `z-ai/glm-5.3-flash` |
+| 14. Rate the first attempt | `perplexity/pplx-decider-v1.2` |
+| 15. Write revision notes | `z-ai/glm-5.3-flash` |
+| 16. Revise the poster | `meta/muse-image/edit` |
+| 17. Filter the revision | `meta/muse-image/edit` |
+| 18. Read the revision | `google/gemini-3.8-flash` |
+| 19. Read filtered revision | `google/gemini-3.8-flash` |
+| 22. Check the revision | `z-ai/glm-5.3-flash` |
 
 </details>
 

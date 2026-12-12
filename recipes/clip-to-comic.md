@@ -12,25 +12,44 @@ Sample six frames and retell the action as a four-panel comic.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
 | Clip | Your video, e.g. `clip.mp4` | `src.video` |
-| Frame reading instructions | Sample text included | `ask.text` |
+| Frame reading instructions | Read these 6 frames in order and write the story log. | `ask.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 10 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Clip | Supply a video | — |
+| 2. Frame reading instructions | Supply text | — |
+| 3. Sample six frames | Take stills | 1 |
+| 4. List the events | Write a response | 2, 3 |
+| 5. Plan the comic page | Write a response | 4 |
+| 6. Draw four panels | Make a picture | 5 |
+| 7. Rate the sequence | Choose a label | 4, 6 |
+| 8. Read the panels | Read a picture | 6 |
+| 9. Events and panels | Join text | 4, 8 |
+| 10. Check the order | Write a response | 9 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Sample six frames | `vframes` |
-| List the events | `google/gemini-3.8-flash` |
-| Plan the comic page | `z-ai/glm-5.3-flash` |
-| Draw four panels | `meta/muse-image/text-to-image` |
-| Rate the sequence | `perplexity/pplx-decider-v1.2` |
-| Read the panels | `google/gemini-3.8-flash` |
-| Check the order | `z-ai/glm-5.3-flash` |
+| 4. List the events | `google/gemini-3.8-flash` |
+| 5. Plan the comic page | `z-ai/glm-5.3-flash` |
+| 6. Draw four panels | `meta/muse-image/text-to-image` |
+| 7. Rate the sequence | `perplexity/pplx-decider-v1.2` |
+| 8. Read the panels | `google/gemini-3.8-flash` |
+| 10. Check the order | `z-ai/glm-5.3-flash` |
 
 </details>
 

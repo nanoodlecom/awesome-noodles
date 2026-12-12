@@ -12,23 +12,45 @@ Draw the same tabletop scene from two slightly different viewpoints.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Setting | Sample text included | `setting.text` |
+| Setting | A paper-theatre diorama of a harbour lane on a tabletop: a flat painted backdrop at the very back showing a… | `setting.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 10 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Setting | Supply text | — |
+| 2. Plan the depth order | Write a response | 1 |
+| 3. Setting and plan | Join text | 1, 2 |
+| 4. Write the image prompt | Write a response | 3 |
+| 5. Draw both viewpoints | Make a picture | 4 |
+| 6. Locate each piece | Read a picture | 5 |
+| 7. Plan and observations | Join text | 2, 6 |
+| 8. Compare with the plan | Write a response | 7 |
+| 9. Findings and review | Join text | 7, 8 |
+| 10. Rate the first attempt | Choose a label | 9, 5 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Plan the depth order | `z-ai/glm-5.3-flash` |
-| Write the image prompt | `z-ai/glm-5.3-flash` |
-| Draw both viewpoints | `meta/muse-image/text-to-image` |
-| Locate each piece | `google/gemini-3.8-flash` |
-| Compare with the plan | `z-ai/glm-5.3-flash` |
-| Rate the first attempt | `perplexity/pplx-decider-v1.2` |
+| 2. Plan the depth order | `z-ai/glm-5.3-flash` |
+| 4. Write the image prompt | `z-ai/glm-5.3-flash` |
+| 5. Draw both viewpoints | `meta/muse-image/text-to-image` |
+| 6. Locate each piece | `google/gemini-3.8-flash` |
+| 8. Compare with the plan | `z-ai/glm-5.3-flash` |
+| 10. Rate the first attempt | `perplexity/pplx-decider-v1.2` |
 
 </details>
 

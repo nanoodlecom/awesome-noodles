@@ -12,30 +12,60 @@ Draw a small Sudoku and test the solution against its clues.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Poster setting | Sample text included | `setting.text` |
-| First review instructions | Sample text included | `ask.text` |
-| Second review instructions | Sample text included | `ask2.text` |
+| Poster setting | A large flat printed Sudoku poster on a plain cream background, straight-on view: a square 4x4 grid of 16… | `setting.text` |
+| First review instructions | Inspect the Sudoku poster in the attached picture now, following your instructions exactly. | `ask.text` |
+| Second review instructions | Inspect the Sudoku poster in the attached picture now, following your instructions exactly. | `ask2.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 18 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Poster setting | Supply text | — |
+| 2. First review instructions | Supply text | — |
+| 3. Second review instructions | Supply text | — |
+| 4. Pick the Sudoku clues | Write a response | 1 |
+| 5. Setting and plan | Join text | 1, 4 |
+| 6. Solve the puzzle | Write a response | 5 |
+| 7. Describe the solution | Write a response | 6 |
+| 8. Draw the solution | Make a picture | 7 |
+| 9. Read the grid | Write a response | 8, 2 |
+| 10. Plan and observations | Join text | 4, 9 |
+| 11. Compare with the plan | Write a response | 10 |
+| 12. Findings and review | Join text | 10, 11 |
+| 13. Rate the first attempt | Choose a label | 12, 8 |
+| 14. Suggest corrections | Write a response | 12 |
+| 15. Revise the image | Edit a picture | 14, 8 |
+| 16. Read the revision | Write a response | 15, 3 |
+| 17. Plan and new reading | Join text | 4, 16 |
+| 18. Check the revision | Write a response | 17 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Pick the Sudoku clues | `z-ai/glm-5.3-flash` |
-| Solve the puzzle | `z-ai/glm-5.3-flash` |
-| Describe the solution | `z-ai/glm-5.3-flash` |
-| Draw the solution | `meta/muse-image/text-to-image` |
-| Read the grid | `google/gemini-3.8-flash` |
-| Compare with the plan | `z-ai/glm-5.3-flash` |
-| Rate the first attempt | `perplexity/pplx-decider-v1.2` |
-| Suggest corrections | `z-ai/glm-5.3-flash` |
-| Revise the image | `meta/muse-image/edit` |
-| Read the revision | `google/gemini-3.8-flash` |
-| Check the revision | `z-ai/glm-5.3-flash` |
+| 4. Pick the Sudoku clues | `z-ai/glm-5.3-flash` |
+| 6. Solve the puzzle | `z-ai/glm-5.3-flash` |
+| 7. Describe the solution | `z-ai/glm-5.3-flash` |
+| 8. Draw the solution | `meta/muse-image/text-to-image` |
+| 9. Read the grid | `google/gemini-3.8-flash` |
+| 11. Compare with the plan | `z-ai/glm-5.3-flash` |
+| 13. Rate the first attempt | `perplexity/pplx-decider-v1.2` |
+| 14. Suggest corrections | `z-ai/glm-5.3-flash` |
+| 15. Revise the image | `meta/muse-image/edit` |
+| 16. Read the revision | `google/gemini-3.8-flash` |
+| 18. Check the revision | `z-ai/glm-5.3-flash` |
 
 </details>
 

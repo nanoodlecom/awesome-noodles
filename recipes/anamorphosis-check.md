@@ -12,35 +12,70 @@ Paint a word so wide it becomes readable only after squeezing the image.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Panel setting | Sample text included | `setting.text` |
-| First reading instructions | Sample text included | `ask.text` |
-| Second reading instructions | Sample text included | `ask2.text` |
-| Full view instructions | Sample text included | `askd.text` |
-| Revised full view instructions | Sample text included | `askd2.text` |
+| Panel setting | A single wide flat rectangular panel seen perfectly straight-on, filling the whole square picture edge to… | `setting.text` |
+| First reading instructions | Read the picture in the attached picture now, following your instructions exactly. | `ask.text` |
+| Second reading instructions | Read the picture in the attached picture now, following your instructions exactly. | `ask2.text` |
+| Full view instructions | Read the picture in the attached picture now, following your instructions exactly. | `askd.text` |
+| Revised full view instructions | Read the picture in the attached picture now, following your instructions exactly. | `askd2.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 25 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Panel setting | Supply text | — |
+| 2. First reading instructions | Supply text | — |
+| 3. Second reading instructions | Supply text | — |
+| 4. Full view instructions | Supply text | — |
+| 5. Revised full view instructions | Supply text | — |
+| 6. Choose the hidden word | Write a response | 1 |
+| 7. Setting and plan | Join text | 1, 6 |
+| 8. Write the image prompt | Write a response | 7 |
+| 9. Paint the wide panel | Make a picture | 8 |
+| 10. Narrow the panel | Resize a picture | 9 |
+| 11. Read the wide panel | Write a response | 9, 4 |
+| 12. Read the narrow panel | Write a response | 10, 2 |
+| 13. Plan and observations | Join text | 6, 12 |
+| 14. Add the wide reading | Join text | 13, 11 |
+| 15. Compare with the plan | Write a response | 14 |
+| 16. Findings and review | Join text | 14, 15 |
+| 17. Rate the first attempt | Choose a label | 16, 10 |
+| 18. Suggest corrections | Write a response | 16 |
+| 19. Revise the image | Edit a picture | 18, 9 |
+| 20. Narrow the revision | Resize a picture | 19 |
+| 21. Read the wide revision | Write a response | 19, 5 |
+| 22. Read the narrow revision | Write a response | 20, 3 |
+| 23. Plan and new reading | Join text | 6, 22 |
+| 24. Add new wide reading | Join text | 23, 21 |
+| 25. Check the revision | Write a response | 24 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Choose the hidden word | `z-ai/glm-5.3-flash` |
-| Write the image prompt | `z-ai/glm-5.3-flash` |
-| Paint the wide panel | `meta/muse-image/text-to-image` |
-| Narrow the panel | `resize` |
-| Read the wide panel | `google/gemini-3.8-flash` |
-| Read the narrow panel | `google/gemini-3.8-flash` |
-| Compare with the plan | `z-ai/glm-5.3-flash` |
-| Rate the first attempt | `perplexity/pplx-decider-v1.2` |
-| Suggest corrections | `z-ai/glm-5.3-flash` |
-| Revise the image | `meta/muse-image/edit` |
-| Narrow the revision | `resize` |
-| Read the wide revision | `google/gemini-3.8-flash` |
-| Read the narrow revision | `google/gemini-3.8-flash` |
-| Check the revision | `z-ai/glm-5.3-flash` |
+| 6. Choose the hidden word | `z-ai/glm-5.3-flash` |
+| 8. Write the image prompt | `z-ai/glm-5.3-flash` |
+| 9. Paint the wide panel | `meta/muse-image/text-to-image` |
+| 11. Read the wide panel | `google/gemini-3.8-flash` |
+| 12. Read the narrow panel | `google/gemini-3.8-flash` |
+| 15. Compare with the plan | `z-ai/glm-5.3-flash` |
+| 17. Rate the first attempt | `perplexity/pplx-decider-v1.2` |
+| 18. Suggest corrections | `z-ai/glm-5.3-flash` |
+| 19. Revise the image | `meta/muse-image/edit` |
+| 21. Read the wide revision | `google/gemini-3.8-flash` |
+| 22. Read the narrow revision | `google/gemini-3.8-flash` |
+| 25. Check the revision | `z-ai/glm-5.3-flash` |
 
 </details>
 

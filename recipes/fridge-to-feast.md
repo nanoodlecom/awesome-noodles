@@ -12,23 +12,43 @@ Read the visible ingredients and turn them into a recipe and a picture of the di
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
 | Fridge photo | Your image, e.g. `fridge-photo.jpg` | `src.image` |
-| Constraints | Sample text included | `prefs.text` |
+| Constraints | Dinner for two, ready in about 25 minutes, one pan or one pot, no special equipment. Staples on hand: salt,… | `prefs.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 8 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Fridge photo | Supply a picture | — |
+| 2. Constraints | Supply text | — |
+| 3. List visible ingredients | Read a picture | 1 |
+| 4. Ingredients and limits | Join text | 2, 3 |
+| 5. Write a recipe | Write a response | 4 |
+| 6. Describe the plate | Write a response | 5 |
+| 7. Picture the dish | Make a picture | 6 |
+| 8. Rate the match | Choose a label | 5, 7 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| List visible ingredients | `google/gemini-3.8-flash` |
-| Write a recipe | `z-ai/glm-5.3-flash` |
-| Describe the plate | `z-ai/glm-5.3-flash` |
-| Picture the dish | `meta/muse-image/text-to-image` |
-| Rate the match | `perplexity/pplx-decider-v1.2` |
+| 3. List visible ingredients | `google/gemini-3.8-flash` |
+| 5. Write a recipe | `z-ai/glm-5.3-flash` |
+| 6. Describe the plate | `z-ai/glm-5.3-flash` |
+| 7. Picture the dish | `meta/muse-image/text-to-image` |
+| 8. Rate the match | `perplexity/pplx-decider-v1.2` |
 
 </details>
 

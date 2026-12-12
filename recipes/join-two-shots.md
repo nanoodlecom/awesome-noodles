@@ -14,19 +14,21 @@ Cut from one camera angle to another while keeping the sound from each shot.
 
 Use your own files or save the examples in the table. They come from the [original run](https://nanoodle.com/guide/field-notes/#second-angle). Save each file under its linked name in the repository root for the commands below.
 
-| Node | Saved file | Command-line key |
+| Input | Saved file | Command-line key |
 | --- | --- | --- |
 | First shot | [cam-a-take-grok.mp4](https://media.nanoodle.com/subnano/2026-10-28-new-angle-same-take/cam-a-take-grok.mp4) | `take.video` |
 | Second shot | [cam-c-h3lite.mp4](https://media.nanoodle.com/subnano/2026-10-28-new-angle-same-take/cam-c-h3lite.mp4) | `cam-c.video` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 3 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
 
-| Step | Model or local operation |
-| --- | --- |
-| Both shots | `combine` |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. First shot | Supply a video | — |
+| 2. Second shot | Supply a video | — |
+| 3. Both shots | Join clips | 1, 2 |
 
 </details>
 

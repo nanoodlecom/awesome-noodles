@@ -12,25 +12,48 @@ Try a new hairstyle on a portrait and compare the face before and after.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
 | Portrait photo | Your image, e.g. `portrait-photo.jpg` | `src.image` |
-| Haircut brief | Sample text included | `prefs.text` |
+| Haircut brief | I want a change: noticeably shorter and easier to manage, still professional for office work. Keep my… | `prefs.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 11 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Portrait photo | Supply a picture | — |
+| 2. Haircut brief | Supply text | — |
+| 3. Describe the face | Read a picture | 1 |
+| 4. Request and portrait | Join text | 2, 3 |
+| 5. Plan the haircut | Write a response | 4 |
+| 6. Write the edit | Write a response | 5 |
+| 7. Preview the cut | Edit a picture | 1, 6 |
+| 8. Rate the preview | Choose a label | 3, 7 |
+| 9. Describe the result | Read a picture | 7 |
+| 10. Before and after | Join text | 3, 9 |
+| 11. Compare the face | Write a response | 10 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Describe the face | `google/gemini-3.8-flash` |
-| Plan the haircut | `z-ai/glm-5.3-flash` |
-| Write the edit | `z-ai/glm-5.3-flash` |
-| Preview the cut | `meta/muse-image/edit` |
-| Rate the preview | `perplexity/pplx-decider-v1.2` |
-| Describe the result | `google/gemini-3.8-flash` |
-| Compare the face | `z-ai/glm-5.3-flash` |
+| 3. Describe the face | `google/gemini-3.8-flash` |
+| 5. Plan the haircut | `z-ai/glm-5.3-flash` |
+| 6. Write the edit | `z-ai/glm-5.3-flash` |
+| 7. Preview the cut | `meta/muse-image/edit` |
+| 8. Rate the preview | `perplexity/pplx-decider-v1.2` |
+| 9. Describe the result | `google/gemini-3.8-flash` |
+| 11. Compare the face | `z-ai/glm-5.3-flash` |
 
 </details>
 

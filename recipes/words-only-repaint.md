@@ -12,23 +12,41 @@ Describe a photo, repaint it from the description alone and compare the results.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
 | Scene photo | Your image, e.g. `scene-photo.jpg` | `src.image` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 8 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Scene photo | Supply a picture | — |
+| 2. Describe the scene | Read a picture | 1 |
+| 3. Write the image prompt | Write a response | 2 |
+| 4. Repaint from words | Make a picture | 3 |
+| 5. Rate the match | Choose a label | 2, 4 |
+| 6. Describe the new scene | Read a picture | 4 |
+| 7. Both descriptions | Join text | 2, 6 |
+| 8. Check what changed | Write a response | 7 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Describe the scene | `google/gemini-3.8-flash` |
-| Write the image prompt | `z-ai/glm-5.3-flash` |
-| Repaint from words | `meta/muse-image/text-to-image` |
-| Rate the match | `perplexity/pplx-decider-v1.2` |
-| Describe the new scene | `google/gemini-3.8-flash` |
-| Check what changed | `z-ai/glm-5.3-flash` |
+| 2. Describe the scene | `google/gemini-3.8-flash` |
+| 3. Write the image prompt | `z-ai/glm-5.3-flash` |
+| 4. Repaint from words | `meta/muse-image/text-to-image` |
+| 5. Rate the match | `perplexity/pplx-decider-v1.2` |
+| 6. Describe the new scene | `google/gemini-3.8-flash` |
+| 8. Check what changed | `z-ai/glm-5.3-flash` |
 
 </details>
 

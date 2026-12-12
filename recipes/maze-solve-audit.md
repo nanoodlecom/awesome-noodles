@@ -12,23 +12,45 @@ Draw a maze from a plan and see whether the pictured path is walkable.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Maze theme | Sample text included | `theme.text` |
+| Maze theme | An English garden in spring: the maze walls are dark green hedge blocks, the paths are pale gravel, the… | `theme.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 10 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Maze theme | Supply text | — |
+| 2. Plan the maze | Write a response | 1 |
+| 3. Theme and paths | Join text | 1, 2 |
+| 4. Write the map prompt | Write a response | 3 |
+| 5. Draw the maze | Make a picture | 4 |
+| 6. Trace a route | Read a picture | 5 |
+| 7. Plan and route | Join text | 2, 6 |
+| 8. Check the route | Write a response | 7 |
+| 9. Findings and review | Join text | 7, 8 |
+| 10. Rate the puzzle | Choose a label | 9, 5 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Plan the maze | `google/gemini-3.8-flash` |
-| Write the map prompt | `z-ai/glm-5.3-flash` |
-| Draw the maze | `meta/muse-image/text-to-image` |
-| Trace a route | `google/gemini-3.8-flash` |
-| Check the route | `z-ai/glm-5.3-flash` |
-| Rate the puzzle | `perplexity/pplx-decider-v1.2` |
+| 2. Plan the maze | `google/gemini-3.8-flash` |
+| 4. Write the map prompt | `z-ai/glm-5.3-flash` |
+| 5. Draw the maze | `meta/muse-image/text-to-image` |
+| 6. Trace a route | `google/gemini-3.8-flash` |
+| 8. Check the route | `z-ai/glm-5.3-flash` |
+| 10. Rate the puzzle | `perplexity/pplx-decider-v1.2` |
 
 </details>
 

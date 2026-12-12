@@ -14,7 +14,7 @@ Join three clips and play one piece of music over the whole sequence.
 
 Use your own files or save the examples in the table. They come from the [original run](https://nanoodle.com/guide/field-notes/#three-seasons). Save each file under its linked name in the repository root for the commands below.
 
-| Node | Saved file | Command-line key |
+| Input | Saved file | Command-line key |
 | --- | --- | --- |
 | Opening scene | [take-summer-grok.mp4](https://media.nanoodle.com/subnano/2026-10-26-change-the-weather/take-summer-grok.mp4) | `take.video` |
 | Middle scene | [winter-flux.mp4](https://media.nanoodle.com/subnano/2026-10-26-change-the-weather/winter-flux.mp4) | `winter.video` |
@@ -22,14 +22,18 @@ Use your own files or save the examples in the table. They come from the [origin
 | Music | [score-mureka-head20s.mp3](https://media.nanoodle.com/subnano/2026-10-26-change-the-weather/score-mureka-head20s.mp3) | `score.audio` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 6 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
 
-| Step | Model or local operation |
-| --- | --- |
-| Three scenes | `combine` |
-| Scored video | `soundtrack` |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Opening scene | Supply a video | — |
+| 2. Middle scene | Supply a video | — |
+| 3. Last scene | Supply a video | — |
+| 4. Music | Supply audio | — |
+| 5. Three scenes | Join clips | 1, 2, 3 |
+| 6. Scored video | Add a soundtrack | 5, 4 |
 
 </details>
 

@@ -12,29 +12,58 @@ Draw a folded paper puzzle and predict where the holes appear after unfolding.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Fold-and-punch plate setting | Sample text included | `setting.text` |
-| First reading instructions | Sample text included | `ask.text` |
-| Second reading instructions | Sample text included | `ask2.text` |
+| Fold-and-punch plate setting | A craft-instruction plate, flat colours and clean linework, in TWO panels side by side on one flat surface… | `setting.text` |
+| First reading instructions | Read the picture in the attached picture now, following your instructions exactly. | `ask.text` |
+| Second reading instructions | Read the picture in the attached picture now, following your instructions exactly. | `ask2.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 17 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Fold-and-punch plate setting | Supply text | — |
+| 2. First reading instructions | Supply text | — |
+| 3. Second reading instructions | Supply text | — |
+| 4. Pick the punch position | Write a response | 1 |
+| 5. Setting and plan | Join text | 1, 4 |
+| 6. Write the image prompt | Write a response | 5 |
+| 7. Draw both views | Make a picture | 6 |
+| 8. Locate the holes | Write a response | 7, 2 |
+| 9. Plan and observations | Join text | 4, 8 |
+| 10. Compare with the plan | Write a response | 9 |
+| 11. Findings and review | Join text | 9, 10 |
+| 12. Rate the first attempt | Choose a label | 11, 7 |
+| 13. Suggest corrections | Write a response | 11 |
+| 14. Revise the image | Edit a picture | 13, 7 |
+| 15. Read the revision | Write a response | 14, 3 |
+| 16. Plan and new reading | Join text | 4, 15 |
+| 17. Check the revision | Write a response | 16 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Pick the punch position | `z-ai/glm-5.3-flash` |
-| Write the image prompt | `z-ai/glm-5.3-flash` |
-| Draw both views | `meta/muse-image/text-to-image` |
-| Locate the holes | `google/gemini-3.8-flash` |
-| Compare with the plan | `z-ai/glm-5.3-flash` |
-| Rate the first attempt | `perplexity/pplx-decider-v1.2` |
-| Suggest corrections | `z-ai/glm-5.3-flash` |
-| Revise the image | `meta/muse-image/edit` |
-| Read the revision | `google/gemini-3.8-flash` |
-| Check the revision | `z-ai/glm-5.3-flash` |
+| 4. Pick the punch position | `z-ai/glm-5.3-flash` |
+| 6. Write the image prompt | `z-ai/glm-5.3-flash` |
+| 7. Draw both views | `meta/muse-image/text-to-image` |
+| 8. Locate the holes | `google/gemini-3.8-flash` |
+| 10. Compare with the plan | `z-ai/glm-5.3-flash` |
+| 12. Rate the first attempt | `perplexity/pplx-decider-v1.2` |
+| 13. Suggest corrections | `z-ai/glm-5.3-flash` |
+| 14. Revise the image | `meta/muse-image/edit` |
+| 15. Read the revision | `google/gemini-3.8-flash` |
+| 17. Check the revision | `z-ai/glm-5.3-flash` |
 
 </details>
 

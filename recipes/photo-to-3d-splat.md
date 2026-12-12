@@ -12,20 +12,34 @@ Turn an object photo into a cloud of colored points you can orbit.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
 | Object photo | Your image, e.g. `object-photo.jpg` | `src.image` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 4 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Object photo | Supply a picture | — |
+| 2. Describe the object | Read a picture | 1 |
+| 3. Build the splat | Build a 3D model | 1 |
+| 4. Explain how to view the splat | Write a response | 2 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Describe the object | `google/gemini-3.8-flash` |
-| Build the splat | `speridlabs/idol` |
-| Explain how to view the splat | `z-ai/glm-5.3-flash` |
+| 2. Describe the object | `google/gemini-3.8-flash` |
+| 3. Build the splat | `speridlabs/idol` |
+| 4. Explain how to view the splat | `z-ai/glm-5.3-flash` |
 
 </details>
 

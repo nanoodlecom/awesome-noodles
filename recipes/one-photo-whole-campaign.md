@@ -12,26 +12,52 @@ Change a product photo’s background, add props and set the offer text.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
 | Product photo | Your image, e.g. `product-photo.jpg` | `src.image` |
-| Edit 1 · backdrop | Sample text included | `step1.text` |
-| Edit 2 · props | Sample text included | `step2.text` |
-| Edit 3 · offer text | Sample text included | `step3.text` |
+| Edit 1 · backdrop | Change only the setting: place the candle on a dark rustic wooden table against a deep green wall, soft… | `step1.text` |
+| Edit 2 · props | Add a small stack of two cedar wood discs and a short sprig of dried eucalyptus on the table beside the… | `step2.text` |
+| Edit 3 · offer text | Add elegant cream-coloured poster text in the empty wall space above the candle: '12.12 SALE' in large serif… | `step3.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 14 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Product photo | Supply a picture | — |
+| 2. Edit 1 · backdrop | Supply text | — |
+| 3. Edit 2 · props | Supply text | — |
+| 4. Edit 3 · offer text | Supply text | — |
+| 5. List product details | Read a picture | 1 |
+| 6. Swap the backdrop | Edit a picture | 1, 2 |
+| 7. Edits 1 + 2 | Join text | 2, 3 |
+| 8. Add the props | Edit a picture | 6, 3 |
+| 9. All three edits | Join text | 7, 4 |
+| 10. Add the offer text | Edit a picture | 8, 4 |
+| 11. Anchors + edits | Join text | 5, 9 |
+| 12. Read the poster | Read a picture | 10 |
+| 13. Plan and observed details | Join text | 11, 12 |
+| 14. Check the finished poster | Write a response | 13 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| List product details | `google/gemini-3.8-flash` |
-| Swap the backdrop | `bytedance/seedream-v5.5/edit` |
-| Add the props | `bytedance/seedream-v5.5/edit` |
-| Add the offer text | `bytedance/seedream-v5.5/edit` |
-| Read the poster | `google/gemini-3.8-flash` |
-| Check the finished poster | `z-ai/glm-5.3-flash` |
+| 5. List product details | `google/gemini-3.8-flash` |
+| 6. Swap the backdrop | `bytedance/seedream-v5.5/edit` |
+| 8. Add the props | `bytedance/seedream-v5.5/edit` |
+| 10. Add the offer text | `bytedance/seedream-v5.5/edit` |
+| 12. Read the poster | `google/gemini-3.8-flash` |
+| 14. Check the finished poster | `z-ai/glm-5.3-flash` |
 
 </details>
 

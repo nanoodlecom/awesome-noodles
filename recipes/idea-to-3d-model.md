@@ -12,21 +12,39 @@ Describe an object, draw a reference and turn it into a downloadable 3D model.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Object idea | Sample text included | `idea.text` |
-| 3D-ready render rules | Sample text included | `style.text` |
+| Object idea | A chunky wind-up toy submarine with a brass periscope, three round portholes, a striped tail propeller and a… | `idea.text` |
+| 3D-ready render rules | Single object 3D concept render, the whole object fully in frame and centered with margin on all sides,… | `style.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 6 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Object idea | Supply text | — |
+| 2. 3D-ready render rules | Supply text | — |
+| 3. Concept description | Write a response | 1 |
+| 4. Concept prompt | Join text | 3, 2 |
+| 5. Concept art | Make a picture | 4 |
+| 6. TRELLIS.2 → GLB | Build a 3D model | 5 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Concept description | `z-ai/glm-5.3-flash` |
-| Concept art | `meta/muse-image/text-to-image` |
-| TRELLIS.2 → GLB | `wavespeed-ai/trellis-2/image-to-3d` |
+| 3. Concept description | `z-ai/glm-5.3-flash` |
+| 5. Concept art | `meta/muse-image/text-to-image` |
+| 6. TRELLIS.2 → GLB | `wavespeed-ai/trellis-2/image-to-3d` |
 
 </details>
 

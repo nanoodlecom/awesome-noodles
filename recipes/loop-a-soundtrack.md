@@ -14,19 +14,21 @@ Replace a video’s sound with an audio track that repeats if it ends early.
 
 Use your own files or save the examples in the table. They come from the [original run](https://nanoodle.com/guide/field-notes/#rainy-window). Save each file under its linked name in the repository root for the commands below.
 
-| Node | Saved file | Command-line key |
+| Input | Saved file | Command-line key |
 | --- | --- | --- |
 | Video | [2-loop-pixelcut.mp4](https://media.nanoodle.com/subnano/2026-11-07-rain-window-loop/2-loop-pixelcut.mp4) | `loop.video` |
 | New sound | [3-rain-sfx-loop.mp3](https://media.nanoodle.com/subnano/2026-11-07-rain-window-loop/3-rain-sfx-loop.mp3) | `ambience.audio` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 3 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
 
-| Step | Model or local operation |
-| --- | --- |
-| Video with sound | `soundtrack` |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Video | Supply a video | — |
+| 2. New sound | Supply audio | — |
+| 3. Video with sound | Add a soundtrack | 1, 2 |
 
 </details>
 

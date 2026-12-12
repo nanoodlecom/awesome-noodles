@@ -14,18 +14,19 @@ Pull stills at 0, 2.5, 5 and 7.5 seconds to compare different parts of a shot.
 
 Use your own files or save the examples in the table. They come from the [original run](https://nanoodle.com/guide/field-notes/#lighthouse-cat). Save each file under its linked name in the repository root for the commands below.
 
-| Node | Saved file | Command-line key |
+| Input | Saved file | Command-line key |
 | --- | --- | --- |
 | Video | [1-pixverse-multi-clip.mp4](https://media.nanoodle.com/subnano/2026-11-06-multi-clip-shot-list/1-pixverse-multi-clip.mp4) | `take.video` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 2 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together.
+Numbers match the editor’s step menu.
 
-| Step | Model or local operation |
-| --- | --- |
-| Four stills | `vframes` |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Video | Supply a video | — |
+| 2. Four stills | Take stills | 1 |
 
 </details>
 

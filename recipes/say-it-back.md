@@ -12,22 +12,41 @@ Write an announcement, read it aloud and transcribe the recording.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Announcement brief | Sample text included | `brief.text` |
+| Announcement brief | A spoken announcement for the Willow Lane Repair Cafe's winter opening, warm and clear, like a community… | `brief.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 7 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Announcement brief | Supply text | — |
+| 2. Write the announcement | Write a response | 1 |
+| 3. Read it aloud | Read aloud | 2 |
+| 4. Transcribe the speech | Transcribe audio | 3 |
+| 5. Script and transcript | Join text | 2, 4 |
+| 6. Compare the facts | Write a response | 5 |
+| 7. Rate the reading | Choose a label | 5 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Write the announcement | `z-ai/glm-5.3-flash` |
-| Read it aloud | `Minimax-Speech-2.8-HD` |
-| Transcribe the speech | `whisper-1` |
-| Rate the reading | `perplexity/pplx-decider-v1.2` |
-| Compare the facts | `z-ai/glm-5.3-flash` |
+| 2. Write the announcement | `z-ai/glm-5.3-flash` |
+| 3. Read it aloud | `Minimax-Speech-2.8-HD` |
+| 4. Transcribe the speech | `whisper-1` |
+| 6. Compare the facts | `z-ai/glm-5.3-flash` |
+| 7. Rate the reading | `perplexity/pplx-decider-v1.2` |
 
 </details>
 

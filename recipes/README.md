@@ -19,7 +19,7 @@ Check the help again. The version number can stay the same even when you get the
 
 ## Local video editing
 
-| Recipe | First node to edit | What you need |
+| Recipe | First input to edit | What you need |
 | --- | --- | --- |
 | [Join two shots in order](join-two-shots.md) | First shot | 2 videos |
 | [Score three linked scenes](score-three-scenes.md) | Opening scene | 3 videos + audio |
@@ -29,7 +29,7 @@ Check the help again. The version number can stay the same even when you get the
 
 ## Photos and design
 
-| Recipe | First node to edit | What you need |
+| Recipe | First input to edit | What you need |
 | --- | --- | --- |
 | [Restore a damaged photo](restore-the-photo.md) | Damaged photo | Your photo |
 | [Separate a photo into layers](photo-to-editable-layers.md) | Photo | Your photo |
@@ -46,7 +46,7 @@ Check the help again. The version number can stay the same even when you get the
 
 ## Everyday tasks
 
-| Recipe | First node to edit | What you need |
+| Recipe | First input to edit | What you need |
 | --- | --- | --- |
 | [Cook from a fridge photo](fridge-to-feast.md) | Fridge photo | Your photo |
 | [Preview a dish from a menu](menu-to-plate.md) | Menu photo | Your photo |
@@ -57,7 +57,7 @@ Check the help again. The version number can stay the same even when you get the
 
 ## Stories, motion and 3D
 
-| Recipe | First node to edit | What you need |
+| Recipe | First input to edit | What you need |
 | --- | --- | --- |
 | [Continue a storyboard](storyboard-relay.md) | First scene | Sample text |
 | [Turn a clip into a comic](clip-to-comic.md) | Clip | Your clip |
@@ -74,7 +74,7 @@ Check the help again. The version number can stay the same even when you get the
 
 ## Sound, speech and music
 
-| Recipe | First node to edit | What you need |
+| Recipe | First input to edit | What you need |
 | --- | --- | --- |
 | [Score a scene two ways](composer-watches-your-film.md) | Shot | Sample text |
 | [Check a spoken announcement](say-it-back.md) | Announcement brief | Sample text |
@@ -91,7 +91,7 @@ Check the help again. The version number can stay the same even when you get the
 
 ## Puzzles and games
 
-| Recipe | First node to edit | What you need |
+| Recipe | First input to edit | What you need |
 | --- | --- | --- |
 | [Trace a maze](maze-solve-audit.md) | Maze theme | Sample text |
 | [Check a 4×4 Sudoku](sudoku-check.md) | Poster setting | Sample text |
@@ -114,7 +114,7 @@ Check the help again. The version number can stay the same even when you get the
 
 ## Words, symbols and codes
 
-| Recipe | First node to edit | What you need |
+| Recipe | First input to edit | What you need |
 | --- | --- | --- |
 | [Build a word square](word-square-check.md) | Poster setting | Sample text |
 | [Build a word ladder](ladder-check.md) | Poster setting | Sample text |
@@ -136,7 +136,7 @@ Check the help again. The version number can stay the same even when you get the
 
 ## Numbers, time and notation
 
-| Recipe | First node to edit | What you need |
+| Recipe | First input to edit | What you need |
 | --- | --- | --- |
 | [Add on an abacus](abacus-check.md) | Frame setting | Sample text |
 | [Solve a letter sum](alphametic-check.md) | Poster setting | Sample text |
@@ -149,7 +149,7 @@ Check the help again. The version number can stay the same even when you get the
 
 ## Pictures that play tricks
 
-| Recipe | First node to edit | What you need |
+| Recipe | First input to edit | What you need |
 | --- | --- | --- |
 | [Stretch a hidden word](anamorphosis-check.md) | Panel setting | Sample text |
 | [Flip a wireframe cube](bistable-check.md) | Figure backdrop setting | Sample text |
@@ -166,7 +166,7 @@ Check the help again. The version number can stay the same even when you get the
 
 ## Composition and illustration
 
-| Recipe | First node to edit | What you need |
+| Recipe | First input to edit | What you need |
 | --- | --- | --- |
 | [Show the inside of an object](cutaway-check.md) | Subject setting | Sample text |
 | [Take an object apart](exploded-check.md) | Setting | Sample text |
@@ -185,7 +185,7 @@ Check the help again. The version number can stay the same even when you get the
 
 ## Patterns and materials
 
-| Recipe | First node to edit | What you need |
+| Recipe | First input to edit | What you need |
 | --- | --- | --- |
 | [Test a repeating tile](tile-check.md) | Pattern setting | Sample text |
 | [Trace a woven pattern](weave-check.md) | Swatch setting | Sample text |
@@ -201,7 +201,7 @@ Check the help again. The version number can stay the same even when you get the
 
 ## Science and diagrams
 
-| Recipe | First node to edit | What you need |
+| Recipe | First input to edit | What you need |
 | --- | --- | --- |
 | [Balance a beam](balance-check.md) | Rig setting | Sample text |
 | [Follow a Newton’s cradle](cradle-check.md) | Cradle poster setting | Sample text |

@@ -12,27 +12,51 @@ Create a still, describe one movement and check which details moved in the clip.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Scene brief | Sample text included | `scene.text` |
-| Motion brief | Sample text included | `act.text` |
-| Movement instructions | Sample text included | `ask.text` |
+| Scene brief | A sunny cottage garden in soft morning light, wide locked-off view, photorealistic, no text. Centre frame: a… | `scene.text` |
+| Motion brief | For the whole clip, the gardener pours: a thin stream of water arcs from the watering can into the first… | `act.text` |
+| Movement instructions | Compare the first and last frames and report what moved. | `ask.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 13 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Scene brief | Supply text | — |
+| 2. Motion brief | Supply text | — |
+| 3. Movement instructions | Supply text | — |
+| 4. Draw the starting scene | Make a picture | 1 |
+| 5. Describe the still | Read a picture | 4 |
+| 6. Scene and movement | Join text | 5, 2 |
+| 7. Write the motion prompt | Write a response | 6 |
+| 8. Animate the scene | Animate a picture | 7, 4 |
+| 9. Sample five frames | Take stills | 8 |
+| 10. Describe the movement | Write a response | 3, 9 |
+| 11. Rate the match | Choose a label | 6, 9 |
+| 12. Plan and observed action | Join text | 6, 10 |
+| 13. Compare the movement | Write a response | 12 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Draw the starting scene | `meta/muse-image/text-to-image` |
-| Describe the still | `google/gemini-3.8-flash` |
-| Write the motion prompt | `z-ai/glm-5.3-flash` |
-| Animate the scene | `minimax-h3-singularity/image-to-video` |
-| Sample five frames | `vframes` |
-| Describe the movement | `google/gemini-3.8-flash` |
-| Rate the match | `perplexity/pplx-decider-v1.2` |
-| Compare the movement | `z-ai/glm-5.3-flash` |
+| 4. Draw the starting scene | `meta/muse-image/text-to-image` |
+| 5. Describe the still | `google/gemini-3.8-flash` |
+| 7. Write the motion prompt | `z-ai/glm-5.3-flash` |
+| 8. Animate the scene | `minimax-h3-singularity/image-to-video` |
+| 10. Describe the movement | `google/gemini-3.8-flash` |
+| 11. Rate the match | `perplexity/pplx-decider-v1.2` |
+| 13. Compare the movement | `z-ai/glm-5.3-flash` |
 
 </details>
 

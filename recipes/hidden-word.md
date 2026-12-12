@@ -12,23 +12,42 @@ Arrange objects so the first letters of their names spell a word.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Target word | Sample text included | `word.text` |
+| Target word | DREAM | `word.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 9 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Target word | Supply text | — |
+| 2. Choose an object per letter | Write a response | 1 |
+| 3. Plan the shelf | Write a response | 2 |
+| 4. Draw the objects | Make a picture | 3 |
+| 5. Name the objects | Read a picture | 4 |
+| 6. Plan and reading | Join text | 2, 5 |
+| 7. Decode the initials | Write a response | 6 |
+| 8. Findings and review | Join text | 6, 7 |
+| 9. Rate the spelling | Choose a label | 8, 4 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Choose an object per letter | `z-ai/glm-5.3-flash` |
-| Plan the shelf | `z-ai/glm-5.3-flash` |
-| Draw the objects | `meta/muse-image/text-to-image` |
-| Name the objects | `google/gemini-3.8-flash` |
-| Decode the initials | `z-ai/glm-5.3-flash` |
-| Rate the spelling | `perplexity/pplx-decider-v1.2` |
+| 2. Choose an object per letter | `z-ai/glm-5.3-flash` |
+| 3. Plan the shelf | `z-ai/glm-5.3-flash` |
+| 4. Draw the objects | `meta/muse-image/text-to-image` |
+| 5. Name the objects | `google/gemini-3.8-flash` |
+| 7. Decode the initials | `z-ai/glm-5.3-flash` |
+| 9. Rate the spelling | `perplexity/pplx-decider-v1.2` |
 
 </details>
 

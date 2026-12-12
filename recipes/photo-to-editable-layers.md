@@ -12,21 +12,38 @@ Turn one picture into PNG layers you can move independently.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
 | Photo | Your image, e.g. `photo.jpg` | `src.image` |
-| Layer instruction | Sample text included | `how.text` |
+| Layer instruction | Separate this image into editable layers: background, main subject, and any other distinct elements, each… | `how.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 5 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Photo | Supply a picture | — |
+| 2. Layer instruction | Supply text | — |
+| 3. Survey — what will separate | Read a picture | 1 |
+| 4. Separate the layers | Edit a picture | 1, 2 |
+| 5. Guide — your layer stack | Write a response | 3 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Survey — what will separate | `google/gemini-3.1-flash-lite` |
-| Separate the layers | `bytedance/seedream/v5/flash/layerize` |
-| Guide — your layer stack | `z-ai/glm-4.6` |
+| 3. Survey — what will separate | `google/gemini-3.1-flash-lite` |
+| 4. Separate the layers | `bytedance/seedream/v5/flash/layerize` |
+| 5. Guide — your layer stack | `z-ai/glm-4.6` |
 
 </details>
 

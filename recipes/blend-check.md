@@ -12,33 +12,70 @@ Hide an animal in a habitat and see whether a fresh viewer can find it.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Habitat setting | Sample text included | `setting.text` |
-| First search instructions | Sample text included | `ask.text` |
-| Second search instructions | Sample text included | `ask2.text` |
-| Search clue | Sample text included | `askh.text` |
-| Revised search clue | Sample text included | `askh2.text` |
+| Habitat setting | One rich natural habitat scene filling the whole frame, photographed straight-on at animal height in soft… | `setting.text` |
+| First search instructions | Scan the attached picture now, cold, following your instructions exactly. | `ask.text` |
+| Second search instructions | Scan the attached corrected picture now, cold, following your instructions exactly. | `ask2.text` |
+| Search clue | The CARD above names the animal hidden in the attached picture, its zone and its five markings. Search the… | `askh.text` |
+| Revised search clue | The CARD above names the animal hidden in the attached corrected picture, its zone and its five markings.… | `askh2.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 25 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Habitat setting | Supply text | — |
+| 2. First search instructions | Supply text | — |
+| 3. Second search instructions | Supply text | — |
+| 4. Search clue | Supply text | — |
+| 5. Revised search clue | Supply text | — |
+| 6. Choose a hidden animal | Write a response | 1 |
+| 7. Setting and plan | Join text | 1, 6 |
+| 8. Clue and question | Join text | 6, 4 |
+| 9. Clue and new question | Join text | 6, 5 |
+| 10. Write the image prompt | Write a response | 7 |
+| 11. Paint the habitat | Make a picture | 10 |
+| 12. Search without a clue | Write a response | 11, 2 |
+| 13. Search with a clue | Write a response | 8, 11 |
+| 14. Plan and observations | Join text | 6, 12 |
+| 15. Add the guided search | Join text | 14, 13 |
+| 16. Compare with the plan | Write a response | 15 |
+| 17. Findings and review | Join text | 15, 16 |
+| 18. Rate the first attempt | Choose a label | 17, 11 |
+| 19. Suggest corrections | Write a response | 17 |
+| 20. Revise the image | Edit a picture | 19, 11 |
+| 21. Search revision unaided | Write a response | 20, 3 |
+| 22. Search revision with clue | Write a response | 9, 20 |
+| 23. Plan and new reading | Join text | 6, 21 |
+| 24. Add new guided search | Join text | 23, 22 |
+| 25. Check the revision | Write a response | 24 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Choose a hidden animal | `z-ai/glm-5.3-flash` |
-| Write the image prompt | `z-ai/glm-5.3-flash` |
-| Paint the habitat | `meta/muse-image/text-to-image` |
-| Search without a clue | `google/gemini-3.8-flash` |
-| Search with a clue | `google/gemini-3.8-flash` |
-| Compare with the plan | `z-ai/glm-5.3-flash` |
-| Rate the first attempt | `perplexity/pplx-decider-v1.2` |
-| Suggest corrections | `z-ai/glm-5.3-flash` |
-| Revise the image | `meta/muse-image/edit` |
-| Search revision unaided | `google/gemini-3.8-flash` |
-| Search revision with clue | `google/gemini-3.8-flash` |
-| Check the revision | `z-ai/glm-5.3-flash` |
+| 6. Choose a hidden animal | `z-ai/glm-5.3-flash` |
+| 10. Write the image prompt | `z-ai/glm-5.3-flash` |
+| 11. Paint the habitat | `meta/muse-image/text-to-image` |
+| 12. Search without a clue | `google/gemini-3.8-flash` |
+| 13. Search with a clue | `google/gemini-3.8-flash` |
+| 16. Compare with the plan | `z-ai/glm-5.3-flash` |
+| 18. Rate the first attempt | `perplexity/pplx-decider-v1.2` |
+| 19. Suggest corrections | `z-ai/glm-5.3-flash` |
+| 20. Revise the image | `meta/muse-image/edit` |
+| 21. Search revision unaided | `google/gemini-3.8-flash` |
+| 22. Search revision with clue | `google/gemini-3.8-flash` |
+| 25. Check the revision | `z-ai/glm-5.3-flash` |
 
 </details>
 

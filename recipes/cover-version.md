@@ -12,28 +12,53 @@ Write and sing an original song, make a cover and compare the words in both reco
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Song brief | Sample text included | `brief.text` |
-| Cover style | Sample text included | `style.text` |
+| Song brief | An original short song about Rosa, the night-bus driver on the last route home through a rainy city. She… | `brief.text` |
+| Cover style | Re-perform this song as bright, upbeat synth-pop: pulsing electronic beat, glossy synths, an energetic… | `style.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 15 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Song brief | Supply text | — |
+| 2. Cover style | Supply text | — |
+| 3. Write original lyrics | Write a response | 1 |
+| 4. Brief and lyrics | Join text | 1, 3 |
+| 5. Plan the sound | Write a response | 4 |
+| 6. Generate the song | Make music | 5, 3 |
+| 7. Trim the original | Trim audio | 6 |
+| 8. Make the cover | Remix audio | 6, 2, 3 |
+| 9. Transcribe the song | Transcribe audio | 7 |
+| 10. Trim the cover | Trim audio | 8 |
+| 11. Lyrics and original | Join text | 3, 9 |
+| 12. Transcribe the cover | Transcribe audio | 10 |
+| 13. Add the cover transcript | Join text | 11, 12 |
+| 14. Compare the lyrics | Write a response | 13 |
+| 15. Rate the match | Choose a label | 13 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Write original lyrics | `z-ai/glm-5.3-flash` |
-| Plan the sound | `z-ai/glm-5.3-flash` |
-| Generate the song | `minimax/music-3` |
-| Trim the original | `trim` |
-| Make the cover | `minimax/music-cover` |
-| Transcribe the song | `whisper-1` |
-| Trim the cover | `trim` |
-| Transcribe the cover | `whisper-1` |
-| Compare the lyrics | `z-ai/glm-5.3-flash` |
-| Rate the match | `perplexity/pplx-decider-v1.2` |
+| 3. Write original lyrics | `z-ai/glm-5.3-flash` |
+| 5. Plan the sound | `z-ai/glm-5.3-flash` |
+| 6. Generate the song | `minimax/music-3` |
+| 8. Make the cover | `minimax/music-cover` |
+| 9. Transcribe the song | `whisper-1` |
+| 12. Transcribe the cover | `whisper-1` |
+| 14. Compare the lyrics | `z-ai/glm-5.3-flash` |
+| 15. Rate the match | `perplexity/pplx-decider-v1.2` |
 
 </details>
 

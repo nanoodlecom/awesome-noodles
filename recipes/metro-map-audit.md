@@ -12,23 +12,43 @@ Draw a two-line network and compare the stops with the route plan.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Metro brief | Sample text included | `brief.text` |
+| Metro brief | One clean flat schematic metro map poster for a fictional city's metro, with exactly two lines and no… | `brief.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 8 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Metro brief | Supply text | — |
+| 2. Plan the routes | Write a response | 1 |
+| 3. Describe the layout | Write a response | 2 |
+| 4. Draw the map | Make a picture | 3 |
+| 5. Rate the map | Choose a label | 2, 4 |
+| 6. Read the routes | Read a picture | 4 |
+| 7. Plan and reading | Join text | 2, 6 |
+| 8. Compare the stops | Write a response | 7 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Plan the routes | `z-ai/glm-5.3-flash` |
-| Describe the layout | `z-ai/glm-5.3-flash` |
-| Draw the map | `meta/muse-image/text-to-image` |
-| Rate the map | `perplexity/pplx-decider-v1.2` |
-| Read the routes | `google/gemini-3.8-flash` |
-| Compare the stops | `z-ai/glm-5.3-flash` |
+| 2. Plan the routes | `z-ai/glm-5.3-flash` |
+| 3. Describe the layout | `z-ai/glm-5.3-flash` |
+| 4. Draw the map | `meta/muse-image/text-to-image` |
+| 5. Rate the map | `perplexity/pplx-decider-v1.2` |
+| 6. Read the routes | `google/gemini-3.8-flash` |
+| 8. Compare the stops | `z-ai/glm-5.3-flash` |
 
 </details>
 

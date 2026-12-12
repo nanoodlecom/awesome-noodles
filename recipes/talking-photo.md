@@ -12,22 +12,39 @@ Pair a portrait with a short script and generate a talking clip.
 
 ## Inputs
 
-| Node | Starting value | Command-line key |
+An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+
+| Input | Sample or file | Command-line key |
 | --- | --- | --- |
 | Subject photo | Your image, e.g. `subject-photo.jpg` | `src.image` |
-| Script — what the photo says | Sample text included | `script.text` |
+| Script — what the photo says | Direction: an ancient marble emperor, woken after two thousand years. An old man's voice — low, gravelly,… | `script.text` |
 
 <details>
-<summary>Steps and models</summary>
+<summary>How the 6 steps connect</summary>
 
-Steps are listed after their inputs. Independent branches can run together. Any review in the graph is a model’s opinion and can miss mistakes.
+Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
 
-| Step | Model or local operation |
+| Step | Action | Receives from |
+| --- | --- | --- |
+| 1. Subject photo | Supply a picture | — |
+| 2. Script — what the photo says | Supply text | — |
+| 3. Record the script | Read aloud | 2 |
+| 4. Explain the finished clip | Write a response | 2 |
+| 5. Voice clip — first 5 seconds | Trim audio | 3 |
+| 6. Match the lips to the voice | Sync speech to a face | 1, 5 |
+
+</details>
+
+<details>
+<summary>Which models run</summary>
+
+Independent branches can run together. A model’s review can miss mistakes.
+
+| Step | Model |
 | --- | --- |
-| Record the script | `gemini-3.1-flash-tts-preview` |
-| Explain the finished clip | `z-ai/glm-5.3-flash` |
-| Voice clip — first 5 seconds | `trim` |
-| Match the lips to the voice | `lightricks/ltx-2.5/fast` |
+| 3. Record the script | `gemini-3.1-flash-tts-preview` |
+| 4. Explain the finished clip | `z-ai/glm-5.3-flash` |
+| 6. Match the lips to the voice | `lightricks/ltx-2.5/fast` |
 
 </details>
 
