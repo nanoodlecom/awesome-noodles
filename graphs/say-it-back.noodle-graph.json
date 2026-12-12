@@ -4,19 +4,19 @@
     {
       "id": "c1",
       "type": "comment",
-      "x": 60,
-      "y": 30,
+      "x": 40,
+      "y": 390,
       "fields": {
-        "text": "A GLM writer turns a fact-carrying brief into a short spoken announcement script, copying every name, date, time, number, price and place exactly. MiniMax Speech reads the script aloud. Then the loop closes through the ear: Whisper transcribes the audio back to text - it never sees the script - a GLM auditor scores the script against that transcript fact by fact (HEARD / GARBLED / DROPPED, INVENTED lines for anything the listener hears that was never written), and a Decide judge labels the take broadcast-ready, facts garbled, facts dropped or barely intelligible. The script has to answer to what was actually heard. Four model families, four different jobs. See recipes/say-it-back.md."
+        "text": "Check a spoken announcement\n\nWrite an announcement, read it aloud and transcribe the recording.\n\nStart with Announcement brief. Compare names, dates and numbers with the brief. Listen to each disputed word."
       },
-      "w": 900,
-      "name": "Say it back - write it, voice it, transcribe it, audit the facts"
+      "w": 320,
+      "name": "Start here"
     },
     {
       "id": "brief",
       "type": "text",
-      "x": 60,
-      "y": 300,
+      "x": 40,
+      "y": 780,
       "fields": {
         "text": "A spoken announcement for the Willow Lane Repair Cafe's winter opening, warm and clear, like a community radio spot. Facts that must be heard exactly: it opens on Saturday 21 November; doors open at 9:30 in the morning; you will find it in Hall 2 at 418 Willow Lane; your host is Marta Ellison; each visitor may bring up to 3 broken items; entry costs 5 dollars; the morning session ends at 12:45; questions go to the front desk."
       },
@@ -26,8 +26,8 @@
     {
       "id": "writer",
       "type": "llm",
-      "x": 440,
-      "y": 280,
+      "x": 460,
+      "y": 360,
       "fields": {
         "model": "z-ai/glm-5.3-flash",
         "system": "You write short spoken announcements for a community radio station. The input is a brief carrying exact facts. Write ONE announcement script, 55 to 70 words, in plain spoken sentences a presenter can read in one breath at a time. Use ONLY facts from the brief: copy every name, date, time, number, price and place exactly as written - do not change, round, spell out or add to any of them, and invent nothing. Keep the brief's tone. Output the script only: no heading, no speaker label, no stage directions, no quotation marks around the whole script.",
@@ -35,7 +35,7 @@
         "reasoningEffort": "low"
       },
       "w": 280,
-      "name": "Script - GLM writes for the ear",
+      "name": "Write the announcement",
       "sizes": {
         "system": 150
       }
@@ -43,15 +43,15 @@
     {
       "id": "voice",
       "type": "tts",
-      "x": 800,
-      "y": 280,
+      "x": 860,
+      "y": 410,
       "fields": {
         "model": "Minimax-Speech-2.8-HD",
         "voice": "Deep_Voice_Man",
         "response_format": "mp3"
       },
       "w": 280,
-      "name": "Announcement - MiniMax Speech reads it",
+      "name": "Read it aloud",
       "sizes": {
         "prompt": 0
       }
@@ -59,20 +59,20 @@
     {
       "id": "hearback",
       "type": "transcribe",
-      "x": 1160,
-      "y": 280,
+      "x": 1240,
+      "y": 570,
       "fields": {
         "model": "whisper-1",
         "language": "auto"
       },
       "w": 280,
-      "name": "Heard back - Whisper transcribes the audio"
+      "name": "Transcribe the speech"
     },
     {
       "id": "audit",
       "type": "decide",
-      "x": 1500,
-      "y": 280,
+      "x": 1960,
+      "y": 40,
       "fields": {
         "model": "perplexity/pplx-decider-v1.2",
         "mode": "choose",
@@ -80,7 +80,7 @@
         "options": "broadcast-ready\nfacts garbled\nfacts dropped\nbarely intelligible"
       },
       "w": 280,
-      "name": "Announcement - audited",
+      "name": "Rate the reading",
       "sizes": {
         "question": 130
       }
@@ -88,19 +88,19 @@
     {
       "id": "j1",
       "type": "join",
-      "x": 1160,
-      "y": 580,
+      "x": 1620,
+      "y": 590,
       "fields": {
         "sep": "\n\nHEARD BACK (TRANSCRIPT):\n"
       },
       "w": 200,
-      "name": "Script + transcript"
+      "name": "Script and transcript"
     },
     {
       "id": "checker",
       "type": "llm",
-      "x": 1500,
-      "y": 580,
+      "x": 1960,
+      "y": 670,
       "fields": {
         "model": "z-ai/glm-5.3-flash",
         "system": "You are a broadcast fact auditor. The input gives the SCRIPT of a spoken announcement, then the marker 'HEARD BACK (TRANSCRIPT):' and a transcript of that announcement actually being read aloud by a speech model, written by a separate listening model that never saw the script. Compare the two fact by fact. First list every checkable fact in the SCRIPT - every name, date, time, number, price, count and place - one per line, in script order, starting 'HEARD - ' if the transcript carries that fact with the same value, 'GARBLED - ' if the fact is there but its value or name differs (add what was heard instead), or 'DROPPED - ' if the fact cannot be found in the transcript at all, followed by the fact in a few words. Then one 'INVENTED - ' line for each fact the transcript states that the script never said, if any. Ignore punctuation, capitalisation and harmless wording differences: a number heard as words counts as the same value, and 'in the morning' for 'a.m.' counts as heard. End with one line 'Summary: X of Y facts heard.' Output the audit only, no preamble.",
@@ -108,7 +108,7 @@
         "reasoningEffort": "low"
       },
       "w": 280,
-      "name": "Fact audit - GLM scores what was heard",
+      "name": "Compare the facts",
       "sizes": {
         "system": 150
       }
@@ -196,8 +196,8 @@
   "nid": 10,
   "lid": 10,
   "view": {
-    "panX": 40,
-    "panY": 40,
-    "scale": 0.6
+    "panX": 20,
+    "panY": 20,
+    "scale": 0.476
   }
 }

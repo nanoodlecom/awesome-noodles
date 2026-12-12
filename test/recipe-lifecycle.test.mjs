@@ -15,7 +15,10 @@ test('recipe checks reject stale commands, notes, later links, indexes and missi
     const graph = { v: 1, nodes: [{ id: 'brief', name: 'Brief', type: 'text', fields: { text: 'hello' } }], links: [] };
     writeFileSync(join(root, 'graphs/demo.noodle-graph.json'), JSON.stringify(graph));
     writeFileSync(join(root, 'graphs/demo.NOTE.txt'), '# recipe-note\nA required warning.\n');
-    writeFileSync(join(root, 'README.md'), '**Demo** (graphs/demo.noodle-graph.json)');
+    writeFileSync(join(root, 'catalog.json'), JSON.stringify({ Writing: {
+      demo: {title: 'Demo', task: 'Write a short brief.', first: 'brief', edit: 'Name the audience.',
+        check: 'Read the brief.', caution: 'A required warning.'}
+    }}));
     writeRecipes(root);
     assert.deepEqual(checkRecipes(root).problems, []);
     const path = join(root, 'recipes/demo.md');
@@ -23,6 +26,7 @@ test('recipe checks reject stale commands, notes, later links, indexes and missi
     const goodLink = makeLink(graph);
     const badLink = makeLink({ ...graph, nodes: [] });
     for (const changed of [
+      body.replace('Name the audience.', 'Change another step.'),
       body.replace('nanoodle-py run', 'nanoodle-py inspect'),
       body.replace('A required warning.', 'An obsolete warning.'),
       body.slice(0, body.lastIndexOf(goodLink)) + body.slice(body.lastIndexOf(goodLink)).replace(goodLink, badLink),

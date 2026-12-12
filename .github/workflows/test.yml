@@ -16,6 +16,6 @@ jobs:
         with:
           node-version: ${{ matrix.node }}
       # Link + recipe check only — zero npm deps, fully offline: decodes every
-      # README share link, round-trips it, compares it to graphs/, and checks
+      # recipe share link, round-trips it, compares it to graphs/, and checks
       # that recipes/ were generated from those graphs.
       - run: npm test

@@ -4,19 +4,19 @@
     {
       "id": "c1",
       "type": "comment",
-      "x": 60,
-      "y": 30,
+      "x": 40,
+      "y": 400,
       "fields": {
-        "text": "Muse paints a still from your scene brief. A Gemini sound scout reads the still and writes a SOUND CARD in a fixed five-axis vocabulary - MOOD, ENERGY, PACE, the instrument FAMILY that should lead, and the ARC the cue should follow, each chosen from a closed word list, plus a SETTING line. A GLM composer turns the card into one instrumental music prompt and ElevenLabs Music composes a 20-second cue. Then a Qwen omni model LISTENS to the finished cue through the LLM node's audio port - it never sees the picture, the card or the prompt - and writes a LISTENING REPORT in the same five axes, plus the instruments it actually heard. A GLM sound auditor scores axis by axis: MATCH, NEAR or OPPOSITE, ending in 'X of 5 axes heard'. A Decide judge sees the still, the card and the report and gives the headline: sounds like the picture, partly sounds like it, wrong mood, or silence or noise. No other catalog flow audits music by listening to it: every earlier audio audit ran through Whisper, which can only judge words. See recipes/score-the-still.md."
+        "text": "Score a still image\n\nTranslate a picture into a music brief and compare the track with the intended mood.\n\nStart with Scene brief. Listen before reading the ratings. Compare the lead instrument, tempo and ending."
       },
-      "w": 900,
-      "name": "Score the still, ear-checked - card the sound a picture asks for, compose it, then listen back blind"
+      "w": 320,
+      "name": "Start here"
     },
     {
       "id": "scene",
       "type": "text",
-      "x": 60,
-      "y": 300,
+      "x": 40,
+      "y": 790,
       "fields": {
         "text": "A lone lighthouse on black rocks at dusk in a heavy storm, photorealistic, wide view. Huge waves crash and throw spray against the rocks, rain slants through the sweeping beam of light from the lamp, dark fast-moving clouds fill the sky, and one small fishing boat with a single warm window light pitches in the rough sea below. No people, no text, no lettering."
       },
@@ -26,27 +26,27 @@
     {
       "id": "still",
       "type": "image",
-      "x": 440,
-      "y": 280,
+      "x": 460,
+      "y": 520,
       "fields": {
         "model": "meta/muse-image/text-to-image",
         "size": "16:9",
         "variations": "1"
       },
       "w": 260,
-      "name": "Still - Muse paints the scene"
+      "name": "Draw the scene"
     },
     {
       "id": "card",
       "type": "vision",
-      "x": 780,
-      "y": 280,
+      "x": 860,
+      "y": 540,
       "fields": {
         "model": "google/gemini-3.8-flash",
         "q": "You are the sound scout in a score-the-still pipeline. Look at this image and write a SOUND CARD: the instrumental music this picture is asking for, in exactly this shape. First line: 'SETTING: ' plus what the picture shows - place, time, weather, movement - in one short line. Then one line each, choosing ONLY from the words offered: 'MOOD: ' plus one of serene, joyful, melancholy, tense, dramatic, eerie, triumphant, sleepy. 'ENERGY: ' plus one of low, medium, high. 'PACE: ' plus one of slow, moderate, fast. 'FAMILY: ' plus the one instrument family that should lead a score for this picture, one of solo piano, strings, brass, folk acoustic, electronic, percussion-led, choir. 'ARC: ' plus one of steady, builds, fades, swells and settles. Judge by the picture's light, weather, motion and scale - not by any music you imagine in detail. Output the card only."
       },
       "w": 280,
-      "name": "Sound card - Gemini reads the still",
+      "name": "Plan its sound",
       "sizes": {
         "q": 150
       }
@@ -54,8 +54,8 @@
     {
       "id": "composer",
       "type": "llm",
-      "x": 1140,
-      "y": 280,
+      "x": 1260,
+      "y": 370,
       "fields": {
         "model": "z-ai/glm-5.3-flash",
         "system": "You write ONE prompt for an AI music generator. The input is a SOUND CARD (SETTING, MOOD, ENERGY, PACE, FAMILY, ARC). Write a single prompt, under 80 words: an instrumental cue, exactly 20 seconds, no vocals, no lyrics. Name the FAMILY's instruments as the lead, set the tempo feel from PACE, the intensity from ENERGY, the emotional tone from MOOD, and shape the 20 seconds by ARC (for example 'builds' means start spare and grow to a peak at the end). Evoke the SETTING without sound effects - this is music, not foley. Output the prompt only.",
@@ -63,7 +63,7 @@
         "reasoningEffort": "low"
       },
       "w": 280,
-      "name": "Music prompt - GLM composes from the card",
+      "name": "Write a music prompt",
       "sizes": {
         "system": 150
       }
@@ -71,8 +71,8 @@
     {
       "id": "score",
       "type": "music",
-      "x": 1500,
-      "y": 280,
+      "x": 1660,
+      "y": 270,
       "fields": {
         "model": "elevenlabs/music",
         "prompt": "",
@@ -81,31 +81,31 @@
         "response_format": "mp3"
       },
       "w": 280,
-      "name": "Cue - ElevenLabs Music performs it"
+      "name": "Compose a track"
     },
     {
       "id": "ask",
       "type": "text",
-      "x": 1500,
-      "y": 620,
+      "x": 1660,
+      "y": 920,
       "fields": {
         "text": "Listen to this music and report only what you hear."
       },
       "w": 300,
-      "name": "Ask"
+      "name": "Listening instructions"
     },
     {
       "id": "listener",
       "type": "llm",
-      "x": 1860,
-      "y": 340,
+      "x": 2060,
+      "y": 370,
       "fields": {
         "model": "qwen/qwen3.8-omni-flash",
         "system": "You are the listener in a score-the-still pipeline. You hear a short instrumental cue and nothing else - no picture, no brief. Write a LISTENING REPORT in exactly this shape, choosing ONLY from the words offered. 'MOOD: ' plus one of serene, joyful, melancholy, tense, dramatic, eerie, triumphant, sleepy. 'ENERGY: ' plus one of low, medium, high. 'PACE: ' plus one of slow, moderate, fast. 'FAMILY: ' plus the instrument family that leads what you heard, one of solo piano, strings, brass, folk acoustic, electronic, percussion-led, choir. 'ARC: ' plus one of steady, builds, fades, swells and settles. Then one line 'HEARD: ' plus the instruments you actually heard, comma separated. Report only what the audio shows; if it is silence or noise, say so on the HEARD line and still give your best axes. Output the report only.",
         "maxTokens": "500"
       },
       "w": 300,
-      "name": "Listening report - Qwen Omni hears the cue blind",
+      "name": "Describe the music",
       "sizes": {
         "system": 150
       }
@@ -113,19 +113,19 @@
     {
       "id": "j1",
       "type": "join",
-      "x": 1860,
-      "y": 660,
+      "x": 2460,
+      "y": 600,
       "fields": {
         "sep": "\n\nLISTENING REPORT:\n"
       },
       "w": 200,
-      "name": "Card + listening report"
+      "name": "Intent and listening notes"
     },
     {
       "id": "checker",
       "type": "llm",
-      "x": 2240,
-      "y": 620,
+      "x": 2800,
+      "y": 690,
       "fields": {
         "model": "z-ai/glm-5.3-flash",
         "system": "You are a sound auditor. The input gives a SOUND CARD (SETTING, MOOD, ENERGY, PACE, FAMILY, ARC - the music a picture asked for), then 'LISTENING REPORT:' with a blind listener's report of the finished cue in the same vocabulary. Score the five axes one line each, in card order, capitalising the axis name: 'Mood: MATCH' if the report's word is the card's word, 'Mood: NEAR' if it is a close cousin (adjacent energy or pace step, a neighbouring mood, a family that overlaps, a similar arc), or 'Mood: OPPOSITE' if it is far from the card. Then one 'HEARD CHECK: ' line: whether the HEARD instruments include the card's FAMILY - answer 'family heard', 'family partly heard' or 'family not heard'. Keep every line under 12 words. End with one line 'Summary: X of 5 axes heard.' where X is the number of MATCH verdicts. Judge by the two texts only. Output the audit only.",
@@ -133,7 +133,7 @@
         "reasoningEffort": "low"
       },
       "w": 280,
-      "name": "Sound audit - GLM scores axis by axis",
+      "name": "Compare the mood",
       "sizes": {
         "system": 150
       }
@@ -141,8 +141,8 @@
     {
       "id": "audit",
       "type": "decide",
-      "x": 2240,
-      "y": 300,
+      "x": 2800,
+      "y": 40,
       "fields": {
         "model": "perplexity/pplx-decider-v1.2",
         "mode": "choose",
@@ -150,7 +150,7 @@
         "options": "sounds like the picture\npartly sounds like it\nwrong mood\nsilence or noise"
       },
       "w": 280,
-      "name": "Sounds like the picture - audited",
+      "name": "Rate the match",
       "sizes": {
         "question": 130
       }
@@ -282,8 +282,8 @@
   "nid": 24,
   "lid": 25,
   "view": {
-    "panX": 40,
-    "panY": 40,
-    "scale": 0.55
+    "panX": 20,
+    "panY": 20,
+    "scale": 0.4
   }
 }

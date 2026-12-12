@@ -4,19 +4,19 @@
     {
       "id": "c1",
       "type": "comment",
-      "x": 60,
-      "y": 30,
+      "x": 40,
+      "y": 230,
       "fields": {
-        "text": "Seedance 2.5 films a baker shouting one exact line in a loud farmers market, native sound and all - crowd chatter, an espresso machine, the lot. Whisper transcribes that raw take. Then the clean-voice node (ElevenLabs Audio Isolation) strips everything but her voice - it needs a hosted file, which is exactly what a generated video is - and Whisper transcribes the cleaned audio cold. A GLM auditor scores the line against BOTH transcripts word by word (RECOVERED / CLEAR BOTH / STILL GARBLED / LOST IN CLEANING, 'raw X of Y words, clean A of Y'), and a Decide judge labels the rescue: rescued, partly clearer, no better or voice damaged. The score is the delta between the two hearings. See recipes/clean-voice-rescue.md."
+        "text": "Clean speech in a noisy clip\n\nMake a noisy market scene and compare transcripts before and after isolating the voice.\n\nStart with Filming brief. Listen for lost syllables. Check the spoken line against both transcripts."
       },
-      "w": 900,
-      "name": "Clean-voice rescue - film it noisy, strip the noise, score what comes back"
+      "w": 320,
+      "name": "Start here"
     },
     {
       "id": "brief",
       "type": "text",
-      "x": 60,
-      "y": 300,
+      "x": 40,
+      "y": 620,
       "fields": {
         "text": "Handheld phone video, close-up of a cheerful baker in a striped apron at a busy farmers-market bread stall in bright morning light, crowds jostling past behind her, an espresso machine hissing and loud crowd chatter all around. She looks straight into the camera and shouts her offer clearly and loudly, word for word: 'Fresh sourdough, still warm from the oven - two loaves for five dollars, today only at stall twelve!' Natural location sound only, no music, no captions, no text on screen."
       },
@@ -26,8 +26,8 @@
     {
       "id": "line",
       "type": "text",
-      "x": 60,
-      "y": 620,
+      "x": 40,
+      "y": 930,
       "fields": {
         "text": "Fresh sourdough, still warm from the oven - two loaves for five dollars, today only at stall twelve!"
       },
@@ -37,8 +37,8 @@
     {
       "id": "film",
       "type": "tvideo",
-      "x": 440,
-      "y": 280,
+      "x": 460,
+      "y": 510,
       "fields": {
         "model": "bytedance/seedance-2.5",
         "prompt": "",
@@ -46,87 +46,87 @@
         "resolution": "480p",
         "aspect": "16:9",
         "modelOpts": {
-          "generateAudio": true
+          "generate_audio": true
         },
         "loras": []
       },
       "w": 280,
-      "name": "Noisy take - Seedance films her in the market"
+      "name": "Film the noisy take"
     },
     {
       "id": "raw",
       "type": "extractaudio",
-      "x": 800,
-      "y": 280,
+      "x": 840,
+      "y": 370,
       "fields": {
         "start": "0"
       },
       "w": 280,
-      "name": "Raw sound - the take's own audio"
+      "name": "Extract the audio"
     },
     {
       "id": "before",
       "type": "transcribe",
-      "x": 1160,
-      "y": 280,
+      "x": 1220,
+      "y": 400,
       "fields": {
         "model": "whisper-1",
         "language": "auto"
       },
       "w": 280,
-      "name": "Heard raw - Whisper transcribes the noisy take"
+      "name": "Transcribe the original"
     },
     {
       "id": "clean",
       "type": "cleanvoice",
-      "x": 800,
-      "y": 580,
+      "x": 840,
+      "y": 690,
       "fields": {
         "model": "elevenlabs/audio-isolation",
         "url": ""
       },
       "w": 280,
-      "name": "Rescue - ElevenLabs Audio Isolation strips the market"
+      "name": "Isolate the voice"
     },
     {
       "id": "after",
       "type": "transcribe",
-      "x": 1160,
-      "y": 580,
+      "x": 1220,
+      "y": 740,
       "fields": {
         "model": "whisper-1",
         "language": "auto"
       },
       "w": 280,
-      "name": "Heard clean - Whisper transcribes the rescue"
+      "name": "Transcribe the clean take"
     },
     {
       "id": "j1",
       "type": "join",
-      "x": 1500,
-      "y": 280,
+      "x": 1600,
+      "y": 590,
       "fields": {
         "sep": "\n\nHEARD RAW (TRANSCRIPT):\n"
       },
       "w": 200,
-      "name": "Line + raw transcript"
+      "name": "Line and first transcript"
     },
     {
       "id": "j2",
       "type": "join",
-      "x": 1500,
-      "y": 580,
+      "x": 1940,
+      "y": 590,
       "fields": {
         "sep": "\n\nHEARD CLEAN (TRANSCRIPT):\n"
       },
       "w": 200,
-      "name": "Line + both transcripts"
+      "name": "Add second transcript"
     },
     {
       "id": "checker",
       "type": "llm",
-      "x": 1860,
-      "y": 580,
+      "x": 2280,
+      "y": 670,
       "fields": {
         "model": "z-ai/glm-5.3-flash",
         "system": "You are an audio rescue auditor. The input gives the LINE a speaker was asked to deliver, then the marker 'HEARD RAW (TRANSCRIPT):' and a transcript of the original noisy recording, then the marker 'HEARD CLEAN (TRANSCRIPT):' and a transcript of the same recording after a noise-removal model stripped the background. Both transcripts were written by the same listening model, which never saw the line. Score the line word by word - every content word and every fact (names, counts, prices, places) in line order, one per line: start 'RECOVERED - ' if the word is wrong or missing in the raw transcript but right in the clean one, 'CLEAR BOTH - ' if it is right in both, 'STILL GARBLED - ' if it is wrong or missing in both (add what the clean transcript heard instead), or 'LOST IN CLEANING - ' if it was right in the raw transcript but wrong or missing in the clean one; follow the marker with the word in a few letters. Ignore punctuation, capitalisation and harmless wording differences: a number heard as words counts as the same value, and a swallowed filler word does not count either way. End with two lines: 'Raw: X of Y words heard.' and 'Clean: A of Y words heard.' Output the audit only, no preamble.",
@@ -134,7 +134,7 @@
         "reasoningEffort": "low"
       },
       "w": 280,
-      "name": "Rescue audit - GLM scores what the cleaning recovered",
+      "name": "Compare the words",
       "sizes": {
         "system": 150
       }
@@ -142,8 +142,8 @@
     {
       "id": "audit",
       "type": "decide",
-      "x": 1860,
-      "y": 280,
+      "x": 2280,
+      "y": 40,
       "fields": {
         "model": "perplexity/pplx-decider-v1.2",
         "mode": "choose",
@@ -151,7 +151,7 @@
         "options": "rescued\npartly clearer\nno better\nvoice damaged"
       },
       "w": 280,
-      "name": "Take - rescued?",
+      "name": "Rate the change",
       "sizes": {
         "question": 130
       }
@@ -283,8 +283,8 @@
   "nid": 13,
   "lid": 12,
   "view": {
-    "panX": 40,
-    "panY": 40,
-    "scale": 0.55
+    "panX": 20,
+    "panY": 20,
+    "scale": 0.476
   }
 }
