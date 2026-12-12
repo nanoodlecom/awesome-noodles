@@ -6,9 +6,13 @@ Extract a video’s audio, then save a three-second section as a WAV file.
 
 ## Try it in the editor
 
-1. Choose **Use sample** to fill empty inputs, or add your own files. Start with **Video with sound**. Choose a video with sound. Start one second in and take three seconds, then adjust the start to catch a complete phrase.
+1. Choose **Use sample** to fill the empty inputs.
 2. Choose **Run** and keep the tab visible. These steps run on this device without a model or API key.
 3. Listen to the start and end for clipped words. The first second should be gone.
+
+**With the sample** The cut stops mid-sentence. In the last step, set start to 1.6 and length to 4.4 seconds to hear the full line about the train.
+
+**With your own files** Start with **Video with sound**. Choose a clip with speech. The last step takes three seconds of audio starting one second in.
 
 ## Inputs
 

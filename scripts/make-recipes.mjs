@@ -19,6 +19,8 @@ function practiceFiles(practice, graph, inputs, slug) {
   const local = new Set(["comment", "vupload", "aupload", "vframes", "combine", "soundtrack", "extractaudio", "trim"]);
   if (!graph.nodes.every(n => local.has(n.type)) || !/^[a-z0-9-]+$/.test(practice.story))
     throw new Error("Expected a local edit with a related field note for " + slug);
+  if (typeof practice.result !== "string" || !practice.result.trim() || practice.result.includes("\n"))
+    throw new Error("Describe the result of the saved inputs for " + slug);
   if (inputs.length !== Object.keys(practice.files).length) throw new Error("Missing files for " + slug);
   for (const input of inputs) {
     const url = practice.files[input.nodeId];
@@ -234,7 +236,8 @@ export function renderRecipe(e) {
   const steps = orderedSteps(e.graph, e.first.nodeId);
   const models = steps.filter(n => n.fields?.model && n.type !== "mupload");
   const review = models.length ? "This workflow has " + models.length + " model " + (models.length === 1 ? "step" : "steps") + ". " : "";
-  const first = e.practice ? "Choose **Use sample** to fill empty inputs, or add your own files. " : "";
+  const own = "Start with **" + e.first.key + "**. " + e.edit;
+  const first = e.practice ? "Choose **Use sample** to fill the empty inputs." : own;
   const run = e.practice
     ? "Choose **Run** and keep the tab visible. These steps run on this device without a model or API key."
     : review + "Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.";
@@ -280,10 +283,10 @@ ${e.task}
 
 ## Try it in the editor
 
-1. ${first}Start with **${e.first.key}**. ${e.edit}
+1. ${first}
 2. ${run}
 3. ${e.check}
-${e.caution ? "\n" + e.caution + "\n" : ""}
+${e.practice ? "\n**With the sample** " + e.practice.result + "\n\n**With your own files** " + own + "\n" : ""}${e.caution ? "\n" + e.caution + "\n" : ""}
 ## Inputs
 ${practice}
 ${previews ? "An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.\n\n" : ""}| Input | ${e.practice ? "Saved file" : "Sample or file"} | Command-line key |
