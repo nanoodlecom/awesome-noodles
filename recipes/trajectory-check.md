@@ -6,6 +6,8 @@ Illustrate a ball crossing a field and compare the arc with its starting directi
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Field setting**. Try a grassy field against a pale sky. Keep the camera level and the whole path of the ball in view.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check the rise, highest point and landing against the requested path.

@@ -6,6 +6,8 @@ Draw a Necker cube and test whether the same lines suggest two orientations.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Figure backdrop setting**. Change the background from white to a pale tint. Keep the lines the same weight so either cube face can seem closer.
 2. This workflow has 14 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Pick one corner as the front, then try the other reading. Look for depth cues that force a choice.

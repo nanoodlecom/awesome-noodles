@@ -6,6 +6,8 @@ Draw a picture containing a smaller copy of the same scene, then count the repea
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Setting**. Change the wall color inside the room. Choose an easy-to-recognize detail to follow into each smaller picture.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Look one level deeper at a time. Count only copies that still show the requested details.

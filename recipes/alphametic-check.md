@@ -6,6 +6,8 @@ Illustrate a puzzle where letters stand for digits and check the proposed soluti
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Poster setting**. Give the printed letters a heavier weight. Keep the two lines of the puzzle and all digit columns aligned.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Substitute every occurrence of each letter and check the addition column by column.

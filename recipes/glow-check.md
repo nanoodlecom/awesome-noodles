@@ -6,6 +6,8 @@ Illustrate different materials under ultraviolet light and check the colors they
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Bench setting**. Make the room darker and keep a single light source. Compare the drawn colors with the written material list.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Match each item to its requested glow. Look for unrelated surfaces that light up too.

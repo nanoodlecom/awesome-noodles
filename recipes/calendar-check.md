@@ -6,6 +6,8 @@ Draw a calendar from a starting weekday and month length and check each date.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Calendar setting**. Ask for a darker header above the weekday names. Keep the seven columns evenly spaced.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Count forward from day one. Check the week breaks and the final date.

@@ -4,7 +4,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync, realpathSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { authorInputs } from "./graph-io.mjs";
+import { authorInputs, independentRevision } from "./graph-io.mjs";
 import { makeLink } from "./make-link.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -44,6 +44,9 @@ export function collectRecipes(root = ROOT) {
       }
       const graphRel = "graphs/" + file;
       const graph = readJson(join(root, graphRel));
+      const revision = independentRevision(graph);
+      if (revision !== copy.revision)
+        throw new Error(slug + (revision ? " needs revision set to " + revision : " has no separate revision. Remove revision."));
       const inputs = authorInputs(graph);
       if (copy.practice) practiceFiles(copy.practice, graph, inputs, slug);
       const first = inputs.find(i => i.nodeId === copy.first);
@@ -236,6 +239,11 @@ export function renderRecipe(e) {
   const steps = orderedSteps(e.graph, e.first.nodeId);
   const models = steps.filter(n => n.fields?.model && n.type !== "mupload");
   const review = models.length ? "This workflow has " + models.length + " model " + (models.length === 1 ? "step" : "steps") + ". " : "";
+  const extra = { edit: "an image edit", music: "a second music track", tts: "a second reading", ivideo: "a second video" };
+  const costNote = e.revision
+    ? "**Before running** A full run requests " + extra[e.revision] + " even if the first attempt passes. " +
+      "[The rating is a separate result](../docs/check-a-revision.md).\n\n"
+    : "";
   const own = "Start with **" + e.first.key + "**. " + e.edit;
   const first = e.practice ? "Choose **Use sample** to fill the empty inputs." : own;
   const run = e.practice
@@ -283,7 +291,7 @@ ${e.task}
 
 ## Try it in the editor
 
-1. ${first}
+${costNote}1. ${first}
 2. ${run}
 3. ${e.check}
 ${e.practice ? "\n**With the sample** " + e.practice.result + "\n\n**With your own files** " + own + "\n" : ""}${e.caution ? "\n" + e.caution + "\n" : ""}

@@ -61,3 +61,35 @@ test('local edits pair each saved file with the correct input and require no pai
     }
   }
 });
+
+test('the price reminder identifies a second request even when the first attempt passes', () => {
+  const types = { edit:'an image edit', music:'a second music track', tts:'a second reading', ivideo:'a second video' };
+  const seen = new Set();
+  for (const e of entries) {
+    const recipe = renderRecipe(e);
+    assert.equal(recipe.includes('check-a-revision.md'), !!e.revision, e.slug);
+    if (e.revision) {
+      seen.add(e.revision);
+      const note = 'A full run requests ' + types[e.revision] + ' even if the first attempt passes.';
+      assert(recipe.includes(note) && recipe.indexOf(note) < recipe.indexOf('**Run**'), e.slug);
+    }
+  }
+  assert.deepEqual(seen, new Set(Object.keys(types)));
+});
+
+test('the wiring distinguishes an independent edit from a gated or parallel picture', async () => {
+  const { independentRevision } = await import('../scripts/graph-io.mjs');
+  const graph = slug => structuredClone(entries.find(e => e.slug === slug).graph);
+  const fold = graph('fold-check');
+  const rate = fold.nodes.find(n => n.type === 'decide');
+  assert.equal(independentRevision(fold), 'edit');
+  rate.fields.mode = 'yesno';
+  assert.equal(independentRevision(fold), undefined);
+  rate.fields.mode = 'choose';
+  fold.links.push({ from:{node:rate.id}, to:{node:'editor'} });
+  assert.equal(independentRevision(fold), undefined);
+  const twoViews = graph('turnaround-check');
+  assert.equal(independentRevision(twoViews), undefined);
+  twoViews.nodes.find(n => n.id === 'paintf').type = 'edit';
+  assert.equal(independentRevision(twoViews), undefined, 'the other view has no input from the rated picture');
+});

@@ -6,6 +6,8 @@ Draw a cutaway and compare the visible parts with the requested interior.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Subject setting**. Keep a single familiar object in the center. Ask for a clean edge along the cut so you can see what lies inside.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Trace the outside contour. Check whether each internal part sits inside the object.

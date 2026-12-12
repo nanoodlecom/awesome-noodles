@@ -6,6 +6,8 @@ Picture the path of a point on a wheel as it rolls along a line.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Roll setting**. Try a brighter wheel rim on a darker road. Leave space for the complete trail and the line where the wheel meets the ground.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Follow the mark through one turn and inspect where the curve meets the ground.

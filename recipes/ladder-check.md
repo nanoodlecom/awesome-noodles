@@ -6,6 +6,8 @@ Connect two words by changing one letter at each step, then check the printed la
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Poster setting**. Try a monospaced typeface to line up the four letters in each row. Leave space between the words.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check the start and end words. Compare each adjacent pair letter by letter.

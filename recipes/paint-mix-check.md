@@ -6,6 +6,8 @@ Illustrate a mixing chart and compare the painted results with the specified col
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Chart setting**. Change the paper texture around the paint samples. Leave the swatches evenly lit and in the same four rows.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Read each pair of starting swatches, then compare the mixture with the chart key.

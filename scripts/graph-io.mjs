@@ -52,3 +52,27 @@ export function authorInputs(graph) {
 export function slugFromGraphPath(relPath) {
   return relPath.replace(/^graphs\//, "").replace(/\.noodle-graph\.json$/, "");
 }
+
+// A rating is independent when it ends a branch. The revision must
+// also use the original work, so e.g. two parallel views of one object
+// don't count. Follow wires, not the names of particular models or nodes.
+export function independentRevision({ nodes, links }) {
+  const decisions = nodes.filter(n => n.type === "decide" || n.type === "decide-branch");
+  if (decisions.length !== 1 || decisions[0].type !== "decide" || decisions[0].fields.mode !== "choose") return;
+  const rating = decisions[0].id;
+  if (links.some(l => l.from.node === rating)) return;
+  function upstream(id) {
+    const result = new Set([id]);
+    for (const node of result) {
+      for (const link of links) if (link.to.node === node) result.add(link.from.node);
+    }
+    return result;
+  }
+  const rated = upstream(rating);
+  for (const step of nodes) {
+    if (rated.has(step.id) || !["edit", "music", "tts", "ivideo"].includes(step.type)) continue;
+    const first = step.type === "edit" ? "image" : step.type;
+    const inputs = upstream(step.id);
+    if (nodes.some(n => n.type === first && inputs.has(n.id) && rated.has(n.id))) return step.type;
+  }
+}

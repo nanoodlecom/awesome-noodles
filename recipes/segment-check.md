@@ -6,6 +6,8 @@ Draw a segmented display and check which bars form each digit.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Panel setting**. Try a different panel finish. Preserve the straight-on view so every lit segment can be counted.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Count the lit bars for each digit. Compare the decoded time with the brief.

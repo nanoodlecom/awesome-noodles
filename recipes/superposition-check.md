@@ -6,6 +6,8 @@ Illustrate two waves and check whether a third line shows their sum.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Wave poster setting**. Keep the three panels aligned. Try stronger grid lines so you can compare the curves at the same horizontal position.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Pick several horizontal positions. Add the two heights at each one and check the result.

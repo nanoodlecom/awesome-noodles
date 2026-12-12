@@ -6,6 +6,8 @@ Generate a short performance and compare the notes a listener hears with the req
 
 ## Try it in the editor
 
+**Before running** A full run requests a second music track even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Performance setting**. Try a different room acoustic. Keep one instrument, a simultaneous three-note chord and the single note that follows.
 2. This workflow has 11 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check each pitch against a reference instrument. Treat the model’s hearing as an estimate.

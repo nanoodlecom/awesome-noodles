@@ -6,6 +6,8 @@ Build a circular design and compare neighboring sectors for mirror symmetry.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Backdrop setting**. Try a darker background outside the medallion. Keep the center easy to locate for comparing adjacent wedges.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Follow one off-center detail. Check whether it flips at each boundary.

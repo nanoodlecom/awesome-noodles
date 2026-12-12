@@ -6,6 +6,8 @@ Draw a board of lamps and switches and check which lamps are lit.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Board setting**. Change the illustrated board’s background. Keep all four lamp positions, switches and connections in view.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Follow each pictured path around the diagram. Compare open switches with the lights shown.

@@ -6,6 +6,8 @@ Paint a shield from a written description and compare the symbols and colors.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Shield setting**. Change the color behind the shield. Keep its shape and leave all heraldic details for the description step.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Count each symbol. Check left and right from the bearer’s perspective.

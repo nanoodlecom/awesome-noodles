@@ -6,6 +6,8 @@ Draw two states of a set of gears and inspect how far each has turned.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Gear board setting**. Keep both drawings at the same scale. Change the color behind the gears so you can see the teeth and position marks.
 2. This workflow has 12 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Trace the direction at every contact. Compare marked teeth in the two views.

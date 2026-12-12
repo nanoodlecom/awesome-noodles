@@ -6,6 +6,8 @@ Illustrate a hoist and compare the movement of the rope and the load.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Hoist setting**. Give the paired illustrations a plain wall. Keep the support beam at the same height in both panels.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Trace the continuous rope and count the strands supporting the moving part.

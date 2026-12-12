@@ -6,6 +6,8 @@ Make a Venn diagram and check which region contains each object.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Poster setting**. Pick a new background while keeping the two circles transparent. Leave the shared region clearly visible.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Name the two rules, then check the overlap and the area outside both sets.

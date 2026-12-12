@@ -6,6 +6,8 @@ Picture a row of swinging balls and check the motion at the opposite end.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Cradle poster setting**. Try a darker background. Keep all five balls and their strings visible in both panels.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Count the raised balls and check the side and height of each swing.

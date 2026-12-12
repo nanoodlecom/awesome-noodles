@@ -6,6 +6,8 @@ Paint a word so wide it becomes readable only after squeezing the image.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Panel setting**. Start with the wide panel as supplied. Try a different border color while keeping the horizontal squeeze the same.
 2. This workflow has 12 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the wide and compressed views. Try reading the letters before seeing the answer.

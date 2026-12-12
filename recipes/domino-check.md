@@ -6,6 +6,8 @@ Draw a set of dominoes and check the chain against the puzzle rules.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Poster setting**. Make the dominoes a little wider. Keep five tiles, one row and a clear divider through each tile.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Read both halves of each tile. Check the touching ends and count the pieces.

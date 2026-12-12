@@ -6,6 +6,8 @@ Draw a Morse message and decode the lengths and gaps.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Plate setting**. Keep four rows of signals. Ask for a larger gap between groups so the reader can tell where a letter ends.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare each group with a Morse chart. Check the spacing between letters.

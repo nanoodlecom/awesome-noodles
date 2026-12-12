@@ -6,6 +6,8 @@ Arrange cutout disks so an unwritten shape appears between them.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Backdrop setting**. Try a warm white background. Leave the space between the cutout disks empty so the viewer supplies the missing edges.
 2. This workflow has 12 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Trace the implied edges. Check that the picture did not add a literal outline.

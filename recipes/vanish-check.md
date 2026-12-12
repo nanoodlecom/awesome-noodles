@@ -6,6 +6,8 @@ Erase one object from a scene and look for signs that it was there.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Stage setting**. Change the material of the table. Keep the light direction fixed so leftover shadows are easier to spot.
 2. This workflow has 13 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check the surface below it, its reflection and its shadow. Compare nearby objects too.

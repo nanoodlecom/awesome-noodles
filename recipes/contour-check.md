@@ -6,6 +6,8 @@ Draw a hill as contour lines and compare the steep and gentle slopes.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Map setting**. Give the contour lines a darker ink. Keep the overhead view and leave the space between neighboring lines clear.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Trace the nested lines and check where the gaps narrow. Inspect the elevation labels.

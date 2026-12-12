@@ -6,6 +6,8 @@ Draw a beam passing through a prism and compare the emerging colors.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Bench setting**. Darken the background around the prism. Leave room on the exit side to see how the colors spread out.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Follow the beam through both faces. Check the color order and which end bends farther.

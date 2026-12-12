@@ -6,6 +6,16 @@
 
 Every entry has a task, an editable input and a check a person can perform. The compact index links to the editor and to a recipe with the complete graph. Longer notes and captured runs remain available as historical evidence. The browser checks exercise opening and inspecting workflows. They do not measure a new generation’s quality or cost.
 
+### Checking a revision
+
+A full run can request a second image, video, reading or music track even
+when the first result passes. [Trace the rating and the revision](docs/check-a-revision.md)
+to see which connections matter. Each recipe with this warning has an
+independent rating that ends a branch. The check follows the original work
+into both branches. It excludes workflows with a gate and views drawn in
+parallel. [The test](test/readability.test.mjs) checks the warning against the
+saved graph. It cannot certify a model’s score or predict a future price.
+
 ### Practice with saved files
 
 Five local exercises let readers finish an edit without buying model access or uploading a private clip. The source media comes from published demonstrations. Creating that source material involved paid models. Repeating the edits below in the browser or with FFmpeg does not call them.
@@ -13,10 +23,10 @@ Five local exercises let readers finish an edit without buying model access or u
 | Exercise | What to check on the sample | What changed on the second run |
 | --- | --- | --- |
 | [Join two shots](recipes/join-two-shots.md) | Two train views keep their sound through the cut. The result has 245 frames. | Reversing the cameras changes the width from 848 to 864 pixels. |
-| [Score three scenes](recipes/score-three-scenes.md) | The music continues across two cuts. Trimming removes two repeated frames for a total of 361. | Three replacement shots give 364 frames with sound through the last second. |
+| [Score three scenes](recipes/score-three-scenes.md) | The music continues across two cuts. Trimming skips the first frame of winter and autumn for a total of 361. | Three replacement shots give 364 frames with sound through the last second. |
 | [Repeat a soundtrack](recipes/loop-a-soundtrack.md) | The rain plays through all 124 frames of the window loop. | A longer 241-frame clip keeps its full duration and ends with sound. |
-| [Inspect four frames](recipes/inspect-four-frames.md) | Compare four different pictures spaced 2.5 seconds apart. | A different video gives four new stills. |
-| [Save a sound bite](recipes/save-a-sound-bite.md) | The WAV starts one second in and lasts three seconds. | A second source gives different audio of the same length. |
+| [Inspect four frames](recipes/inspect-four-frames.md) | The four stills show the lighthouse, wave, paw and beam at 2.5-second intervals. | A different video gives four new stills. |
+| [Save a sound bite](recipes/save-a-sound-bite.md) | The WAV starts one second in and lasts three seconds. | Starting at 1.6 seconds and keeping 4.4 captures the whole sentence. Changing the source also changes the audio. |
 
 [Browser checks](https://github.com/nanoodlecom/nanoodle/blob/main/scripts/smoke-practice.mjs) use the original files. [Command-line checks](https://github.com/nanoodlecom/nanoodle/blob/main/scripts/smoke-workflow-cli.mjs) run both inputs in JavaScript and Python, count the results and decode the audio. A real-time browser recorder may vary in timing. Check frame counts with the command-line tools when the cut must be exact.
 

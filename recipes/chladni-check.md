@@ -6,6 +6,8 @@ Picture sand on a vibrating plate and compare the lines with the selected patter
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Plate setting**. Pick a darker finish for the square plate. Keep the overhead view and leave the surface clear for the sand pattern.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Count the lines and inspect their crossings and symmetry against the plan.

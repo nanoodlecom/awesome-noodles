@@ -6,6 +6,8 @@ Draw two rows of letter tiles and compare the pairs with the diagram brief.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Poster setting**. Give the board a new border. Keep the two rows of eight tiles aligned, with one star at the end of each row.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Read both rows, one tile at a time. Check that the stars are at the requested ends.

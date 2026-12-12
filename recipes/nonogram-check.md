@@ -6,6 +6,8 @@ Turn row and column clues into a filled 5×5 grid and check each run of dark cel
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Grid setting**. Try a thicker outer frame around the five-by-five grid. Keep the numbers in the written clues and off the picture.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Count the runs of filled squares in both directions. A gap starts a new run.

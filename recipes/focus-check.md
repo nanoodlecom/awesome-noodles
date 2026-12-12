@@ -6,6 +6,8 @@ Arrange objects at different distances and put one depth in sharp focus.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Setting**. Choose a different location with one row of objects stretching away from you. Keep the nearest and farthest visible.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare edge sharpness from front to back. Check that the requested object is clearest.

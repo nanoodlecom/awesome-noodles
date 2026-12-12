@@ -6,6 +6,8 @@ Draw paths between paired endpoints and check the routes on the grid.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Board setting**. Keep the four-by-four grid. Ask for smaller endpoint dots so the routes remain visible where they join.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Follow each color from end to end. Watch for crossings and cells left empty.

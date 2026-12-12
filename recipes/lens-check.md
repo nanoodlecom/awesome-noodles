@@ -6,6 +6,8 @@ Illustrate a scene on an optics bench and compare the image with the lens setup.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Bench setting**. Try a dark surface beneath the illustrated bench. Keep the object, lens and screen lined up in the side view.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check which side the image appears on, its orientation and its relative size.

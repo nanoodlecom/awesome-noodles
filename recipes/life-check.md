@@ -6,6 +6,8 @@ Picture one generation of Conway’s Game of Life and compare it with the starti
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Board setting**. Change both grid backgrounds to the same pale tint. Line up the two five-by-five grids cell for cell.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Count the eight neighbors of each cell in the original grid before applying any changes.

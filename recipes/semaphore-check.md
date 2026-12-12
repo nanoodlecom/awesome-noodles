@@ -6,6 +6,8 @@ Illustrate a semaphore message and check each pair of flag angles.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Panel setting**. Give the five figures more space. Keep the viewpoint fixed and leave room for both flags on each figure.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check the sender’s left and right before decoding the flags.

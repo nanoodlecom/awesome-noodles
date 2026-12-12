@@ -6,6 +6,8 @@ Make a sharp sound in a described space and compare the spacing of its echoes.
 
 ## Try it in the editor
 
+**Before running** A full run requests a second music track even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Echo setting**. Describe a longer, hard-walled space. Keep a single sharp sound so the repeats are easier to separate.
 2. This workflow has 11 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Listen for separate repeats and compare their spacing with the proposed delay.

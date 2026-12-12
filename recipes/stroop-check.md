@@ -6,6 +6,8 @@ Print color names in conflicting inks and ask readers to report each independent
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Poster backdrop setting**. Try a different paper texture. Read all six words, then name the ink color of each word separately.
 2. This workflow has 12 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Cover the answer and name the ink in order. Check for any text that the image misspelled.

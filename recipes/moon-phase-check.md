@@ -6,6 +6,8 @@ Draw a night scene and check the moon’s illuminated side against the light dir
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Night setting**. Try a different treeline across the lake. Keep the glow on one side of the horizon and let the next step add the moon.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Locate the light source and the bright rim. Compare the phase with the brief.

@@ -6,6 +6,8 @@ Illustrate a sign for a venue and see what a reader thinks it means.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Venue**. Set the scene in a train station. Leave a blank stretch of wall for the five signs.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Hide the brief and try to name the action from the icon alone.

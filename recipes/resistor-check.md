@@ -6,6 +6,8 @@ Picture a row of resistors and decode the colored bands in the illustration.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Bench setting**. Try more even lighting across the three components. Keep their colored bands large and distinct.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check the reading direction and each stripe against the color key.

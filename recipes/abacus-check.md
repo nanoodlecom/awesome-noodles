@@ -6,6 +6,8 @@ Draw a sum on a Japanese abacus and check the beads against the arithmetic.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Frame setting**. Change the frame material. Keep the divider and the gaps between beads clear enough to count.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Read the beads touching the bar on each rod. Check carries one column at a time.

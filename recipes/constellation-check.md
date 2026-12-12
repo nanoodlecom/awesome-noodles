@@ -6,6 +6,8 @@ Draw a star chart and compare the stars and connections with the requested figur
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Chart setting**. Change the night sky to a different dark blue. Preserve the six columns and five rows so you can locate each star.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Count the stars, then follow the connecting lines one at a time.

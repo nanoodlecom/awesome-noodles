@@ -6,6 +6,8 @@ Draw a product label and compare the printed digits with the barcode.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Label setting**. Change the label border. Keep the bars dark on white with space on both sides.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Scan both pictures with a UPC-A reader. The model accepted both in the original run, but neither scanned.

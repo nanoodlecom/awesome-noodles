@@ -6,6 +6,8 @@ Arrange objects so their combined shadow takes a recognizable shape.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Stage setting**. Change the tabletop finish. Keep the background pale and clear so the outline of the combined shadow is easy to trace.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the silhouette with the target. Trace which object could cast each part.

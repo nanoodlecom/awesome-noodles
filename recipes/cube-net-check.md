@@ -6,6 +6,8 @@ Illustrate a flat cube pattern and compare the markings with the folded cube.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Backdrop setting**. Change the backdrop behind the paper. Leave space for the flat pattern on the left and the cube on the right.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Follow the shared edges. Check opposite faces and which way each picture points.

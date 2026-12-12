@@ -6,6 +6,8 @@ Illuminate a row of cards and check how brightness changes with distance.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Bench setting**. Keep the studio dark. Give the cards distinct outlines so you can compare the brightness inside each one.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Read the distance labels and rank the cards from lightest to darkest.

@@ -6,6 +6,8 @@ Draw a sequence of pairwise comparisons that sorts four digits.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Chart setting**. Try a single color for the grid lines so the tiles stand out. Keep room to follow each of the four starting digits.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Read from left to right. Track the four digits through every swap and check the final column from top to bottom.

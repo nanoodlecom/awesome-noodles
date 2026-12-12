@@ -6,6 +6,8 @@ Draw a Pigpen cipher message and compare the symbols with the key.
 
 ## Try it in the editor
 
+**Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
+
 1. Start with **Plaque setting**. Use a dark sign with light strokes. Keep five symbols and make the dots easy to see inside the shapes.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check open sides and dots in each symbol before reading the decoded word.
