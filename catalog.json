@@ -493,11 +493,12 @@
       "check": "Trace every trip in order. Check both banks after the boat leaves and after it arrives."
     },
     "twist-check": {
-      "title": "Twist a cube by a sequence",
-      "task": "Apply a short turn sequence to a solved cube, draw the result and check every visible sticker.",
+      "title": "Turn a cube and check the stickers",
+      "task": "Draw a cube after a few turns. Compare the 27 visible stickers with the expected pattern.",
       "first": "setting",
       "edit": "Change the desk or backdrop. Keep one cube, three faces and a clear 3 by 3 grid on each face.",
-      "check": "Work the sequence by hand from a solved cube and compare all three faces sticker by sticker. In the original run the repair fixed the front and right faces exactly, but the top centre came back green - and a centre can never move."
+      "check": "Check the centers first. White stays on top, green in front and red on the right. In the original run, the repair turned the top center green.",
+      "caution": "The workflow makes a second image even if the first passes. Compare both with the turn card."
     },
     "life-check": {
       "title": "Advance a grid one turn",

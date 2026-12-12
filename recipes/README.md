@@ -108,7 +108,7 @@ Check the help again. The version number can stay the same even when you get the
 | [Measure water with two jugs](jug-check.md) | Bench setting | Sample text |
 | [Move a stack of disks](hanoi-check.md) | Bench setting | Sample text |
 | [Plan a river crossing](river-check.md) | Chart setting | Sample text |
-| [Twist a cube by a sequence](twist-check.md) | Cube setting | Sample text |
+| [Turn a cube and check the stickers](twist-check.md) | Cube setting | Sample text |
 | [Advance a grid one turn](life-check.md) | Board setting | Sample text |
 | [Unfold a punched sheet](punch-check.md) | Fold-and-punch plate setting | Sample text |
 | [Fold a paper cube](cube-net-check.md) | Backdrop setting | Sample text |
