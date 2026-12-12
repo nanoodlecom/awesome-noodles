@@ -2,20 +2,29 @@
 
 Each [workflow](../README.md) has a recipe with its inputs, a result check and two ways to run it. Choose **one** command per step. The examples assume your terminal is at the root of a local copy of this repository.
 
-1. Install the [JavaScript CLI](https://github.com/nanoodlecom/nanoodle-js) with `npm install nanoodle` or the [Python CLI](https://github.com/nanoodlecom/nanoodle-py) with `python -m pip install nanoodle`.
-2. Open a recipe and try `inspect`. Once installed, the CLI reads the file offline without a key. Review the default prompts, models and file inputs.
-3. The [local video edits](#local-video-editing) run without a key. Install FFmpeg, including ffprobe. For model steps, set `NANOGPT_API_KEY` in your environment. Each `run` can spend balance. Use media you have permission to send to the provider. Keep keys out of graphs, shell history and version control.
+1. [Set up one runner](#current-runners). Skip this if your runner already offers the options in your recipe.
+2. Open a recipe and try `inspect`. Once installed, the runner reads the file offline without a key. Review the prompts, models and file inputs.
+3. The [local video edits](#local-video-editing) run without a key. Install FFmpeg, including ffprobe. For model steps, set `NANOGPT_API_KEY` in your environment. Each model run can spend balance. Use media you have permission to send to the provider. Keep keys out of graphs, shell history and version control.
 
 [Compare the five sample edits](https://nanoodle.com/guide/local-edits). Try one change in each recipe and save the second version in a new folder.
 
 ### Current runners
 
-For video work, look for `--video-models` in `npx nanoodle --help` or `nanoodle-py inspect --help`. Older versions can cut a soundtrack short or save just the first still. If the flag is missing, use Git to install the current source for your language.
+Choose **one** of the versions tested with these recipes. The first download needs internet access. Older packages can miss a picture under review, save just the first still or cut a soundtrack short.
 
-- For JavaScript, run `npm install github:nanoodlecom/nanoodle-js` in your project folder.
-- For Python, activate your project’s virtual environment and run `python -m pip install --force-reinstall git+https://github.com/nanoodlecom/nanoodle-py.git`. This replaces Nanoodle and its dependencies in that environment.
+**[JavaScript](https://github.com/nanoodlecom/nanoodle-js)** — Use a current Node.js 24 release. Run this in your copy of awesome-noodles.
 
-Check the help again. The version number can stay the same even when you get the new commands.
+```sh
+npm install --no-save https://github.com/nanoodlecom/nanoodle-js/archive/107843f7fc602d416bb07bdec993fb623b7eb4e1.tar.gz
+```
+
+**[Python](https://github.com/nanoodlecom/nanoodle-py)** — Use Python 3.11 or newer. Activate a fresh virtual environment first.
+
+```sh
+python -m pip install https://github.com/nanoodlecom/nanoodle-py/archive/14b21d1c2124b00f1004442dc03ba31160ed1737.tar.gz
+```
+
+Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to keep drafts, pictures and recordings that another step reviews. For video work, also look for `--video-models`. The version number alone may be the same as an older package.
 
 [Command guide](https://nanoodle.com/guide/run-headless) · [MCP](https://github.com/nanoodlecom/nanoodle-mcp) · [GitHub Action](https://github.com/nanoodlecom/run-noodle-action)
 

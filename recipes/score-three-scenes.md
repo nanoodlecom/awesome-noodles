@@ -53,7 +53,11 @@ npx nanoodle inspect graphs/score-three-scenes.noodle-graph.json
 nanoodle-py inspect graphs/score-three-scenes.noodle-graph.json
 ```
 
-Install FFmpeg with ffprobe. You can run this edit offline without a key. Use the paths to your files after `@`. Run **one** command and look in `./out` for the results.
+Install FFmpeg with ffprobe. You can run this edit offline without a key. Use the paths to your files after `@`.
+
+Run **one** command and look in `./out` for the results.
+
+**JavaScript**
 
 ```sh
 npx nanoodle run graphs/score-three-scenes.noodle-graph.json \
@@ -63,6 +67,8 @@ npx nanoodle run graphs/score-three-scenes.noodle-graph.json \
   --input score.audio=@score-mureka-head20s.mp3 \
   --out ./out
 ```
+
+**Python**
 
 ```sh
 nanoodle-py run graphs/score-three-scenes.noodle-graph.json \

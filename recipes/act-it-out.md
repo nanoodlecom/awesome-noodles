@@ -62,7 +62,7 @@ Independent branches can run together. A model’s review can miss mistakes.
 
 ## Use the terminal
 
-[Install one CLI](README.md) and work from the repository root. Inspect the graph offline without a key using either command.
+[Install one CLI](README.md#current-runners) and work from the repository root. Inspect the graph offline without a key using either command.
 
 ```sh
 npx nanoodle inspect graphs/act-it-out.noodle-graph.json
@@ -74,14 +74,43 @@ nanoodle-py inspect graphs/act-it-out.noodle-graph.json
 
 Save the [public video settings](https://nano-gpt.com/api/v1/video-models) as `video-models.json` in the repository root. This lets both commands use the selected model’s settings, including resolution. If your CLI lacks `--video-models`, [install the current source](README.md#current-runners). Check the price in the editor first. The provider can charge more for a higher resolution.
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input scene.text=@input.txt` to one run command. Run **one** command and look in `./out` for the results.
+Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
+
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input scene.text=@input.txt` to one run command.
+
+Run **one** command.
+
+**JavaScript**
 
 ```sh
-npx nanoodle run graphs/act-it-out.noodle-graph.json --video-models video-models.json --out ./out
+npx nanoodle run graphs/act-it-out.noodle-graph.json \
+  --video-models video-models.json \
+  --save-step still --save-step director \
+  --save-step film --save-step frames \
+  --out ./out
 ```
 
+**Python**
+
 ```sh
-nanoodle-py run graphs/act-it-out.noodle-graph.json --video-models video-models.json --out ./out
+nanoodle-py run graphs/act-it-out.noodle-graph.json \
+  --video-models video-models.json \
+  --save-step still --save-step director \
+  --save-step film --save-step frames \
+  --out ./out
 ```
+
+### Find your results
+
+Open `./out` and match the start of each filename to the step below. The terminal shows the file paths and final text. To keep these files next time, change `--out ./out` to `--out ./second`.
+
+| Step | Where to look |
+| --- | --- |
+| 4. Draw the starting scene | Picture · `step-still` |
+| 7. Write the motion prompt | Text · `step-director.txt` |
+| 8. Animate the scene | Video · `step-film` |
+| 9. Sample five frames | Stills · `step-frames` |
+| 11. Rate the match | Read in the terminal |
+| 13. Compare the movement | Read in the terminal |
 
 [All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)

@@ -48,11 +48,17 @@ nanoodle-py inspect graphs/inspect-four-frames.noodle-graph.json
 
 Look for `frames.stride` in Settings. If it is missing, [update the runner](README.md#current-runners) before continuing. Older versions save only the first picture.
 
-Install FFmpeg with ffprobe. You can run this edit offline without a key. Use the paths to your files after `@`. Run **one** command and look in `./out` for the results.
+Install FFmpeg with ffprobe. You can run this edit offline without a key. Use the paths to your files after `@`.
+
+Run **one** command and look in `./out` for the results.
+
+**JavaScript**
 
 ```sh
 npx nanoodle run graphs/inspect-four-frames.noodle-graph.json --input take.video=@1-pixverse-multi-clip.mp4 --out ./out
 ```
+
+**Python**
 
 ```sh
 nanoodle-py run graphs/inspect-four-frames.noodle-graph.json --input take.video=@1-pixverse-multi-clip.mp4 --out ./out

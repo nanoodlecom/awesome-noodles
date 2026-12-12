@@ -97,7 +97,7 @@ python3 test/validate_permanence.py
 
 ## Use the terminal
 
-[Install one CLI](README.md) and work from the repository root. Inspect the graph offline without a key using either command.
+[Install one CLI](README.md#current-runners) and work from the repository root. Inspect the graph offline without a key using either command.
 
 ```sh
 npx nanoodle inspect graphs/permanence-check.noodle-graph.json
@@ -109,14 +109,50 @@ nanoodle-py inspect graphs/permanence-check.noodle-graph.json
 
 Save the [public video settings](https://nano-gpt.com/api/v1/video-models) as `video-models.json` in the repository root. This lets both commands use the selected model’s settings, including resolution. If your CLI lacks `--video-models`, [install the current source](README.md#current-runners). Check the price in the editor first. The provider can charge more for a higher resolution.
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input setting.text=@input.txt` to one run command. Run **one** command and look in `./out` for the results.
+Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
+
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input setting.text=@input.txt` to one run command.
+
+Run **one** command.
+
+**JavaScript**
 
 ```sh
-npx nanoodle run graphs/permanence-check.noodle-graph.json --video-models video-models.json --out ./out
+npx nanoodle run graphs/permanence-check.noodle-graph.json \
+  --video-models video-models.json \
+  --save-step director --save-step paint \
+  --save-step film --save-step frames \
+  --save-step checker --save-step film2 \
+  --save-step frames2 \
+  --out ./out
 ```
 
+**Python**
+
 ```sh
-nanoodle-py run graphs/permanence-check.noodle-graph.json --video-models video-models.json --out ./out
+nanoodle-py run graphs/permanence-check.noodle-graph.json \
+  --video-models video-models.json \
+  --save-step director --save-step paint \
+  --save-step film --save-step frames \
+  --save-step checker --save-step film2 \
+  --save-step frames2 \
+  --out ./out
 ```
+
+### Find your results
+
+Open `./out` and match the start of each filename to the step below. The terminal shows the file paths and final text. To keep these files next time, change `--out ./out` to `--out ./second`.
+
+| Step | Where to look |
+| --- | --- |
+| 4. Plan the crossing | Text · `step-director.txt` |
+| 7. Draw the first frame | Picture · `step-paint` |
+| 11. Animate the crossing | Video · `step-film` |
+| 12. Sample eight frames | Stills · `step-frames` |
+| 15. Check the crossing | Text · `step-checker.txt` |
+| 18. Rate the first crossing | Read in the terminal |
+| 22. Animate a second take | Video · `step-film2` |
+| 23. Sample the new frames | Stills · `step-frames2` |
+| 26. Check the revision | Read in the terminal |
 
 [All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)

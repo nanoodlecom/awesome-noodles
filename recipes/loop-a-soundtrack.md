@@ -48,7 +48,11 @@ npx nanoodle inspect graphs/loop-a-soundtrack.noodle-graph.json
 nanoodle-py inspect graphs/loop-a-soundtrack.noodle-graph.json
 ```
 
-Install FFmpeg with ffprobe. You can run this edit offline without a key. Use the paths to your files after `@`. Run **one** command and look in `./out` for the results.
+Install FFmpeg with ffprobe. You can run this edit offline without a key. Use the paths to your files after `@`.
+
+Run **one** command and look in `./out` for the results.
+
+**JavaScript**
 
 ```sh
 npx nanoodle run graphs/loop-a-soundtrack.noodle-graph.json \
@@ -56,6 +60,8 @@ npx nanoodle run graphs/loop-a-soundtrack.noodle-graph.json \
   --input ambience.audio=@3-rain-sfx-loop.mp3 \
   --out ./out
 ```
+
+**Python**
 
 ```sh
 nanoodle-py run graphs/loop-a-soundtrack.noodle-graph.json \

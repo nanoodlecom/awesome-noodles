@@ -65,7 +65,7 @@ Independent branches can run together. A model’s review can miss mistakes.
 
 ## Use the terminal
 
-[Install one CLI](README.md) and work from the repository root. Inspect the graph offline without a key using either command.
+[Install one CLI](README.md#current-runners) and work from the repository root. Inspect the graph offline without a key using either command.
 
 ```sh
 npx nanoodle inspect graphs/humanize-comment.noodle-graph.json
@@ -75,14 +75,43 @@ npx nanoodle inspect graphs/humanize-comment.noodle-graph.json
 nanoodle-py inspect graphs/humanize-comment.noodle-graph.json
 ```
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input draft.text=@input.txt` to one run command. Run **one** command and look in `./out` for the results.
+Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
+
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input draft.text=@input.txt` to one run command.
+
+Run **one** command.
+
+**JavaScript**
 
 ```sh
-npx nanoodle run graphs/humanize-comment.noodle-graph.json --out ./out
+npx nanoodle run graphs/humanize-comment.noodle-graph.json \
+  --save-step w-a --save-step w-b \
+  --save-step w-c --save-step w-d \
+  --save-step w-e \
+  --out ./out
 ```
 
+**Python**
+
 ```sh
-nanoodle-py run graphs/humanize-comment.noodle-graph.json --out ./out
+nanoodle-py run graphs/humanize-comment.noodle-graph.json \
+  --save-step w-a --save-step w-b \
+  --save-step w-c --save-step w-d \
+  --save-step w-e \
+  --out ./out
 ```
+
+### Find your results
+
+Open `./out` and match the start of each filename to the step below. The terminal shows the file paths and final text. To keep these files next time, change `--out ./out` to `--out ./second`.
+
+| Step | Where to look |
+| --- | --- |
+| 7. A · Friendly | Text · `step-w-a.txt` |
+| 8. B · Forum reply | Text · `step-w-b.txt` |
+| 9. C · Peer reply | Text · `step-w-c.txt` |
+| 10. D · Plain language | Text · `step-w-d.txt` |
+| 11. E · Quick reply | Text · `step-w-e.txt` |
+| 17. Compare the replies | Read in the terminal |
 
 [All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)

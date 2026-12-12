@@ -59,14 +59,29 @@ npx nanoodle inspect graphs/photo-to-editable-layers.noodle-graph.json
 nanoodle-py inspect graphs/photo-to-editable-layers.noodle-graph.json
 ```
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. Use the paths to your files after `@`. Run **one** command and look in `./out` for the results.
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. Use the paths to your files after `@`.
+
+Run **one** command.
+
+**JavaScript**
 
 ```sh
 npx nanoodle run graphs/photo-to-editable-layers.noodle-graph.json --input src.image=@photo.jpg --out ./out
 ```
 
+**Python**
+
 ```sh
 nanoodle-py run graphs/photo-to-editable-layers.noodle-graph.json --input src.image=@photo.jpg --out ./out
 ```
+
+### Find your results
+
+Open `./out` and match the start of each filename to the step below. The terminal shows the file paths and final text. To keep these files next time, change `--out ./out` to `--out ./second`.
+
+| Step | Where to look |
+| --- | --- |
+| 4. Separate the layers | Picture · `Separate_the_layers` |
+| 5. Guide — your layer stack | Read in the terminal |
 
 [All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)

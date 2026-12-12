@@ -50,7 +50,7 @@ Independent branches can run together. A model’s review can miss mistakes.
 
 ## Use the terminal
 
-[Install one CLI](README.md) and work from the repository root. Inspect the graph offline without a key using either command.
+[Install one CLI](README.md#current-runners) and work from the repository root. Inspect the graph offline without a key using either command.
 
 ```sh
 npx nanoodle inspect graphs/talking-photo.noodle-graph.json
@@ -62,20 +62,41 @@ nanoodle-py inspect graphs/talking-photo.noodle-graph.json
 
 Save the [public video settings](https://nano-gpt.com/api/v1/video-models) as `video-models.json` in the repository root. This lets both commands use the selected model’s settings, including resolution. If your CLI lacks `--video-models`, [install the current source](README.md#current-runners). Check the price in the editor first. The provider can charge more for a higher resolution.
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. Use the paths to your files after `@`. Run **one** command and look in `./out` for the results.
+Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
+
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. Use the paths to your files after `@`.
+
+Run **one** command.
+
+**JavaScript**
 
 ```sh
 npx nanoodle run graphs/talking-photo.noodle-graph.json \
   --input src.image=@subject-photo.jpg \
   --video-models video-models.json \
+  --save-step voice --save-step clip \
   --out ./out
 ```
+
+**Python**
 
 ```sh
 nanoodle-py run graphs/talking-photo.noodle-graph.json \
   --input src.image=@subject-photo.jpg \
   --video-models video-models.json \
+  --save-step voice --save-step clip \
   --out ./out
 ```
+
+### Find your results
+
+Open `./out` and match the start of each filename to the step below. The terminal shows the file paths and final text. To keep these files next time, change `--out ./out` to `--out ./second`.
+
+| Step | Where to look |
+| --- | --- |
+| 3. Record the script | Audio · `step-voice` |
+| 4. Explain the finished clip | Read in the terminal |
+| 5. Voice clip — first 5 seconds | Audio · `step-clip` |
+| 6. Match the lips to the voice | Video · `Match_the_lips_to_the_voice` |
 
 [All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)

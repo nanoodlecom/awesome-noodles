@@ -61,7 +61,7 @@ Independent branches can run together. A model’s review can miss mistakes.
 
 ## Use the terminal
 
-[Install one CLI](README.md) and work from the repository root. Inspect the graph offline without a key using either command.
+[Install one CLI](README.md#current-runners) and work from the repository root. Inspect the graph offline without a key using either command.
 
 ```sh
 npx nanoodle inspect graphs/storyboard-relay.noodle-graph.json
@@ -71,14 +71,42 @@ npx nanoodle inspect graphs/storyboard-relay.noodle-graph.json
 nanoodle-py inspect graphs/storyboard-relay.noodle-graph.json
 ```
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input first-brief.text=@input.txt` to one run command. Run **one** command and look in `./out` for the results.
+Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
+
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input first-brief.text=@input.txt` to one run command.
+
+Run **one** command.
+
+**JavaScript**
 
 ```sh
-npx nanoodle run graphs/storyboard-relay.noodle-graph.json --out ./out
+npx nanoodle run graphs/storyboard-relay.noodle-graph.json \
+  --save-step frame-one --save-step frame-two \
+  --save-step repair \
+  --out ./out
 ```
 
+**Python**
+
 ```sh
-nanoodle-py run graphs/storyboard-relay.noodle-graph.json --out ./out
+nanoodle-py run graphs/storyboard-relay.noodle-graph.json \
+  --save-step frame-one --save-step frame-two \
+  --save-step repair \
+  --out ./out
 ```
+
+### Find your results
+
+Open `./out` and match the start of each filename to the step below. The terminal shows the file paths and final text. To keep these files next time, change `--out ./out` to `--out ./second`.
+
+| Step | Where to look |
+| --- | --- |
+| 4. Draw the opening scene | Picture · `step-frame-one` |
+| 6. Frame 1 | Picture · `Frame_1` |
+| 8. Draw the next scene | Picture · `step-frame-two` |
+| 10. Draft frame 2 | Picture · `Draft_frame_2` |
+| 12. Repair the second scene | Picture · `step-repair` |
+| 13. Frame 2 | Picture · `Frame_2` |
+| 14. Continuity notes | Read in the terminal |
 
 [All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)
