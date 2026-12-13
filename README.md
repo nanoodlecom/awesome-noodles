@@ -1,6 +1,6 @@
 # Awesome Noodles
 
-Pick one of 157 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. Follow the wires to see where its result goes.
+Pick one of 158 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. Follow the wires to see where its result goes.
 
 - **First visit?** [Join two train shots](recipes/join-two-shots.md) or [animate a pixel fox](https://nanoodle.com/guide/examples/slice-3d) in your browser without a key. You can also [compare saved storyboard frames](evidence/README.md#storyboard-relay) or [try rewriting a short reply](recipes/humanize-comment.md).
 - **Try a workflow.** Open a title and choose **Details** to see when a run can cost money and what to check. Start with the suggested input. Use **Next** for related edits, **Connections** to follow one branch and **Read text** to read or copy a full prompt. “Sample text” means you can keep the supplied inputs.
@@ -109,6 +109,7 @@ Pick one of 157 editable [Nanoodle](https://nanoodle.com/) workflows. Each box d
 | [Fold a sheet twice and check the dots](https://nanoodle.com/#library=fold-check) | Predict which dots stay visible on a folded sheet. Compare your answer with two drawings. | Sample text | [Recipe](recipes/fold-check.md) · [JSON](graphs/fold-check.noodle-graph.json) |
 | [Check a mosaic one tile at a time](https://nanoodle.com/#library=rewrite-check) | Turn a letter pattern into a row of tiles. A means a gold circle and B means a teal square. | Sample text | [Recipe](recipes/rewrite-check.md) · [JSON](graphs/rewrite-check.noodle-graph.json) |
 | [Check each line in a binary search tree](https://nanoodle.com/#library=bst-check) | Draw a tree with seven numbers. Start each number at the top. Go left if it’s smaller than the number there and right if it’s larger. | Sample text | [Recipe](recipes/bst-check.md) · [JSON](graphs/bst-check.noodle-graph.json) |
+| [Find the cheapest route and check it](https://nanoodle.com/#library=dijkstra-check) | Draw a route map with six stations and ten priced lines. Add up the lines on each route from A to F and colour the cheapest one crimson. | Sample text | [Recipe](recipes/dijkstra-check.md) · [JSON](graphs/dijkstra-check.noodle-graph.json) |
 
 ## Words, symbols and codes
 
