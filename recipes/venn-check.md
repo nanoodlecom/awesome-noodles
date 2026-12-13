@@ -2,15 +2,21 @@
 
 Make a Venn diagram and check which region contains each object.
 
-[Open in Nanoodle](https://nanoodle.com/#library=venn-check) · [Graph JSON](../graphs/venn-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1bbW_jOJL-K4S-JAFkd-yk01klCOBOvD3ZzSR9ttMzjfV-oCXa5kQmNSQVxzvo_36oIqkXW46dnb3DAReggbZislhVrJenquQ_gucg6oSBkAnTQfSPPwKeBFEQd4IwMKuMwWe5WDBhgjB4CaLT4zBYBdFp5zgMppyliQ6iPwLDXkwQBUOpDJGT31hsNOHCSKKZ0WMxFj_TJ0Yo-caEIAmnM0UXhIqExHMWP5HlnMdzotiMS0FiKQzlQhNG47mj1gYaQ0OVIUtu5uSr1IYpoG64mLXJPV0wYuaMmKUkKk-ZDuFROPrwjXxmKqUZngrPVDFKZG40TxiZSDNHXtvBjzBYBtFJ9zgMBF2A_PbcOVMs-BE6_biTSyWhBqoa-nTepKEemabUEJbkMTVcCprWdZJZwaQglGQp5YLEitEFmdD4aaZkLpIIZUypmhUyZVzMSMxVnDJQO4q34EmSMiKn-GTJok5IyqbGrSYpnbA0ZQkZ9G8INVaFslSS4rN5w-KHx_vq8pBo_kI0X2Qps_LxWIrCELKUxiwBmaqsxCmjwq6OZSpzpUPCnpkgKZwZEiGJNHOmSMJiqVBZZMVMcUHH5QXVraG8pIQrFhupyltK04W7pDN7Syefare0kAlLgyj4V4vyD7N00frYPmlNU6rnQRjolTZsEUTBd5mD-RBKUjnjMTFgqUy1yRcOAlDy9WE46g_IsD8a3d5_CUnCNJ_BF9_69_fkuje4IVMJt8yabr9NrudSakYe7vsgFJkquSBmzjVZMJGTh_u776H1HpmtCDea6IzFpP9r73p09520QI9q5fQfuierZP-k5zRjSMM-J0zxZ5Y4H4zA3UY_9cld7xdyuG40XONFAmeD_k24aSjVBWAqF4R6azjQ3s25Jjf9we03oCCACRLPpWbiKLLGKLydta7Iw7f-4K73tV18I6Qpv73r_3WESmmTe2k2dw9uv_zUtKBG5OFxNLy96WOg-bl__xiNRadNPj-ORg_3Q9K7vyGf7x6u_z4kLdJpE_REMsmNkYK0rBo2ue22if49B0uZpDJ-8guH__XYG_TXOD_xRBdUTVJGWuTz3WM_bJbitCBseGVtSdhLQz62iVGcilmeUgXeNvNcjAa3vfsvj3e9wRonZ4V4jCav8jEW3Tb5ent9f3tdVQvNMmRqp1YEzZ642E8tWUrN3lqJpUyZ2qEXSxccV622c3tWU2DGhKDCFJTrSixt6KRNfnkY_H3408PXqmaWVM-Rr-2qqRy2pEpAZMfYsevWCkUt54yle5uPlOlEvuzQlFs85UqbFuUJsVu231pdaRAHHIldejttk2G_Bw91P5Ov3FC3Yq_xnExoukP8k4r4S9TVdklKVfGYkd2qqopNebq_s2VSmblMIZKK2Q6vG4uH3GS5wWcMtTFVSQipn73Q2KQrmy2mUi2oCTFNAFVciUEW7uTApQ0AVDI3JJ5TMYNlVKwAN3ATjQUkrIhc-nAOCfdqLFCAYX-EoXosLHP2GRgei4fPf-tfj4Y2iF7a0H9FWuQSYq9UKN1VSC5xeaFLqSqKugKxL90th6XOwoouYIfT_hUGo-pRNuHBKZjsLD2bfK7QQ_dffPqWxR_fsvjsLYutVsn1w-P9KCJnY3HvMRKgy3YQBgv6MpJPTOgg-ggASTGqJQSR_nQqFQDQVC4dguqelwjKAQ64ZkCZmQa4w__FEBR53NP5ePyjwFa_HZeo6jfJhYVV5w5WnR3XYJVmWRAFYLglADoswSBpIYgBXAsYHJMzIEoPIBHyFyARNWMX1VGLvkAy6AJkKVUCxrzItSEKI0PlwAV9YuooGguviwqaHFoYiQdkKRUV0G9WKdemAU52kMCfwZMmV3WAiOUTIMBMyUVmEDBSQXq3hC_ojJEZE0xRI1WbjOaMcAEBYcafQTVrANRGblcRHRRHHFjF-rLJ-_eG_kNbieFiWuBIWsGQdO0myOHefnvUJr8obgBMay5mKWtlVAEazuY1yfeqmwBpL6jAi4c0gNUP19FYtEhvSz1lQbAPm_uXVtF6MXWgoZxMuYDLIAljGVEsKXVsxUPDRAiaKS4MS6pll6vWKkQ30XXDMZM0Z1vOwfyx_aQqYWtHoAEvry-ZOVgm1GuKpEzoFl584ktMe-UArV0w8scBBzokKTOGKQ13LvLFBD5SsVpCPd2Gi-kXKcvmMchLG8aXKLoUhGqsmTYqzUrigwgAVFjiLNVaM3Ac-kp0OZcpLBVY-1d2uOrHY4siAGlu_Gp7P0ITFMAy7dQVK6m1qyzstyzV7KJ0ge30yuJqkpuiK-HPuqi5TjONWgHWTMR5XI2CK8o3nMKpqNYfcXK6bku1xvSe4RwWTRHV6mIFlqhFtIAnq-kQr3Oygv-sLVSJalg4zdeuyu-E6s3IPJ6Dh0pltY-O77Xg3OSiEDiRuMubte0vgclerPUhbG-CJTPoI2mjKCi3JQV55mzZ3oRfNiJb6a1MRRDDRkYG6p2kbC1Ff3pLirZRcv20nXk6o1xUMhbudTnrzOess8actWCGfljkmrVw0wfAGC0jW54EnBtEwWl0EoTBM1UcA7MOoqDTwP6NosuaGVXSaq6e2aqxTdM9fp3HmZSzlH2YsQUXvHXSPn-tWVNLGFwA-DVSQeSA3Wg5aAa-CwM7nck8Cbkkyzk1UMIhKhAMamPFMmx5inRlv17BabHJKVitZmwbKI_G4vp2cH3XHzp0jc21VyI1BhGruivyYb89Nmq4TQUoJ8N-_x5T4iXkcODfZka4KUy22C4tQWnpyZGtZgC9Ywof_dQfFEvQwV0F4CF9rfLZ2OHDbRkgOZQd1vH3jI_OmcMiZm8jUQvZ1SyHgaOGTppJvBphSzZckK3QcDF2v-gakuFo0Lu5uQPcZokggwjr6oENFIoRkGlLgnr4BVHWE-fmaiwOISbhngy6yza-gq3GVBRmqhhNbDBNmIrQkIwEykYuQnsJRlo1HI0FViHWlqw12uQOtufjLRwAgJklV2PR_3U06EXkkoqVmdtqFNK3tiFZFK1q56AAcxyZFvTCK5jC1zxzKtYu03qEBnBq5lwlBYiilS4yPuVZymPoKNlDLsiBkIIdgMYNWollzCYXy9gTFyDH3_JkxqqzibKlOVlVTGyJ1XwlldmUVaxBr2LCQGhKQf4pTVMdla1Sq6Di8kUJ-3TFRnzz1BoWxyvC22BUMSx9LDob2EjlUlwJijSAKrgozZDvhevC82mFE83YQqMxMJ_ql0qKmRccgkYZJcAubbZvWRkWXC-oiefAuY-FGC2xOJsw8sw1h6YnF8CKcmF1LVt2Om9Jl3cSr7dyT7tL2k5TSds9Pd6nph30ezfkkJJJyuEeiuxiRcHxh5caXFrmaYIqrzfrD0rMVOIlq2Qobt1da7rEO3iGhAbQdUsl-zWlLhZMNFPPLj8X8uJsjDWm3U-n_5HxiGamZUckNE_4llq10hLAj8C8qxt9i8lH57LFFBZFqs9q4Bq-WjjYt6dycORHXUXxjReJE5fNyzx0OTsk1Vxqj_aOoSGLHlxip6xyPHz055fH-8KkDKYhwUB5ZDWV0mVUG57EUsFMa3OIYlkGJ6TGKD7JDdO2-9g4SrnYMUq5sH_fPkqpL2gcpZBhLBV7BQDBnd_1fonI5bfe3e0NxBzrDE46H_R9kUJVQtjvOU3tfMmtskho6VoQ2k_LIHbCBrgcSCZLsVEQXthMsuSakdt75CEE84Ogj3ZUEIBorlnBkI_3itEn7RkoEVZELstkWClrz4qUhuzRLIOS2tkNZN-QYJxkCaQJhGOQ-yCU18EZ2piLzbHMhdFXcNTZWPRGo8Ht58dRv86EJ1t01FAcONIrBSZc-GzjDuIJ1HVVgHUFOoaoKeCi5WLQ_3L7cL83C06dzVcLI8i1q2W2fbWbH9IiGm2QzuCNAguQ660qm5UXTLF6C6K0PVaXivQHg4cByFargDfFSfh0Cs2OwjHXD6a6Eqj8lz40WFJFoAiJZlBTGmsbBxf4bw2z4EwNGC7RlresA23jSgjJ2e67Govh488_9wbfI3KJbRWsBdDcnRNgupqz1DbJ8GlKeYp4zjq3NoqjaxdXA2gMSkXdJjcok3Ul9gIxtPQdyPOapdNy4zYbs9F1wqZwnlG5Nn5IUXfHdbjQfVMDXC4yUF_RRcPO707E0G1CDCed030QQ-_x5nbUnLj_yrGHqV36h65DmbYxlZbnJizmiSvpT07P3es5jWk7YypL2Qs3qw9Zlr607FbVeu60QRBYhrAAZgFBGPyeMw2QIYgCyEUZj02u0EwAvEw2SmpbN9v3U5rap7WXTQ6hnjiqZJdDW1iE9gp8xoAMX32ZxCV418ibrMhnGPVSgRmghQ1X1JlFw6Jem_lvweNrK6oFJuA0GxQaidWqQLsWO-B11A7VA-NYpgAVIT1Ab26ogXrxWv0p4EA2dNl4aIEIhoRqKLNjP8ViuchyU6Qtj8q9Z61hy9K3ijdNcJXwHQUUYQLVwxTnMiA2cN_qeCMAX5OZ7_dYiDeXaaLHws1iiE55lrFkLCp4ZOr_5pPAgmPPbixA3xQBbYNzDqjrfOEcAwAOW2t9labaOan4J0PQ2QBwC0c5-8ufALjAEnqAPcf2yUvMm_GMQfB6FfSGBcws0acdqZRBoujWr12Cm5zAkIhZ49FG5bHxJRkVrlfo-FtK9YQFrbBX7Ohg8Q_VmNSGdDrHtnHfHotbe6y1TD2XSw3tgylYuZXw0CV6QDZTchaSEn4Uf_JI2T-7zAQp6CgEfwC11ACic1GsvaGDHpGDAcuUTPKY2RVNr8yBD6TMQBrPBc6ysUOHUKnoreCTbxJUUJQOG_vZuMJX0De2FbiQz9BQSNDx7AM4oC98FfOFm21ztA_G4sGjzMhZsDaFRedpSgxMnAxh4JbGvuby-iBqr0i6rbcfVrTdNHGxMYSL10cp1TBczFNeg-WH9WJiPTZXK4k3xOYasYbYvH8UPsJuBdSBSVKavXtJgk95jNAnV7ZjEksRK2aYGzjqet3grMi_RbndSrCkZ4kmh1PXic5gsngAO1zgz1ntXa9XWodECtf8qbQaW9huyJViwuZToxs0e3DUJvfYW6D6ycWO1duabvVicQ2MnXx8AxYb5rMZJB9X62KS2YXEpvylDPPMAiSI8-fnb5pxuJ1utEFzI5vSEXvmujKK2ZxkdJveOO2-zsr7KON9lPE-yngfZbyPMt5HGev5hrpfY0DigSpnZ1_itKkvcXp2_j85yXDadFmbJUXD4H9lxCHY0nv9xoSjKR1_PO6-jzjeRxzvI473Ecf7iON9xPH_YcRR_BR2bxxB9VPTL1yLNwfPu02_cb21yaRsj6516lw0oMZQdBePE4RchmQq01QuQXyET5WWZgG4_E9Au6fViYlChAijktqmoCpMt0maokdwfvJ_RZohi2Ux-VkT559hkHLxVPmtdgrvrYCNAdfCDnHK3ydn1iZQmh9hYGRlVeUHsm6Ze6u0NIG0u0l8c1sjdfyJiFswqZLsNNDcj-EqSVojebJJsrq4kVr5e46t0jeQ3djVSNu_d7uV8ukm5bU9vrm0xnT5tmyxbtapUv70799YZ4t6zxvUsMHHTpJ1I2iw2uriRmrlK0tb9dppUOxOujjIbbSrj5vUNpjYSbIu-FkDg90d1PzQt7amQrPhzveypjW666bUabj4nbwWU7ftd_SXTbLruxpJ2zbv9lh1_G-qoUbXLamQbTDVph1bPLW7Xb_dPxFdT7eYbLcpZm2yspNozWi7TV51up-3dl8NsA2mYGHHq5F7I_g0BNgGY3AYYB_STVz_MwwEED_pQhJO7HsW-HZG9EeQUfErNCdC-PTdftIxTVkQHbe7J2c_fvw372T9UmxFAAA) · [Original notes and limitations](../graphs/venn-check.NOTE.txt)
+[Open in Nanoodle](https://nanoodle.com/#library=venn-check) · [Graph JSON](../graphs/venn-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1bW2_jOLL-K4RekgCyO3bS6awSBHAnnp7sZpI-ttMzjeN9oCXa5kQmNSQVxzvo_35QRVIXW46dnXN5OAEGmKhNFot1_apK-jN4DqJOGAiZMB1E__lnwJMgCuJOEAZmlTH4Wy4WTJggDF6C6PQ4DFZBdNo5DoMpZ2mig-jPwLAXE0TBUCpD5OR3FhtNuDCSaGb0WIzFL_SJEUq-MSFIwulM0QWhIiHxnMVPZDnn8ZwoNuNSkFgKQ7nQhNF47qi1gcbQUGXIkps5-YkrbYhiz5wtCRfaqDw2XArdJvd0wYiZM2KWkqg8ZTqER-GOgl_kM1MpzZABeKaKUSJzo3nCyESaObLdDn6EwTKITrrHYSDoAkRhWZgzxYIfoROVZsZwMSvlhcKoCuvTeZOwemSaUkNYkscUeKdpXTyZ1IYpIgWhJEspFyRWjC7IhMZPMyVzkUR4x5SqWXGnjIsZibmKUwYawOsteJKkjMgpPlmyKBOSsqlxq0lKJyxNWUIG_RtCjRWhLIWk-GzesPjh8b66PCSavxDNF1nK7P14LEVhE1lKY5bAnaqsxCmjwq6OZSpzpUPCnpkgKZwZEiGJNHOmSMJiqVBYZMVMoaDjUkFfrdC8TgolJVyx2EhVailNF05JZ1ZLJ59qWlrIhKVBFPyrRfmHWbpofWyftKYp1fMgDPRKG7YIouC7zMF8CCWpnPGYGDBaptrkC4cLUPL1YTjqD8iwPxrd3n8JScI0n8EP3_r39-S6N7ghUwlaZk3ab5PruZSakYf7PlyKTJVcEDPnmiyYyMnD_d330DqSzFaEG010xmLS_613Pbr7TlogR7Vy8g_dkxWyf9JzmjGkYZ8TpvgzS5w7RuB5o5_75K73KzlcNxquUZHA2aB_E24aSnUBmMoFod4aDrT3eK7JTX9w-w0oCGCCxHOpmTiKrDEKb2etK_LwrT-4631tF78Iacpf7_o_jVAobXIvzebuwe2Xn5sW1Ig8PI6Gtzd9jDm_9O8fo7HotMnnx9Ho4X5Ievc35PPdw_U_hqRFOm2CnkgmuTFSkJYVwya33TbRf-RgKZNUxk9-4fA_HnuD_hrnJ57ogqpJykiLfL577IfNtzgtCBteWVsS9rchH9vEKE7FLE-pAm-beS5Gg9ve_ZfHu95gjZOz4nqMJq_yMRbdNvl6e31_e10VC80yZGqnVATNnrjYTyxZSs3eUomlTJnaIRdLFxxXrbZze1YTYMaEoMIUlOtCLG3opE1-fRj8Y_jzw9eqZJZUz5Gv7aKpHLakSkBkx9ixS2uFoJZzxtK9zUfKdCJfdkjKLZ5C_m1RnhC7ZbvW6kKDOOBI7JLbaZsM-z14qPuZfEVD3Yq9xnMyoemO659Urr9EWW2_SSkqHjOyW1TVa1Oe7u9smVRmLlOIpGK2w-vG4iE3WW7wGUNtTFUSQupnLzQ26cpmi6lUC2pCTBNAFVdikAWdHLi0AdhK5obEcypmsIyKFeAGbqKxgIQVkUsfziHhXo0FXmDYH2GoHgvLnH0Ghsfi4fPf-9ejoQ2ilzb0X5EWuYTYKxXe7iokl7i8kKVUFUFdwbUvnZbDUmZhRRaww0n_CoNR9Sib8OAUTHaWnk0-V-ih-y8-fcvij29ZfPaWxVaq5Prh8X4UkbOxuPcYCdBlOwiDBX0ZyScmdBB9BICkGNUSgkh_OpUKAGgqlw5Bdc9LBOUAB6gZUGamAe7wfzEERR73dD4e_yiw1e_HJar6XXJhYdW5g1VnxzVYpVkWRAEYbgmADkswSFoIYgDXAgbH5AyI0gNIRP8FSETJ2EV11KIvkAy6AFlKlYAxL3KsGSAyVA5c0CemjqKx8LKooMmhhZF4QJZSUQH9ZpVybRrgZAcJ_BU8aXJVB4hYSQECzJRcZAYBIxWkd0v4gs4YmTHBFDVStclozggXEBBm_BlEswZAbeR2FdFBccSBFawvm7x_b8g_tEUZLqYFjqQVDEnXNEEO9_bbozb5VXEDYFpzMUtZK6MK0HA2r918r7oJkPaCClQ8pAGsfriOxqJFelvqKQuCfdjcv7SK1oupAw3lZMoFKIMkjGVEsaSUsb0eGiZC0ExxYVhSLbtctVYhuomuG46ZpDnbcg7mj-0nVQlbOwIJ-Pv6kpmDZUK9pkjKhG6h4hNfYlqVA7R2wcgfBxzokKTMGKY06Fzkiwn8ScVqCfV0GxTTL1KWzWOQlzaML1F0KQjVWDNtVJqVxAcRAKiwxFmqtWbgOPSV6HIuU1gqsPav7HDVj8cWRQDS3PjVVj9CE7yAZdqJK1ZSa1dZ2F9ZqtlF6QLb6ZXF1SQ3RVfCn3VRc51mGrUCrJmI87gaBVeUbziFE1GtP-Lu6bot1RrTe4ZzWDRFFKuLFViiFtECnqykQ1TnZAX_s7ZQJaph4TRfU5XfCdWbkXk8Bw-VykofHd9LwbnJRXHhROIub9a21QQme7HWh7C9CZbMoI-kjaIg3JYUBFpP7U34ZSOyvb29UxHEsJGRgXgnKVtL0Z_ekqJtlFw_bWeezigXlYyFe13OOvM566wxZy2YoR8WuWYt3PQBMEbLyJYnAecGUXAanQRh8EwVx8CsgyjoNLB_o-iyZkaVtJqrZ7ZqbNN0j1_ncSblLGUfZmzBBW-dtM9fa9bUEgYXAH6NVBA5YDdaDpqB78LATmcyT0IuyXJODZRwiAoEg9pYsQy7nyJd2Z9XcFpscgpWqxnbBsqjsbi-HVzf9YcOXWNz7ZVIjUHEiu6KfNhvj40ablMBysmw37_HlHgJORz4t5kRNIXJFtulJSgtPTmy1Qygd0zho5_7g2IJOrirADykr1U-Gzt8uC0DJIeywzr-nvHROXNYxOxtJGohu5rlMHDU0EkziVcjbMmGC7IVGi7G7hddQzIcDXo3N3eA2ywRZBBhXT2wgUAxAjJtSVAPvyDKeuLcXI3FIcQk3JNBd9nGV7DVmIrCTBWjiQ2mCVMRGpKRQNnIRWiVYKQVw9FYYBVibclao03uYHs-3sIBAJhZcjUW_d9Gg15ELqlYmbmtRiF9axuSRdGqdg4KMMeRaUEvvIIpfM0zp2JNmdYjNIBTM-cqKUAUrXSR8SnPUh5DR8keckEOhBTsACRu0EosYza5WMaeuIB7_D1PZqw6pihbmpNVxcSWWM1XUplNWcUa9ComDISmFO4_pWmqo7JVagVUKF-UsE9XbMQ3T61hcVQRaoNRxbD0sehsYCOVS3ElKNIAqkBRmiHfC9eF59MKJ5qxhUZjYD7VL5UUM39xCBpllAC7tNm-Ze-w4HpBTTwHzn0sxGiJxdmEkWeuOTQ9uQBWlAura9my03lLuryTqN6KnnaXtJ2mkrZ7erxPTTvo927IISWTlIMeiuxir4LjD39rcGmZpwmKvN6sPygxU4mXrJChuHW61nSJOniGhAbQdUsl-zWlLhZMNFPPLj8X98XZGGtMu59O_1vGI5qZlh2R0DzhW2rVSksA_wTmXd3oW0w-OpctprAoUn1WA9fw1cLBvj2VgyM_6iqKb1QkTlw2lXnocnZIqrnUHu0dQ0MWPbjETlnlePjTn18e7wuTMpiGBAPlkZVUSpdRbXgSSwUzrc0himUZnJAao_gkN0zb7mPjKOVixyjlwv779lFKfUHjKIUMY6nYKwAIdH7X-zUil996d7c3EHOsM7jb-aDvixSqEsL-yGlq50tulUVCS9eC0H5aBrETNoByIJksxUZBeGEzyZJrRm7vkYcQzA-CPtpRQQCiuWYFQz7eK0aftGegRFgRuSyTYaWsPStSGrJHswxKamc3kH1DgnGSJZAmEI5B7oNQXgdnaGMuNscyF0ZfwVFnY9EbjQa3nx9H_ToTnmzRUcPrwJFeKDDhwmcbdxBPoKyrF1gXoGOImgIuWi4G_S-3D_d7s-DE2axaGEGuqZbZ9tVufkiLaLRBOoOXCyxArreqbFZeMMXqLYjS9lj9VqQ_GDwM4G61CnjzOgmfTqHZUTjm-sFUVwKV_9GHBkuqCBQh0QxqSmNt4-AC_1vDLDhTA4ZLtOUt60DbuBJCcrb7rsZi-PjLL73B94hcYlsFawE0d-cEmK7mLLVNMnyaUp4inrPOrY3i6NqFagCNQamo2-QG72Rdib1ADC19B_K8Zum03LjNxmx0nbApnGdUro0fUtTdcR0udN_UAJeLDMRXdNGw87sTMXSbEMNJ53QfxNB7vLkdNSfunzj2MLVL_9B1KNM2ptLy3ITFPHEl_cnpuXtTpzFtZ0xlKXvhZvUhy9KXlt2qWs-dNlwEliEsgFlAEAZ_5EwDZAiiAHJRxmOTKzQTAC-TjZLa1s32_ZSm9mntZZNDqCeOKtnl0BYWoVWBzxiQ4asvk7gE7xp5kxX5DKNeKjADtLDhijKzaFjUazP_K3h8bUW1wAScZoNCI7FaFWjXYge8jtqhemAcyxSgIqQH6M0NNRAvqtWfAg5kQ5eNhxaIYEiohjI79lMslossN0Xa8qjce9Yatix9q3jTBFcJ31HAK0ygepjiXAauDdy3Ot4IwNdk5vs9FuLNZZrosXCzGKJTnmUsGYsKHpn6f_NJYMGxZzcWIG-KgLbBOQfUdb5wjgEAh621vkpT7ZxU_JMh6GwAuIWjnP3tLwBcYAk9wJ5j--Ql5s14xiB4vQp6wwJmlujTjlTKIFF069eU4CYnMCRi1niKd-L8uMj2Ch1_S6mesKAVVsWODhb_UI1JbUinc2wb9-2xuLXHWsvUc7nU0D6YgpXbGx66RA_IZkrOQlLCj-KfPFL2zy4zQQo6CsEfQCw1gOhcFGtv6KBH5GDAMiWTPGZ2RdMrc-ADKTOQxnOBs2zs0CFUKnor-OSbBBUUpcPGfjau8BX0jW0FLuQzNBQSdDz7AA7oC1_FfOFm2xztg7F48CgzchasTWHReZoSAxMnQxi4pbGvubw-iNorkm7r7YcVaTdNXGwM4eL1UUo1DBfzlNdg-WG9mFiPzdVK4g2xuUasITbvH4WPsFsBdWCSlGbvXpLgUx4j9MmV7ZjEUsSKGeYGjrpeNzgr8m9RbrcSLOlZosnh1HWiM5gsHsAOF_hzVnvX65XWIZHCNX8qrcYWthtypZiw-dToBskeHLXJPfYWqH5ysWP1tqZbvVhcA2MnH9-AxYb5bAbJx9W6mGR2IbEpfynDPLMACeL8-fmbZhxupxtt0NzIpnTEnrmujGI2JxndpjdOu6-z8j7KeB9lvI8y3kcZ76OM91HGer6h7msMSDxQ5ezsS5w29SVOz87_JycZTpoua7OkaBj8r4w4BFt6r9-YcDSl44_H3fcRx_uI433E8T7ieB9xvI84_j-MOIpPYffGEVQ_NX3hWrw5eN5t-sb11iaTsj26_nnjoKnU9NDdMogNXZa4SOo_-uyeVmckW74GDqrsd5v4L7oC5yf_d_wPWSyL6c7aBf4ZBikXT5VPs1N4NwXsCPgUdlBTfoOcWb0j_z_CwMjKqspHsG6Ze3O0VHPa3SS-ua2ROn4G4hZMqiQ7DTT3Y7hKktZInmySrC5upFZ-s7H19g1kN3Y10vbv1m6lfLpJeW2PbyCtMV2-EVusm3WqlD_9-xrrbBHveYMYNvjYSbJuBA1WW13cSK18LWmrXDsNgt1JF4e1jXb1cZPaBhM7SdYvftbAYHcHNT_Yra2p0GzQ-V7WtEZ33ZQ6DYrfyWsxWduuo79tkl3f1UjatnK3x6rjf1MMNbpuSYVsg6k27djiqd3t8u3-heh6usVku00xa5OVnURrRttt8qrT_by1-2qAbTAFCy1ejdwbwachwDYYg8v6-5Bu4vqfYSCA-EkXknBi36XANzCiP4OMit-gARHCX9_tXzqmKQui43b35OzHj_8Cynf-GFtFAAA) · [Worked check](#check-the-result)
 
 ## Try it in the editor
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Poster setting**. Pick a new background while keeping the two circles transparent. Leave the shared region clearly visible.
+1. Start with **First review instructions**. Add “Check the entire outline of each object, including small parts that cross a circle.” Make the same change in Second review instructions.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Name the two rules, then check the overlap and the area outside both sets.
+
+## Check the result
+
+The buoy was in the correct overlap. The reader kept rejecting it as round because of a small fitting at the top, even after the edit. [Run notes](../graphs/venn-check.NOTE.txt#L10)
+
+Name each object’s color and shape before you assign it to a region. Check whether a small attachment changes your answer or crosses a circle.
 
 ## Inputs
 
@@ -18,9 +24,9 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
+| First review instructions | Inspect the Venn diagram poster. Report only what you see, in the requested format. | `ask.text` |
+| Second review instructions | Inspect the Venn diagram poster. Report only what you see, in the requested format. | `ask2.text` |
 | Poster setting | A flat educational Venn diagram poster on a plain cream background: two large overlapping circles in the… | `setting.text` |
-| First review instructions | Inspect the Venn diagram poster in the attached picture now, following your instructions exactly. | `ask.text` |
-| Second review instructions | Inspect the Venn diagram poster in the attached picture now, following your instructions exactly. | `ask2.text` |
 
 <details>
 <summary>How the 17 steps connect</summary>
@@ -29,21 +35,21 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 
 | Step | Action | Receives from |
 | --- | --- | --- |
-| 1. Poster setting | Supply text | — |
-| 2. First review instructions | Supply text | — |
-| 3. Second review instructions | Supply text | — |
-| 4. Choose the groups | Write a response | 1 |
-| 5. Setting and plan | Join text | 1, 4 |
+| 1. First review instructions | Supply text | — |
+| 2. Second review instructions | Supply text | — |
+| 3. Poster setting | Supply text | — |
+| 4. Choose the groups | Write a response | 3 |
+| 5. Setting and plan | Join text | 3, 4 |
 | 6. Write the image prompt | Write a response | 5 |
 | 7. Draw both circles | Make a picture | 6 |
-| 8. Locate each object | Write a response | 7, 2 |
+| 8. Locate each object | Write a response | 7, 1 |
 | 9. Plan and observations | Join text | 4, 8 |
 | 10. Compare with the plan | Write a response | 9 |
 | 11. Findings and review | Join text | 9, 10 |
 | 12. Rate the first attempt | Choose a label | 11, 7 |
 | 13. Suggest corrections | Write a response | 11 |
 | 14. Revise the image | Edit a picture | 13, 7 |
-| 15. Read the revision | Write a response | 14, 3 |
+| 15. Read the revision | Write a response | 14, 2 |
 | 16. Plan and new reading | Join text | 4, 15 |
 | 17. Check the revision | Write a response | 16 |
 
@@ -83,7 +89,26 @@ nanoodle-py inspect graphs/venn-check.noodle-graph.json
 
 Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input setting.text=@input.txt` to one run command.
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment.
+
+<details>
+<summary>Try the edit from step 1 in the terminal</summary>
+
+Copy the full text below into the named file. Add “Check the entire outline of each object, including small parts that cross a circle.” Make the same change in Second review instructions.
+
+**First review instructions** → `input.txt`
+
+~~~text
+Inspect the Venn diagram poster. Report only what you see, in the requested format.
+~~~
+
+Use the same file for **Second review instructions**.
+
+Add these options together before `--out` in one command below.
+
+`--input ask.text=@input.txt --input ask2.text=@input.txt`
+
+</details>
 
 Run **one** command.
 

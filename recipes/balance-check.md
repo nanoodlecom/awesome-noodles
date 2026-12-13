@@ -2,15 +2,21 @@
 
 Illustrate a beam with weights and check which end should dip.
 
-[Open in Nanoodle](https://nanoodle.com/#library=balance-check) · [Graph JSON](../graphs/balance-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1bXXPbOLL9K118kV1FKZbsOI7scZU3VhJtJVaurUwmu5oHiIQkjEmAC4CWNVP577e6AX5JtJ3szN3aW-U3kQQajUZ_nD6k_gjugmE_DKSKuQmG__wjEHEwDKJ-EAZ2k3H8rdKUSxuEwX0wPDoIg00wPOofhMFC8CQ2wfCPwPJ7GwyDv7GEyYgDgzln6UzO5DhJcmM1s8VNWAu7gjUXy5U1wGQM0YpHt7BeiWgFXMZgVipPYohF1kMJN5Zp62ZdiyUYbq2Qyx68UWnGNAfOokIeiRPWQCyMJUUWWqVgVxwycadsD97QWnjDisQCWzIhjXU3lGWJASVhruwKjIi56QXfwmAdDA8HB2EgWYrWcPqsuObBt9BbyytVmYzsUbfXq5M2e10A2gZV7yoJxuaxUJCtlFVLzbIVqAVazRm1S9bTYglC4l2N00LIEiYkrJW-NSuVDUFJDomSS5Sm4w2slYq5dKbX3KCawCKtjPG7ztwqRshlwsFqweQyT5guZi7yJNJ5CsySafk9iyxEXFrNQ2B-_UWilIZESA5zLjmzqxD4HdebmG1gxdndBtT8Nx7hkRtIFItNqY2ShRaoECoaglSQcZUluISM6VILaXmMO41NCDJP51wbwFXZnCfoSps1ngpsuC3P7aA6t5rzVAcXC80jq3R1ckmS-oM7did3-KpxcqmKeRIMg9-7TLxYJmn3Ze-wu0iYWQVhYDbG8jQYBl9VDuicDLLVxojIQMxTJSkSlO7BO3HH8RSvx-_gZjSdjq_ehRBzI5bF3TcX15ewUJoOdNsF0JGVMhwmVyNyCe_nwkDKZQ6Tqw9fneUilW3o3EzGIxj9cvFm-uErdN3h-DPxR-WDqLj6XUle_LZK_yvnQwzHj6Orz7CHD8soM0N482FyM4KfoB_Cx_El_ASDEN5eXMNPcHjqZ8NPRZTeQ2P6_nAm-z14ezG-hi-j8bv30xvowofR2-kQ5poZA7fc2oTPeZKEcAS3yxCdEdfZ86JP9ntotPfTIQitJMR5OnfDT4rhTsP6hOnk-n8-j2ghOAmLSxKD15-uR5fjN9Px5GoIH0Y_jz70ZnLQo5_XF-9G8PnTzWhaKmosnVOiotsQXrcv-rrSMuWWJbBmlmsMgYjJ2s7QcMWc_mBL09dbmvYHTVXd3cvJl6veTB724P3o4uevcDO-HMHl9eRTZVrNY7BKJXN1H8LL1rVfVgoby6JbjNG5UrcmhMO2Yzje0rX_ckvZ422zvi1VPerB9MsELt5djK9upuTYDzvBA6u7_N90gEHbzo7rG6sd3HGb3J0jQJM_egaFu8zkJLdZbikeKbtFTMchJnBKo8nGxexC6ZTZkIIV3YFGrpThEoO7Y8psh1VQ5RaiFZNLyuRy4xNnOpzJ6_G7IZzhbMwJmPfOZ9LZ8MyF-nkIZy4Kz4utnv1jcjU6L3d7Zs_3_3n6Y-N_paXf_weWqR3DEM5Mnp6X9woN3M36cZzReWCpKB0OL6pIQStNLi5v0HiIAry90bK-ap3P5JUCZVdcA9buXhAGKbufqlsuTTAMXh4cBGGgOTNKCrkcLRZKY4FP1NqXosFJVYo-JSzidMoeB2HpEL9zKjBFDem_PPhW1qnfDqoK9ZsS0pWoE1-ijg8aJcrwLBgG6H5lIdnDxajshriu0A0EhunYPShytclT94iwk-axiKxQ8rQGAbAQowumubGgCYXR4BK9cI2Zvdh-rRLfuCpM8rOEyRqOsptEGNtSjfsk4M-UY5vrRm0V0ipKM5lWaWap1jIJF2MQKVtyWHLJfbWerjgIiYG8FHfcNOs2LIQ2lqwnoVOI7zjEumN2MjXtnNVSRg--aEEQ2cGwbsY0cxCwrt3TaNHHPmKJlEk6H5Yk7okww5nswuS_BiA6CLuFYGHOotulVrmMazCwh5qPCItgCuUxWbXUd3IF08mnOoREVIna-NGI5sNCQ3_PAZyYm0iLOY8xKztVMmUEenuJa1LOpIHf0NHnHEXRMn7fDvG4ISuWLNZsA3Nu15zL-jAfTcxSj9MAu1iZ3HzmWhHa59awHlyx1Hc7LimVNYSZsrZQ0jcgLOztVs2tytiofG2ApIEQmgBgvweXCq4mU7yPjisL-NjE5pTjlI6LvNKtIoLwsU-veNLWA3k66mlxjIb0j0vkWttrx9QiCAzbmCGFSZnkXUZL-GLH5uQ4BqKEM51sIFFrzOsrJosAWrmA9jokKkOjxGqNrUop9ZSWq8pICKnQmnbN_EOqPDVRGdcLToe2Ulr8rqRlSegaTi7j0gEMHvWK7OmyD2nIY9oHJVzpNLcq93mXAuzU6c-E8WPLHYqF5TGZ9uqhXir0BxACtiF0fCnTt0Iua82VkL6djmyuMSy3EY5Lni5rhdS8lLnMxbPmLJ0nfLuCvvqhCurS5fZ6T5bRjAlZqy4019eX46K-HLfWF4yPF2lueJcmvUAQ0LWqW4jAdYNh0D8evg7C4I5pwSiF4L0W_S81W5deUat_ub7jm9Z2dHDwuIJLpZYJf7HkqZCie9g7eawpRXio5obrO64xjeAcTPsPcQ8-A6GAWFGs3kq1hjWmszUzVMUlj6ELmmdKW1Ay2bjHG1w0sjlLkg0Yzh9Cv8OZnI4_TAmtFSBNLB6OYCOeCODTWmQWklzBIZJpZ_qpC9ZiKC2SYK6rhaqH01CgxXoX3eAzCgE-W9Akrz1VRpZU5QO3lypjCyBBKZ4Z6Hhw7IB8hYk74EIRL0CYosl8oDztu_q0t12a2srSPsY89UlbhWj_FNYUcR2pJO80DgYFoxo8zezm3HcCpYUoky18JXDmxwnnMzn6ZXp9MYQzJjd2tWM31EgYcjVG9QKhhOGRknFlOdZEAV6AgxrI63G2VWkJ4m0a-Q_vebiPrhoxiV562twpJj5SxinqRN4KGZ_P5N_zeMk9rptv6Ik7t47xKKhBMzbt7rfLZUwFFbe7zLkxJTzvFlrhI8N5SdJQhJWcGiLpArX0YFztuWMc0ykMmITMP88t3Akj5kiuRYgObVFgCCadupu-Z8JV6hEhDALjXEjeqGHb2fz1D2XzazwoR8jKuKKVnu6K-m1d0eDo4DvaouvRxSXsMZgnAjNLkQxd_uJxLYMJCxEx0mj-bo089ifo0Mx8Q9Yr-ylslUBiggDjcz1mXQQuD7RFnxImabpTxtePcrNEk_PW0vDq6C-lKlkei0f6HtdQXo_fhS6vocou6CkaEeM7psJlMrzZKRwak__tsjRSWOdVmqRKnVEJXTrZL0xe9HF0hkR97pzjHhYTryBNDqGWmEKg7LPfg3_8hUSmQ1_kBWXzt9QcMbV7u1AIWCpuCE2GwP-Vl_dNWW4dgUT2L3e0kwMwOaTMRitqaopU4CuOB8ilb6KPobsjbnQXRVKmDO0rTaRy6Sh6SsA4ewidqofo0KzOdmvRCaFT9BV-SKPXwOf11sKP2e05cCD1F35Es-nAp74f8c9rHQo-pI6mA6QitjWllLLR6ez34CZSDsg-gEKcE368mL4fwtnPFx_Gl0UG9EbNuO6Sq_tjC92Zl5xJrSvBTLpQSaJ8BsgTDmyu7vgpjK-c7NJVIqXxZQTcsQR9QSyoVsXoK1LZ85mc_O3vozdTrKoVP1Xrhl1npDGXLrB99vVQ6HoTfI6TzigIzmcSIURTnkXa0Ytb028SSH5OvmqaMvFBU6ZHcR8vpm_el7iLUw7ARzUpu13cKXy5nly9gy8XX-tTfVdLpTWjOufDDGOowG0fxzflmsXJotZq4WRQjSyZLCxkNK-GRGqa0i3CCw4HnM_kzeePHy-uvyLHKTm-pNTW8RkS4fPS1YoVT9xKdLVgIuGIEZzLGasFqVW-lbRrRXSiKas_v49yg8l4rZGjoUIz5xHDm1WxQVxavFZDVgWTUbfG3-HrpkjEO00Wsmg_UJeLV6ylixJb92RVHrRV5cP-0XdU5YvPl-Npe3l8K4jPciGm-Z3g66o4UsmqlnW79wsfnfhX1q3FMeM6S_i9sJsXWZbcd91U3b3r93AfOIyKL75uC8IAjYv-EwyDadUHF--s53yrZyr5iy2upoACmE181a35piPvzLAMkjLC20K6YA2aQWnCJsRET-LuGtuAuq8slI447KEn8TueYHshGwPoNTuG7b6rSWTtggpA_wWDDu625gqxC7ka7kXVyteWFMnIQyLh4GrNnFMHZL19MIF1-yXPEISByoqGurDYSiWxmUmKERcua7aZSWPz6NZtZSad2VJhMuTc45lEy-cS1WPzhLeBUeaZBWrHgFnLt6iFygf6hzW_54SaWvBZ6YHHr_8EPivcxi3jPwKovxfORMYxIT2G28ISKZX4yXHRZfCVLPLWCXiGGntO7k7fWJ07f_XUuaNivH7I55ZNGbOFHGr_mQVqeF8fOAqqN5O-ZXGeZVZqjVp7toy2veerH-lLdQvFLPIkcaglBFd4qAaUUNJVcSq0HvMNARP6fgjKEVcNEOC-NXBdHk8MH0LnmmdaxTm9rxGmTpBEKs0SbrERyiW9kSMGhPCUazdd81t0q3Tl_NGHDt0p-zY_At3Z_6yo8LI-pOoOiew4RnoWL7AAYAO8SYiFJd17nZmcYNu6FrgH58iOqPUtaAKW6SX3XAg96e7ixh_INjiWUJbn3vF3wXTUXhmUxrDbBO-jxC7sEWStfSOEiYJ6VirSbbRqxb_uhzsfkFRdv3Ebl2jTygU77oMJsRARVfEcsxszECkZaW55kaJDSFTEiH2gZmch7gsSwPc9DnijLsizZQn6FJ2by8QV9i2Q-zb5X5EmhH8x2VXGU1u0luO1vWHqHHHxWpnIEUTBV9SaMnPro7f6_KMAg7pIzwrrmjffNqI4fPkjgOImXy4xz3uoS_n8KTixEPdVTuWuzGNSPTn5IcLWz_Q8LcutaiUi7oSp8cq7zOyg7UuhweOqPFOzz9TsMzX7TM3-_6VmqTFGzdR3tH9Hbe3f0fHJ_x0p6-GUryo8Ltuy_wRbK_maup3Gd6WerG2rFi8PBs9s7TNb-8zWPrO1z2ztM1v7F7K15X9bvrtWM3Pb9p-V8mOYk0Hbv1YmLsk55NHy5xTqoq1l0apWiqVahz640P4bles6h2QKLyj-ujE4qlO_mr4xRc63MSmo72TQtpWyTTw5_K_Yyo3Dya17-TUMEiFva__CSvAFN_ofqiwdFV391yhz3kBb-RYGVtVG1f7Y4of5T6Sqw08Gu8J3p7VKp8-R_YB5XWS_Reb3KVwXyRoiD3dF1ge3Sqs-JH5w9y1id2a1yi4-IntQ8tGu5K05BbmwpXT19Vc5btmvS371759Y_wHznrSYYUePJ0U2naDFa-uDW6VVnzc8aNd-i2GflEtvo1r96uWutB0lnhTZ3Phxi4KDJ6QVr64aY2oyW878u7xpS-62K_VbDv5JXctXHA-f0etdsduzWkU7mu_hXHXwb5qhIdcPqYltcdW2GQ9E6uBh-w7-RHY9esBlB205a1eVJ4U2nHbQFlVH3xetg0cTbIsrOMDxaObeST4tCbbFGTwA-B7RbVr_GgYShR8OsAjH7m0xvWMe_hFkTP6C3X-Iv766XyZiCQ-GB73B4fG3b_8LF6GtakY9AAA) · [Original notes and limitations](../graphs/balance-check.NOTE.txt)
+[Open in Nanoodle](https://nanoodle.com/#library=balance-check) · [Graph JSON](../graphs/balance-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1bbXPbOJL-K138IruKUizZcRzZ4yptrCTaSuycrUwmu5oPEAlJGIMAFwAta6by36-6AVKURNvJztzeXZW_iSTQbKBfnqcb1B_RXdTvxpHSKbdR_59_RCKN-lHSjeLIrXKOv3WWceWiOLqP-kcHcbSK-kfdgziaCS5TG_X_iBy_d1E_-huTTCUcGEw5yyZqokZSFtYZ5sqbsBRuAUsu5gtngakUkgVPbmG5EMkCuErBLnQhU0hF3kEJN44Z52e9FcY6MPxO8CUIZZ0pEie0sh34bDm4BYdcMgVOQ1ZIJ3K5As6S8nUwXYFwFlJhHak5Mzrzs8Sddh0YpCldGm4L6Sxo5adbkfIOjBccFmK-4AacdkyWijqRg1swR8qneqk6MAAnePlccnbnlaP1S37HZSf6FkfLqH_YO4gjxTLcZr_QBTc8-hYHM1junFDztS1oo-uGeHXSZIgB4KbjottagXVFKjTkC-303LB8AXqG5vDWapNaRsxBKLxrcFqMOykULLW5tQud90ErDlKrOUoz6QqWWqdc-TUZblFNYInR1tJanc79W6xQc8nBGcHUvJDMlDNnhUxMkQFzZBV-zxIHCVfO8BhYeP9Mam1ACoW7pzhzixj4HTerlK1gwdndCvT0N56gL1mQmqW20karUoty82NQGnKuc4mvUCldGqEcT3GlqY1BFdmUGwv4VjblEn10tUSrwIq7ym4Ha7tdizmUdqoMlwrDE6fN2nJSZsFwx95yh682LJfplMuoH_3eZuLFXGbtl53D9kwyu4jiyK6s41nUj77qApjBYMoXKysSCynPtKIQ06YD78QdRytej97BzXA8Hl2-iyHlVszLu28G1xcw04YMuu0CHXiz0NpyuLockkuEEBEWMq4KuLr88NXvXKJzH0025wkMfxm8GX_4Cm1vnGCTYKoQfuXV71rx8rfT5l8F72OcfxxefoY9fFgFqO3Dmw9XN0P4CboxfBxdwE_Qi-Ht4Bp-gsPTMBt-KuP7Hjam7_cnqtuBt4PRNXwZjt69H99AGz4M3477MDXMWrjlzkk-5VLGcAS38xidEd-zF0Sf7Hdw096P-yCMVpAW2dQPPymHew3rE8ZX1__1eUgvgpO4vCQxeP3pengxejMeXV324cPw5-GHzkT1OvTzevBuCJ8_3QzHlaLWkZ2kTm5jeN380tdrLTOOmWnJHDcYAglTtZXhxpVzur0tTV9vadrtbarq715cfbnsTNRhB94PBz9_hZvRxRAurq8-rbfW8BSc1nKq72N42fjul2uFrWPJLcboVOtbG8NhkxmOt3TtvtxS9nh7W99Wqh51YPzlCgbvBqPLmzE59sNO8MDbyeO3HKDXtLLj-sJqhjtukrtjAtzyR21QustEXRUuLxzFI2W3hJk0xgROaVSufMzOtMmYiylY0R1o5EJbrjC4W7bKdgivunCQLJiaUyZXq5A4s_5EXY_e9eGMoFHMAfPe-UT5PTzzoX4ew5mPwvNyqWf_uLocnlerPXPn-_88_bHxv9Kr3_8HXlMzQx_ObJGdV_dKDfzNujnOyB4IFZXD4cU6UnCXrgYXN7h5RBn8fuPOBtQ6n6hLDdoRq-D3rhPFUcbux_qWKxv1o5cHB1EcGc6sVkLNh7OZNgjwUi8DFPVO1lD0SbLEU41AsBA6xO-cAKbEkO7Lg28VTv12sEao37RQHqJOAkQdH2xAlOV51I_Q_Sog2cOXEezG-F5hNqgdpmP_oMzVtsj8I6JdhqeCGNxpjQIgEKMLZgWRPSRgNLhiL9xgZi-XX0PiG4_CJB-JYI1HuZUU1jWgcZcE_Bk4doXZwFahnKY0kxud5Y6wlikYjEBkbM5hzhUPaI2UUigM5Lm443YTt2GGdJd2T0GrFN_yVHhn22mraeWsljI68MUI4t6ehrVzZpingHXtnmaLIfaRS2RMkX2YlP6JsP2JasPV_xmC6CnsFoOFKUtu50YXKq3RwA5qPiQugimUp7Srlb5XlzC--lSnkMgqUZswGkuDuNQw3PMEJ-U2MWLKU8zKXpVcW0H1SslrMs6Uhd_Q0accRdFrwro94_FDFkzOlmwFU-6WnKv6sBBNof7YILuITH4-c3Sb1rk1rAOXLOO-0PFJqcIQZitsoaRvQTjY20XNLWTcQL4mQrLBEDYJwH4HLjRcXo3xPjquKunjJjenHKdNWuaV9joiiB-H9IqWdoHIk6nHpRkt6Z9WzLW21patRRBYtrJ9CpMqyfuMJvlsZ8_JcSwkkjMjVyD1EvP6gqkygBY-oIMOUue4KVg0YtFaSj2l161hJIZMGEOrZuEhIU9NVM7NjJPRFtqI37VyTMYw1Y5q6soBLJp6Qfvpsw9pyFNaByVc5TV3ugh5lwLs1OvPhA1jqxWKmeMpbe3lQ7VUHAwQA5YhZL6MmVuh5rXiSqhQiSeuMBiW2wzHJ0-ftWIqXqpc5uPZcJZNJd9G0Fc_hKA-XW6_70kYzZlQNXShuQFfjkt8OW7EF4yPF1lheZsmvUAS0Ha6XYrA90b9qHvcfx3F0R0zglEKwXsN-l8Ytqy8ooZ_hbnjq8ZytHfwuIJzreeSv5jzTCjRPuycPFaUIj3UU8vNHTeYRnAOpv2Heg8hA6GAVFOs3iq9hCWmsyWzhOKKp9AGw3NtHGglV_7xCl-auIJJuQLL-UPstz9R49GHMbG1kqSJ2cMRbMUTAXxai8xSkgcc6l7tTD_1wVoO9U0gzHW1UA10Gkq2WK-iN_oZpYCQLWhS0J6Qkck1fODyMm1dSSQoxTMLrUCOPZFfc-IW-FDECxC2LDIfgKd9j09729DUBEv7GPNUJ20B0f4pLCniWkor3towDApGNXiWu9V5qASqHaJMNgtI4LcfJ5xP1PCX8fWgD2dMrdxiZ99QI2HJ1RjhBVIJyxOt0vXOsU0WEAR4qoF9R862kJYo3moj_-G9QPfRVROm0EtPN1eKiY-U8Yp6kbdCpecT9fcinfPA66YreuLt1rKBBQGbM1SngQ6E5XKVEqDicucFt7ai5-1SK3xkOa-aNBRhVU8NmXTJWjowWq-5ZcEJSXtppe-uFg7uhBVTbK4lyA5dCTBEk079zVAz4VvqESEsEuNCKL6BYdvZ_PUPZfNrNBSpiQup2kpPV0Xdpqqod3TwHWXR9XBwAXsMplJgZimToc9fPK1lMOEgoQ4xbr8nMJWuazYzXdHuVfUUlkqgMEGADbkesy4SlwfKok_YE2eVMgE_qsVS_503QsOro7-0VcmKVDxS9_iC8nr0LvZ5DVX2QU_RiBzfdyp8JsObrdKhMfnfzqtNiut9lc2mSr2jEvt0sl9ueVnHkQ2p9bljxz0Ek6AgTY6hlphioOyz34F__IWNTM--yAuq4m9uOHLqcBQRBMw1t8QmY-D_Kqr7toJb30Ci_a9WtJMDMDlkzCULKmrKVBAQJxDkyjfRx9DdkTf6izIpU4YOSJPoQvkWPSVgnN2H1rqGaNGs1nZp0YqhVdYVYchGrYHP66VFGLNbc-BAqi_CiM2iA5-GeiQ8r1Uo-JAqmhaQiljWVFKqQqe134GbRHsi-wAL8U74cTB-34eznwcfRhdlBgybmnPTJlcPZou9zaueSa0qwUw601LqkAEKyYFN9R0_hdGll125SqINHkbAHZPoC2JGWJWiryjtzifq6m9_H74ZI6qu-1O1atiGQzGWwgzL54CHwtSL4HOcdEZBcD5RSCE25TlsOwZxS_pNAsnPyVftpkx8sCkzsLiPg_Gb9xXv4pQD8FFNym4Vdwpfrq8u38GXwdf61FDVErTmhHMhzDCGSt72cXRTvbO0LGqtZ14GYWTVyUIgo3k1JlLTlG4RX_A84Hyibj5__Di4_oo9TkWHhsb5foZC-jz3WLHg0r-JrmZMSI4cwbucdUaQWtWBpltqaifaCv35fVJYTMZLgz0aApopT1gRDk69ZZCXlsdq2FXBZNSu9e_wuCnB09AtWMYu2g_g8hud5QgNlYtSt-5JVO41ofJh9-g7UHnw-WI0bobHt4L6WT7E_OHyGhwJstav9asPLz46CWfhjeCYc5NLfi_c6kWey_u2n2rad90OrgOHEfjicVsUR7i56D9RPxqv6-DyDHnKt2qmqn-x1aspqQBmk4C6Nd_0zTvbr4KkivCmkC67BptBaeNNiomexP01lgF1X5lpk3DYQ0_CQ28sL9TGAPQBCtt9j0m022UrAP0XLDq4X5oHYh9yNd6LqlXHlhTJ2IfEhoPHmimnCsiF_cEE1u5WfYYojnReFtTlji20TO1EUYz4cFmy1URZVyS3fikT5bctEzbHnns6UbjzhUL12FTyJjLKQmeByjFgzvGt1sLaB7qHNb_nxJoa-Fnlgcev_wQ_K93GvyZ8BFA_F85FzjEhPcbb4oopVfzJ96Kr4Ku6yFsWCB1qrDm5t371XUfZOvetmKAf9nOrooy5Ug6V_8wBFbyvD3wLqjNRoWTxnmUXeolah24ZLXsvoB_pS7iFYmaFlJ61xOCBhzCgopIexQloA-frAyb0_Ri0b1xtkAD_rYGv8ri0vA-ta54bnRZ0XiNsvUGS6CyX3GEhVCg6kaMOCPEpX2764resVunK-2MIHbpT1W1hBLpz-LluhVf4kOk7bGSnKbZn8QIBAAvglaQuLOneaU3UFZatS4Fr8I7sG7WhBJXgmJnz0AuhJ-1d3vgD2QbHEssKvXf8XXY6akcG1Wa47Qbvo41d2CPKWvv4CBMF1awE0k1t1XX_dT_e-YBkXfVbv3CFe7p2wZb_YELMREIoXmB2YxYSrRLDHS9TdAxSJ4y6D1TszMR92QQIdY8n3qgL9tlyiT5FdvOZeM19S-a-3fxfN02I_2KyW2-e3mpr-b522Jh6j7g8VqbmCLLgSypNmb0N0bv-_KMkg6ZMzxpxLWzfNqM4fPkjhOKmmM8xzweqS_n8KToxE_frnMo9zGNSPTn5oYZtmBn6tKxwurERcSdsra-825ntNX0p1HtclefW7HNr9rk1-9ya_f_bmqXCGDXT31H-HTWVf0fHJ_9zTdlApwKq8LQqy_4T3VrFl1TtbHxXGpq1TWjx8qD33K197tY-d2ufu7XP3drnbu1f2K2lP-j8EFYze9v0n5XqY5iTXtO_VkYKa-NQhtabnfT5tQt5rAPXTQVHWWd4PamVxtMQz-XfNnpH9bbvA38miuqr6DUtoyoRTw7_15dx4_lx4zp-jSMp1G3tb10SD7bR71Bd5VvQ6_8Y5d4LaBnf4sjp2qjaH1rCsPBp1NrosrcrfHdao3T6DDkMmNZFdhtkfp_CdZFsQ-Thrsj64EZp6w-IH1x9g9idWY2yy4_HHpR8tCt5a07ZVNhSev3VVzVu3q1LfvXvW6z7wPaeNGzDjh5Pitx0ggavrQ9ulLb-rOHBfe02bOyTcukUqtGvXu5K21HiSZGbCz9uULD3hLTyyGpjTE1mg82_y5u25G67UrfB8E_qWh1tPGyj17tit2c1ivbtvYdz1cG_uQ0bcsOQmtgGV22a8UCk9h7e396fyK5HD7hsryln7arypNANp-01RdXR90Vr79EE2-AKnmg8mrl3kk9Dgm1whgD-3yO6Setf40ih8MMegnDqT4npbLn_R5Qz9QtW_TH--up_2YRJHvUPOr3D42_f_htWT2z1lz0AAA) · [Worked check](#check-the-result)
 
 ## Try it in the editor
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Rig setting**. Ask for a plain background behind the beam. Leave the pivot and both ends fully visible for comparison.
+1. Start with **First review instructions**. Add “Use the center of each object to judge how far it sits from the pivot.” Make the same change in Second review instructions.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
-3. Compare each weight and its distance from the pivot. Check the tilt against the totals on both sides.
+3. Use the plan to multiply each weight by its distance from the pivot. Add the results on each side. The higher total should tip that end down. A tie should leave the beam level.
+
+## Check the result
+
+The lighter watering can tilted the beam down because it sat farther from the pivot. The edit moved the stone closer to the pivot but left it halfway inside the beam. [Run notes](../graphs/balance-check.NOTE.txt#L10)
+
+Use the card’s distance steps. The stone gives 9 × 1 and the can gives 4 × 3. Check which side should drop, then look under each object to see whether it rests on the beam.
 
 ## Inputs
 
@@ -18,9 +24,9 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
+| First review instructions | Inspect the balance beam and its loads. Report only what you see, in the requested format. | `ask.text` |
+| Second review instructions | Inspect the balance beam and its loads. Report only what you see, in the requested format. | `ask2.text` |
 | Rig setting | A straight-on studio photograph of a balance-beam rig in a bright, plain workshop: one long sturdy wooden… | `setting.text` |
-| First review instructions | Observe the balance-beam rig in the attached picture now, following your instructions exactly. | `ask.text` |
-| Second review instructions | Observe the balance-beam rig in the attached picture now, following your instructions exactly. | `ask2.text` |
 
 <details>
 <summary>How the 17 steps connect</summary>
@@ -29,21 +35,21 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 
 | Step | Action | Receives from |
 | --- | --- | --- |
-| 1. Rig setting | Supply text | — |
-| 2. First review instructions | Supply text | — |
-| 3. Second review instructions | Supply text | — |
-| 4. Place the weights | Write a response | 1 |
-| 5. Setting and plan | Join text | 1, 4 |
+| 1. First review instructions | Supply text | — |
+| 2. Second review instructions | Supply text | — |
+| 3. Rig setting | Supply text | — |
+| 4. Place the weights | Write a response | 3 |
+| 5. Setting and plan | Join text | 3, 4 |
 | 6. Write the image prompt | Write a response | 5 |
 | 7. Draw the beam | Make a picture | 6 |
-| 8. Read tilt and distances | Write a response | 7, 2 |
+| 8. Read tilt and distances | Write a response | 7, 1 |
 | 9. Plan and observations | Join text | 4, 8 |
 | 10. Compare with the plan | Write a response | 9 |
 | 11. Findings and review | Join text | 9, 10 |
 | 12. Rate the first attempt | Choose a label | 11, 7 |
 | 13. Suggest corrections | Write a response | 11 |
 | 14. Revise the image | Edit a picture | 13, 7 |
-| 15. Read the revision | Write a response | 14, 3 |
+| 15. Read the revision | Write a response | 14, 2 |
 | 16. Plan and new reading | Join text | 4, 15 |
 | 17. Check the revision | Write a response | 16 |
 
@@ -83,7 +89,26 @@ nanoodle-py inspect graphs/balance-check.noodle-graph.json
 
 Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input setting.text=@input.txt` to one run command.
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment.
+
+<details>
+<summary>Try the edit from step 1 in the terminal</summary>
+
+Copy the full text below into the named file. Add “Use the center of each object to judge how far it sits from the pivot.” Make the same change in Second review instructions.
+
+**First review instructions** → `input.txt`
+
+~~~text
+Inspect the balance beam and its loads. Report only what you see, in the requested format.
+~~~
+
+Use the same file for **Second review instructions**.
+
+Add these options together before `--out` in one command below.
+
+`--input ask.text=@input.txt --input ask2.text=@input.txt`
+
+</details>
 
 Run **one** command.
 

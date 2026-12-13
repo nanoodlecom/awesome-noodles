@@ -2,15 +2,21 @@
 
 Draw a Necker cube and test whether the same lines suggest two orientations.
 
-[Open in Nanoodle](https://nanoodle.com/#library=bistable-check) · [Graph JSON](../graphs/bistable-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1cbXPbtrL-Kxh-aTJDqZZsp47S2zuyTaeeOHaurLTNXJ8PELmSUFMAC4BWdDr572d2Ab5JlKUmOTNtxt9kviyAxbNvz4L-M3gIBr0wkCoBEwz-_89AJMEgiHtBGNhVBvhbLRYgbRAGH4PB0UEYrILByfFBGEwFpIkJBn8GFj7aYBBcpCJjnC2FhqnmC2BxPoE7eSfPNV8yzq4hvgdNVxmXCbNgLFvOwc5BMzsHZvClVEgwzOSzGd62S8WUFiAtt0JJ00V5t5Zry5bCztmFmOUa2ITH94lWGTNgrZCzLnsn4numJLBYaQmacUNDTLWSNsSfklm9omuKJqCBJ_TmlVL3bKo0SyCzcxbngK9yi9diYJzFcyVi6AafwmAZDA77B2Eg-QJ15SY2Bw3Bp9Dr0s-oUihpq67NXv9FmzqHLEu5kGyaclstECfGmRFyljpdsUTzpZCzkMEDyHTFUmFDBovMrgb45EIpO2e5RKm5hoQt58ICm2mVy8QpUSu1IMGkL5CWHiu3cUo67rJrxdTkd4itCZlUDAWWSjiolLBlSyqNJEJDbJWuVJKmC6-RFx5ghw2NLFQCaTAI_t3h4vtZuugcdw8705SbeRAGZmUsLIJB8EHljGvcoYkwlk9S6Lips2LELhvPgd1G4_Hl9Wu2UjnTEIN4ACYM49JprZp5AibWIkPg4YotPiIWfObgSxeYiUECs4otuI3nAyYsQz0Y1JAfXUmW5TpTBkI2gZjnBgh3GRfSgmZLkaa0i3Q1nisDsniXTy3oJdeJ6bJzxa5vxg62fjzG2QJkXjxtlbMjp_GQJe4NDdMcB6dZwwNZw71HUiKmU9AgLRMyy603HPjIY5uuCBD1AaYaIF2xDuNyxdSURrNzDU6BaGuoaG8h9FjCYpWtUC0qt4UVxlwnIROyHKe4iJNaINwhVUuy9fHPEbu4fP1-FLFnU_ER6BGEul65mSFcV88HNNW6h0GFShyQo_ahhucOeRX4I-cpM3_kXIMJ6XVuaSITZa1adFKYWloA3lLTqQHL8sx5LqdnLWZzG7LflZCQsMmKTVWumbGa4w2WCD5TkqcsVlIS_gzTuZRCztAPLRjweF74JzWlcdx8igFInyZTEj1T7cnSa3XZeAnpA1SDQjLD5QD94d4wodcX3vN6EbLyuELeF0unv5fg1jXN03SFk7dC5io3znq8u2EmzzKlrSFlOleZcW3AFBMUCUgrYlSy1eoezIC9G45uIzYMN9Tsly1qTppNeYx6RxtTqUhoV195EadOhFVZhzZhqwDyWnEObMFXbMofcINAkMOn2RLG3kbX7wd3stdl0dvTaMTO3p9GrEN6Ob0anr3p3sl-l11en1--vqnfPI-id_5y904edtnFzSi6HTceGY7eFJdfj6LomgY8G47O8erb4Zh1nIHUTJ8QTeZSmAftljDMzHkGIZuKNMUtcLuKQYDc05yupQYGd9KZzID9WFuR0o01KF2f70938nV08zYajz4MGna01Vpq-xc2baTzGYbhwW1VK-hfsV6_gPZJBWuepu5qDaV30qNswC5GN9djdnozHt-87VxFF-Pi3mlxb3zzrjO6fP3z-E5eXr8ZsB9pv1E1tb2lP9f38ac7efY-uh2w65vriA2vrm5-jc5ZB92-mVMmEboQkKbos3gMLmpO0BQkipyLJMHddquSijay44yvdMvFaymfQOp-cq3V0tzJ16Ob99fnA58lUFRvwiAIgwX_OMbxTDB4iSFaAzcKHVA0nSqNWUaqlj6G90-qGH42V8pHKQLBg4Alhlrxb6CAXMTc3vHBpzKu_35QRXTcehfST3xI7x00sxwDWTAI0BpOL2_Hw9OriJFZPCMDduGmw4Q1bAZqAVavQvoL0YizTAp3gw4Zb6CVT7h8RX-Q5bCl0gSiRW4sJnjx3HkmiuELfg_6-eBOFuuv5TC3LoKS7CzlspbO2VUqjG3JXXok4MuTF7_2iRYwZUstLLr5D7VchVcZSpHK4Dw5ayiyy8a5Ji-_YEJaxRCnmVaLzLrQX-QyND-X4aJvNxtBuZ4MdtkoT8EM7mSHncPCjUvxtZ6LDv66z_jCuPqV4il5u30Cqo-fXj3o6ZW7UrNGn2OHtZTaYsY2Awla5YYtuJ4J2UVdRlWArsflcHdUdktvuE9JCxEyTnNaKMpwbrIeS9lS5WmCboiipPMbwngPFbKEmzkk6KmmPIGEpnmh9EQkPvAkwvDFRMxyTrYS55jfrsg4B1v8oNLMYtJb94jOD3YIPxoW6oGnrr6YC4pCriBUsojbbktrrnDdQaZgLW2SVEzmi0nxG63Glz31OmaaKqXDYsJqST8Pz5kGmYDGlaVK3XfZBdZhuNPlhLzPTcU9GiXWQxOsHRGfmi9IYdeUbrtCYgLNJTRqUlLN3JVNiMJapkXeC6sNn7_wMnW5yW2WW3ZzffWhUVE4M6eFZBr4YpJC9wuiwa_ohGqe04nfGQ9oNpWjpHe9q3zhXeVxv9VVLsDy7xe5gQ699D2qtmNVpxCB4waDoDdAnuKBa-HIAbzUMv3zorQqvVjNnef6AVattWj_wE_yqHWOM6VmKXw_g4WQonPYPXm0IE0F1V651TwlqqFw6gagwZkUm-48q4Y_cjC28P-YcCPq4rnLjldeALIEBCLyMFIxgkGmwbEmBZsC5GFXKnelIL4t5ANIq_SKKrqS8SB1OZxjADHoEg16O71yc3Fl5CwHQ3Vf7uYSc4k4NdAsNhMsAolF4nq1BsSjvwLEkdOAyxC0sfvlJaloC9fl9p60Y_Az9jfTAvOSv7y9Lvhyc29IixistKu9TQaxmIrY70xzWwfbyii-WQXhXFCosGyuJBiM7ziHElPc0tg8tjnHAEMTR4Ko5OfI-zVgFSukukwdEXHKxcLfkDF4koH8VQ1TxHggUuYqTfaGyou_lsFCfO-GVEuMIqgf1MXuNLbH2_LY_tHBrkT2Ono_Hg2v2CganrNnBSocHNhMPIBssU23A46XK-xakA2Zyq4px_WmKiDZaqxkoa-IhCJ9Gu_5CkKMEpYtOe-7lEsaqGZaNaW06uSHo106eTe6fBudd4btSuHm3jklBIKHyZB1toC6xgt0Kr0R1L3WKvjyZVN7DRy7gRxKk89U1zBJPNkWK7-gBssZz6mIbvE8h0f9r8pyMp4ngtjNZpWwta4KCyKG_c9mjVzcPC1vlkWys1RXFFKt9TwsfV8T--7FLM0xOmCdXAs0lK_yHWZRk7yGoJros5ufo1F0PV4T2Qqq597lNmSefpHM0-dddhsrDWXFNKGiyQBLYCqkoKRkgFbQ8SOyIWbYo-js5pdoFJ0jKiXVq24GwtR3oqxsyzkJwz5Et69crbIUBojeLcV1awOd7hqo3NXPG-YqGr4ZVNRVPbX5zrgtxzqZPYCecCsWrxxRQvNYf4EZvnLvODqly4YsBX7vSOVMfIS0Y0QC3tkVrRhDIbLIhTvsl2h0fnmGKM2ydOUKH2EwA44hoWgkkHhJQA_YxRVRb_WZlJqhe6iUCXZOfFAvyAa9poxXyAqdEfWDKsH3MbDRYsnkaPqmXixBSPGWPA49UU8bsCqUfAbJ81eVAXfaplJtLs61GBwHfoW1fuf28pymVefy6xIeFeD1w-Wq4pPYM6wn6FUNsXoAjd7nOTGavhKJfhuejV0xYnxMCkv2klS_wVR6x4HcWw36StcAikzl1XAcOptcR89PRZBByu_HalFKN3eqeu5013MO3D-iKsKiMEPsEaK3TcLDDxdS7JujWM_cINWe-PX8dCfHaA64MaiqATuPxsNLVAXlfnPMzAxIS9iVfIFao0wtgVgkPvQ9gE5EbH9q5kqOjNo7WVKLjFOPxM4LFkPuTpT6bTnB4Ul_b8Jv-P78coxJweurt0UUYwZdalJrLVUZg2F8xoU0tmoYdcptIGSGHuKdYYHRVXnptHaJgoFs4zDI82yJ-ReCmCPjU-dmikTzrzTi9si3NXueBD3utUb8DHSWwkdhV99nWfqx497VnYdeF3WMj1FGgaRsEAZUNAglg0EwJg8TY2cXAYOEzgScqeMlR-R3HN1TFCH7sHObja9dpH6NjCtJtBpL5fgn4dDuO074s6C1isp1H_K8zpz7VmzJ_xjV3nwq-lWb7apnbY0oWZwUQOvf6DL5u89dR4w2vmAEkapwEDZ7wBc79E1W4DvDctlw09RDzaHKoHwatlTrkWM5V44DtVQkFNlKFSVZjdcnr4NKcxF1gnXolAh2ZGCRJev0CmhhIaaygmOxOsdcx2efd5KCMSGCmIA7WQ7IlExXd5JOMJTwu5Ouc46gbKvxueeaXBnCrYU1sqmCf--w5o6A3EfboYLC-nq9F1-DmdeQcaEZ7JF0r_Hyzt95wrnQsacEKr6-BJQn7WMlYw3WD0ydemN1HlP52KDyiylVHP3ltJL4nSlSJEo0_aRC7DRmVbNxwL4bQaZVksfg4rZftr8fslzGcy5ngM6XqGlv7Z4pp0trdHnFZ5dnfErLXzN6nmBkW3B9b7rfFQctyoShW1tUbTEuyobEPfs2QA4FJV8snjIcGhqlJq57gYj3rDOacOFLLeiFGbBcog-i53OJswSKGlRuElNrVbP_poEOcuBD3lkRp8-NP4tU-kPXtcUeVK2Nu872sw7KxQovTRtartJT78CZsXxVpnpLLGxR2AqRu0VnZT4SFrqok84T8GuRzjXXThDUVkEaLF0tqsHN2_EV92FzjsX0KPRUMXgK3Om8tlcuE_JHabD0J-obJ1Y5F9o235hogQRljLWVVSTcBNewyFKwgB54XbeZBsy6_OGVYq2-21zHNYtTZSAJN-PpetjcL2oai2DbFQmLiFfDl3G9huiXaFSsuHzbHxYIG32WiQZ-jxm5O8hDzAjV9MCG55iiWlUed_OhgyIdpUrCroqDFgkYMZOviDrEExbo7_2-uINzSpeqLiJxS9-ixbF9CU186w8P-uNIFLZ2JbNT8bEKHeAyOYwdx49nbuudCv-mb1Dw3KpWGvtBmFpDZbMd0W8LYy9fPPUj_rb9CAnLv9iTeHSPn5oS32JTYoxxvmpHUDWwu8w-au1HHB_uPFjzjfQj1kyrpphWvfyws0_zTfckUFs7ehJtnufF4clTU-KpKfHUlHhqSjw1JZ6aEn-HpkR5ggOZdoOE365UiZv7tu-syuNmL0_aPrSiD77oAwhhGsdY3dcHze_ZuuyCUhGnG5cj-WyAAj7PMuDasMtrb7sdxxJoX-r8L3On6Uq2jZ4asDWc-atNuLlrZAXP8CMi-kUlt5g2yBtPNqOjIu41QxZVy4I5oIka9K41JvvW5QxuXY-VYcUgwhpIp5TiCcy33boqh0kgdX9OVYppr-OIyy-HjPebqDvPuQzY7c9DROPF8CwK2cXl1VX5x-no5k10zaLz11HI3l9H__d-eMWuLq8j9mvkEoHot_FoyN4OR2-6TS0TQeMNv8EmFrA7qvd4cHvFAmeEoCtOO9ZBdvUoynr9l18BZmP3mReV09btZf3sLn4q0gBN8wsYhz3c6JBJQErKlrV22eWjq56NJqkUlHBGLeex2QTmgoJyl_2M-UZb8VWUcU0r8cD9scyKN4q6Mi1W0t-e8wfwfYxOMxOsZX6Fz1pDb5EzDDBjKGyjlr533Fgbc08Tw6yauaTcU7Z1nQs7x69yqvJmiopxtuDQXg58fbNpk0YYNDn7BeAc-09W18-01cHZb_3UtOCxvg44n3zgN-0DHUGZNI97Nxzg4yD7KnH2yQE-OcBWB1hzfsRX-eSw-u4A64nTx458u1D9z6VXN04kPJGr9XrBqsyb7F4Hvh1eHqXjnwDzDQLGBZgCKvuR8dzcnz6e_K8h5b8X-6q86KtGvkQtZT32kZ_9h4e-Ev7_7MDX4tsawNyR-T8h8wmZ_y1klqhszch-701ajwofnOzZqjvdv1V3igx6S7j72zXq3AFnoVv6dL8fterrxcG-n1t9i_rCxuaavv4VBqmQ97X_XJbid2pIhqNapDs3Xf0HrsylA-T5PoWBVbWnav-Vyj9W1L3VoY3-pvDN11ql0__G8A9M6iJ7LTL3m3BdJG-IPNwUWX-4VVr1fy22rr5F7MZbrbKLD8G3Sj7alLz2TnFOam3S1dfb5XOzXl3y8WdKdt8MbxF6-HJTqms9PKrhjcm2KKIFvp5vfkx0Y7abUn_4fNjSt7BtIDtpAcPGAnfLbNhCi1obD28Rt80MDjbFNRS1U1zTUFu2pv7wFmmTbbNrwXzj6XZ5_W3iWoBefYG6r8jmgl-0zLC_Q1rxEUzjmZrMFijuZY9rctctstcCx51zLT8Y2Go4vRZErr_VKtqdJt0eR1qguZcaGnL9IzWxLRBte2OLY-pv12-_BV57SPanHLcIPWrRgu9f7ONH-4860pawWvDWOzzpo3L7X5ACHG3zpf22yLq5yt1SG_bbb7Pfo53u9GjbJFtMt6mtnfKa02tzgEc7pW3zp8dtJlUQwXu76MYMj1s9_i4XveF1N0F03AKivcx_fUEb2U4LkDxj9Wh-tia2ZcZtGVpJm-69Y031tviUxtOPqfdRIz1uQf4e3mpjQRvqbTGBgnfZrd-2Kf8rDCTK7mGtk5a_6Jzr4M8g4_I3LIRC_PXB_TIxTyEYHHR7Jy8_ffoPIbj_mcFZAAA) · [Original notes and limitations](../graphs/bistable-check.NOTE.txt)
+[Open in Nanoodle](https://nanoodle.com/#library=bistable-check) · [Graph JSON](../graphs/bistable-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1cbXPbtrL-Kxh-aTJDqZZsp47S2zuyTaeeOHaurLTNXJ8PELmSUFMAC4BWdDr572d2Ab5JlKUmOTNtxt9kviyAxbNvz4L-M3gIBr0wkCoBEwz-_89AJMEgiHtBGNhVBvhbLRYgbRAGH4PB0UEYrILByfFBGEwFpIkJBn8GFj7aYBBcpCJjnC2FhqnmC2BxPoE7eSfPNV8yzq4hvgdNVxmXCbNgLFvOwc5BMzsHZvClVEgwzOSzGd62S8WUFiAtt0JJ00V5t5Zry5bCztmF0MYyscg0GCOUZJlWi8x22TsR3zMlgcVKS9CMGxpiqpW0If6UzOoVXVM0AQ08EXLWZVdK3bOp0iyBzM5ZnAO-yi1ei4FxFs-ViKEbfAqDZTA47B-EgeQL1JWb2Bw0BJ9Cr0sD1go5qxRK2qprs9d_0abOIctSLiSbptyyCY_vE60ymhhnRshZ6nTFEs2XQs5CBg8g0xVLhQ0ZLDK7GuCTC6XsnOUSpeYaEracCwtsplUuE6dErdSCBJO-QFp6rNzGqZjlGrrsWjE1-R1ia0ImFUOBpRIOKiVc0OPVjAsFlBpJhIbYKl2pJE0XXiMvPMAOGxpZqATSYBD8u8PF97N00TnuHnamKTfzIAzMylhYBIPgg8oZ17hDE2Esn6TQcVNnxYhdNp4Du43G48vr12ylcqYhBvEATBjGpdNaNfMETKxFhsDDFVt8RCz4zMGXLjATgwRmFVtwG88HTFiGejCoIT86ojLXmTIQsgnEPDdAuMu4kBY0W4o0pV2kq_FcGZDFu3xqQS-5TkyXnSt2fTN2sPXjMc4WIPPiaaucHTmNhyxxb2iY5jg4zRoeyBruPZISMZ2CBmmZkFleGA585LFNVwSI-gBTDZCuWIdxuWJqSqPZuQanQLQ1VLS3EHosYbHKVqgWldvCCmOuk5AJWY5TXMRJLRDukKol2fr454hdXL5-P4rYs6n4CPQIQl2v3MwQrqvnA5pq3cOgQiUOyFH7UMNzh7wK_JHzlJk_cq7BhPQ6tzSRibJWLTopTC0tAG-p6dSAZXnmPJfTsxazuQ3Z70pISNhkxaYq18xYzfEGSwSfKclTFispCX-G6VxKIWfohxYMeDwv_JOa0jhuPsUApE-TKYmeqfZk6bW6bLyE9AGqQSGZ4XKA_nBvmNDrC-95vQhZeVwh74ul099LcOua5mm6wslbIXOVG2c93t0wk2eZ0taQMp2rzLg2YIoJigSkFTEq2Wp1D2bA3g1HtxEbhhtq9ssWNSfNpjxGvaONqVQktKuvvIhTJ8KqrEObsFUAea04B7bgKzblD7hBIMjh02wJY2-j6_eDO9nrsujtaTRiZ-9PI9YhvZxeDc_edO9kv8sur88vX9_Ub55H0Tt_uXsnD7vs4mYU3Y4bjwxHb4rLr0dRdE0Dng1H53j17XDMOs5AaqZPiCZzKcyDdksYZuY8g5BNRZriFrhdxSBA7mlO11IDgzvpTGbAfqytSOnGGpSuz_enO_k6unkbjUcfBg072mottf0LmzbS-QzD8OC2qhX0r1ivX0D7pII1T1N3tYbSO-lRNmAXo5vrMTu9GY9v3nauootxce-0uDe-edcZXb7-eXwnL6_fDNiPtN-omtre0p_r-_jTnTx7H90O2PXNdcSGV1c3v0bnrINu38wpkwhdCEhT9Fk8Bhc1J2gKEkXORZLgbrtVSUUb2XHGV7rl4rWUTyB1P7nWamnu5OvRzfvr84HPEiiqN2EQhMGCfxzjeCYYvMQQrYEbhQ4omk6VxiwjVUsfw_snVQw_myvloxSB4EHAEkOt-DdQQC5ibu_44FMZ138_qCI6br0L6Sc-pPcOmlmOgSwYBGgNp5e34-HpVcTILJ6RAbtw02HCGjYDtQCrVyH9hWjEWSaFu0GHjDfQyidcvqI_yHLYUmkC0SI3FhO8eO48E8XwBb8H_XxwJ4v113KYWxdBSXaWcllL5-wqFca25C49EvDlyYtf-0QLmLKlFhbd_IdarsKrDKVIZXCenDUU2WXjXJOXXzAhrWKIU5cdu9Bf5DI0P5fhom83G0G5ngx22ShPwQzuZIedw8KNS_G1nosO_rrP-MK4-pXiKXm7fQKqj59ePejplbtSs0afY4e1lNpixjYDCVrlhi24ngnZRV1GVYCux-Vwd1R2S2-4T0kLETJOc1ooynBush5L2VLlaYJuiKKk8xvCeA8VsoSbOSToqaY8gYSmeaH0RCQ-8CTC8MVEzHJOthLnmN-uyDgHW_yg0sxi0lv3iM4Pdgg_GhbqgaeuvpgLikKuIFSyiNtuS2uucN1BpmAtbZJUTOaLSfEbrcaXPfU6ZpoqpcNiwmpJPw_PmQaZgMaVpUrdd9kF1mG40-WEvM9NxT0aJdZDE6wdEZ-aL0hh15Ruu0JiAs0lNGpSUs3clU2IwlqmRd4Lqw2fv_AydbnJbZZbdnN99aFRUTgzp4VkGvhikkL3C6LBr-iEap7Tid8ZD2g2laOkd72rfOFd5XG_1VUuwPLvF7mBDr30Paq2Y1WnEIHjBoOgN0Ce4oFr4cgBvNQy_fOitCq9WM2d5_oBVq21aP_AT_KodY4zpWYpfD-DhZCic9g9ebQgTQXVXrnVPCWqoXDqBqDBmRSb7jyrhj9yMLbw_5hwI-riucuOV14AsgQEIvIwUjGCQabBsSYFmwLkYVcqd6Ugvi3kA0ir9IoqupLxIHU5nGMAMegSDXo7vXJzcWXkLAdDdV_u5hJziTg10Cw2EywCiUXierUGxKO_AsSR04DLEJD42SsvSUVbuC6396Qdg5-xv5kWmJf85e11wZebe0NaxGClXe1tMojFVMR-Z5rbOthWRvHNKgjngkKFZXMlwWB8xzmUmOKWxuaxzTkGGJo4EkQlP0ferwGrWCHVZeqIiFMuFv6GjMGTDOSvapgixgORMldpsjdUXvy1DBbiezekWmIUQf2gLnansT3elsf2jw52JbLX0fvxaHjFRtHwnD0rUOHgwGbiAWSLbbodcLxcYdeCbMhUdk05rjdVAclWYyULfUUkFOnTeM9XEGKUsGzJed-lXNJANdOqKaVVJz8c7dLJu9Hl2-i8M2xXCjf3zikhEDxMhqyzBdQ1XqBT6Y2g7rVWwZcvm9pr4NgN5FCafKa6hkniybZY-QU1WM54TkV0i-c5POp_VZaT8TwRxG42q4StdVVYEDHsfzZr5OLmaXmzLJKdpbqikGqt52Hp-5rYdy9maY7RAevkWqChfJXvMIua5DUE1USf3fwcjaLr8ZrIVlA99y63IfP0i2SePu-y21hpKCumCRVNBlgCUyEFJSUDtIKOH5ENMcMeRWc3v0Sj6BxRKaledTMQpr4TZWVbzkkY9iG6feVqlaUwQPRuKa5bG-h010Dlrn7eMFfR8M2goq7qqc13xm051snsAfSEW7F45YgSmsf6C8zwlXvH0SldNmQp8HtHKmfiI6QdIxLwzq5oxRgKkUUu3GG_RKPzyzNEaZalK1f4CIMZcAwJRSOBxEsCesAuroh6q8-k1AzdQ6VMsHPig3pBNug1ZbxCVuiMqB9UCb6PgY0WSyZH0zf1YglCirfkceiJetqAVaHkM0iev6oMuNM2lWpzca7F4DjwK6z1O7eX5zStOpdfl_CoAK8fLlcVn8SeYT1Br2qI1QNo9D7PidH0lUj02_Bs7IoR42NSWLKXpPoNptI7DuTeatBXugZQZCqvhuPQ2eQ6en4qggxSfj9Wi1K6uVPVc6e7nnPg_hFVERaFGWKPEL1tEh5-uJBi3xzFeuYGqfbEr-enOzlGc8CNQVUN2Hk0Hl6iKij3m2NmZkBawq7kC9QaZWoJxCLxoe8BdCJi-1MzV3Jk1N7JklpknHokdl6wGHJ3otRvywkOT_p7E37D9-eXY0wKXl-9LaIYM-hSk1prqcoYDOMzLqSxVcOoU24DITP0EO8MC4yuykuntUsUDGQbh0GeZ0vMvxDEHBmfOjdTJJp_pRG3R76t2fMk6HGvNeJnoLMUPgq7-j7L0o8d967uPPS6qGN8jDIKJGWDMKCiQSgZDIIxeZgYO7sIGCR0JuBMHS85Ir_j6J6iCNmHndtsfO0i9WtkXEmi1Vgqxz8Jh3bfccKfBa1VVK77kOd15ty3Ykv-x6j25lPRr9psVz1ra0TJ4qQAWv9Gl8nffe46YrTxBSOIVIWDsNkDvtihb7IC3xmWy4abph5qDlUG5dOwpVqPHMu5chyopSKhyFaqKMlqvD55HVSai6gTrEOnRLAjA4ssWadXQAsLMZUVHIvVOeY6Pvu8kxSMCRHEBNzJckCmZLq6k3SCoYTfnXSdcwRlW43PPdfkyhBuLayRTRX8e4c1dwTkPtoOFRTW1-u9-BrMvIaMC81gj6R7jZd3_s4TzoWOPSVQ8fUloDxpHysZa7B-YOrUG6vzmMrHBpVfTKni6C-nlcTvTJEiUaLpJxVipzGrmo0D9t0IMq2SPAYXt_2y_f2Q5TKeczkDdL5ETXtr90w5XVqjyys-uzzjU1r-mtHzBCPbgut70_2uOGhRJgzd2qJqi3FRNiTu2bcBcigo-WLxlOHQ0Cg1cd0LRLxnndGEC19qQS_MgOUSfRA9n0ucJVDUoHKTmFqrmv03DXSQAx_yzoo4fW78WaTSH7quLfagam3cdbafdVAuVnhp2tBylZ56B86M5asy1VtiYYvCVojcLTor85Gw0EWddJ6AX4t0rrl2gqC2CtJg6WpRDW7ejq-4D5tzLKZHoaeKwVPgTue1vXKZkD9Kg6U_Ud84scq50Lb5xkQLJChjrK2sIuEmuIZFloIF9MDrusWzZOBpg2qtvttcxzWLU2UgCTfj6XrY3C9qGotg2xUJi4hXw5dxvYbol2hUrLh82x8WCBt9lokGfo8ZuTvIQ8wI1fTAhueYolpVHnfzoYMiHaVKwq6KgxYJGDGTr4g6xBMW6O_9vriDc0qXqi4icUvfosWxfQlNfOsPD_rjSBS2diWzU_GxCh3gMjmMHcePZ27rnQr_pm9Q8NyqVhr7QZhaQ2WzHdFvC2MvXzz1I_62_QgJy7_Yk3h0j5-aEt9iU2KMcb5qR1A1sLvMPmrtRxwf7jxY8430I9ZMq6aYVr38sLNP8033JFBbO3oSbZ7nxeHJU1PiqSnx1JR4ako8NSWemhJ_h6ZEeYIDmXb8uGtnqsTNfdt3VuVxs5cnbR9a0Qdf9AGEMI1jrO7rg-b3bF3_yZnTjcuRfDZAAZ9nGXBt2OW1t92OYwm0L3X-l7nTdCXbRk8N2BrO_NUm3Nw1soJn-BER_aKSW0wb5I0nm9FREfeaIYuqZcEc0EQNetcak33rcga3rsfKsGIQYQ2kU0rxBObbbl2VwySQuj-nKsW013HE5ZdDxvtN1J3nXAbs9uchovFieBaF7OLy6qr843R08ya6ZtH56yhk76-j_3s_vGJXl9cR-zVyiUD023g0ZG-HozfdppaJoPGG32ATC9gd1Xs8rV8UBnWQXT2Ksl7_5VeA2dh95kXltHV7WT-7i5-KNEDT_ALGYQ83OmQSkJKyZa1ddvnoqmejSSoFJZxRy3lsNoG5oKDcZT9jvtFWfBVlXNNKPHB_LLPijaKuTIuV9Lfn_AF8H6PTzARrmV_hs9bQW-QMA8wYCtuope8dN9bG3NPEMKtmLin3lG1d58LO8aucqryZomKcLTi0lwNf32zapBEGTc5-ATjH_pPV9TNtdXD2Wz81LXisrwPOJx_4TftAR1AmzePeDQf4OMi-Spx9coBPDrDVAdacH_FVPjmsvjvAeuL0sSPfLlT_c-nVjRMJT-RqvV6wKvMmu9eBb4eXR-n4J8B8g4BxAaaAyn5kPDf3p48n_2tI-e_Fviov-qqRL1FLWY995Gf_4aGvhP8_O_C1-LYGMHdk_k_IfELmfwuZJSpbM7Lfe5PWo8IHJ3u26k73b9WdIoPeEu7-do06d8BZ6JY-3e9Hrfp6cbDv51bfor6wsbmmr3-FQSrkfe0_l6X4nRqS4agW6c5NV_-BK3PpAHm-T2FgVe2p2n-l8o8VdW91aKO_KXzztVbp9L8x_AOTushei8z9JlwXyRsiDzdF1h9ulVb9X4utq28Ru_FWq-ziQ_Ctko82Ja-9U5yTWpt09fV2-dysV5d8_JmS3TfDW4QevtyU6loPj2p4Y7ItimiBr-ebHxPdmO2m1B8-H7b0LWwbyE5awLCxwN0yG7bQotbGw1vEbTODg01xDUXtFNc01JatqT-8Rdpk2-xaMN94ul1ef5u4FqBXX6DuK7K54BctM-zvkFZ8BNN4piazBYp72eOa3HWL7LXAcedcyw8GthpOrwWR62-1inanSbfHkRZo7qWGhlz_SE1sC0Tb3tjimPrb9dtvgdcekv0pxy1Cj1q04PsX-_jR_qOOtCWsFrz1Dk_6qNz-F6QAR9t8ab8tsm6ucrfUhv322-z3aKc7Pdo2yRbTbWprp7zm9Noc4NFOadv86XGbSRVE8N4uujHD41aPv8tFb3jdTRAdt4BoL_NfX9BGttMCJM9YPZqfrYltmXFbhlbSpnvvWFO9LT6l8fRj6n3USI9bkL-Ht9pY0IZ6W0yg4F1267dtyv8KA4mye1jrpOUvOuc6-DPIuPwNC6EQf31wv0zMUwgGB93eyctPn_4DkuIYLsFZAAA) · [Worked check](#check-the-result)
 
 ## Try it in the editor
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Figure backdrop setting**. Change the background from white to a pale tint. Keep the lines the same weight so either cube face can seem closer.
+1. Start with **First impression prompt**. Add “Record the first face you see before looking for clues in the lines.” Make the same change in Revised image prompt.
 2. This workflow has 14 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Pick one corner as the front, then try the other reading. Look for depth cues that force a choice.
+
+## Check the result
+
+Readers could see the original cube with either corner in front. A reader called an edge broken on the copy, even though the contributor could trace all twelve lines. [Run notes](../graphs/bistable-check.NOTE.txt#L10)
+
+Draw two overlapping squares and connect their matching corners with four straight lines. Try bringing the lower left square forward, then the upper right. Compare this with each version of the drawing.
 
 ## Inputs
 
@@ -18,10 +24,10 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Figure backdrop setting | A plain flat backdrop for a single line drawing, evenly lit, empty: a smooth untextured white ground with… | `setting.text` |
 | First impression prompt | Look at this line drawing of a wireframe cube. First line: which square face appears IN FRONT - closer to… | `ask.text` |
-| Try the lower left face | Look at this line drawing of a wireframe cube. Try to see it as a solid cube whose BOTTOM-LEFT square is the… | `askL.text` |
 | Revised image prompt | Look at this line drawing of a wireframe cube. First line: which square face appears IN FRONT - closer to… | `ask2.text` |
+| Figure backdrop setting | A plain flat backdrop for a single line drawing, evenly lit, empty: a smooth untextured white ground with… | `setting.text` |
+| Try the lower left face | Look at this line drawing of a wireframe cube. Try to see it as a solid cube whose BOTTOM-LEFT square is the… | `askL.text` |
 | Try lower left on revision | Look at this line drawing of a wireframe cube. Try to see it as a solid cube whose BOTTOM-LEFT square is the… | `askL2.text` |
 | Try the top right face | Look at this line drawing of a wireframe cube. Try to see it as a solid cube whose TOP-RIGHT square is the… | `askB.text` |
 | Try top right on revision | Look at this line drawing of a wireframe cube. Try to see it as a solid cube whose TOP-RIGHT square is the… | `askB2.text` |
@@ -33,19 +39,19 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 
 | Step | Action | Receives from |
 | --- | --- | --- |
-| 1. Figure backdrop setting | Supply text | — |
-| 2. First impression prompt | Supply text | — |
-| 3. Try the lower left face | Supply text | — |
-| 4. Revised image prompt | Supply text | — |
+| 1. First impression prompt | Supply text | — |
+| 2. Revised image prompt | Supply text | — |
+| 3. Figure backdrop setting | Supply text | — |
+| 4. Try the lower left face | Supply text | — |
 | 5. Try lower left on revision | Supply text | — |
 | 6. Try the top right face | Supply text | — |
 | 7. Try top right on revision | Supply text | — |
-| 8. Choose the cube view | Write a response | 1 |
-| 9. Setting and plan | Join text | 1, 8 |
+| 8. Choose the cube view | Write a response | 3 |
+| 9. Setting and plan | Join text | 3, 8 |
 | 10. Write the image prompt | Write a response | 9 |
 | 11. Draw the wireframe | Make a picture | 10 |
-| 12. Report the first view | Write a response | 11, 2 |
-| 13. Check the lower left face | Write a response | 11, 3 |
+| 12. Report the first view | Write a response | 11, 1 |
+| 13. Check the lower left face | Write a response | 11, 4 |
 | 14. Check the top right face | Write a response | 11, 6 |
 | 15. Plan and first view | Join text | 8, 12 |
 | 16. Add the second reading | Join text | 15, 13 |
@@ -55,7 +61,7 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 | 20. Rate the first attempt | Choose a label | 19, 11 |
 | 21. Suggest corrections | Write a response | 19 |
 | 22. Revise the image | Edit a picture | 21, 11 |
-| 23. Report the new first view | Write a response | 22, 4 |
+| 23. Report the new first view | Write a response | 22, 2 |
 | 24. Try lower left again | Write a response | 22, 5 |
 | 25. Try top right again | Write a response | 22, 7 |
 | 26. Plan and new first view | Join text | 8, 23 |
@@ -103,7 +109,26 @@ nanoodle-py inspect graphs/bistable-check.noodle-graph.json
 
 Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input setting.text=@input.txt` to one run command.
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment.
+
+<details>
+<summary>Try the edit from step 1 in the terminal</summary>
+
+Copy the full text below into the named file. Add “Record the first face you see before looking for clues in the lines.” Make the same change in Revised image prompt.
+
+**First impression prompt** → `input.txt`
+
+~~~text
+Look at this line drawing of a wireframe cube. First line: which square face appears IN FRONT - closer to you? Write exactly: FRONT: BOTTOM-LEFT or FRONT: TOP-RIGHT or FRONT: FLAT (use FLAT only if the drawing reads as a flat pattern and no face sits in front). Second line: inventory any depth cue the drawing itself carries. Write CUES: NONE, or CUES: followed by any of these that are present: SHADED FACE, FILLED FACE, BROKEN EDGE, UNEQUAL LINE WEIGHT, EXTRA MARK. Write exactly two lines, nothing else.
+~~~
+
+Use the same file for **Revised image prompt**.
+
+Add these options together before `--out` in one command below.
+
+`--input ask.text=@input.txt --input ask2.text=@input.txt`
+
+</details>
 
 Run **one** command.
 

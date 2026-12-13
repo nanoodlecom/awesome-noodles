@@ -2,15 +2,21 @@
 
 Print color names in conflicting inks and ask readers to report each independently.
 
-[Open in Nanoodle](https://nanoodle.com/#library=stroop-check) · [Graph JSON](../graphs/stroop-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1cXXPbOLL9Kyi-JK6iFEv-SJZJpcqxNYnveCSXLO9sar0PEAlJGFMABwAta6fy3291AyBBibI8k9ndu7f8FEkGmo3-wukDML9FD1HSiyMhM6aj5O-_RTyLkijtRXFk1gWDz3K5ZMJEcfQYJceHcbSOkuO3h3E04yzPdJT8Fhn2aKIkumEFVdQwspIq02Sm5JJwcU9SmUul78SduFZcGPudCLpkmnBBUilmOU8NF3MYrgkVGaH6nihGM6Y0MZIoVkhlCKPpgnCRsYKJjAmTr7sg9sZQZciKmwW5ltowRaY0vc-ULIhmBgR3ybl8YIqYBSNU6BVT-BTQAX8DNbkgUmVMdcn5gqX3ZCZh0JrA6ohZUGNHLumckSXXumB5zrJu9C2OVlFy1D-MI5AHhkB9Fkyx6FvsTOoUqe2KRguN-u60zahnpMgpF2SWU1MvC3Uj-teSKkYKsCrLSIFrjwl7YCJfk5ybmLBlYdYJjF1KaRakFCC3VCwjcjbrrBbcMDJXshSZNaCSconipWAkZcKoSnKXDCWR019YanRMhCTSLMCm7NFUVjisrbDDFbVJMq5YaqSqbZLnS2eSUxdoxw2bLGXG8iiJ_tmh_M08X3ZOukedWU71IoojvdaGLaMk-ipLAnah5MYoKQviH9QlkwUjN4PJ5HL4maxlSRRLGX9ghEPUWWPVCmdMp4oXhksByzUwxLofYwd-IDplgkGELqlJFwnhxgW2kM5qRApSlKqQmsVkylJaahtzBQW3KbLieW59iD-nC6mZ8JPpzDC1oirTXXIhyXA0IUatqwcSSpZMlH60kSjCWTommZ2h2KyEp6PaDPIA0svGUMZnM6aYMISLojRdcs3Te8IeaWryNQZB-ICZYixfkw4mhpzh08xCMWtBkkoFloY18JThsIyksliDXWRpCNV2jVRlMSScf47_EZRaQqCzXK4wtydfBuR6dDMZjMnrGX9kOARCXK2tZhCi64MEVcUk2UwHSvqd6bpzROaKQ9QTzR9JTtWckanMMyxHpXJFSwpCXcZt5kdMzEoSJVfarlwxFpM5E0zJUhNd0BRtLiQx3OQMP02xomCKBBmzpOped8k5y3ONkSrK5ZRBovXAhadgGSh-UBFRQIJ_KDo5m5mY9PHzkmcZPOUIvyk-X5iYHJOpNEYu3cgT_9UPPvU_4PguuRS2pqYsz8loOEArgC-9EbnAn30ZLxXOAXfNwGiXw_PR8PP4djCcoAxdVVNnVa6DCMMdAV1t_wgf8YGYMpVkMHMgVgqjZL5TfCOE2uUOMFrwF1oUjCrwc8re22Thj8734Inx4CImn65uBzH5PB4MhjH5Ori6Gv0ck-vb8fXVICaj8dnwM1iEaLlkbsuASP1pMLxN7kSvS24uPw_Prsjn8eUF6ZDzwdUV6SX2-ePBRWhbeBKu5zUXqRRzVTJhDrp2Tt_NQUXCWSBk16QjNwklB3PsMnZOO3bT3LBgon36rnknbp61TjjP_YITq2nem376qZvujBpGnTdz-_Q70e-SL2fjT6PbcauhN9f_9DL6O5cfLuMJc2-vP1zAEwbfXvlT3j1pD6Nqyl5Db8VSYJdWMx91yWh8_uVsfNFq5i15e-zV32mvJ1PhaKe1nvbrcbu99iTDyY4YqlXca-ftQAqf2WrpO3EOVv5hNP7pbEI6dt8MEAFudLiL-pLHoV5yTfSCFiwmM57nsGXYzTHnAvcgs8Dfcs2SO2F30oR8CEuUVM1Mkqrh8o93Av5JSL_a_I5sNY6DjauzvWvdCR8qP4_GF-QDGOYjeUMuhz-SD7ZUw9cP4SYiVV36PzoB_e8VcPS9Ao6_V8DJ9wo4_Q4Bn8ej2-FFsglrNiA8zEJgEsXRkj5O5D0TOkr-AoheMaql4GI-mM2kgrYklysH-fvvash_vpBS-_4PsB_0cwDN-T8ZAniP0Xsnh9-qPuCXw7oD-EVyYVuAd64FOG32mpoVURJh1zcZj0bXBJPmNQJqi1E7hBuN27oL0grhvNIOBFjNHFywuHi14G6UBQJbKarfo1zMPRQDcb4stYGgTxdhc0jvmTpI7oS3UNAU3Vhojo8sciqCBtGsc65NSzPUQwHf3w05-0wVZzOyUhxbuq9BF0Tr3sc3SdiLk8DUXTIpFeI0aO6NRHhYKLksjOuYvRVAO9s3YxXUW2A_aCzHZc50cic6ZOhbcteU1pgR2oPXGzF84BQE4B82vr7wdtyacynvuyD-imtDaJ7X8bFVtqCWuaChOqnBJFAVtOCG5iRnxjCl47C-Q3C4VYVo-QZoAleSUYydS6Zr_wmgKHmNXc0jXRY5I-POoHNxQLRs9IkpFdBzzqma5oxwg-u5MUC4wLCcrmFvQAPZvaHgKXT6rv3lUsBqNluYsBPCvG3raQL1Z2WO0jXPGK5ZroRtH6hitN5wgG7JaVEA-QKK_iDVlGdWUrAlNdullFbdtttaLNHAHo2iXj0hSS7nUgcNFn7UC5rhyhQ5uiBsNqt4CohqF06OvrBMQBP6gxFHw6uvltDAWMRe-ZXral9hbIugMLA8Twif1eGp6VrXAYOoTLcBiBgH2UTEEpKxJQRyc6og07xkdbD5_KE-0Lp3YlSaojRO7yBYbEbi6gvF6HKas-53FPafoVoEJc6K31vZUZu6ouFcV9NOXU3Dp2zXtCUz9M2y1KyDk96ATzpGdrwIeG6URL0EmMoHqjjFAIefWtS_rtgVdHdQdEv1wNatFFT_0FfdVgXnUs5z9mbOllzwzlH33VOVd5pzYdPLkZq27moWlOWaWaJEsV9Lpo2vzsh9SuFKp41YF1Wxzb3pGv9txAiMdYIcrYK_La1UywMBs8ulcNUKsgV_npdMA5-DGgNP5moPKN-gkTKgT5Afpmq9EWDHvyfAxoxmG0vcG105b9stK7-96_9ZjoN6_v1-c-SEY81cViMJ5vGJrUq4-FdkySjYTTtNjKIFFhsaUBtIuVkMgxst18j3sQeeMdhV6BS2BKjSXNx3yf-U2ZwFhE9RKmDzpla_gs_BkaAgzHAKhtHiVlQHIYSTZvkD088NitM_HhTPw5I92gYm-8eHz0OTCLLHg7ML8tp733reLZ5tRmkzAd8jAYxm0HRl-SXLQeP-AEbSlGfVLmkd5LJvB2S8zqmwELVZu37pta707fHzVgoNxDMXWuMZvVlvSgFTuNBGlYgxgMDkcyEVIyt_ZmKDRdP10-bZsf6zLHOsdiqdlo1jhBROa1hbCT86fPdnHiPQMuN4itDEzI0-ZLPtwDMV6oEhRFdcfwUX2MLR6N3CVs7Q-UFcFaIgOjeoy03neWBs59W-9tMClzYOATbExGS1kGQFuwkAxNq3ZrtQHXTJTer_BjgzXVAhWK6JdgeD-bpLzvLcV0If01AtCqq4lsJWO9tj4eEcnnIwCDsKWEBoJjQ3_IEhYXLBZlxwC20BsKF9vlxOAtQOC3JHHRi57NeS5vUphHMKwj2wUjXZ1_yn514Of8Sp52fXk9vxIPEjw2qMqPGeLOA4bgWHgk35oVDbowZ6WYc5p9iDS1bDxFfaGx8zEKvlzEs_6JIzBNTQAvA6RDoWuQNKRJ-nDPsmE1tlKwTJlIJYP7cSQCthK4JM0xJPtbbIfzTFT5c31-PL4WSPLdD79oleydcNuzjPE8G45Shqq8MYIQOev1OZVNojBL83a2hmSi5gm1spCb2MVKQU8AQ6zdmB9d5oOBmPrpJGItoN-aw6fyio1kxbE_AZ-TSafMF9smYU7DaLEbzgRmOEOnw--NvZ-cRCdM2QmtNxRd9VLUyDqgP33yTkg_gITj29E5fDHxvfndb1b31gEDEO4TfYgmnHp15mfVE1VVKR4Wg4-HgnvL9-z5y_DsYXl-eThHyAUzc5S8jN4PpsfDYZAEEcdItgF_u1SgFPp6BB3_vMgXmulOW5HSgkHLNb7iAm09LgER-wVFBkXNDo91XAoYxwSDC7Ifo9-Xw2_nS1NR41hpN9pj_eicmCCfwzeCshF4PJ2eWVW7FeAA7STBjMH0GXltNZ2-nOcJZWogbrJ8a0y9KPTUxk-Z1nc2xYLJndWTDWgUbai4v6bWDh6Pjd88DC2e3F5QSQwuern_w-SDRU-6wq9zWI0ITOKay17ow7Hi0Biotb2LXYVznvWDSfy97alTswwg9cZBYsowoPnK1qgID61svPWMoz14YeYZOwRh-0IYSCqSJnj9ys3xRF_tixc1XnodcFg8IwRCBAe0ZxhOifSxEl0QQRtSVg9EKWeUambNchddJ-SB2eTDs8EZAJIZ0WHIlWJqda87nQALk6Dd5CCnt463BK4w_V3t04de3YaGte-cBmBW1rKxmzNDJGhd4bEYlvZJzbAWfshNiIZUTQh-0YHqKa1YIDTQZwBZKzBbAgGvXFTnvJvoTCydD9M7beA0tR-kityqmdT1NT0tzvPnBKZClykIPFhU49SzrFRp0b17kDXdXp-RiCNkoWnuPYQlbZnWimT3Yn8C6VTxz4wRZByx9md8JeYLEB2NZ8eWJxxhVwpsawDcqnjvbeUVBqGFaHNjjuk-3t2z-Dx1asoFwRtheUNzhsW8kcTKqM7GhoT21XYe347VSKVDHD7DPxrkzd8DRYb69NTWhfzmqJr3QQH7CvWFw0HMRwrlfUR3sJeTVmhZJZmTILEtyi3d-h8YIgmDMorRqQctUMxO47EM_I3uLX8NKEcHuybeHwz5Y97r7yV5sqJBIgQLC-izIEh9reivKa4U8JGQ7-OhhXhqrQnd0Tu7VFwJXNTRoBP1a5OmqrdhPyopAawX47ud3k0F8FF2FsxtqWyDKtSaWgY06p8WkdEDMbkNOZr3EiEZN7xgpE4CEW9MYnQMQYntK8Sy4sx2tNb-soLk4buiYFf2R5ZyZVBz_Zhhfs4Y8eqh-AyUFyGu3siGNXHKeM-Kioboh5veqKFTJ4fr59Tj3fVvd610gxVEGJjMG20kI9t-TG9zCCN-V8DhXRse9Y-fahnBl_rOsOs7s-3Cbs938X2exmOo6Zlka2klMPXAec-Dap3G-92Nh_YZX_vayyQkd5-uwZpPKTfnthlf9fsMo-KJ5HKh-3ksonh_3_flJZsNUWsXzcutqjZ17I-K8ilmH5e4jltnJw8vbPuZLxwiy_MMsvzPILs_zCLL8wy_95Zhlfe7Nl4YFrYHb2ISOq79veaKtu97w9bnun7UrKe4JbeEVsdMnYwsCqnUTDduHemN3vXP154t7e63_JSzIH9qpkXRI8M4EcRkzce4Bhj6QXciXiysWk8K0-96_OqGVi74uLhHyAfPzYJTd03Q7husCYuJLHdVBjnGZe0O0QduKzT1cD_zpe_zikyIHG48tCMQ2-9Xe4Ql9ePenM3uHJH_ZmiAo6m-_q-K4lBP7Be41cdMnl5-FoPGhBfp5HDncsjbxU1aD8Hwih6kVTzcU8b3ZtW9TT8yPnfHQ1uh1_7JJbzSpUrSvx2M0lz36nqesuPG7Eu31Pkmbv3R82W8-17V2DKH1ltyv0A1Zxq1a8Ea-jyZfBuC1Ub-B9hsozLXHab32N1rM8vcPWN2lfqs5_oOqMfZ8dXhttlJynffn2peS8lJx_Q8nxcYqvUlVx-o84ypEhqv5nhBwu3cEJAESjsMe_9av9hYVXGKXf4sjIYFTwtrsb5p9Sc4_9beHb01ql4zs0bsA0FNlrkfk8hUORtCHyaFtkOLhVWv16y87Vt4jdmtUq218z3yn5eFvyxhxP4W8oXV8Pr8bNe6Hkkz8o2d5d3iH06C_bUi3SftLCW8q2GKIlfB3ue0p0Q9ttqW__eNjidd22IHvXEgxbC9wvs5ELLWZtDN4hblcaHG6Laxhqr7hmora4JhzcKq2--7rTOb2W4N8rF68LtS66JeC3lNgrsrnw0xYF-3uk-Ts9jTGBzJaQfFZebsjdzMxeS1ju1bW6ELHbRy2RuTmrVbQ98Ny9n7SE6LPM0JDrhgRiW0K1bcaOAtXfbd9-S3g9Q7I7tNsh9LjFCq6JeE497T9ZUFu2V49q91TUJ-X2vwMKHO-qqf22HXZ7lfulNvK335a_x3vL6vEuJVtSt2mtvfKa6rXVv-Pn1dU2F_0jjgRI7gErklef8Mph8ltUUPE3OGaK4dNX-0mnNGdRctjt9759-18PPmo6c0sAAA) · [Original notes and limitations](../graphs/stroop-check.NOTE.txt)
+[Open in Nanoodle](https://nanoodle.com/#library=stroop-check) · [Graph JSON](../graphs/stroop-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1cbW_bOLb-K4S-tAFkN3Ze2lWLAmniaXMnYweOs7PFZj_QEm1zIpMakorjHfS_X5xDUqJsOc5MZ3fvXuRTbYc8Is_rcx5S_S16iJJeHAmZMR0lf_8t4lmURGkviiOzLhh8lsslEyaKo8coOT6Mo3WUHL89jKMZZ3mmo-S3yLBHEyXRDSuoooaRlVSZJjMll4SLe5LKXCp9J-7EteLC2O9E0CXThAuSSjHLeWq4mMNwTajICNX3RDGaMaWJkUSxQipDGE0XhIuMFUxkTJh83QWxN4YqQ1bcLMjPUmU40UrTRpWp4VLoLjmXD0wRs2CECr1iCp8Dq8DfYKFcEKkyprrkfMHSezKTMGhNYH_ELKixI5d0zsiSa12wPGdZN_oWR6soOeofxhHIA1XgihZMsehb7JSqmYE91ppFtYVqfXfaptYzUuSUCzLLqSFTmt5nShZ2bUT_WlLFSAF6ZRkppDZMxYQ9MJGvSc5NTNiyMOsExi6lNAtSCpBbKpYROZt1VgtuGJkrWYrMqlBJuUTxUjCSMmFUJblLhpLI6S8sNTomQhJpFqBT9mgqLRzWWrjGSfWavQYqlWRcsdRIVeskz5dOJafO1Y4bOlnKjOVREv2zQ_mbeb7snHSPOrOc6kUUR3qtDVtGSfRVlgT0QsmNUVIWxD-oSyYLRm4Gk8nl8DNZy5IoljL-wAgHv7PKqhecMZ0qXoADwXYNDLHmR9-BH4hOmWDgo0tq0kVCuHGuLaTTGpGCFKUqpGYxmbKUltr6XEHBbIqseJ5bG-LP6UJqJvxkOjNMrajKdJdcSDIcTYhR6-qBhJIlE6UfbSSKcJqOSWZnKDYr4em4bAZxAAFmfSjjsxlTTBjCRVGaLrnm6T1hjzQ1-RqdIHzATDGWr0kHA0PO8GlmoZjVIEmlAk3DHnjKcFhGUlmsQS-yNIRqu0eqshgCzj_H_wiLWoKjs1yuMLonXwbkenQzGYzJ6xl_ZDgEXFyt7crARdcHCS4Vg2QzHCjpd6brzhGZKw5eTzR_JDlVc0amMs8wIZXKpS0pCHURtxkfMTErSZRcabtzxVhM5kwwJUtNdEFT1LmQxHCTM_w0xYyCIRJEzJKqe0hJLM81eqool1MGgdYDE56CZnwWQwEJ_qHo5GxmYtLHz0ueZfCUI_ym-HxhYnJMptIYuXQjT_xXP_jU_4Dju-RS2Kyasjwno-EAtQC29ErkAn_2ibxUOAfMNQOlXQ7PR8PP49vBcIIydJVNnVa5DjwMawKa2v4RPuIDMWQqyaDmQKwURsl8p_iGC7XLHaC34C-0KBhVYOeUvbfBwh-d7cES48FFTD5d3Q5i8nk8GAxj8nVwdTX6OSbXt-Prq0FMRuOz4WfQCNFyyVzJAE_9aTC8Te5Er0tuLj8Pz67I5_HlBemQ88HVFekl9vnjwUWoW3gS7uc1F6kUc1UyYQ66dk7fzcGFhLNAyK5JR24SSg7m2G3snHbsprlhwUT79F3zTtw8q51wnvsFJ1bTvDX99FM33Sk19Dqv5vbpd6LfJV_Oxp9Gt-NWRW_u_-lt9HduP9zGE-re3n-4gScUvr3zp6x70u5G1ZS9it7ypUAvrWo-6pLR-PzL2fiiVc1b8vboq79TX0-GwtFObT1t1-N2fe0JhpMdPlQvca-etx0pfGarpu_EOWj5h9H4p7MJ6di6GSACLHRYRX3K45AvuSZ6QQsWkxnPcygZtjjmXGANMgv8LdcsuRO2kibkQ5iipGpGklQNk3-8E_BPQvpV8Tuy2TgOCldnu2rdCe8qP4_GF-QDKOYjeUMuhz-SDzZVw9cPYRGRqk79H52A_vcKOPpeAcffK-DkewWcfoeAz-PR7fAi2YQ1GxAeZiEwieJoSR8n8p4JHSV_AUSvGNVScDEfzGZSQVuSy5WD_P13NeQ_X0ipfQcI2A86OoDm_J8MAbzH6L2Tw29VH_DLYd0B_CK5sC3AO9cCnDa7Tc2KKImw75uMR6NrgkHzGgG1xagdwo3Gsu6ctEI4r7QDAXZlDi5YXLxacDfKAoGtENXvUS7GHooBP1-W2oDTp4uwOaT3TB0kd8JrKGiKbiw0x0cWORVBg2jWOdempRnqoYDv74acfqaKsxlZKY4t3degC6J17-ObJOzGSaDqLpmUCnEatPdGIjwslFwWxnXMXguwOts3YxbUW2A_aCzHZc50cic6ZOhbcteU1pgR2oPXGz584BYIwD9sfH3i7bg951Led0H8FdeG0Dyv_WMrbUEuc05DdVKDSSAraMENzUnOjGFKx2F-B-dwuwrR8g3QBC4loxg7l0zX_hNAUfIau5pHuixyRsadQefigGjZ6BNTKqDnnFM1zRnhBvdzY4BygWE5XUNtQAXZ2lDwFDp91_4CDZJstzBhJ4Rx29bTBMuflTlK1zxjuGe5ErZ9oIrRuuAA3ZLTouBijgv9Qaopz6ykoCQ126WUVt22Ky2WaGCPRlG_PCFJLudSBw0WftQLmuHOFDm6IGw2q3gK8GrnTo6-sExAE_qDEkfDq6-W0EBfxF75letqX6FviyAxsDxPCJ_V7qnpWtcOg6hMtwGIGAfZQMQUkrElOHJzqiDTvGS1s_n4od7RundiVJqiNG7dgbPYiMTdF4rR5TRn3e9I7D9DtghSnBW_N7PjauqMhnNdTjt1OQ2fsp3TlszQN8tSsw5OegM26RjZ8SLguVES9RLgKh-o4hQdHH5qWf51xa6guYOkW6oHtm6loPqHPuu2LnAu5Txnb-ZsyQXvHHXfPZV5pzkXNrwcrWnzrmZBWq6ZJUoU-7Vk2vjsjOynFC51Wo91XhXb2Juu8d-Gj8BYJ8jRKvjb0kq1PBBwu1wKl60gWvDneck08Dm4YuDJXO6BxTdopAzoE2SIqVpvONjx73GwMaPZxhb3elfO26plZbd3_T_LcJDPv99ujpxwrJmLaiTBPD6xWQk3_4osGQW9abcSo2iByYYG1AZSbhbDYKHlGvk-9sAzBlWFTqEkQJbm4r5L_qfM5iwgfIpSAZs3tesr-BwMCQuEGW6Bobe4HdVOCO6kWf7A9HOd4vSPO8XzsGSPtoHJ_vHh89Akguzx4OyCvPbWt5Z3m2ebXtoMwPdIAKMaNF1Zfsly0FgfQEma8qyqktZALvp2QMbrnAoLUZu565de607fHj9vp9BAPHOjNZ7Rm_mmFDAlOGoBApPPhVSMrPyZiXUWTddPq2fH_s-yzLHaqRTV8U6thxROa1hbCj86fPdnHiPQMuN4itDEzI0-ZLPtwDMV6oEheFdcfwUT2MTR6N3CVs7Q-UFcJaLAOzeoy03jeWBs59W29tMCkzYOATbExGS1kGQF1QQAYm1bs52oDrrkJvV_A5yZLqgQLNdEu6PBfN0lZ3nuM6H3acgWBVVcS2Gzne2x8HAOTzkYuB0FLCA0E5ob_sCQMLlgMy64hbYA2FA_Xy4nAWqHDbmjDvRc9mtJ8_oUwhkF4R5oqZrsc_7Tcy-HP-LU87Prye14kPiRYTZG1HhPFnAct4JDwab8UKjtUYN1WYM5o9iDS1bDxFfaKx8jELPlzEs_6JIzBNTQAvDaRToWuQNKRJunDPsmE9vFVgiSKQW-fm4lwKqEzQgyTUs81doi_1EVP13eXI8vh5M9ukDr2yf6Rb5u6MVZngjGLUdRax3GCBnw_J1KpdIeIfjarKGZKbmAMrdSEnoZqUgp4Al0mrMDa73RcDIeXSWNQLQF-aw6fyio1kxbFfAZ-TSafME6WTMKtsyiBy-40eihDp8P_nZ2PrEQXTOk5nRc0XdVC9Og6sD8Nwn5ID6CUU_vxOXwx8Z3t-r6tz4wiOiH8BuUYNrxoZdZW1RNlVRkOBoOPt4Jb6_fM-evg_HF5fkkIR_g1E3OEnIzuD4bn00GQBAH3SLoxX6tQsDTKajQ9z5yYJ5LZXluBwoJx-yWO4jJtDR4xAcsFSQZ5zT6feVwKCMcEsxuiH5PPp-NP11tjccVw8k-0x_vxGTBBP4ZrJWQi8Hk7PLK7VgvAAdpJgzGj6BLy-ms7XSnOEsrUYP5E33aRenHJiay_M6zOTZMlsxWFvR1oJH24qJ-G1g4On73PLBwdntxOQGk8PnqJ18HiYZsn1XpvgYRmtA5hb3WnXHHoyVAcXELuxb7LOcNi-pz0VubcgdG-IGLzIJlXMIDZ6saIOB66-1nLOWZa0OPsElYow3aEELBVJGzR27Wb4oif-zYuarz0OuCQmEYIhCgPaM4QvTPpYiSaIKI2hIweiHLPCNTtuuQOmk_pA5Pph2eCMiEkE4LjkQrlVOt-VxogFydBm8hhT28dTil8YeqdjdOXTvW25pXPrBZQd3aTMYsjYxeofd6ROIbGWd2wBk7ITZiGRH0YTuGh6hmteBAkwFcgeBsASyIRn2y016yT6FwMnT_jNJ7YClK76lVOrXzaWpKmvvqA6dEliIHOZhc6NSzpFNs1LlxnTvQVZ2e9yFoo2ThOY4tZJXdiWb4ZHcCb1P5wIEfbBK0_GF2J-wFFuuAbc2XJxZnXAFnagzboHxqb-8dBamGYXZog-M-2N6-_TN4bMUKyhVhe0F5g8O2mczBpErJjob21Hbl1o7fTqVIFTPMPhPvytQNT4P19qupCe3LWS3xlQ78A-qKxUXDQQznekV9tJeQV2NWKJmVKbMgwW3a_R0aL3CCOYPUqgEpV81A7L4D8YzsLX4NL00IV5NtC4d_tuxx95W_2lQhkQABgvadlyE41PZWlF8Z_pSQ4eCvg3GlqArd2ZrYrTUCpmwWaQT8mOVqr63aTYiLQmoE--3kdpNDfxVchLERa1siy7Qm1QIdc0qND-uAmNmAnE59jROJmNwzViACD7GgVz4BIsbwlOZdcmE5Xqt6m0dxc9rQNSn4I8s7M6k6-Mk2vKAPf_RQ_QBMDpLTqGdHHLvkOGXEe0V1Q8yvq85YIYPn59vn1PNtdq-rRoquCovIGJSVFuq5JTa-hxG8KedzyIiOfcfMtw_lzPhjnXeYrfpwm7Df_11ks5vpOGZaGtlKTj1wHXDi26Ryv_ViY_-FVf73ssoKDeXps2eQyk_a7YVV_n_BKnuneB6pfNxKKp8c9v_7SWXBVlvE8nHrbo-eeSHjv4pYhu3vIZbb0sHJ2z_nSsYLs_zCLL8wyy_M8guz_MIs_-eZZXztzaaFB66B2dmHjKi-b3ujrbrd8_a47Z22KynvCZbwitjokrGFgVU7iYrtwr0xW-9c_nni3t7rf8lLMgf2qmSdEjwzgRxGTNx7gGGPpBdyJeLKxKTwrT73r86oZWLvi4uEfIB4_NglN3TdDuG6wJi4lMd1kGPcyryg2yFU4rNPVwP_Ol7_OLjCtevdyCi05tWT5uwdnvxhe4a4oLP5to7vW0LoH7zZyEWXXH4ejsaDFuznmeSwZmlkpqoW5f-AE1Wvmmou5nmzb9sin57vO-ejq9Ht-GOX3GpW4Wpdicd-Lnn2W01dd-Vxw-Ptm5I0e-_-sNl8rm33GvjpK1uw0A6Yx-2y4g2PHU2-DMZtznrpXxze7an91ldpPdPTO2x9m_Yl8_wHMs84IGCeyDxPG_TtS-Z5yTz_hswzromh1gz0jzjKkTSq_ruEHO7hwaEA-KWwJ8L12_6FRVzor9_iyMhgVPACvBvm7lUHdGR_W_j2tFbp-FqNGzANRfZaZD5vwaFI2hB5tC0yHNwqrX7jZefuW8RuzWqV7W-e75R8vC15Y45n9TcWXd8Yr8bNe6Hkkz8o2V5n3iH06C_bUi34flLDW4ttUUSL-zog-JToxmq3pb79426LN3jbnOxdizNsbXC_zEYstKi1MXiHuF1hcLgtrqGoveKagdpimnBwq7T6OuxO4_RanH-vXLxB1LrpFoffWsRekc2Nn7YssL9Hmr_m0xgTyGxxyWfF5Ybczcjstbjl3rVWdyR226jFMzdntYq2Z6C760mLiz5LDQ25bkggtsVV22bsSFD93frtt7jXMyS7c7wdQo9btOB6iufk0_6TCbWlvHp8uyejPim3_x1Q4HhXTu23VdjtXe6X2ojfflv8Hu9Nq8e7FtkSuk1t7ZXXXF5b_jt-Xl5tM9E_4kiA5B7QJHn1CW8hJr9FBRV_g5OnGD59tZ90SnMWJYfdfu_bt_8FldGge4hLAAA) · [Worked check](#check-the-result)
 
 ## Try it in the editor
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Poster backdrop setting**. Try a different paper texture. Read all six words, then name the ink color of each word separately.
+1. Start with **Word reading instructions**. Add “Check the spelling in every cell, even when the word looks familiar.” Make the same change in Revised word instructions.
 2. This workflow has 12 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Cover the answer and name the ink in order. Check for any text that the image misspelled.
+
+## Check the result
+
+The first cell said BLUE in green ink. The last two cells matched their inks. The readers kept the six words and six ink colors separate in both pictures. [Run notes](../graphs/stroop-check.NOTE.txt#L10)
+
+Read just the words across the top row and then the bottom row. On a second pass, cover most of each word and record only the color of its letters.
 
 ## Inputs
 
@@ -18,11 +24,11 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
+| Word reading instructions | Look at this poster. Report ONLY the words. For each of the six cells in reading order (1 top-left, 2… | `ask.text` |
+| Revised word instructions | Look at this poster. Report ONLY the words. For each of the six cells in reading order (1 top-left, 2… | `ask2.text` |
 | Poster backdrop setting | A plain flat backdrop for a square printed poster, evenly lit, empty: a smooth untextured off-white ground… | `setting.text` |
-| First impression prompt | Look at this poster. Report ONLY the words. For each of the six cells in reading order (1 top-left, 2… | `ask.text` |
-| Shape reading prompt | Look at this poster. Report ONLY the ink colours - the colour the letters themselves are printed in. IGNORE… | `askL.text` |
-| Revised image prompt | Look at this poster. Report ONLY the words. For each of the six cells in reading order (1 top-left, 2… | `ask2.text` |
-| Revised shape prompt | Look at this poster. Report ONLY the ink colours - the colour the letters themselves are printed in. IGNORE… | `askL2.text` |
+| Ink color instructions | Look at this poster. Report ONLY the ink colours - the colour the letters themselves are printed in. IGNORE… | `askL.text` |
+| Revised ink color instructions | Look at this poster. Report ONLY the ink colours - the colour the letters themselves are printed in. IGNORE… | `askL2.text` |
 
 <details>
 <summary>How the 23 steps connect</summary>
@@ -31,17 +37,17 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 
 | Step | Action | Receives from |
 | --- | --- | --- |
-| 1. Poster backdrop setting | Supply text | — |
-| 2. First impression prompt | Supply text | — |
-| 3. Shape reading prompt | Supply text | — |
-| 4. Revised image prompt | Supply text | — |
-| 5. Revised shape prompt | Supply text | — |
-| 6. Choose words and inks | Write a response | 1 |
-| 7. Setting and plan | Join text | 1, 6 |
+| 1. Word reading instructions | Supply text | — |
+| 2. Revised word instructions | Supply text | — |
+| 3. Poster backdrop setting | Supply text | — |
+| 4. Ink color instructions | Supply text | — |
+| 5. Revised ink color instructions | Supply text | — |
+| 6. Choose words and inks | Write a response | 3 |
+| 7. Setting and plan | Join text | 3, 6 |
 | 8. Write the image prompt | Write a response | 7 |
 | 9. Print the words | Make a picture | 8 |
-| 10. Read only the words | Write a response | 9, 2 |
-| 11. Read only the inks | Write a response | 9, 3 |
+| 10. Read only the words | Write a response | 9, 1 |
+| 11. Read only the inks | Write a response | 9, 4 |
 | 12. Plan and words | Join text | 6, 10 |
 | 13. Add the second reading | Join text | 12, 11 |
 | 14. Compare with the plan | Write a response | 13 |
@@ -49,7 +55,7 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 | 16. Rate the first attempt | Choose a label | 15, 9 |
 | 17. Suggest corrections | Write a response | 15 |
 | 18. Revise the image | Edit a picture | 17, 9 |
-| 19. Read revised words | Write a response | 18, 4 |
+| 19. Read revised words | Write a response | 18, 2 |
 | 20. Read revised inks | Write a response | 18, 5 |
 | 21. Plan and new words | Join text | 6, 19 |
 | 22. Add new second reading | Join text | 21, 20 |
@@ -93,7 +99,26 @@ nanoodle-py inspect graphs/stroop-check.noodle-graph.json
 
 Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input setting.text=@input.txt` to one run command.
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment.
+
+<details>
+<summary>Try the edit from step 1 in the terminal</summary>
+
+Copy the full text below into the named file. Add “Check the spelling in every cell, even when the word looks familiar.” Make the same change in Revised word instructions.
+
+**Word reading instructions** → `input.txt`
+
+~~~text
+Look at this poster. Report ONLY the words. For each of the six cells in reading order (1 top-left, 2 top-middle, 3 top-right, 4 bottom-left, 5 bottom-middle, 6 bottom-right) write the word printed there, spelled exactly as shown, one line per cell in the form: CELL n: <WORD>. Say nothing about colours. If a cell is unreadable write CELL n: UNREADABLE.
+~~~
+
+Use the same file for **Revised word instructions**.
+
+Add these options together before `--out` in one command below.
+
+`--input ask.text=@input.txt --input ask2.text=@input.txt`
+
+</details>
 
 Run **one** command.
 

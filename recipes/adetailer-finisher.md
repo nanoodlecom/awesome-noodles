@@ -1,8 +1,8 @@
 # Retouch a portrait
 
-Find face and hand defects, guide a targeted edit and upscale the result.
+Inspect a portrait, make two rounds of edits and enlarge the chosen version.
 
-[Open in Nanoodle](https://nanoodle.com/#library=adetailer-finisher) · [Graph JSON](../graphs/adetailer-finisher.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-VYX4_bNhL_KgO-pAVkZ-3dbBLvwyFIUyC4NCmSArng2oexNJKYpUiFpGwrwX73YkjJlmxt4qQP93AvC61FDofD358Rv4iNWC0SoU1GTqz--0XITKxEuhCJ8G1N_GyqirQXidiJ1dVFIlqxenSRiFySypxYfRGedl6sxFvypklLQKiN9Ral_1P_qX-VOoMcUwLUGZT8J6OcUu8SKBqZESB4tAV5yoAy6cO4pnYpKgJfElhyjfJzDvbOo_Wwlb6E37s15vDcVDVaAmrJhcm51AVZF8dxBGNlITWqOTwvKb0FX6IPL0JezkulQBlz60DJ27iow4qgJuuMnou7RGzF6nJ5kQiNFRclJlKSJXGXdEXLTdq4Q91CVWLRrmPVrqeqxim4fW0c5NI6fwOonAk7SsAT-TIBQusSKFFaJTX__pG2pBTZNoFCoXP8G8dB3QIHB2NBmcK4Lv_l1SH_9-jTEnJjD-k7mx6Sb2plMBud-dXVKH1ZYcEjJ4L3R3OInZGn1B_Cb6STRo-rc_l4FL8yGSmxEoUxhaKHBVVSy9nl_MksV-hKkYhPYiU-mAb47PnIIqwgrmUsSA2oIeQ5y6WWrpS6gFrWxAWEn3jOs1_Io1RkwRpFP8_hpXY1R_GldHEupMo4Um0CxK8kKtUCbci2Y1jP4ZV0Ht68fvUBUqNTS54S4J2uVZ-cAwQbaUIWUtMoRusuAaMD2oAz46NOy4he6R0ok6KXRq9gi7amjM8VXVtV5K1MO5DQzltMIG9cHFBJ53i7HRcSqEj5-CpraiVT5P8GEFpbc0u6BxuCqwgtZXvAJbDFXcvz18r4tGzB3UqdQIF2rSgbIy6BTDpvbOA0WscvOozO4RcD2njodAWMBudbRQn_Uhsnea9J2KRufTgzDDVQUR5S1Dw9l7s5vLuVdcA7b6cwto3Ulg5SRajn8DIP0NiWRlF3nP3LBCzVqo11ph2mXrUreP7qxbPXPaavD5iekDHpXENMeCc_U8DsJ7FaPLq428P-40BGPxrZAf5JB_jlGPCOarESrHL98heD5VlbenHLpC7cgVxrKykfrKRUFRdahAhtZPApsz7PUD4sVDV7NL_ck8q1zlPVMWtrpSd48_pFrLzUztsm5fNh6dizK7w1NoHcmgqwJ6KSzs_hbaPIrYD3EXHdvQ0V9C7CX-pOpzOyUMgN6RvIqOIxrrGFTFElHQbSEnVBDoxWLczCtCjTDxzIjLSXvk06YS-xZjbtakvOBVTVxjHQlAnAOoKckkXpA950BmtMbwtrGp1B1TgPzmPbwwTQ8cItS88NaANrwsbLvA0xnZJVFZ6CevT5WjYy3yqpixu4JapBemg073ixvICtsZm7AdP4uonmNCw37zbhlWpLWK0VzeGPMIQHOzajzu62wdoMbHuBTzhWV961I7uhvQHv6dGLk8M2EiDp89jz4je8JV6_34430Sab9UdK2a9q5lI4FNRBjagi1fIAz9zOUfoybxTURklX8nzWjyAbjaUe2pwLC3LCG-Vs-TiC2EYlIOWoT6r35eWTgfUojHsNNhqAOSRoj-4RS2t0bkCfbg7z57rjz-LpJIEq8viwahzNAg0eDlYTK4GNNxNC0ndJAbgnRmkp5Q5l2imXF10-y8U_tEpHqdk3Yuc6JkNub4olOkBlCbMWSsyCgcWjm-VyB1zTg5myap9norGDUXsjHaIzSPvbF789e_n6_8swn3EvmCssDo54gDhXGirMCN6_efvuBU-MHM06L_TgytBosGuWuCH46aCTX9PGgwL-HJRCxxdgqUKp3ff556Gvuo-bJ-a5nDLP5dXF97vn25Ax59559tg7lxPeuXx89T_xTtunOhu5KIt9HAmWUpIbcvDH-zcxhlvByxBrwc0NVzhtrOXeyhJragYbsnzGwS9jfxT8QBPrMMeddxGW_btGxy412388wQwaR4ynqPJxXA-lwNuBm_LSZEmndDP4iItWGsyvW--B6-w74i_6gEX2T9iWUhGkaC0ba7_HB6FnYF78Kncxl7hAf8a9XnDlKEv2HYSKSYY2QrU3HU32sGZrmcO__7kxd6YaRMxh68601Bv-Mmis3p8lOce1DYk3uiN1EvmGHirj_NleO7DWe20Te1s42zWXU655ubj6qmtq1Ga2Ro0aZ9_lmFig1Afq1nLokxmlMqMug0d9BtM-WZOtFe2kbx_WtdrN4lw72yzmvCMedoj_qSHHJ80fzaVMy4H_8SmHU9DoG8stKlovc0z9LLcUbxeGn_YRz2ti1T50N8MLio4LMIv3D-fp9JB14871X_A7aVQy9EzeIptDNLy9y3UOGT2xs7zhxcLQrDg4e1oCZkN25ipjPCsE-1qUqBR1JjP0vO2u1dhvjWf7rTnWJAcmB-lvQOZB_saCdbCyiTaftxO6mZTYbusgOeGXfnpQO-7cecsdKxLuOzQvN9LC_opoAoDPSxOkqQ87cq09PBaXA3Y09SQ1nn69ofSmxs-xmZx1N2AiEbU1Ve0HVy2D1F5oxXdnXVOnKIiSuPsrEUrq28GNnuIOlz2G19MR4fHGh5tQseruc-4S4c1gyP7iZjxqv0-1PA3b34N1U8I913Hc8GXcDcBhvMvTeMc5fDPgehjw6jTgcOxksP0XdTeoO4FB1Ec_VM3-S-O-Yl6fRj1OZTLfo7in6T4-DTydy1Hgw-fIfSk_-cHzX95z_k9P450k8c2IIwAsLiYQsDwHAcuvlXQxQaizatob530VXUxQ6kxsHYddjuJOUOt4m_ei6-ulmODYWaTtLHY0ZBD2B0kmx4AtFqOgExw779iOw46Lew_DTg_6W2EvR2En6HU8YypqsJ8jgP2VCM1RF1dsDvzwNBEbSVueV6P-D38zJfz0IT5F_1ldzJdPn9zd_Q2RF9Y9KhoAAA) · [Original notes and limitations](../graphs/adetailer-finisher.NOTE.txt)
+[Open in Nanoodle](https://nanoodle.com/#library=adetailer-finisher) · [Graph JSON](../graphs/adetailer-finisher.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-VYX4_bNhL_KgO9pAVo79q72WS9D4cgTYHg0qRICuSCax_G0khiliIVkrKtBPvdiyElW7K1ySZ9uId7ky1yOBz-_oz4Jdkkq4VItMnIJav_fklklqySdJGIxLc18bOpKtI-EckuWV2ei6RNVo_PRZJLUplLVl8STzufrJK35E2TloBQG-stSv-n_lO_1K6m1A_-FVDhLYHfGrCm0ZkDkwNl0jtAnQFphbYg8CVBWhpHGjZknTR6zvHeebQettKX8HsXcA7PTVWjJaCWYpBc6oKsi-M4krGykBrVHJ6XlN6CL9GHFzmmBM5LpUAZc-tAydu4uMOKoCbrjJ4ndyLZJquL5blINFZcl5hISZaSO9HVLTdp4w6lC4WJdbuKhbuaKhynENMukcuRS-v8DaByJuxIgCfypQBC6wSUKK2Smv__SFtSimwroFDoHP_HcVC3wMHBWFCmMK7Lf3l5yP89-rSE3NhD-s6mh-SbWhnMRsd-eTlKX1ZY8MiJ4P3RHGJn5Cn1h_AbyUc6rs7Fk1H8ymSkklVSGFMoOiuoklrOLuZPZ7lCVyYi-ZSskg-mAT57PrKMcsZaXMtYkBpQQ8hzlkstXSl1AbWsiQsIP_GcZ7-QR6nIgjWKfp5Dj1hfShfnQqqMI9UKIH4lUakWaEO2jfDpj24Or6Tz8Ob1qw-QGp1a8iSAd7pWfXIOEGxkCllITaMYrTsBRge0AWfGR52WEb3MC2VS9NLoFWzR1pTxuaJrq4q8lWkHEtp5iwLyxsUBlXSOt9txQUBFysdXWVMrmSL_GkBobc0t6R5sCK4itJTtASdgi7uW56-V8WnZgruVWkCBdq0oGyNOQCadN5bXYNzyiw6jc_jFgDYeOmkBo8H5VpHgf2rjJO9VhE3q1oczw1ADFXQCUtQ8PZe7Oby7lXXAO2-nMLaN1JYOUkWo5_AyD9DYlkZRd5z9SwGWatXGOtMOU6_aFTx_9eLZ6x7TVwdM_ypZWIbnDdK5hpjwTn6mgNlPyWrx-PxuD_uPAyX9aGQH-Kcd4JdjwDuqk1XCKtcvfz5YnrWlF7dM6sIdyLW2kvLBSkpVcaFFiNBGBp8y6_MM5Vmhqtnj-cWeVK51nqqOWVsrPcGb1y9i5aV23jYpnw9Lx55d4a2xAnJrKsCeiEo6P4e3jSK3At5HxHX3NlTQuwh_qTudzshCITekbyCjise4xhYyRSU6DKQl6oIcGK1amIVpUaYfOZAZaS99KzphL7FmNu1qS84FVNXGMdCUCcA6gpySRekD3nQGa0xvi2BRUDXOg_PY9jABdLxwy9JzA9rAmrDxMm9DTKdkVYWnoB59vhYsMdClLm7glqgG6aHRvOPF8hy2xmbuBkzj6yaa07DcvFvBK9WWsFormsMfYQgPdmxGnd1tg7UZ2PYCLzhWV961I7uhrBejPT16cXLYRgKIPo89L35j19Zmvx1vok0264-Usl_VzKVwKKiDGlFFquUBnrmdo_Rl3iiojZKu5PmsH0E2Gks9tDkXFmTBG-Vs-TiC2EYlIOWoT6r35eXTgfUojHsNNhqAOSRoj-4RS2t0bkCfbg7z56rjz-J6kkAVeTyrGkezQIOzwWrJKsHGmwkh6RulANwTo7SUcocy7ZTL8y6f5eIfWqWj1OjsOx2TIbc3xRIdoLKEWQslZsHA4tHNcrkDrunBTFm1H2aisYNReyMdojNI-9sXvz17-fr_yzCfcS-YKywOjniAOFcaKswI3r95--4FT4wczTov9ODK0Giwa5a4IfjpoJNf08aDAv4clELHF2CpQqnd9_nnoa-6j5sn5rmcMs_l5fn3u-fbkDHn3nn22DuXE965fHL5P_FO26c6G7koi30cCZZSkhty8Mf7NzGGW8HLEGvBzU34dGqs5d7KEmtq1n9DBb-M_VHwA02swxx33kVY9u8aHbvUbP_xBDNoHDGeosrHcT2UAm8HbspLkyWd0k0YZ8k1ykcrDebXrffIdfYd8Rd9wCL7J2xLqQhStJaNtd_jo9AzMC9-lbuYS1ygP-NeL7hylIl9B6FikqGNUO1NR5M9rNla5vDvf27MnakGEXPYugda6g1_GTRW78-SnOPahsQb3ZFaRL6hh8o4_2CvHVjrvbaJvS082DWXU655sbj8qmtq1Ga2Ro0aZ9_lmFig1Afq1nLokxmlMqMug8d9BtM-WZOtFe2kb8_qWu1mca6dbRZz3hEPO8T_1JDjk-aP5lKm5cD_-JTDKWj0jeUWFa2XOaZ-lluKtwvDT_uI5zWxah-6m-EFRccFmMX7h4fp9JB14871X_A7aVQy9EzeIptDNLy9y3UOGT2xs7zhxcLQrDg4e5oAsyE7c5UxnhWCfS1KVIo6kxl63nbXauy3xrPDtc9Yk8IFkPQ3IPMgf2PBOljZRJvP2wndTEpst3WQnPBPPz2oHXfuvOWOFYL7Ds3LjbSwvyKaAODz0gRp6sOOXGsPj8XFgB1NPUmN6683lN7U-Dk2k7OmdikqRnRtTVX7wVXLILUXg_syR4qCKCV3f4lESX07uNRT3OGyx_B6OiI83vhwE5qsuvucO5F4Mxiyv7gZj9rvUy1Pw_b3YN2UcM91HDd8GXcDcBjv4jTecQ7fDLgeBrw8DTgcOxls_0XdDepOYBD18Q9Vs__SuK-YV6dRj1OZzPco7mm6T04DT-dyFPjwOXJfyk9_8PyX95z_9Wm8kyS-GXEEgMX5BAKWD0HA8mslXUwQ6kE17Y3zvoouJij1QGwdh12O4k5Q63ib96Lr66WY4NiDSNtZ7GjIIOwPkkyOAVssRkEnOPawYzsOOy7uPQw7Pehvhb0YhZ2g1_GMqajBfo4A9pdINEddXLI58MO1SDaStjyvRv0f_mYS_PQhPkX_WZ3Pl9dP7-7-BifExzMtGgAA) · [Worked check](#check-the-result)
 
 ## Try it in the editor
 
@@ -10,12 +10,18 @@ Find face and hand defects, guide a targeted edit and upscale the result.
 2. This workflow has 8 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare eyes and fingers with the original. Check that the face still looks like the same person.
 
+## Check the result
+
+Both inspections called the portrait clean. The workflow still produced two edits, chose the second and enlarged it. [Run notes](../graphs/adetailer-finisher.NOTE.txt#L8)
+
+Choose one small feature that was already clear, such as a freckle. Compare all three pictures at the same face size. Does the winning edit keep that feature?
+
 ## Inputs
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Watch for | faces and hands first; also eyes, teeth, ears, hairlines, jewellery, glasses, and any text or logos | `focus.text` |
 | Portrait | Your image, e.g. `portrait.jpg` | `src.image` |
+| Watch for | faces and hands first; also eyes, teeth, ears, hairlines, jewellery, glasses, and any text or logos | `focus.text` |
 
 <details>
 <summary>How the 12 steps connect</summary>
@@ -71,7 +77,26 @@ nanoodle-py inspect graphs/adetailer-finisher.noodle-graph.json
 
 Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. Use the paths to your files after `@`.
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment.
+
+Use the paths to your files after `@`.
+
+<details>
+<summary>Try the edit from step 1 in the terminal</summary>
+
+Copy the full text below into the named file. Choose a portrait with the hands in view. In Watch for, name one detail to protect and one to inspect.
+
+**Watch for** → `input.txt`
+
+~~~text
+faces and hands first; also eyes, teeth, ears, hairlines, jewellery, glasses, and any text or logos
+~~~
+
+Add this option before `--out` in one command below. Keep the file inputs.
+
+`--input focus.text=@input.txt`
+
+</details>
 
 Run **one** command.
 

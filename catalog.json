@@ -89,54 +89,80 @@
       "title": "Separate a photo into layers",
       "task": "Turn one picture into PNG layers you can move independently.",
       "first": "src",
-      "edit": "Pick a photo with separated objects. Change the layer instruction to name what you want to move.",
+      "edit": "Choose a photo with separated objects. In Layer instruction, name the object you want to move.",
       "check": "Stack the layers in an editor. Look for halos, missing edges and gaps behind the subject.",
-      "guide": true
+      "guide": true,
+      "also": [
+        "how"
+      ]
     },
     "edit-with-references": {
       "title": "Dress a portrait from references",
       "task": "Combine a portrait, outfit, accessory and companion in one picture.",
       "first": "main",
-      "edit": "Provide the portrait first, followed by the jacket, glasses and companion photos. Keep the picture numbers in the instruction in that order.",
+      "edit": "Add the portrait, outfit, accessory and companion in order. In How to use each photo, update the descriptions to match your four pictures. Keep the picture numbers.",
       "check": "Check the face and pose against the portrait. Find each requested addition.",
-      "guide": true
+      "guide": true,
+      "also": [
+        "refjacket",
+        "refshades",
+        "refdog",
+        "instruction"
+      ]
     },
     "one-photo-whole-campaign": {
       "title": "Make a sale poster",
       "task": "Change a product photo’s background, add props and set the offer text.",
       "first": "src",
-      "edit": "Choose a product photo. Change one instruction at a time, starting with the backdrop.",
+      "edit": "Choose a product photo. In Edit 1, Edit 2 and Edit 3, replace the candle and label with your product and its exact wording. Then try a different backdrop.",
       "check": "Read every label and price against your brief. Check for stray punctuation.",
-      "guide": true
+      "guide": true,
+      "also": [
+        "step1",
+        "step2",
+        "step3"
+      ]
     },
     "subject-anywhere": {
       "title": "Move a product to a new scene",
       "task": "Cut out a product and put it into a scene you describe.",
       "first": "src",
-      "edit": "Choose a product photo, then describe a new location and the light it casts.",
+      "edit": "Choose a product photo. In New scene, describe a different location and the direction of the light.",
       "check": "Compare the smallest label text, shadows and reflections with the original.",
-      "guide": true
+      "guide": true,
+      "also": [
+        "scene"
+      ]
     },
     "adetailer-finisher": {
       "title": "Retouch a portrait",
-      "task": "Find face and hand defects, guide a targeted edit and upscale the result.",
+      "task": "Inspect a portrait, make two rounds of edits and enlarge the chosen version.",
       "first": "src",
       "edit": "Choose a portrait with the hands in view. In Watch for, name one detail to protect and one to inspect.",
-      "check": "Compare eyes and fingers with the original. Check that the face still looks like the same person."
+      "check": "Compare eyes and fingers with the original. Check that the face still looks like the same person.",
+      "also": [
+        "focus"
+      ]
     },
     "haircut-preview": {
       "title": "Preview a haircut",
       "task": "Try a new hairstyle on a portrait and compare the face before and after.",
       "first": "src",
-      "edit": "Use a clear front view. Describe the length, part and fringe you want while keeping the face visible.",
-      "check": "Check the hairline, ears and face shape for unintended edits."
+      "edit": "Use a clear front view. In Haircut brief, describe the length, part and fringe you want while keeping the face visible.",
+      "check": "Check the hairline, ears and face shape for unintended edits.",
+      "also": [
+        "prefs"
+      ]
     },
     "pet-portrait-studio": {
       "title": "Paint a pet portrait",
       "task": "Turn a pet photo into a painting and compare the animal’s distinctive markings.",
       "first": "src",
-      "edit": "Choose a photo with a clear view of the markings. Change the painting style and keep the pose.",
-      "check": "Check which ear, paw or side has each marking. Compare with the original photo."
+      "edit": "Choose a photo with clear markings. In Portrait brief, ask for a playful portrait in bright colors and keep the pose.",
+      "check": "Check which ear, paw or side has each marking. Compare with the original photo.",
+      "also": [
+        "prefs"
+      ]
     },
     "palette-transplant": {
       "title": "Borrow a color palette",
@@ -150,7 +176,8 @@
       "task": "Describe a photo, repaint it from the description alone and compare the results.",
       "first": "src",
       "edit": "Pick a photo with a clear foreground and background. Note where three objects are before reading the description.",
-      "check": "Look for missing objects and changed positions. Check what the description left out."
+      "check": "Look for missing objects and changed positions. Check what the description left out.",
+      "caution": "The comparison can now use up to 1,200 tokens. The earlier limit of 400 cut off the summary. Longer replies can cost more."
     },
     "spot-the-difference": {
       "title": "Make a spot-the-difference puzzle",
@@ -173,21 +200,30 @@
       "task": "Read the visible ingredients and turn them into a recipe and a picture of the dish.",
       "first": "src",
       "edit": "Photograph the visible ingredients. Update Constraints with the portions, time available and staples you have.",
-      "check": "Check the ingredient list against your fridge, including anything the model guessed."
+      "check": "Check the ingredient list against your fridge, including anything the model guessed.",
+      "also": [
+        "prefs"
+      ]
     },
     "menu-to-plate": {
       "title": "Preview a dish from a menu",
       "task": "Translate a photographed menu, pick a dish for a brief and picture the plate.",
       "first": "src",
       "edit": "Use a sharp, evenly lit menu photo. In Dining brief, describe a price range and a flavor you like.",
-      "check": "Check the dish number and price on the menu. Confirm ingredients with the restaurant."
+      "check": "Check the dish number and price on the menu. Confirm ingredients with the restaurant.",
+      "also": [
+        "prefs"
+      ]
     },
     "bookshelf-next-read": {
       "title": "Pick a book from your shelf",
       "task": "Read the spines in a shelf photo and suggest one book to read next.",
       "first": "src",
       "edit": "Take a straight-on picture with readable spines. Add a genre or a book you enjoyed to Reading brief.",
-      "check": "Find the suggested title on the shelf and check the author against the spine."
+      "check": "Find the suggested title on the shelf and check the author against the spine.",
+      "also": [
+        "prefs"
+      ]
     },
     "humanize-comment": {
       "title": "Rewrite a reply",
@@ -195,7 +231,11 @@
       "first": "draft",
       "edit": "Replace the bookshop reply with a short draft. Give the reader’s question in Context and your preferred tone in Guidance.",
       "check": "In the JSON result, read “text” and check who is promising what, where and when.",
-      "caution": "“winner” can be A to E or ORIGINAL. “why” explains the choice. “ranked” gives a reason for each candidate. Nothing is posted automatically."
+      "caution": "“winner” can be A to E or ORIGINAL. “why” explains the choice. “ranked” gives a reason for each candidate. Nothing is posted automatically.",
+      "also": [
+        "context",
+        "guidance"
+      ]
     },
     "bar-chart-audit": {
       "title": "Check a bar chart",
@@ -217,31 +257,44 @@
       "title": "Continue a storyboard",
       "task": "Make two frames, review their continuity and revise the second frame.",
       "first": "first-brief",
-      "edit": "Describe the opening scene, one action for the next frame and a detail that must stay the same.",
+      "edit": "Give the robot a blue satchel. Use the same color in Next beat and Continuity rules. Keep the seedling and glass capsule in the story.",
       "check": "Compare the draft and revision. Count recurring objects and check their positions.",
-      "guide": true
+      "guide": true,
+      "also": [
+        "next-beat",
+        "rules"
+      ]
     },
     "clip-to-comic": {
       "title": "Turn a clip into a comic",
       "task": "Sample six frames and retell the action as a four-panel comic.",
       "first": "src",
-      "edit": "Choose a short clip with one action and a clear ending. Preview the six stills before judging the comic.",
-      "check": "Read the panels in order. Check that each caption agrees with the action in the clip."
+      "edit": "Choose a short clip with a clear action. In Frame reading instructions, ask for one object to follow across the six pictures.",
+      "check": "Read the panels in order. Check that each caption agrees with the action in the clip.",
+      "also": [
+        "ask"
+      ]
     },
     "act-it-out": {
       "title": "Animate one action",
       "task": "Create a still, describe one movement and check which details moved in the clip.",
       "first": "scene",
-      "edit": "Put one object in a quiet setting. Ask it to move in a single direction and leave the camera still.",
-      "check": "Compare the first and last frames. Watch the camera and the objects meant to stay still."
+      "edit": "Move the watering can over the middle pot. In Motion brief, direct the stream into that same pot. Keep the cat and camera still.",
+      "check": "Compare the first and last frames. Watch the camera and the objects meant to stay still.",
+      "also": [
+        "act"
+      ]
     },
     "permanence-check": {
       "title": "Follow a hidden object",
       "task": "Animate an object passing behind an obstacle and check what emerges.",
-      "first": "setting",
-      "edit": "Change the tabletop material. Leave the obstacle and travel path for the planning step to fill in.",
+      "first": "ask",
+      "edit": "Add “Check every frame for a visible edge of the moving object before marking it absent.” Make the same change in Second reading instructions.",
       "check": "Compare the shape, color and direction just before it disappears and after it returns.",
-      "revision": "ivideo"
+      "revision": "ivideo",
+      "also": [
+        "ask2"
+      ]
     },
     "relay-drift": {
       "title": "Retell a picture in words",
@@ -292,17 +345,20 @@
       "title": "Simplify a 3D mesh",
       "task": "Build a textured 3D model from a photo and reduce its face count.",
       "first": "src",
-      "edit": "Use a well-lit photo of one object. In Mesh diet, choose a target face count.",
-      "check": "Rotate the lighter mesh. Compare the silhouette, thin parts and texture seams with the full version.",
+      "edit": "Choose a well-lit photo of one object. In Simplify the mesh, set a target number of triangles. The example asks for 4,000.",
+      "check": "Compare the two models’ triangle counts and file sizes separately. Rotate each model and check thin parts and surface details.",
       "guide": true
     },
     "talking-photo": {
       "title": "Make a photo speak",
       "task": "Pair a portrait with a short script and generate a talking clip.",
       "first": "src",
-      "edit": "Use a portrait you have permission to animate and replace the script with one short sentence.",
+      "edit": "Use a photo you have permission to animate. In Script, replace the emperor’s line with a sentence under five seconds and update the voice direction.",
       "check": "Listen for dropped words. Compare the mouth movements with the first and last sounds.",
-      "guide": true
+      "guide": true,
+      "also": [
+        "script"
+      ]
     }
   },
   "Sound, speech and music": {
@@ -310,9 +366,12 @@
       "title": "Score a scene two ways",
       "task": "Compare music written from sampled frames with music written from text alone.",
       "first": "shot",
-      "edit": "Describe a scene with a visible change of pace. Keep the second music brief broad.",
+      "edit": "Describe a ten-second scene with a sudden event. In Music brief without pictures, describe the same event without saying when it happens.",
       "check": "Listen to both scores over the clip. Note where either one follows the change of pace.",
-      "guide": true
+      "guide": true,
+      "also": [
+        "blind-text"
+      ]
     },
     "say-it-back": {
       "title": "Check a spoken announcement",
@@ -326,20 +385,26 @@
       "task": "Make a noisy market scene and compare transcripts before and after isolating the voice.",
       "first": "brief",
       "edit": "Change the offer in Filming brief and copy those exact words into The line. The transcripts are compared against it.",
-      "check": "Listen for lost syllables. Check the spoken line against both transcripts."
+      "check": "Listen for lost syllables. Check the spoken line against both transcripts.",
+      "also": [
+        "line"
+      ]
     },
     "cover-version": {
       "title": "Change a song’s style",
       "task": "Write and sing an original song, make a cover and compare the words in both recordings.",
       "first": "brief",
       "edit": "Choose a subject for an original song. In Cover style, ask for a different tempo or instrumentation.",
-      "check": "Listen to each chorus. Check omissions and repeated lines against the written lyrics."
+      "check": "Listen to each chorus. Check omissions and repeated lines against the written lyrics.",
+      "also": [
+        "style"
+      ]
     },
     "hear-it-paint-it": {
       "title": "Draw a scene from its sound",
       "task": "Make a soundscape, describe the events by ear and illustrate the description.",
       "first": "script",
-      "edit": "Describe three sounds in order. Use a distinctive first sound and leave out spoken explanations.",
+      "edit": "Replace the last event, the train whistle, with a bicycle bell. Keep the earlier church bell. Can the listener tell the two bells apart?",
       "check": "Listen without looking first. Compare the order of events with the objects in the picture."
     },
     "paint-through-music": {
@@ -353,30 +418,36 @@
       "title": "Score a still image",
       "task": "Translate a picture into a music brief and compare the track with the intended mood.",
       "first": "scene",
-      "edit": "Change the weather around the lighthouse. Keep the framing fixed and listen for the change in mood.",
+      "edit": "Keep the lighthouse, rocks and boat. Replace the storm, waves and rain with calm water and a clear dusk sky.",
       "check": "Listen before reading the ratings. Compare the lead instrument, tempo and ending."
     },
     "chord-check": {
       "title": "Listen for a chord",
       "task": "Generate a short performance and compare the notes a listener hears with the requested chord.",
-      "first": "setting",
-      "edit": "Try a different room acoustic. Keep one instrument, a simultaneous three-note chord and the single note that follows.",
+      "first": "ask",
+      "edit": "Add “Listen for the last sound separately. Is it one note or several?” Make the same change in Second reading instructions.",
       "check": "Check each pitch against a reference instrument. Treat the model’s hearing as an estimate.",
-      "revision": "music"
+      "revision": "music",
+      "also": [
+        "ask2"
+      ]
     },
     "echo-check": {
-      "title": "Measure a recorded echo",
-      "task": "Make a sharp sound in a described space and compare the spacing of its echoes.",
-      "first": "setting",
-      "edit": "Describe a longer, hard-walled space. Keep a single sharp sound so the repeats are easier to separate.",
-      "check": "Listen for separate repeats and compare their spacing with the proposed delay.",
-      "revision": "music"
+      "title": "Listen for three echoes",
+      "task": "Make two recordings of a single strike followed by three echoes. Count the sounds and listen for the fade.",
+      "first": "ask",
+      "edit": "Add “Count the original strike separately from the repeats.” Make the same change in Second reading instructions.",
+      "check": "Listen for four sounds in total. The three repeats should arrive at even intervals, each quieter than the last. Check for silence at the end.",
+      "revision": "music",
+      "also": [
+        "ask2"
+      ]
     },
     "feeling-check": {
       "title": "Compare voice and emotion",
-      "task": "Voice an announcement and ask listeners what emotion survives delivery.",
-      "first": "setting",
-      "edit": "Set the announcement in a library or school. Keep the words neutral and let the voice carry the feeling.",
+      "task": "Make two recordings of an announcement. Does the second delivery sound closer to the intended emotion?",
+      "first": "ask",
+      "edit": "Ask the listener to focus on the pace and tone of the voice. Keep the intended emotion a surprise.",
       "check": "Listen before reading the script. Compare the tone with the intended emotion.",
       "revision": "tts"
     },
@@ -384,17 +455,20 @@
       "title": "Check a spoken rhyme",
       "task": "Write a four-line poem, perform it and compare the rhyme pattern with the plan.",
       "first": "setting",
-      "edit": "Replace the lighthouse keeper’s cat with another subject. Keep four lines so you can compare the rhyme endings.",
+      "edit": "Replace the lighthouse keeper’s cat with a small train climbing to a hill town at dawn. Keep four lines of eight syllables.",
       "check": "Listen to each line ending. Similar spelling can hide a different sound.",
       "revision": "tts"
     },
     "sheet-music-check": {
       "title": "Read a melody from a score",
       "task": "Draw a short melody and compare the notes and timing with the original bars.",
-      "first": "setting",
-      "edit": "Change the paper tint. Keep the staff, clef and bar layout unchanged so you can compare the drawn notes.",
+      "first": "ask",
+      "edit": "Add “Use the center of each note head to decide whether it sits on a line or in a space.” Make the same change in Second reading instructions.",
       "check": "Count the beats in each measure and check the pitches against the requested melody.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     }
   },
   "Puzzles and games": {
@@ -408,163 +482,223 @@
     "sudoku-check": {
       "title": "Check a 4×4 Sudoku",
       "task": "Draw a small Sudoku and test the solution against its clues.",
-      "first": "setting",
-      "edit": "Give the poster a new paper color. Keep the four rows, four columns and heavier lines around each group of four.",
+      "first": "ask",
+      "edit": "Add “Keep repeated digits in place, even if a row looks wrong for a Sudoku.” Make the same change in Second review instructions.",
       "check": "Check that the original clues stayed put. Count each digit in every row, column and box.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "nonogram-check": {
       "title": "Solve a picture grid",
       "task": "Turn row and column clues into a filled 5×5 grid and check each run of dark cells.",
-      "first": "setting",
-      "edit": "Try a thicker outer frame around the five-by-five grid. Keep the numbers in the written clues and off the picture.",
+      "first": "ask",
+      "edit": "Add “Count the cells in each row and keep any unreadable square in its original position.” Make the same change in Second reading instructions.",
       "check": "Count the runs of filled squares in both directions. A gap starts a new run.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "queens-check": {
       "title": "Place chess queens",
       "task": "Make a chess puzzle and check whether any two queens attack each other.",
-      "first": "setting",
-      "edit": "Keep the five-by-five board and change the style of the queens. Use flat, clearly separated symbols.",
+      "first": "ask",
+      "edit": "Add “Read each row in order, including any row with no crowns or several crowns.” Make the same change in Second reading instructions.",
       "check": "Count the queens, then trace every occupied row, column and diagonal.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "knight-check": {
       "title": "Find a knight’s moves",
       "task": "Draw a board showing the squares a chess knight can reach in one move.",
-      "first": "setting",
-      "edit": "Try a stronger contrast between the knight and its destination squares. Keep the six-by-six board.",
+      "first": "ask",
+      "edit": "Add “Record only the stars you see. Check each of the four edges of the board.” Make the same change in Second reading instructions.",
       "check": "Check each marked square for a two-by-one move. Look for missing moves near the board edge.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "checkers-check": {
       "title": "Trace a double jump",
       "task": "Draw a checkers position and test each jump in the proposed path.",
-      "first": "setting",
-      "edit": "Change the finish of the checkers to matte wood. Keep both sides distinct and all six rows visible.",
+      "first": "ask",
+      "edit": "Add “Check for a crown on each piece before recording its square.” Make the same change in Second reading instructions.",
       "check": "Check that the landing squares are empty and each jump clears an opposing piece.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "minesweeper-check": {
       "title": "Count neighboring mines",
       "task": "Draw a small minefield and verify the clue numbers against the pictured mines.",
-      "first": "setting",
-      "edit": "Use a pale board with heavy outlines. Leave room for one readable number or symbol in each of the 25 cells.",
+      "first": "ask",
+      "edit": "Add “Record a blank square separately from a digit you can’t read.” Make the same change in Second reading instructions.",
       "check": "Count diagonal neighbors too. Start with a corner, then try an interior square.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "mastermind-check": {
       "title": "Score a code-breaking guess",
       "task": "Make a code and guess, then check the feedback for color and position.",
-      "first": "setting",
-      "edit": "Change the frame around the board. Keep the two rows of four positions and leave the colors available for the code.",
+      "first": "ask",
+      "edit": "Add “Copy both rows of pegs before inspecting the small feedback pegs.” Make the same change in Second reading instructions.",
       "check": "Count exact matches first. Use each remaining peg only once when matching colors.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "lights-out-check": {
-      "title": "Toggle a light puzzle",
-      "task": "Show how a button press changes a grid of lights and check the resulting pattern.",
-      "first": "setting",
-      "edit": "Try a plain background around the three panels. Keep the same lamp colors and positions in all three.",
-      "check": "Trace the affected neighbors and compare the lights before and after the move.",
-      "revision": "edit"
+      "title": "Check a grid of changing lights",
+      "task": "Draw the starting lights, the button presses and the result. Check which lights flip more than once.",
+      "first": "ask",
+      "edit": "Add “Read the three panels in order. Check the corner lights on each one.” Make the same change in Second reading instructions.",
+      "check": "Each press flips its light and its neighbors above, below and to either side. A light flipped an even number of times should finish as it started.",
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "flow-check": {
       "title": "Connect matching dots",
       "task": "Draw paths between paired endpoints and check the routes on the grid.",
-      "first": "setting",
-      "edit": "Keep the four-by-four grid. Ask for smaller endpoint dots so the routes remain visible where they join.",
+      "first": "ask",
+      "edit": "Add “Record the two endpoint dots of each color separately from the path cells.” Make the same change in Second reading instructions.",
       "check": "Follow each color from end to end. Watch for crossings and cells left empty.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "domino-check": {
       "title": "Check a domino chain",
       "task": "Draw a set of dominoes and check the chain against the puzzle rules.",
-      "first": "setting",
-      "edit": "Make the dominoes a little wider. Keep five tiles, one row and a clear divider through each tile.",
+      "first": "ask",
+      "edit": "Add “Look for the divider on each tile before counting dots on either side.” Make the same change in Second reading instructions.",
       "check": "Read both halves of each tile. Check the touching ends and count the pieces.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "map-colouring-check": {
       "title": "Color a map",
       "task": "Fill neighboring regions with colors and inspect every shared boundary.",
-      "first": "setting",
-      "edit": "Change the map’s outer frame. Leave the borders between the sixteen cells clear for tracing.",
+      "first": "ask",
+      "edit": "Add “Read every square separately, even when neighboring cells share a color.” Make the same change in Second reading instructions.",
       "check": "Check long borders and tiny shared edges. Distinguish a shared edge from a corner.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "jug-check": {
       "title": "Measure water with two jugs",
       "task": "Draw a sequence of fills, pours and emptyings to reach a target volume.",
-      "first": "setting",
-      "edit": "Give the jugs a darker outline. Keep the big jug on the left and the small one on the right in all seven panels.",
-      "check": "Track the volume in both jugs after each step. Check capacity and the final amount.",
-      "revision": "edit"
+      "first": "ask",
+      "edit": "Add “Read the digits under the jugs. Keep the left and right amounts in that order.” Make the same change in Second reading instructions.",
+      "check": "Read the amounts below the two jugs in each panel. Check each transfer, fill and emptying against the plan.",
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "hanoi-check": {
       "title": "Move a stack of disks",
       "task": "Illustrate a Tower of Hanoi solution and check the disks after each move.",
-      "first": "setting",
-      "edit": "Try darker pegs on a pale background. Keep all eight panels visible so you can follow each move.",
+      "first": "ask",
+      "edit": "Add “Read each group of A, B and C pegs separately, even where a border is missing.” Make the same change in Second reading instructions.",
       "check": "Move one top disk at a time. Check that a larger disk never rests on a smaller one.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "river-check": {
       "title": "Plan a river crossing",
-      "task": "Draw a route across a river with a small boat and passengers who cannot be left together.",
-      "first": "setting",
-      "edit": "Widen the river in the illustration. Keep both bank labels and leave room to trace each trip.",
+      "task": "Draw seven boat trips that get everyone across a river without leaving a forbidden pair alone.",
+      "first": "ask",
+      "edit": "Add “Read each arrow and token together before moving to the next numbered panel.” Make the same change in Second reading instructions.",
       "check": "Trace every trip in order. Check both banks after the boat leaves and after it arrives.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "twist-check": {
       "title": "Turn a cube and check the stickers",
       "task": "Draw a cube after a few turns. Compare the 27 visible stickers with the expected pattern.",
-      "first": "setting",
-      "edit": "Change the desk or backdrop. Keep one cube, three faces and a clear 3 by 3 grid on each face.",
-      "check": "Check the centers first. White stays on top, green in front and red on the right. In the original run, the repair turned the top center green.",
-      "revision": "edit"
+      "first": "ask",
+      "edit": "Add “Keep each face in the order shown and use a question mark for an uncertain sticker.” Make the same change in Second reading instructions.",
+      "check": "Check the centers first. White stays on top, green in front and red on the right. Count matching stickers on each face.",
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "life-check": {
       "title": "Advance a grid one turn",
       "task": "Picture one generation of Conway’s Game of Life and compare it with the starting cells.",
-      "first": "setting",
-      "edit": "Change both grid backgrounds to the same pale tint. Line up the two five-by-five grids cell for cell.",
-      "check": "Count the eight neighbors of each cell in the original grid before applying any changes.",
-      "revision": "edit"
+      "first": "ask",
+      "edit": "Add “Read the two grids independently. Check every corner before moving to the next grid.” Make the same change in Second reading instructions.",
+      "check": "Count live neighbors in the starting grid, including diagonals. A live cell stays on with two or three neighbors. An empty one turns on with three.",
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "punch-check": {
       "title": "Unfold a punched sheet",
       "task": "Draw a folded paper puzzle and predict where the holes appear after unfolding.",
-      "first": "setting",
-      "edit": "Choose a different paper color. Keep the hole round and both the folded and unfolded views directly overhead.",
+      "first": "ask",
+      "edit": "Add “Read the open sheet row by row and include the holes closest to the creases.” Make the same change in Second reading instructions.",
       "check": "Undo one fold at a time and reflect each hole across the crease.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "cube-net-check": {
       "title": "Fold a paper cube",
       "task": "Illustrate a flat cube pattern and compare the markings with the folded cube.",
-      "first": "setting",
-      "edit": "Change the backdrop behind the paper. Leave space for the flat pattern on the left and the cube on the right.",
+      "first": "ask",
+      "edit": "Add “Check each visible cube face separately, even if a motif appears twice.” Make the same change in Second review instructions.",
       "check": "Follow the shared edges. Check opposite faces and which way each picture points.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "fold-check": {
       "title": "Fold a sheet twice and check the dots",
       "task": "Predict which dots stay visible on a folded sheet. Compare your answer with two drawings.",
-      "first": "setting",
-      "edit": "Change the desk or background. Keep the folded square flat and all four cells visible from above.",
-      "check": "For each square, check the paper side and the dot. In the first drawing, the model counted two matches. All four squares showed the wrong side.",
-      "revision": "edit"
+      "first": "ask",
+      "edit": "Add “Check the paper side and the dot on every square separately.” Make the same change in Second reading instructions.",
+      "check": "For each square, compare the exposed side of the paper and the dot with the plan. Count a match only if both are right.",
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "rewrite-check": {
       "title": "Check a mosaic one tile at a time",
       "task": "Turn a letter pattern into a row of tiles. A means a gold circle and B means a teal square.",
       "revision": "edit",
-      "first": "setting",
-      "edit": "Change the wall or the flowers. Keep a single row and the same two shapes and colors.",
+      "first": "ask",
+      "edit": "Add “Trace the strip from the left. Count adjacent matching tiles separately.” Make the same change in Second reading instructions.",
       "check": "Replace all letters at once in each round. On SUN TERRACE, A becomes BBA, then AAAABBA. Read both drawings from the left.",
-      "caution": "In the recorded run, both rows showed four circles, two squares and one circle. Check which card your run chose. Each has its own pattern."
+      "caution": "In the recorded run, both rows showed four circles, two squares and one circle. Check which card your run chose. Each has its own pattern.",
+      "also": [
+        "ask2"
+      ]
     },
     "bst-check": {
       "title": "Check each line in a binary search tree",
@@ -580,66 +714,90 @@
     "word-square-check": {
       "title": "Build a word square",
       "task": "Fill a four-letter grid and compare each row with the matching column.",
-      "first": "setting",
-      "edit": "Try a bold, simple typeface that makes I and L distinct. Keep one letter per cell and four cells per side.",
-      "check": "Read the same word across and down from each position along the first edge.",
-      "revision": "edit"
+      "first": "ask",
+      "edit": "Add “Keep an odd spelling if that is what the letters show, even in a familiar word.” Make the same change in Second review instructions.",
+      "check": "Compare row 1 with column 1, row 2 with column 2 and so on. Each pair should spell the same word.",
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "ladder-check": {
       "title": "Build a word ladder",
       "task": "Connect two words by changing one letter at each step, then check the printed ladder.",
-      "first": "setting",
-      "edit": "Try a monospaced typeface to line up the four letters in each row. Leave space between the words.",
+      "first": "ask",
+      "edit": "Add “Copy one rung at a time. Keep odd spellings exactly as printed.” Make the same change in Second reading instructions.",
       "check": "Check the start and end words. Compare each adjacent pair letter by letter.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "element-check": {
       "title": "Spell with element symbols",
       "task": "Write a word using chemical symbols and check the letter groups.",
-      "first": "setting",
-      "edit": "Change the background behind the tiles. Keep the capital and lowercase letters easy to distinguish.",
+      "first": "ask",
+      "edit": "Add “Copy each tile separately. Preserve every uppercase and lowercase letter.” Make the same change in Second reading instructions.",
       "check": "Check each symbol and its capitalization. Read the grouped letters as a word.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "pigpen-check": {
       "title": "Decode a symbol cipher",
       "task": "Draw a Pigpen cipher message and compare the symbols with the key.",
-      "first": "setting",
-      "edit": "Use a dark sign with light strokes. Keep five symbols and make the dots easy to see inside the shapes.",
+      "first": "ask",
+      "edit": "Add “Check for a dot and trace each open side before recording a symbol.” Make the same change in Second reading instructions.",
       "check": "Check open sides and dots in each symbol before reading the decoded word.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "roman-check": {
       "title": "Write Roman numerals",
       "task": "Turn a number into a Roman inscription and check its value and spelling.",
-      "first": "setting",
-      "edit": "Try a marble plaque with dark carved letters. Keep one line of plain capitals with space around it.",
+      "first": "ask",
+      "edit": "Add “Copy repeated letters individually and keep the order exactly as carved.” Make the same change in Second reading instructions.",
       "check": "Convert it back to digits and check the order of any subtractive pairs.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "morse-check": {
       "title": "Read dots and dashes",
       "task": "Draw a Morse message and decode the lengths and gaps.",
-      "first": "setting",
-      "edit": "Keep four rows of signals. Ask for a larger gap between groups so the reader can tell where a letter ends.",
+      "first": "ask",
+      "edit": "Add “Compare bar lengths within each row and keep empty rows in their original positions.” Make the same change in Second reading instructions.",
       "check": "Compare each group with a Morse chart. Check the spacing between letters.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "hamming-check": {
       "title": "Decode a seven-bit message",
       "task": "Draw a Hamming code and check the data and parity bits.",
-      "first": "setting",
-      "edit": "Change the backdrop to a neutral midtone. Keep seven discs in one row and use a clear light and dark pair.",
+      "first": "ask",
+      "edit": "Add “Read the discs in order. Check light and dark separately before writing the bits.” Make the same change in Second reading instructions.",
       "check": "Number the positions from one and recompute each parity group separately.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "luhn-check": {
       "title": "Verify a check digit",
       "task": "Picture a numeric code and check its final digit with the Luhn calculation.",
-      "first": "setting",
-      "edit": "Keep the eight fictional digits and the final tile in a different color. Change the border around the row.",
+      "first": "ask",
+      "edit": "Add “Copy the digits one by one, including any zeros. Record the gold tile’s position.” Make the same change in Second reading instructions.",
       "check": "Work from the right with the supplied example digits. Compare each intermediate total.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "braille-check": {
       "title": "Read a raised-dot word",
@@ -652,201 +810,264 @@
     "fingerspell-check": {
       "title": "Read a handshape",
       "task": "Spell a word with handshapes and compare each pose with the requested letter.",
-      "first": "setting",
-      "edit": "Vary the backdrop behind the four hands. Keep all fingertips and thumbs visible. Check poses with a fluent signer.",
+      "first": "ask",
+      "edit": "Add “Check thumb position and any crossed fingers separately on each hand.” Make the same change in Second reading instructions.",
       "check": "Check the palm direction and thumb. Compare with a reliable sign reference.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "semaphore-check": {
       "title": "Read flag positions",
       "task": "Illustrate a semaphore message and check each pair of flag angles.",
-      "first": "setting",
-      "edit": "Give the five figures more space. Keep the viewpoint fixed and leave room for both flags on each figure.",
-      "check": "Check the sender’s left and right before decoding the flags.",
-      "revision": "edit"
+      "first": "ask",
+      "edit": "Add “Use the viewer’s left and right for every arm, even when a flag crosses the body.” Make the same change in Second reading instructions.",
+      "check": "Read left and right from your own viewpoint. Check each pair of arm angles before decoding the flags.",
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "pictogram-check": {
       "title": "Test a public sign",
-      "task": "Illustrate a sign for a venue and see what a reader thinks it means.",
+      "task": "Design five signs for a venue and see what a reader thinks each one means.",
       "first": "setting",
-      "edit": "Set the scene in a train station. Leave a blank stretch of wall for the five signs.",
+      "edit": "Try a ferry terminal with one blank wall. Leave room for five signs side by side.",
       "check": "Hide the brief and try to name the action from the icon alone.",
       "revision": "edit"
     },
     "blazon-check": {
       "title": "Draw a coat of arms",
       "task": "Paint a shield from a written description and compare the symbols and colors.",
-      "first": "setting",
-      "edit": "Change the color behind the shield. Keep its shape and leave all heraldic details for the description step.",
+      "first": "ask",
+      "edit": "Add “Work one region at a time. Look closely where a shape crosses a boundary.” Make the same change in Second reading instructions.",
       "check": "Count each symbol. Check left and right from the bearer’s perspective.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "dewey-check": {
       "title": "Sort a library shelf",
       "task": "Illustrate a row of books and check the order of the spine labels.",
-      "first": "setting",
-      "edit": "Try a cooler light on the shelf. Leave space for six spines with large, legible call numbers.",
+      "first": "ask",
+      "edit": "Add “Check the decimal point on every label. Use ? if you can’t read the number.” Make the same change in Second reading instructions.",
       "check": "Read the printed numbers from left to right. Compare the digits after the decimal point.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "dna-check": {
       "title": "Check a DNA tile diagram",
       "task": "Draw two rows of letter tiles and compare the pairs with the diagram brief.",
-      "first": "setting",
-      "edit": "Give the board a new border. Keep the two rows of eight tiles aligned, with one star at the end of each row.",
+      "first": "ask",
+      "edit": "Add “Read each row from left to right. Check the stars at the ends separately.” Make the same change in Second reading instructions.",
       "check": "Read both rows, one tile at a time. Check that the stars are at the requested ends.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "fingerprint-check": {
       "title": "Inspect a fingerprint drawing",
       "task": "Illustrate a fingerprint pattern and compare its ridges with the requested features.",
-      "first": "setting",
-      "edit": "Work from the fictional drawing. Try a lighter card and darker ink so the separate ridges are easier to follow.",
+      "first": "ask",
+      "edit": "Add “Follow the ridges around the center. In the detail line, say if a ridge closes.” Make the same change in Second reading instructions.",
       "check": "Trace the visible loops and forks. Treat the picture as an illustration only.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "barcode-check": {
       "title": "Can a scanner read the label?",
       "task": "Draw a product label and compare the printed digits with the barcode.",
-      "first": "setting",
-      "edit": "Change the label border. Keep the bars dark on white with space on both sides.",
+      "first": "ask",
+      "edit": "Add “Read the bars before looking at the digits below them.” Make the same change in Second reading instructions.",
       "check": "Scan both pictures with a UPC-A reader. The model accepted both in the original run, but neither scanned.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     }
   },
   "Numbers, time and notation": {
     "abacus-check": {
       "title": "Add on an abacus",
       "task": "Draw a sum on a Japanese abacus and check the beads against the arithmetic.",
-      "first": "setting",
-      "edit": "Change the frame material. Keep the divider and the gaps between beads clear enough to count.",
+      "first": "ask",
+      "edit": "Add “Check the gap above and below the bar on each rod before counting.” Make the same change in Second reading instructions.",
       "check": "Read the beads touching the bar on each rod. Check carries one column at a time.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "alphametic-check": {
       "title": "Solve a letter sum",
       "task": "Illustrate a puzzle where letters stand for digits and check the proposed solution.",
-      "first": "setting",
-      "edit": "Give the printed letters a heavier weight. Keep the two lines of the puzzle and all digit columns aligned.",
+      "first": "ask",
+      "edit": "Add “Use ? wherever you can’t read a character, even if the sum suggests an answer.” Make the same change in Second reading instructions.",
       "check": "Substitute every occurrence of each letter and check the addition column by column.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "sort-check": {
       "title": "Trace a sorting network",
       "task": "Draw a sequence of pairwise comparisons that sorts four digits.",
-      "first": "setting",
-      "edit": "Try a single color for the grid lines so the tiles stand out. Keep room to follow each of the four starting digits.",
+      "first": "ask",
+      "edit": "Add “Read each column from top to bottom, keeping unclear digits in their original positions.” Make the same change in Second reading instructions.",
       "check": "Read from left to right. Track the four digits through every swap and check the final column from top to bottom.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "venn-check": {
       "title": "Sort objects into sets",
       "task": "Make a Venn diagram and check which region contains each object.",
-      "first": "setting",
-      "edit": "Pick a new background while keeping the two circles transparent. Leave the shared region clearly visible.",
+      "first": "ask",
+      "edit": "Add “Check the entire outline of each object, including small parts that cross a circle.” Make the same change in Second review instructions.",
       "check": "Name the two rules, then check the overlap and the area outside both sets.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "calendar-check": {
       "title": "Lay out a month",
       "task": "Draw a calendar from a starting weekday and month length and check each date.",
-      "first": "setting",
-      "edit": "Ask for a darker header above the weekday names. Keep the seven columns evenly spaced.",
+      "first": "ask",
+      "edit": "Add “Check the first and last rows for empty squares before reading the dates.” Make the same change in Second reading instructions.",
       "check": "Count forward from day one. Check the week breaks and the final date.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "clock-check": {
       "title": "Read a clock face",
       "task": "Draw an analog clock for a requested time and read the hands back.",
-      "first": "setting",
-      "edit": "Change the clock frame to pale wood. Keep one round face with two hands that differ clearly in length.",
+      "first": "ask",
+      "edit": "Add “Trace each hand from the center to its tip. Check which hand is longer.” Make the same change in Second review instructions.",
       "check": "Check the minute hand first, then where the hour hand should fall between numbers.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "segment-check": {
       "title": "Read a digital clock",
       "task": "Draw a segmented display and check which bars form each digit.",
-      "first": "setting",
-      "edit": "Try a different panel finish. Preserve the straight-on view so every lit segment can be counted.",
+      "first": "ask",
+      "edit": "Add “Count only bars that glow, even if you can see the outlines of the others.” Make the same change in Second reading instructions.",
       "check": "Count the lit bars for each digit. Compare the decoded time with the brief.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "fret-check": {
       "title": "Check a guitar chord chart",
       "task": "Draw a fingering diagram and work out the pitches from the strings and frets.",
-      "first": "setting",
-      "edit": "Change the paper color. Keep the string lines, fret lines and fingertip dots visually distinct.",
+      "first": "ask",
+      "edit": "Add “Count vertical lines and spaces between frets before reading any markers.” Make the same change in Second reading instructions.",
       "check": "Read from low string to high. Check the tuning, open strings and muted strings.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     }
   },
   "Pictures that play tricks": {
     "anamorphosis-check": {
       "title": "Stretch a hidden word",
       "task": "Paint a word so wide it becomes readable only after squeezing the image.",
-      "first": "setting",
-      "edit": "Start with the wide panel as supplied. Try a different border color while keeping the horizontal squeeze the same.",
+      "first": "ask",
+      "edit": "Add “Look at the shape in the corner separately from the letters.” Make the same change in Second reading instructions.",
       "check": "Compare the wide and compressed views. Try reading the letters before seeing the answer.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "bistable-check": {
       "title": "Flip a wireframe cube",
       "task": "Draw a Necker cube and test whether the same lines suggest two orientations.",
-      "first": "setting",
-      "edit": "Change the background from white to a pale tint. Keep the lines the same weight so either cube face can seem closer.",
+      "first": "ask",
+      "edit": "Add “Record the first face you see before looking for clues in the lines.” Make the same change in Revised image prompt.",
       "check": "Pick one corner as the front, then try the other reading. Look for depth cues that force a choice.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "blend-check": {
       "title": "Camouflage an animal",
       "task": "Hide an animal in a habitat and see whether a fresh viewer can find it.",
-      "first": "setting",
-      "edit": "Pick a single habitat, such as a snowy forest. Let the planner choose the animal so the search stays a surprise.",
+      "first": "ask",
+      "edit": "Add “Scan the edges as carefully as the center. Flag any uncertain sighting.” Make the same change in Second search instructions.",
       "check": "Look without the answer first. Trace the outline and check the markings after the reveal.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "impossible-loop-check": {
       "title": "Draw an impossible triangle",
       "task": "Build a Penrose triangle and check where the depth order reverses.",
-      "first": "setting",
-      "edit": "Give the studio a darker floor. Leave the three corners and their overlaps to the drawing brief.",
+      "first": "ask",
+      "edit": "Add “Look at one corner at a time. Which beam covers the other one here?” Make the same change in Second review instructions.",
       "check": "Follow one beam all the way around. Inspect how each corner joins its neighbors.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "ishihara-check": {
       "title": "Hide a number in color",
       "task": "Design a dotted plate and test how much the number depends on color.",
-      "first": "setting",
-      "edit": "Change the paper surrounding the dots. Compare the same design in color and grayscale. Use it for art only.",
+      "first": "ask",
+      "edit": "Add “Check whether outlines, dot size or shading give the digits away.” Make the same change in Second review instructions.",
       "check": "Compare the color and grayscale versions. This is an illustration exercise only.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "kanizsa-check": {
       "title": "Suggest a shape with gaps",
       "task": "Arrange cutout disks so an unwritten shape appears between them.",
-      "first": "setting",
-      "edit": "Try a warm white background. Leave the space between the cutout disks empty so the viewer supplies the missing edges.",
+      "first": "ask",
+      "edit": "Add “Go with your first impression before looking at individual disks.” Make the same change in Revised image prompt.",
       "check": "Trace the implied edges. Check that the picture did not add a literal outline.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "negative-space-check": {
       "title": "Make a shape from empty space",
-      "task": "Frame an object with silhouettes so that the gap forms a second shape.",
+      "task": "Arrange silhouettes so that the gap between them forms a shape in the sky.",
       "first": "setting",
       "edit": "Change the sky behind the silhouettes. Keep it evenly lit so the gaps read as clearly as the solid shapes.",
       "check": "Look at the empty region first. Check its outline against the requested shape."
     },
     "red-reveal-check": {
       "title": "Reveal a second word",
-      "task": "Layer two words in different colors and inspect what a red filter reveals.",
+      "task": "Layer two words in different colors and see what a simulated red filter reveals.",
       "first": "setting",
-      "edit": "Try a smoother poster surface. Keep the ink colors and both filter instructions unchanged for comparison.",
+      "edit": "Ask for a pattern of red stars and ribbons around the words. Keep both ink colors and the Red filter instructions unchanged.",
       "check": "Read the poster before and after filtering. Check for letters that show through too soon.",
       "revision": "edit"
     },
     "squint-test": {
       "title": "Read a picture at two sizes",
-      "task": "Design a scene that shows one shape up close and another from a distance.",
+      "task": "Arrange small objects to form a larger shape that stays clear in a tiny preview.",
       "first": "surface",
       "edit": "Swap the linen for another plain tablecloth. Look at a tiny thumbnail before opening the full image.",
       "check": "Compare the full picture with the small preview. Name each shape before checking the prompt."
@@ -861,17 +1082,20 @@
     "stroop-check": {
       "title": "Separate words from ink colors",
       "task": "Print color names in conflicting inks and ask readers to report each independently.",
-      "first": "setting",
-      "edit": "Try a different paper texture. Read all six words, then name the ink color of each word separately.",
+      "first": "ask",
+      "edit": "Add “Check the spelling in every cell, even when the word looks familiar.” Make the same change in Revised word instructions.",
       "check": "Cover the answer and name the ink in order. Check for any text that the image misspelled.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "droste-check": {
-      "title": "Repeat a scene inside itself",
-      "task": "Draw a picture containing a smaller copy of the same scene, then count the repeats.",
+      "title": "Check the picture inside the frame",
+      "task": "Hang a painting in a plain room. Check that its five objects stay inside the frame and appear in the requested order.",
       "first": "setting",
-      "edit": "Change the wall color inside the room. Choose an easy-to-recognize detail to follow into each smaller picture.",
-      "check": "Look one level deeper at a time. Count only copies that still show the requested details.",
+      "edit": "Change the wall color. Keep the frame large, facing you, with a clear view of the wall and floor around it.",
+      "check": "Read the plan, then list the five objects from left to right. Look outside the frame too. Did any of the objects appear in the room?",
       "revision": "edit"
     }
   },
@@ -881,15 +1105,15 @@
       "task": "Draw a cutaway and compare the visible parts with the requested interior.",
       "first": "setting",
       "edit": "Keep a single familiar object in the center. Ask for a clean edge along the cut so you can see what lies inside.",
-      "check": "Trace the outside contour. Check whether each internal part sits inside the object.",
+      "check": "Find the five parts in the plan. Check each position separately. For a long part, say which end you used to judge its position.",
       "revision": "edit"
     },
     "exploded-check": {
       "title": "Take an object apart",
       "task": "Illustrate separated parts and compare how they would fit back together.",
       "first": "setting",
-      "edit": "Leave one object in the studio. Try a darker backdrop to make the gaps between its separate parts easier to see.",
-      "check": "Count the pieces. Reassemble them in order and look for missing or duplicate parts."
+      "edit": "Try asking for a French press with the knob and rod shown as separate parts. Keep the light gray studio background.",
+      "check": "Count six parts from top to bottom. Look for five clear gaps. Which parts touch or appear twice?"
     },
     "turnaround-check": {
       "title": "Compare front and back views",
@@ -901,25 +1125,31 @@
     "metamorphosis-check": {
       "title": "Show a change over time",
       "task": "Paint a before-and-after pair for a transformation in one setting.",
-      "first": "setting",
-      "edit": "Use the same light in both panels and change the frame around them. Keep the viewpoint fixed across the gap.",
+      "first": "ask",
+      "edit": "Add “Record what belongs to the subject in the left panel before judging how much remains.” Make the same change in Revised left panel prompt.",
       "check": "Separate changes caused by the transformation from accidental changes to the background.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "vanish-check": {
       "title": "Remove an object and its traces",
       "task": "Erase one object from a scene and look for signs that it was there.",
-      "first": "setting",
-      "edit": "Change the material of the table. Keep the light direction fixed so leftover shadows are easier to spot.",
+      "first": "ask",
+      "edit": "Add “Check the wall and tabletop separately for a patch of light with no visible source.” Make the same change in Second reading instructions.",
       "check": "Check the surface below it, its reflection and its shadow. Compare nearby objects too.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "focus-check": {
       "title": "Place the focus in a scene",
       "task": "Arrange objects at different distances and put one depth in sharp focus.",
       "first": "setting",
-      "edit": "Choose a different location with one row of objects stretching away from you. Keep the nearest and farthest visible.",
-      "check": "Compare edge sharpness from front to back. Check that the requested object is clearest.",
+      "edit": "Try a harbor scene. Ask for a row of five objects and a sharp middle object. Read the chosen plan to see which scene and spot it used.",
+      "check": "Check the order of the objects before comparing sharpness. The clearest object should match both the name and the position in the plan.",
       "revision": "edit"
     },
     "scale-check": {
@@ -940,7 +1170,7 @@
       "title": "Test a vanishing point",
       "task": "Draw a one-point perspective scene and check the direction of its receding edges.",
       "first": "setting",
-      "edit": "Try a straight corridor with visible floor seams. Keep the camera centered and the horizon level.",
+      "edit": "Ask for a library aisle with tall shelves. Keep the aisle straight so you can extend the top and bottom edges of each shelf.",
       "check": "Extend several edges toward the horizon and compare where they meet."
     },
     "mirror-check": {
@@ -960,114 +1190,154 @@
     "shadow-play-check": {
       "title": "Make a shadow picture",
       "task": "Arrange objects so their combined shadow takes a recognizable shape.",
-      "first": "setting",
-      "edit": "Change the tabletop finish. Keep the background pale and clear so the outline of the combined shadow is easy to trace.",
-      "check": "Compare the silhouette with the target. Trace which object could cast each part.",
-      "revision": "edit"
+      "first": "ask",
+      "edit": "Add “Describe the outline on the wall before trying to name the objects on the table.” Make the same change in Second review instructions.",
+      "check": "Name the shadow by its outline and check the parts of that shape. The score does not test whether the objects could cast it.",
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "shutter-check": {
       "title": "Compare water and rock detail",
       "task": "Draw a waterfall scene with a chosen exposure and inspect how motion looks.",
-      "first": "setting",
-      "edit": "Try a rocky gorge with fewer trees. Keep a sharp rock next to the falling water to compare still and moving detail.",
+      "first": "ask",
+      "edit": "Add “Judge the edges of the rocks separately from the texture of the falling water.” Make the same change in Second reading instructions.",
       "check": "Compare moving water with stationary rocks. Check what blurred and what stayed sharp.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "strobe-check": {
       "title": "Freeze a moving ball",
       "task": "Show successive positions of a ball at equal time intervals in one picture.",
-      "first": "setting",
-      "edit": "Leave the camera still and darken the studio background. Keep the different ball positions easy to separate.",
+      "first": "ask",
+      "edit": "Add “Compare the first pair of positions separately before judging the whole path.” Make the same change in Second reading instructions.",
       "check": "Trace the centers. Compare the horizontal and vertical gaps between successive images.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     }
   },
   "Patterns and materials": {
     "tile-check": {
       "title": "Test a repeating tile",
       "task": "Create a repeating pattern and look for visible seams along the edges.",
-      "first": "setting",
-      "edit": "Choose a motif that crosses an edge, such as a curling stem. Leave the pattern borderless so copies can meet.",
+      "first": "ask",
+      "edit": "Add “Trace the center seams and the outer edges separately, including all four corners.” Make the same change in Second review instructions.",
       "check": "Repeat the tile in both directions. Follow motifs across the joins and inspect the corners.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "weave-check": {
       "title": "Trace a woven pattern",
       "task": "Draw a close-up of plain weave and check where threads cross.",
-      "first": "setting",
-      "edit": "Try a smoother yarn with little fuzz. Keep the threads wide enough to see which one passes over each crossing.",
+      "first": "ask",
+      "edit": "Add “At each crossing, trace which strand continues across the other without a break.” Make the same change in Second review instructions.",
       "check": "Follow one thread across the fabric. Check that over and under alternate in both directions.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "kaleidoscope-check": {
-      "title": "Reflect a radial pattern",
-      "task": "Build a circular design and compare neighboring sectors for mirror symmetry.",
-      "first": "setting",
-      "edit": "Try a darker background outside the medallion. Keep the center easy to locate for comparing adjacent wedges.",
-      "check": "Follow one off-center detail. Check whether it flips at each boundary.",
-      "revision": "edit"
+      "title": "Reflect a pattern across a square",
+      "task": "Draw a square design in four parts. Check the directions of small shapes as you cross the center lines.",
+      "first": "ask",
+      "edit": "Add “Check each quadrant separately. Record tip directions relative to the whole page.” Make the same change in Second review instructions.",
+      "check": "Compare each part with its reflection across both center lines. Look for tips and curves that should change direction.",
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "paint-mix-check": {
       "title": "Check a paint chart",
       "task": "Illustrate a mixing chart and compare the painted results with the specified color rules.",
-      "first": "setting",
-      "edit": "Change the paper texture around the paint samples. Leave the swatches evenly lit and in the same four rows.",
+      "first": "ask",
+      "edit": "Add “Check each result for streaks before deciding whether it is one even color.” Make the same change in Second review instructions.",
       "check": "Read each pair of starting swatches, then compare the mixture with the chart key.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "glow-check": {
       "title": "Show fluorescent colors",
       "task": "Illustrate different materials under ultraviolet light and check the colors they emit.",
-      "first": "setting",
-      "edit": "Make the room darker and keep a single light source. Compare the drawn colors with the written material list.",
+      "first": "ask",
+      "edit": "Add “Look for color throughout the material. Check for reflections along the edges.” Make the same change in Second reading instructions.",
       "check": "Match each item to its requested glow. Look for unrelated surfaces that light up too.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "thermal-check": {
       "title": "Draw a heat map",
-      "task": "Arrange objects in a thermal illustration and compare their relative temperatures.",
-      "first": "setting",
-      "edit": "Change the worktop texture. Keep the same color scale so you can compare the model’s illustration with the brief.",
-      "check": "Read the legend first. Rank the pictured colors and check the order against the brief.",
-      "revision": "edit"
+      "task": "Draw a thermal image and compare the color of each object with its planned temperature range.",
+      "first": "ask",
+      "edit": "Add “Judge each object by its main color and ignore thin edges and small bright centers.” Make the same change in Second review instructions.",
+      "check": "Compare the main color on each object with the scale in Choose the temperatures. The picture has no printed scale.",
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "settle-check": {
       "title": "Layer liquids by density",
-      "task": "Draw a jar of liquids and compare the layer order with the density list.",
-      "first": "setting",
-      "edit": "Try a darker backdrop behind the clear cylinder. Keep the view level and leave room to count the layer boundaries.",
-      "check": "Read the layers from the bottom up. Check the boundaries and count each layer once.",
-      "revision": "edit"
+      "task": "Draw five layers in a clear cylinder and compare their order with the density list.",
+      "first": "ask",
+      "edit": "Add “Start with the top band and work down, counting a new layer at each boundary.” Make the same change in Second review instructions.",
+      "check": "Read the colors from top to bottom. Compare them with the plan, starting with the least dense liquid.",
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "repose-check": {
       "title": "Compare piles of material",
       "task": "Illustrate piles of loose material and compare the steepness of their sides.",
-      "first": "setting",
-      "edit": "Keep the four heaps on one level bench. Choose a contrasting wall color so each slope has a clear outline.",
+      "first": "ask",
+      "edit": "Add “Compare each pile’s height with its own base width, including the widest pile.” Make the same change in Second reading instructions.",
       "check": "Check the slope of each pile against the proposed order. Look for impossible overhangs.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ],
+      "caution": "Each picture report can now use up to 2,400 tokens. The earlier limit of 700 cut a report short. Longer replies can cost more."
     },
     "tree-ring-check": {
       "title": "Read a tree’s rings",
       "task": "Illustrate a cross-section and compare its ring widths with a sequence of growing seasons.",
-      "first": "setting",
-      "edit": "Change the surface behind the tree section. Keep the view directly overhead and the center of the rings visible.",
+      "first": "ask",
+      "edit": "Add “Trace a second path from center to bark before counting a faint line as a new ring.” Make the same change in Second reading instructions.",
       "check": "Trace a radius from the center outward. Check the order of narrow and wide bands.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "phyllotaxis-check": {
       "title": "Count spirals in a flower",
       "task": "Illustrate a sunflower head and inspect the opposing families of seed spirals.",
-      "first": "setting",
-      "edit": "Change the color around the sunflower. Keep the head face-on and large enough to trace individual seeds.",
+      "first": "ask",
+      "edit": "Add “Mark a count as unclear when two neighboring spirals become hard to separate.” Make the same change in Second reading instructions.",
       "check": "Follow the two spiral directions separately. Check where individual seeds become hard to distinguish.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "knot-check": {
       "title": "Trace a drawn knot",
       "task": "Draw a closed strand and compare the crossings with a knot diagram.",
-      "first": "setting",
-      "edit": "Choose a plain background that contrasts with the rope. Keep the top view and trace the same strand through each crossing.",
+      "first": "ask",
+      "edit": "Ask the reader to follow the edges of both strands at every crossing. Keep the same wording for both pictures.",
       "check": "Start at one point and follow the strand. Record each over and under crossing in order.",
       "revision": "edit"
     }
@@ -1076,170 +1346,236 @@
     "balance-check": {
       "title": "Balance a beam",
       "task": "Illustrate a beam with weights and check which end should dip.",
-      "first": "setting",
-      "edit": "Ask for a plain background behind the beam. Leave the pivot and both ends fully visible for comparison.",
-      "check": "Compare each weight and its distance from the pivot. Check the tilt against the totals on both sides.",
-      "revision": "edit"
+      "first": "ask",
+      "edit": "Add “Use the center of each object to judge how far it sits from the pivot.” Make the same change in Second review instructions.",
+      "check": "Use the plan to multiply each weight by its distance from the pivot. Add the results on each side. The higher total should tip that end down. A tie should leave the beam level.",
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "cradle-check": {
       "title": "Follow a Newton’s cradle",
       "task": "Picture a row of swinging balls and check the motion at the opposite end.",
-      "first": "setting",
-      "edit": "Try a darker background. Keep all five balls and their strings visible in both panels.",
+      "first": "ask",
+      "edit": "Add “Count the balls in each panel separately, including any raised at the ends.” Make the same change in Second reading instructions.",
       "check": "Count the raised balls and check the side and height of each swing.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "gear-check": {
       "title": "Follow a gear train",
       "task": "Draw two states of a set of gears and inspect how far each has turned.",
-      "first": "setting",
-      "edit": "Keep both drawings at the same scale. Change the color behind the gears so you can see the teeth and position marks.",
+      "first": "ask",
+      "edit": "Add “Read each marker as a clock position before choosing the closest direction.” Make the same change in Revised start panel prompt.",
       "check": "Trace the direction at every contact. Compare marked teeth in the two views.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "pulley-check": {
       "title": "Trace a pulley system",
       "task": "Illustrate a hoist and compare the movement of the rope and the load.",
-      "first": "setting",
-      "edit": "Give the paired illustrations a plain wall. Keep the support beam at the same height in both panels.",
+      "first": "ask",
+      "edit": "Add “Count only strands that support the moving part, then check which way each marker moved.” Make the same change in Second reading instructions.",
       "check": "Trace the continuous rope and count the strands supporting the moving part.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ],
+      "caution": "Each picture report can now use up to 2,400 tokens. The earlier limit of 700 cut a report short. Longer replies can cost more."
     },
     "spring-check": {
       "title": "Compare stretched springs",
       "task": "Draw a row of loaded springs and compare their extensions with the plan.",
-      "first": "setting",
-      "edit": "Change the background behind the springs. Keep the attachment points lined up to compare their lengths.",
-      "check": "Measure the change from the unloaded length. Compare loads and spring stiffness separately.",
-      "revision": "edit"
+      "first": "ask",
+      "edit": "Add “Measure only the coiled part of each spring and count the weights below it separately.” Make the same change in Second reading instructions.",
+      "check": "Measure how much longer each coil is than the empty one. Look for the same increase with each extra weight.",
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "trajectory-check": {
       "title": "Trace a ball in flight",
       "task": "Illustrate a ball crossing a field and compare the arc with its starting direction.",
-      "first": "setting",
-      "edit": "Try a grassy field against a pale sky. Keep the camera level and the whole path of the ball in view.",
+      "first": "ask",
+      "edit": "Add “Check the highest dot against both ends of the arc before judging its position.” Make the same change in Second reading instructions.",
       "check": "Check the rise, highest point and landing against the requested path.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "cycloid-check": {
       "title": "Trace a rolling wheel",
       "task": "Picture the path of a point on a wheel as it rolls along a line.",
-      "first": "setting",
-      "edit": "Try a brighter wheel rim on a darker road. Leave space for the complete trail and the line where the wheel meets the ground.",
+      "first": "ask",
+      "edit": "Add “Look closely at the lowest points of the trail. Do they touch the ground?” Make the same change in Second reading instructions.",
       "check": "Follow the mark through one turn and inspect where the curve meets the ground.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "float-check": {
       "title": "Compare floating objects",
       "task": "Illustrate objects in a tank and check how much of each sits below the water.",
-      "first": "setting",
-      "edit": "Change the tank’s backdrop. Keep the waterline clear and the same side view for all objects.",
+      "first": "ask",
+      "edit": "Add “Locate the black cube as well as the colored ones. Include the control line.” Make the same change in Second reading instructions.",
       "check": "Compare the submerged fractions against the specified densities and the common waterline.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ],
+      "caution": "Each picture report can now use up to 2,400 tokens. The earlier limit of 700 cut a report short. Longer replies can cost more."
     },
     "level-check": {
       "title": "Compare connected water levels",
       "task": "Illustrate oddly shaped vessels joined at the bottom and check their water surfaces.",
-      "first": "setting",
-      "edit": "Try a darker backdrop to make the liquid surfaces visible. Leave the full row of connected vessels in view.",
+      "first": "ask",
+      "edit": "Add “Measure every surface from the same picture edge, including the separate vessel.” Make the same change in Second review instructions.",
       "check": "Draw a horizontal line through one water surface and compare the others.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "capillary-check": {
       "title": "Compare liquid in narrow tubes",
       "task": "Show liquid rising in tubes and compare the heights with the requested pattern.",
-      "first": "setting",
-      "edit": "Give the diagram a plain background. Keep the tubes parallel so their widths and liquid heights are easy to compare.",
+      "first": "ask",
+      "edit": "Add “Use the water in the trough as the same starting level for every tube.” Make the same change in Second reading instructions.",
       "check": "Find the shared reservoir level. Compare each tube’s width and the height above it.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "diffusion-check": {
       "title": "Track a spreading spot",
       "task": "Draw a dye stain at several times and compare its size in each view.",
-      "first": "setting",
-      "edit": "Change the bench color and keep the same framing for all four views. Compare the size and center of each illustrated stain.",
+      "first": "ask",
+      "edit": "Add “Check the size and the color at the center of each spot separately.” Make the same change in Second reading instructions.",
       "check": "Read the times, then compare the radii. Check the expected pattern for the supplied example.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "chladni-check": {
       "title": "Draw a vibrating plate pattern",
       "task": "Picture sand on a vibrating plate and compare the lines with the selected pattern.",
-      "first": "setting",
-      "edit": "Pick a darker finish for the square plate. Keep the overhead view and leave the surface clear for the sand pattern.",
+      "first": "ask",
+      "edit": "Add “Trace each line from edge to edge. Mention any line that stops partway.” Make the same change in Second review instructions.",
       "check": "Count the lines and inspect their crossings and symmetry against the plan.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "lissajous-check": {
       "title": "Trace an oscilloscope curve",
       "task": "Draw a Lissajous figure and compare its loops with the signal settings.",
-      "first": "setting",
-      "edit": "Change the lighting around the oscilloscope. Leave the screen face-on and the entire curve visible.",
+      "first": "ask",
+      "edit": "Add “Trace the line to check for open ends before counting peaks and side contacts.” Make the same change in Second reading instructions.",
       "check": "Trace one complete curve and count the turns along each axis.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "superposition-check": {
       "title": "Add two waveforms",
       "task": "Illustrate two waves and check whether a third line shows their sum.",
-      "first": "setting",
-      "edit": "Keep the three panels aligned. Try stronger grid lines so you can compare the curves at the same horizontal position.",
+      "first": "ask",
+      "edit": "Add “Read the small reference wave separately from the three main curves.” Make the same change in Second reading instructions.",
       "check": "Pick several horizontal positions. Add the two heights at each one and check the result.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ],
+      "caution": "Each picture report can now use up to 2,400 tokens. The earlier limit of 700 cut a report short. Longer replies can cost more."
     },
     "circuit-check": {
       "title": "Trace a circuit diagram",
       "task": "Draw a board of lamps and switches and check which lamps are lit.",
-      "first": "setting",
-      "edit": "Change the illustrated board’s background. Keep all four lamp positions, switches and connections in view.",
+      "first": "ask",
+      "edit": "Add “Examine each bulb for a glow of its own. Check for reflections.” Make the same change in Second review instructions.",
       "check": "Follow each pictured path around the diagram. Compare open switches with the lights shown.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "resistor-check": {
       "title": "Read color bands",
       "task": "Picture a row of resistors and decode the colored bands in the illustration.",
-      "first": "setting",
-      "edit": "Try more even lighting across the three components. Keep their colored bands large and distinct.",
+      "first": "ask",
+      "edit": "Add “Keep pale bands in the sequence and check the order from the same end each time.” Make the same change in Second reading instructions.",
       "check": "Check the reading direction and each stripe against the color key.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "field-check": {
       "title": "Compare compass directions",
       "task": "Draw compasses around magnets and check which way the needles point.",
-      "first": "setting",
-      "edit": "Change the board’s surface and keep the overhead view. Leave space to see both ends of every compass needle.",
+      "first": "ask",
+      "edit": "Add “Check both ends of each needle before you choose the red tip.” Make the same change in Second review instructions.",
       "check": "Locate the poles, then compare the direction of each needle with the field diagram.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "falloff-check": {
       "title": "Compare light at a distance",
       "task": "Illuminate a row of cards and check how brightness changes with distance.",
-      "first": "setting",
-      "edit": "Keep the studio dark. Give the cards distinct outlines so you can compare the brightness inside each one.",
+      "first": "ask",
+      "edit": "Add “Check that you can see the card behind the screen before judging its shade.” Make the same change in Second reading instructions.",
       "check": "Read the distance labels and rank the cards from lightest to darkest.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "refraction-check": {
       "title": "Draw light bending in glass",
       "task": "See how a patterned wall looks through transparent objects and check the shift.",
-      "first": "setting",
-      "edit": "Change the stripe colors while keeping their widths and spacing regular. Leave the wall unobstructed in the setup.",
+      "first": "ask",
+      "edit": "Add “Compare the stripes inside each object with the nearest unobstructed stripes.” Make the same change in Second review instructions.",
       "check": "Follow each line across a boundary. Compare the offset with the intended direction.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "lens-check": {
       "title": "Check a lens diagram",
       "task": "Illustrate a scene on an optics bench and compare the image with the lens setup.",
-      "first": "setting",
-      "edit": "Try a dark surface beneath the illustrated bench. Keep the object, lens and screen lined up in the side view.",
+      "first": "ask",
+      "edit": "Add “Compare heights from base to tip, even when one image is upside down.” Make the same change in Second reading instructions.",
       "check": "Check which side the image appears on, its orientation and its relative size.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "spectrum-check": {
       "title": "Split light with a prism",
       "task": "Draw a beam passing through a prism and compare the emerging colors.",
-      "first": "setting",
-      "edit": "Darken the background around the prism. Leave room on the exit side to see how the colors spread out.",
-      "check": "Follow the beam through both faces. Check the color order and which end bends farther.",
-      "revision": "edit"
+      "first": "ask",
+      "edit": "Add “Read the bands in order on the screen and inspect the separate spot for any color.” Make the same change in Second reading instructions.",
+      "check": "Count the bands and compare their order with the plan. Check the color of the separate spot on the screen.",
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "molecule-check": {
       "title": "Inspect a ball-and-stick model",
@@ -1252,34 +1588,46 @@
     "contour-check": {
       "title": "Read a contour map",
       "task": "Draw a hill as contour lines and compare the steep and gentle slopes.",
-      "first": "setting",
-      "edit": "Give the contour lines a darker ink. Keep the overhead view and leave the space between neighboring lines clear.",
+      "first": "ask",
+      "edit": "Add “Follow the stream and look at the direction of each bend in the brown lines.” Make the same change in Second reading instructions.",
       "check": "Trace the nested lines and check where the gaps narrow. Inspect the elevation labels.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "constellation-check": {
       "title": "Map a constellation",
       "task": "Draw a star chart and compare the stars and connections with the requested figure.",
-      "first": "setting",
-      "edit": "Change the night sky to a different dark blue. Preserve the six columns and five rows so you can locate each star.",
+      "first": "ask",
+      "edit": "Add “Follow each line all the way to its ends before recording the pair of stars.” Make the same change in Second reading instructions.",
       "check": "Count the stars, then follow the connecting lines one at a time.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "moon-phase-check": {
       "title": "Light a crescent moon",
       "task": "Draw a night scene and check the moon’s illuminated side against the light direction.",
-      "first": "setting",
-      "edit": "Try a different treeline across the lake. Keep the glow on one side of the horizon and let the next step add the moon.",
+      "first": "ask",
+      "edit": "Add “Judge the bright rim before comparing it with the glow on the horizon.” Make the same change in Second reading instructions.",
       "check": "Locate the light source and the bright rim. Compare the phase with the brief.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     },
     "solstice-check": {
       "title": "Compare seasons in orbit",
       "task": "Illustrate a planet at different points in its orbit and compare its tilted axis.",
-      "first": "setting",
-      "edit": "Change the paper color around the two views. Keep the same orientation in both panels to compare the tilted axes.",
+      "first": "ask",
+      "edit": "Add “Find the marked pole in each panel and record its tilt separately from the sun’s position.” Make the same change in Second reading instructions.",
       "check": "Check that the axes stay parallel and that the hemisphere facing the light changes.",
-      "revision": "edit"
+      "revision": "edit",
+      "also": [
+        "ask2"
+      ]
     }
   }
 }

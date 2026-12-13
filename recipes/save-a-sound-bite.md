@@ -47,7 +47,9 @@ npx nanoodle inspect graphs/save-a-sound-bite.noodle-graph.json
 nanoodle-py inspect graphs/save-a-sound-bite.noodle-graph.json
 ```
 
-Install FFmpeg with ffprobe. You can run this edit offline without a key. Use the paths to your files after `@`.
+Install FFmpeg with ffprobe. You can run this edit offline without a key.
+
+Use the paths to your files after `@`.
 
 Run **one** command and look in `./out` for the results.
 

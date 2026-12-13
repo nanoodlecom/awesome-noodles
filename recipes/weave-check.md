@@ -2,15 +2,21 @@
 
 Draw a close-up of plain weave and check where threads cross.
 
-[Open in Nanoodle](https://nanoodle.com/#library=weave-check) · [Graph JSON](../graphs/weave-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1bbVMjOZL-Kxn1BTqu7MbG3c0algmChh7upmHC0MP0HftBrkrbWspSraTCeCb6v29kSvViuwz0zF3sxgURM9G2S8pKZaYyn3wkfo8eomEvjpRO0UbD__k9kmk0jJJeFEdumSN91vM5KhfF0WM0HOzF0TIaDnp7cTSRmKU2Gv4eOXx00TC6MSJBELDQD6ggF86hUXfqTn00YgECkkxb7BQ56AnkmZAKFigeEIRKIZlhcg-LGRoENzMoUguJ0dZ2ScC1E8bBQroZXC-ES2Zg0Tmppl0411mmF6BVOQ8EzwM3Q5iIsZFJF05ZupsJB_oBDb-xUCl9ykhJ4RCkgrF2M0ilwcRJrWw3-hZHi2i439-LIyXmZA2vCakZfYuDtYIutcnYHk17fThos9eJAnx0BudYmyafaaenRuQzspIAOxdZBjOh0o43q18SWG-Gicwyqaa82MVMZwgTI-YImE4RnOZ_h-BmMrkHqycOlsIosM4IldrgKKma3ojZlBMxl9mSVCjHmkIpetMDGicTkWVLtiINLh_NtJG_aeXoYQz4gGbpfUgPEyNtzlPISWKcIQ9RkMnpzMWgNK_S8qdM6zl_cFpnNuZpSkNupHKYwkIbGpghRZgFbSATY8wsCLX0IbREV3lvr-G9leCpPeh9rk3twiybBw--9y7c_7DiwrlOMYuG0W8dId9Os3nnXXe_M8mEnUVxZJfW4TwaRl91AcLwniDbmi58krRmAde3JzenP8L12c3NxeWnGFK0ckoPbs9OfjmD05PRR5how_Zl73T8XvF-p4jW2iJcXZ5VoWD0nDxtYY6qgKvLn756wyU6X4J0FmyOCZz9enJ689NX6JQO0pkuTOmuuXBopMjK7977kOhCuZijzPIGsI62DD2qI29qZDqk3fr57PIL7N7CX_1DYfJSTibRwtUl3Fz9DML5DVlGSAzn5QycuJYZh2D0ggMRnM4pusfaOQqURGfFXFnIaKLTYCikDlkWKQXSki0TTGG8XLFmLox0S-jwUBIa4n6SydyShqUVMPdCecmrv6d6od4M71SvC6Mv1zdwcvkRTkdnJ5-hA7cno5-HYArrOobjVmdxtYNieFfuri7cnp3fDCExKOZhWL2bYhjUA69vTkY3Q5YMV7-cjdiOOu_Q2rvwaXTxcQij3hBu4Tz8_xZG_WH17Zy-7689HzSed-9UvwsXlx8vPl3xYq5OfxydVYtJEXOQKpVTDQnZXz25Ip3MDFYDn1nT2fnNk2taWUN_bQ37a88HjefdO7XfhfOr0Vlw0PV_fa1WNNEGretMDaJ63kW5yBDs_bIzzgr817tq0IXTH09Gp1cnP_HCRlfXta-SmTCJFhmtbfkSb6WFdUswlFn-DVx2p64KlxeOcxlv0USYNKaChY8icdnS57uJNnPhYk50ZTFMZtqiCrlxJ-Q-AhC6cGQXNaWRQnGNk254pzjxDuGIk5xPqVQ1ju-UN-aRz5ScAco0edxqTZJF1twyo9WidypY9KgOF21q-x43DXyn2MB3iix8NJEPCAlmVChvadJ5DBZzYYTzGY-yKwVtLhK0x3eK_NCYRb_sb_wyWP_ldHR1fX1x-el6CP29O3WpQbsZGiAw043iaC4eb_Q9KhsN31HJNSisJlxwNploQ3gn04tQk_sHdU3-ORMqpH3xgFQ95W_INbYso713e9-qUv33vbpI_11L5av0QajS7_dWqrTFPBpGFEmNsrrb8HCHCyOXKPISVx6uARLt9noXygbVlkMWwOHIsISial5YRygnmdXrMlQiytU3EYmHIiw6z4RqoEq3zKR1LZCkxwL-DCZxhVnDGlI5zWgiN3qeO8YeQsHJBci5mCJMUaERTpsu3MwILNO-nMoHtBtgBibSWI8WFOzU79jxAL7CBN9hcALtbz1gp8j34IKFaAYDHjuwMP9DwAovwQlvunBrJL0sbJQObR0PwVeN8QxY54UxovbBRaBuLhSHBIF4HiLt8E512IYNCG-fAfBlunsXoHyZdJrgylJeLJPkTgjqlgwUV9IGQVqdkJrQa0MePWqX94AqW_r8ksY83WP6sjHgVqygPgYrELWQqavMxmvukmF-bvSF-IhJQTmsVFh4O3EIWLG0wxqK1SjS930M4yoAmBfOhsggpSw8SCvH2RJOry5vLi6_XH25Dj3h2FAO810iRx7luLgKRB-DAZum0oo8R2EsjFGhcDOQLrQ4HZyjmaJ_K2tkwMoUu3CdY5bVqnE9KpukcaNhCtYPIbhLMYiPYp5nOIQdXohexKuhPAx74oFU9rvBf3z610OwmGhSWy-GW-Z1u92dN37vl1WoVpUT3pyjuREwXNC6PtpX-0_OA94FCBM5pp4fH11h1nrCF7SQZbB1tIIHiQt-3-W2VjEGVczH7T3j4dMtqKI0Ysj72sBYJPdTowuVwhiXOgRH2NDSWcwm3U304jOpd6hvs6tME_v2FsV8nOFaNf3wPdXUp7L1tz1bVXMhVaPU8NxQbN6XxeZ9a7GZoxNv54XFDk96S47sON0pRdB7o2HUGxKl9CCMFMyt0E8t6jNTxM2Y54Aa5bAwD7hsbdH7e0-rONV6muHbKc6lkp397sGzjTpIRYDRhT0nOYuJ7SxNM-13gYSlGpR2cK_0AhbU5i6E5QKvMIUOGMy1oWKVLf3jJSmQuIKJFYu4DeUOPRyF67OzywBWQ04OqfSXs9HNxenJT2UWP4YYjnzUH68C1O0yfrwaXfz31eXNc1I4EbOUFii6kpmeQqQE-mWr8r77D3m7jS-QW_RtTozhBxpHBp6iKqTCbAmJUOQeh1n2hwHx2a83o5MhHAm1dDNf5oQjroEkc57rgFhJRJx1OBPFIDjX0L-Oe0hRql4WzVSKqVaeSxOUjiwCqpRCU6ZYl81D2FFa4U4whsGgAqsUHHovVUpraOVPqFGjOYEDmWvrmpDAq7VjqTqQvNL-NobRgCd5MTSvC_9ZEHBh7NusaouZJN7Nr1DW9TfRyklV6MKu1d_gcwIKPJWyZcpwk0swV9sunBIvVeGVsa_4qbROqsRxds0yzKoBFAMJdRueqG7wxIw_4KPftMLaYo41dq9JYltvXd41pSkImZBwizxtHsoYeWShQRHqGevCWEj0HLnkc72gl67m-l7ve5K9J9xXNHm-f-q19U_9wd6LGqjR2clH2BUwzqQPxZAlvVEwbWQ0SWixyFI2SidAe_Z_jfeZV7QNNwfgtrbvV3EAtVyg6DewoVp4NxHu2NJmcZPJfPXYonkINagyCp8-YGtt-TD4X-N_uYgUqdzSRTVbVP4ce-qI1OZ8nUmF1oMnn69tXKFwb8QmXWtjj8Aoe3Ci1hO4fXvu0xdVl4HvkfQE3sVQdfdvSqxbN4jsdKaXNx2_W1WjGKqiEkNVGUoYS7HOr67YGk6fAVI2OdlMLFpwfVULG6cTsk7xJT7_ExwudMDqJn5leM7QdoyNUrzS_nP3z2b2DLOFXf-tZnHmKJT1S99lyO670Dch-mltbNuer3A1vo5pgbd0JqbIU__h59GPnFxoFef-qeSyo9P0MOhS03J2IXLLlelNF64TbXA7sPj5ZHRx83VYFvqyePT3GonOH6_U7mXUj7ZpN35Yupo_HIKAnR92_I9-54Z5x_QSopP8u-FsNLoaXQ_hKBxHSMsDGf3TZGFhZ3Rk9OL49Mjb45hfC0ee-Trm1gCObgkdaAM_HO-sQY-dQ_5vrWTSJqWfjmse7jNzGnJSL3bHUqVkdsNrg_8oRFavnSNifdAhfL649rK4l1xI2-AUq5eQDFJ9x9bNfQBllMJWDNzs7HcFKBR-ENu73mx-gM8Fb5gc5kOgRoqgqHl3WOsFt6Ory08-w3AOL7Wq8vtxxW22ad5ADVt1b7AIu7Xmz2k5-F4tS3DW0I5_iikqvPfJ118-fz4ZUchTWrEzKuyUZUkpijkWP8MsDSVKEFklM36D30zWGclbKRy_IVd8aoJsF0aY6HlehIasmTaq0X6_LimZYzZpHIVXQSWmQirL9XSMdFYBjg6UKqLb27WEmYGTnGwkMt-VwtiguLdBl5hYFMp6IUkHc6xjkv73YJJTPc9pN1VcH7Oaz6KSfhsq2e8NXoRKTr58vLhpL_znkgk4G2gDogjqss_FuH5xiolMQ9u7PzgIVx1ay36OJs_wUbrl2zzPHjt-quk89Lq0EhrGsIJQexRH_yjQEuQgzEYmkQmRHRRwBJDGBBA2D3mbtF874UdrGryQvqsQQ-WY8ox_DWbRTmjL_BO-aLEedo2Y3i1hMuOcLXWXK20V_SQF00D5JtooNAERsGvKJdB2Akv7zecSD0L8ZY-wO0pp1ck4k3cKPcvjW7MxWgcTSi-cFYi-6fRKZ1DQ67zkJtgPlnYa3qmwSEuA4k6V6JVLa47pnSoNPpeWExb9xn1EONLY3CQjEXKCrxN0U2aNpakjprff2CfI6LEFp1bx-v4vfwKn1ljav4gcsBqaucyRMuTTADaukGIDQTLsgsaOLcNs3ROBj6fTCPRRYJ0p-E5OScV7cisoudDmnptd5f0c5DCFIhxwQ9vr7XkusHunLvxrfYjZGYFgATmaCdIhDi9zN-CR_p4HKHF54MllLw7nq-UXrojhSyg8VGHexNTqkYVW8Ja_zOL7c8ws0bkjzI1OC27mpF2hk6hlzDN0xFoUik8umUHiGh8iL25W_Opb3adXmGDLli-HVh3wXNNFIJGmMRj0XwyWHBF1e-XFLc98dHfu1FVZnochqP0JTkX9O2Gm6JjB8E86z6a3p88z6lOM7z6_iFeun1UJsdE8_LFUVpLeIZXFG3eWagLI-pZYkZHraAwH1XIiEwYaBWU8QclbJQYdhhMlYtd04rVjqmUiHwnbEkPjYRN3CmtnBsLxgH75eD-GsSnzeZsHoMjrg5B2IzN4cP5MpcnllNRKg6-j44NLxv7C3od9vGSzlPR8RcozN4Wl6dbgyP6770Aj18V0Slk_0aa81fcsFpnIxzrBokcIlGEPDr6LCA8zA_8tCqfbCgE-SNvg6zf57n7bnbT-06q8Et6vhPcr4f1KeP-_I7xHBPl9S08G1S9oLAdtjeXg_cH_Kd1dIg9fdTCtOr5_Gx5c4YIbqJVr0IEGbys57_b6rzz4Kw_-yoO_8uCvPPgrD_7Kgz_Lg1favxirCHvf9jdk1Q2sg37bX5Fd-BoE69dPy8UI50Qya2AQRcm3ZnPJ5k2KzZZZsfwDqv6gSacbvttMPPrKpKi5in7bMqr--WD_X76M63DfsW0df4ujTKr7xl9DZnRlgiKV1FWe2q__5i_3UcDL-BZHTjdGNf6uLAwL9_Fqp2f9TeGb01ql81X4MGDcFNlrkfkyhZsixYrI_U2RzcGt0uor7FtX3yJ2Y1ar7PLG4lbJg03Ja3NKxmVN6fqiYTVu2mtK_vDHPdbbYt6DFjNs6PGsyNUgaIna5uBWafVFmK127bUY9lm5fL7XGlfvNqVtKPGsyNWFv29RsP-MtPIocGVMQ2aLz18UTWty10Op1-L4Z3WtDoG2--gvm2LXZ7WK9tzn9ly19wfNsCI3DGmIbQnVthlbdmp_u337fyK7DraEbL8tZ22q8qzQlaDtt-2qwct2a__JBNsSCh5oPJm5N5JPS4JtCYZQ_F8iuk3rv8WRIuH7fSrCqT995zP74e9RLtSvxGbE9Omr_2QTkWE03Ov2999_-_ZP_SxReM5AAAA) · [Original notes and limitations](../graphs/weave-check.NOTE.txt)
+[Open in Nanoodle](https://nanoodle.com/#library=weave-check) · [Graph JSON](../graphs/weave-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1bbXPbOJL-K138YqeOUixZSbyy11Mux874bmJPyc54cuf9AJEtCWsK4AKgZc1U_vtWN8AXSZTtzNzVbl25KilLJNBsdDe6n35A_R49RMNeHCmdoo2G__N7JNNoGCW9KI7cMkf6rOdzVC6Ko8doONiLo2U0HPT24mgiMUttNPw9cvjoomF0Y0SCIGChH1BBLpxDo-7UnfpoxAIEJJm22Cly0BPIMyEVLFA8IAiVQjLD5B4WMzQIbmZQpBYSo63tkoBrJ4yDhXQzOJfGOjD4IHEBUllnisRJrWwXznWW6QVoVYoAwSLAzRAmYmxk0oVTfpCbCQf6AQ0_vFApfcpIX-EQpIKxdjNIpcEgPPoWR4touN_fiyMl5mQYrxRpHH2Lg-EsOifVtLYem6Zpug8HbaY7UYCPzuAcayvlM-301Ih8RgYTYOciy2AmVNrxFvZLArsQLpnBRGaZVFNe7GKmM4SJEXMETKcITvPfIbiZTO7B6omDpTAKrDNCpTb4TKqmY2I25UTMZbYkFcqxplCKnvSAxslEZNmSrUiDy1szbeRvWjm6GQM-oFl6d9LNxEib8xRykhhnyEMUZHI6czEozau0_CnTes4fnNaZjXma0pAbqRymsNCGBmZIwWZBG8jEGDMLQi19NC3RVd7ba3jPW610WOVB73Ntahdm2Tx48L134f6HFRfOdYpZNIx-6wj5dprNO--6-51JJuwsiiO7tA7n0TD6qgsQhrcH2dZ04ZOkNQu4vj25Of0Rrs9ubi4uP8WQopVTunF7dvLLGZyejD7CRBu2L3un47eN9ztFtNYW4eryrAoFo-fkaQtzVAVcXf701Rsu0fkSpLNgc0zg7NeT05ufvkKndJDOdGFKd82FQyNFVn733odEF8rFHGWWN4B1tGXoVh15UyPTIW3cz2eXX2D3Fv7qbwqTl3IyiRauLuHm6mcQzm_IMkJiOC9n4MS1zDgEoxcciOB0TtE91s5RoCQ6K-bKQkYTnQZDIXXIskgpkJZsmWAK4-WKNXNhpFtCh4eS0BD3k0zmljQsrYC5F8pLXr2e6oV6M7xTvS6MvlzfwMnlRzgdnZ18hg7cnox-HoIprOsYjludxdUOiuFdubu6cHt2fjOExKCYh2H1bophUA-8vjkZ3QxZMlz9cjZiO-q8Q2vvwqfRxcchjHpDuIXz8P8tjPrD6ts5fd9fuz9o3O_eqX4XLi4_Xny64sVcnf44OqsWkyLmIFUqpxoSsr96ckU6mRmsBj6zprPzmyfXtLKG_toa9tfuDxr3u3dqvwvnV6Oz4KDr__parWiiDVrXmRpE9byLcpEh2PtlZ5wV-K931aALpz-ejE6vTn7ihY2urmtfJTNhEi0yWtvyJd5KC-uWYCiz_Bu47E5dFS4vHOcy3qKJMGlMBQsfReKypc93E23mwsWc6MpimMy0RRVy407IfYQldOHILmpKI4XiGifd8E5x4h3CESc5n1KpahzfKW_MI58pOQOUafK41Zoki6y5ZUarRe9UsOhRHS7a1PY9bhr4TrGB7xRZ-GgiHxASzKhQ3tKk8xgs5sII5zMeZVcK2lwkaI_vFPmhMYuu7G9cGaxfOR1dXV9fXH66HkJ_705datBuhgYIzHSjOJqLxxt9j8pGw3dUcg0KqwkXnE0m2hDeyfQi1OT-QV2Tf86ECmlfPCBVT_kbco0ty2jv3d63qlT_fa8u0n_XUvkqfRCq9Pu9lSptMY-GEUVSo6zuNjzc4cLIJYq8xJWHa4BEu73ehbJBteWQBXA4MiyhqJoXDFZFMqvXZahElKtvIhIPRVh0ngnVQJVumUnrWiBJjwX8GUziCrOGNaRymtFEbvQ8d4w9hIKTC5BzMUWYokIjnDZduJkRWKZ9OZUPaDfADEwIrbP1FOzUz9jxWL7CBN9hcALtbz1gp8j34IKFaAYDHjuwMH8hYIWX4IQ3Xbg1kh4WNkqHto6H4KvGeAas88IYUfvgIlA3F4pDgkA8D5F2eKc6bMMGhLfPAPgy3b0LUL5MOk1wZSkvlklyJwR1SwaKK2mDIK1OSE3otSGPbrXLe0CVLX1-SWOe7jF92RhwK1ZQH4MViFrI1FVm4zV3yTA_N1pEfMSkoBxWKiy8nTgErFjaYQ3FahTp-z6GcRUAzAtnQ2SQUhYepJXjbAmnV5c3F5dfrr5ch55wbCiH-S6RI49yXFwFoo_BgE1TaUWeozAWxqhQuBlIF1qcDs7RTNE_lTUyYGWKXbjOMctq1bgelU3SuNEwBeuHENylGMRHMc8zHMIOL0Qv4tVQHoY98UAq-93gPz599RAsJprU1ovhlnndbnfnjd_7ZRWqVeWEN-dobgQMF7Suj_bV_pPzgHcBwkSOqf3HR1eYtZ7wBS1kGWwdrYDYAX7e5bZWMQZVzMftPePh0y2oojRiyPvawFgk91OjC5XCGJc6BEfY0NJZzCbdTfTiM6l3qG-zq0wT-_YWxXyc4Vo1_fA91dSnsvWnPVtVcyFVo9Tw3FBs3pfF5n1rsZmjE2_nhcUOT3pLjuw43SlF0HOjYdQbErv0IIwUzK3QpRb1mTTiZszTQY1yWJgHXLa26P29p1Wcaj3N8O0U51LJzn734NlGnTimnBkB3nOSs5jYztI0034XSFiqQWkH90ovYEFt7kJYLvAKU-iAwVwbKlbZ0t9ekgKJK5hYsYjbUO7Qw1G4Pju7DGA15OSQSn85G91cnJ78VGbxY4jhyEf98SpA3S7jx6vRxX9fXd48J4UTMUtpgaIrmekpREqgX7Yq77v_kLfb-AK5Rd_mxBh-oHFk4CmqQirMlpAIRe5xmGV_GBCf_XozOhnCkVBLN_NlTjjiGkgy57kOiJVExFmHM1EMgnMN_XXcQ4pS9bJoplJMtfJcmqB0ZBFQpRSaMsW6bB7CjtIKd4IxDAYVWKXg0HupUlpDK39CjRrNCRzIXFvXhARerR1L1YHklfa3MYwGPMmLoXld-M-CgAtj32ZVW8wk8W5-hbKuv4lWTqpCF3at_gafE1DgqZQtU4abXIK52nbhlHipCq-MfcVPpXVSJY6za5ZhVg2gGEio2_CcdYMnZvwBH_2mFdYWc6yxe00S23rr8q4pTUHIhIRb5GnzUMbIIwsNilDPWBfGQqLnyCWf6wU9dDXX93rfk-w9976iyfP9U6-tf-oP9l7UQI3OTj7CroBxJn0ohizpjYJpI6NJQotFlrJROgHas_9rvM-8om24OQC3tX2_igOo5QJF18CGauHdRLhjS5vFTSbz1WOL5iHUoMoofBCBrbXlw-B_jf_lIlKkcksX1WxR-XPsqSNSm_N1JhVaD558vrZxhcK9EZt0rY09AqPswYlaT-D27blPX1RdBr5H0hN4F0PV3b8psW7dILLTmV7edPxuVY1iqIpKDFVlKGEsxTo_umJrOH0GSNnkZDOxaMH1VS1snE7IOsWX-PxPcLjQAaub-JXhOUPbMTZK8Ur7z90_m9kzzBZ2_beaxZmjUNYvfZchu-9C34Top7WxbXu-wtX4OqYF3tLxmCJP_YefRxc5udAqzv1dyWVHp-lh0KWm5exC5JYr05suXCfa4HZg8fPJ6OLm67As9GXx6O81Ep0_Xqndy6gfbdNufLN0NX84BAE7P-z4i37nhnnH9BCik_yz4Ww0uhpdD-EoHEdIywMZ_dNkYWFndGT04vj0yNvjmB8LR575OubWAI5uCR1oAz8c76xBj51D_rdWMmmT0qXjmof7zJyGnNSL3bFUKZnd8NrgPwqR1WvniFgfdAifL669LO4lF9I2OMXqISSDVN-xdXMfQBmlsBUDNzv7XQEKhR_E9q43mx_gc8EbJof5EKiRIihq3h3WesHt6Oryk88wnMNLrar8flxxm22aN1DDVt0bLMJurflzWg6-V8sSnDW040sxRYX3Pvn6y-fPJyMKeUordkaFnbIsKUUxx-JnmKWhRAkiq2TGT_CbyTojeSuF4zfkik9NkO3CCBM9z4vQkDXTRjXa79clJXPMJo1T8SqoxFTQiTdt8jHSWQU4OlCqiG5v1xJmBk5yspHIfFcKY4Pi3gZdYmJRKOuFJB3MsY5J-t-DSU71PKfdVHF9zGo-i0r6bahkvzd4ESo5-fLx4qa98J9LJuBsoA2IIqjLPhfj-sEpJjINbe_-4CC89dBa9nM0eYaP0i3f5nn22PFTTeeh16WV0DCGFYTaozj6R4GWIAdhNjKJTIjsoIAjgDQmgLB5yNuk_doJP1rT4IX0XYUYKseUZ_xrMIt2Qlvmn_CLFuth14jp3RImM87ZUne50lbRT1IwDZRvoo1CExABu6ZcAm0nsLTffC7xIMS_7BF2RymtOhln8k6hZ3l8azZG62BC6YWzAtE3nV7pDAp6nZfcBPvB0k7DOxUWaQlQ3KkSvXJpzTG9U6XB59JywqJr3EeEI43NTTISISf4OkEvzayxNHXE9PYb-wQZPbbg1Cpe3__lT-DUGkv7B5EDVkMzlzlShnwawMYVUmwgSIZd0NixZZiteyLw8XQagT4Kqhd-Sirek1tByYU299zsKu_nIIcpFOGAG9peb89zgd07deEf60PMzggEC8jRTJAOcXiZuwGP9Pc8QInLA08ue3E4Xy2_cEUMX0LhoQrzJqZWjyy0grf8yyy-P8fMEp07wtzotOBmTtoVOolaxjxDR6xFofjkkhkkrvEh8uJmxa--1X16hQm2bPlyaNUBzzW9CCTSNAaD_ovBkiOibq98h8szH92dO3VVludhCGp_glNR_06YKTpmMPydzrPp7enzjPoU47vPL-KVN9GqhNhoHv5YKitJ75DK4o13lmoCyPqWWJGR62gMB9VyIhMGGgVlPEHJWyUGHYYTJWLXdOK1Y6plIh8J2xJD42ETdwprZwbC8YB-eXs_hrEp83mbB6DI64OQdiMzeHD-TKXJ5ZTUSoOvo-ODS8b-wt6Hfbxks5T0fEXKMzeFpenW4Mj-u-9AI9fFdEpZP9GmfKvvWSwykY91gkWPECjDHhx8FxEeZgb-WxROtxUCfJC2wddv8t39tnfS-k-r8kp4vxLer4T3K-H9_47wHhHk9y09GVS_oLEctDWWg_cH_6d0d4k8fNXBtOr4_m14cIULbqBWXoMONHhbyXm313_lwV958Fce_JUHf-XBX3nwVx78WR680v7FWEXY-7bfkFVvYB30235FduFrEKy_fkpmb-m5ylbLa8Y0I6Yh95U_meoPmgT6lp_eRU29-22KVx3zwf6_QPHr8E5jm-Z_i6NMqvvGjx8zei2CopEUVJ6-r3_Xl3tPs-Lf4sjpxqjGb8fCsPDOXe3YrL8pfHNaq3R-3T0MGDdF9lpkvkzhpkixInJ_U2RzcKu0-jX1ratvEbsxq1V2-VbiVsmDTclrc0pWZU3p-mXCaty015T84Y97rLfFvActZtjQ41mRq0HQErXNwa3S6pddttq112LYZ-XyGV5rXL3blLahxLMiVxf-vkXB_jPSyuO-lTENmS0-f1E0rcldD6Vei-Of1bU66Nnuo79sil2f1Sra85vbc9XeHzTDitwwpCG2JVTbZmzZqf3t9u3_iew62BKy_bactanKs0JXgrbftqsGL9ut_ScTbEsoeDDxZObeSD4tCbYlGEK5f4noNq3_FkeKhO_3qQin_oSdz-WHv0e5UL8SYxHTp6_-k01EhtFwr9vff__t2z8BtLqom71AAAA) · [Worked check](#check-the-result)
 
 ## Try it in the editor
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Swatch setting**. Try a smoother yarn with little fuzz. Keep the threads wide enough to see which one passes over each crossing.
+1. Start with **First review instructions**. Add “At each crossing, trace which strand continues across the other without a break.” Make the same change in Second review instructions.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Follow one thread across the fabric. Check that over and under alternate in both directions.
+
+## Check the result
+
+All 20 crossings alternated in both pictures. Small pieces of extra rows were visible along the top and bottom edges. [Run notes](../graphs/weave-check.NOTE.txt#L10)
+
+Start with a complete crossing at the upper left. Record which strand is on top, work across one row and then down one column. Count complete crossings separately from clipped ones.
 
 ## Inputs
 
@@ -18,9 +24,9 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
+| First review instructions | Inspect the woven swatch. Report only what you see, in the requested format. | `ask.text` |
+| Second review instructions | Inspect the woven swatch. Report only what you see, in the requested format. | `ask2.text` |
 | Swatch setting | An extreme close-up photograph of a small hand-woven fabric swatch filling the whole frame edge to edge:… | `setting.text` |
-| First review instructions | Inspect the woven swatch in the attached picture now, following your instructions exactly. | `ask.text` |
-| Second review instructions | Inspect the woven swatch in the attached picture now, following your instructions exactly. | `ask2.text` |
 
 <details>
 <summary>How the 17 steps connect</summary>
@@ -29,21 +35,21 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 
 | Step | Action | Receives from |
 | --- | --- | --- |
-| 1. Swatch setting | Supply text | — |
-| 2. First review instructions | Supply text | — |
-| 3. Second review instructions | Supply text | — |
-| 4. Plan the weave | Write a response | 1 |
-| 5. Setting and plan | Join text | 1, 4 |
+| 1. First review instructions | Supply text | — |
+| 2. Second review instructions | Supply text | — |
+| 3. Swatch setting | Supply text | — |
+| 4. Plan the weave | Write a response | 3 |
+| 5. Setting and plan | Join text | 3, 4 |
 | 6. Write the image prompt | Write a response | 5 |
 | 7. Draw the threads | Make a picture | 6 |
-| 8. Trace the crossings | Write a response | 7, 2 |
+| 8. Trace the crossings | Write a response | 7, 1 |
 | 9. Plan and observations | Join text | 4, 8 |
 | 10. Compare with the plan | Write a response | 9 |
 | 11. Findings and review | Join text | 9, 10 |
 | 12. Rate the first attempt | Choose a label | 11, 7 |
 | 13. Suggest corrections | Write a response | 11 |
 | 14. Revise the image | Edit a picture | 13, 7 |
-| 15. Read the revision | Write a response | 14, 3 |
+| 15. Read the revision | Write a response | 14, 2 |
 | 16. Plan and new reading | Join text | 4, 15 |
 | 17. Check the revision | Write a response | 16 |
 
@@ -83,7 +89,26 @@ nanoodle-py inspect graphs/weave-check.noodle-graph.json
 
 Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input setting.text=@input.txt` to one run command.
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment.
+
+<details>
+<summary>Try the edit from step 1 in the terminal</summary>
+
+Copy the full text below into the named file. Add “At each crossing, trace which strand continues across the other without a break.” Make the same change in Second review instructions.
+
+**First review instructions** → `input.txt`
+
+~~~text
+Inspect the woven swatch. Report only what you see, in the requested format.
+~~~
+
+Use the same file for **Second review instructions**.
+
+Add these options together before `--out` in one command below.
+
+`--input ask.text=@input.txt --input ask2.text=@input.txt`
+
+</details>
 
 Run **one** command.
 

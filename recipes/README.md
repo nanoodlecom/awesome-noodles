@@ -2,11 +2,22 @@
 
 Each [workflow](../README.md) has a recipe with its inputs, a result check and two ways to run it. Choose **one** command per step. The examples assume your terminal is at the root of a local copy of this repository.
 
+For examples with model steps, read **Check the result** first. The observations come from earlier runs. The linked notes give the context. Prompts, prices and results can change.
+
 1. [Set up one runner](#current-runners). Skip this if your runner already offers the options in your recipe.
 2. Open a recipe and try `inspect`. Once installed, the runner reads the file offline without a key. Review the prompts, models and file inputs.
 3. The [local video edits](#local-video-editing) run without a key. Install FFmpeg, including ffprobe. For model steps, set `NANOGPT_API_KEY` in your environment. Each model run can spend balance. Use media you have permission to send to the provider. Keep keys out of graphs, shell history and version control.
 
 [Compare the five sample edits](https://nanoodle.com/guide/local-edits). Try one change in each recipe and save the second version in a new folder.
+
+### Change a prompt
+
+Open **Try the edit from step 1 in the terminal** in a recipe that uses text. Copy each full prompt into the file named above it and edit the file. Add the listed options together before `--out`. Keep any photo, audio or video inputs in the command.
+
+- In the [tile example](rewrite-check.md#use-the-terminal), the same reading instructions go to both pictures. Edit `input.txt` once and pass it to both readers.
+- In the [sale poster](one-photo-whole-campaign.md#use-the-terminal), the three edits have different jobs. Update the product and label in all three files.
+
+To keep the first results, change `--out ./out` to `--out ./second`. Running a model again can incur another charge.
 
 ### Current runners
 
@@ -73,7 +84,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Continue a storyboard](storyboard-relay.md) | First scene | Sample text |
 | [Turn a clip into a comic](clip-to-comic.md) | Clip | Your clip |
 | [Animate one action](act-it-out.md) | Scene brief | Sample text |
-| [Follow a hidden object](permanence-check.md) | Stage shape | Sample text |
+| [Follow a hidden object](permanence-check.md) | First reading instructions | Sample text |
 | [Retell a picture in words](relay-drift.md) | Seed scene | Sample text |
 | [Turn an idea into a 3D model](idea-to-3d-model.md) | Object idea | Sample text |
 | [Make a rigged character](character-to-rigged.md) | Character brief | Sample text |
@@ -94,90 +105,90 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Draw a scene from its sound](hear-it-paint-it.md) | Sound script | Sample text |
 | [Turn a picture into music and back](paint-through-music.md) | Scene brief | Sample text |
 | [Score a still image](score-the-still.md) | Scene brief | Sample text |
-| [Listen for a chord](chord-check.md) | Performance setting | Sample text |
-| [Measure a recorded echo](echo-check.md) | Echo setting | Sample text |
-| [Compare voice and emotion](feeling-check.md) | Announcement setting | Sample text |
+| [Listen for a chord](chord-check.md) | First reading instructions | Sample text |
+| [Listen for three echoes](echo-check.md) | First reading instructions | Sample text |
+| [Compare voice and emotion](feeling-check.md) | Listening instructions | Sample text |
 | [Check a spoken rhyme](rhyme-check.md) | Poem setting | Sample text |
-| [Read a melody from a score](sheet-music-check.md) | Score setting | Sample text |
+| [Read a melody from a score](sheet-music-check.md) | First reading instructions | Sample text |
 
 ## Puzzles and games
 
 | Recipe | First input to edit | What you need |
 | --- | --- | --- |
 | [Trace a maze](maze-solve-audit.md) | Maze theme | Sample text |
-| [Check a 4×4 Sudoku](sudoku-check.md) | Poster setting | Sample text |
-| [Solve a picture grid](nonogram-check.md) | Grid setting | Sample text |
-| [Place chess queens](queens-check.md) | Board setting | Sample text |
-| [Find a knight’s moves](knight-check.md) | Board setting | Sample text |
-| [Trace a double jump](checkers-check.md) | Checkers setting | Sample text |
-| [Count neighboring mines](minesweeper-check.md) | Board setting | Sample text |
-| [Score a code-breaking guess](mastermind-check.md) | Board setting | Sample text |
-| [Toggle a light puzzle](lights-out-check.md) | Panel setting | Sample text |
-| [Connect matching dots](flow-check.md) | Board setting | Sample text |
-| [Check a domino chain](domino-check.md) | Poster setting | Sample text |
-| [Color a map](map-colouring-check.md) | Map setting | Sample text |
-| [Measure water with two jugs](jug-check.md) | Bench setting | Sample text |
-| [Move a stack of disks](hanoi-check.md) | Bench setting | Sample text |
-| [Plan a river crossing](river-check.md) | Chart setting | Sample text |
-| [Turn a cube and check the stickers](twist-check.md) | Cube setting | Sample text |
-| [Advance a grid one turn](life-check.md) | Board setting | Sample text |
-| [Unfold a punched sheet](punch-check.md) | Fold-and-punch plate setting | Sample text |
-| [Fold a paper cube](cube-net-check.md) | Backdrop setting | Sample text |
-| [Fold a sheet twice and check the dots](fold-check.md) | Paper setting | Sample text |
-| [Check a mosaic one tile at a time](rewrite-check.md) | Wall setting | Sample text |
+| [Check a 4×4 Sudoku](sudoku-check.md) | First review instructions | Sample text |
+| [Solve a picture grid](nonogram-check.md) | First reading instructions | Sample text |
+| [Place chess queens](queens-check.md) | First reading instructions | Sample text |
+| [Find a knight’s moves](knight-check.md) | First reading instructions | Sample text |
+| [Trace a double jump](checkers-check.md) | First reading instructions | Sample text |
+| [Count neighboring mines](minesweeper-check.md) | First reading instructions | Sample text |
+| [Score a code-breaking guess](mastermind-check.md) | First reading instructions | Sample text |
+| [Check a grid of changing lights](lights-out-check.md) | First reading instructions | Sample text |
+| [Connect matching dots](flow-check.md) | First reading instructions | Sample text |
+| [Check a domino chain](domino-check.md) | First reading instructions | Sample text |
+| [Color a map](map-colouring-check.md) | First reading instructions | Sample text |
+| [Measure water with two jugs](jug-check.md) | First reading instructions | Sample text |
+| [Move a stack of disks](hanoi-check.md) | First reading instructions | Sample text |
+| [Plan a river crossing](river-check.md) | First reading instructions | Sample text |
+| [Turn a cube and check the stickers](twist-check.md) | First reading instructions | Sample text |
+| [Advance a grid one turn](life-check.md) | First reading instructions | Sample text |
+| [Unfold a punched sheet](punch-check.md) | First reading instructions | Sample text |
+| [Fold a paper cube](cube-net-check.md) | First review instructions | Sample text |
+| [Fold a sheet twice and check the dots](fold-check.md) | First reading instructions | Sample text |
+| [Check a mosaic one tile at a time](rewrite-check.md) | First reading instructions | Sample text |
 | [Check each line in a binary search tree](bst-check.md) | Chart background | Sample text |
 
 ## Words, symbols and codes
 
 | Recipe | First input to edit | What you need |
 | --- | --- | --- |
-| [Build a word square](word-square-check.md) | Poster setting | Sample text |
-| [Build a word ladder](ladder-check.md) | Poster setting | Sample text |
-| [Spell with element symbols](element-check.md) | Poster setting | Sample text |
-| [Decode a symbol cipher](pigpen-check.md) | Plaque setting | Sample text |
-| [Write Roman numerals](roman-check.md) | Plaque setting | Sample text |
-| [Read dots and dashes](morse-check.md) | Plate setting | Sample text |
-| [Decode a seven-bit message](hamming-check.md) | Poster setting | Sample text |
-| [Verify a check digit](luhn-check.md) | Poster setting | Sample text |
+| [Build a word square](word-square-check.md) | First review instructions | Sample text |
+| [Build a word ladder](ladder-check.md) | First reading instructions | Sample text |
+| [Spell with element symbols](element-check.md) | First reading instructions | Sample text |
+| [Decode a symbol cipher](pigpen-check.md) | First reading instructions | Sample text |
+| [Write Roman numerals](roman-check.md) | First reading instructions | Sample text |
+| [Read dots and dashes](morse-check.md) | First reading instructions | Sample text |
+| [Decode a seven-bit message](hamming-check.md) | First reading instructions | Sample text |
+| [Verify a check digit](luhn-check.md) | First reading instructions | Sample text |
 | [Read a raised-dot word](braille-check.md) | Plaque setting | Sample text |
-| [Read a handshape](fingerspell-check.md) | Panel setting | Sample text |
-| [Read flag positions](semaphore-check.md) | Panel setting | Sample text |
+| [Read a handshape](fingerspell-check.md) | First reading instructions | Sample text |
+| [Read flag positions](semaphore-check.md) | First reading instructions | Sample text |
 | [Test a public sign](pictogram-check.md) | Venue | Sample text |
-| [Draw a coat of arms](blazon-check.md) | Shield setting | Sample text |
-| [Sort a library shelf](dewey-check.md) | Shelf setting | Sample text |
-| [Check a DNA tile diagram](dna-check.md) | Poster setting | Sample text |
-| [Inspect a fingerprint drawing](fingerprint-check.md) | Print setting | Sample text |
-| [Can a scanner read the label?](barcode-check.md) | Label setting | Sample text |
+| [Draw a coat of arms](blazon-check.md) | First reading instructions | Sample text |
+| [Sort a library shelf](dewey-check.md) | First reading instructions | Sample text |
+| [Check a DNA tile diagram](dna-check.md) | First reading instructions | Sample text |
+| [Inspect a fingerprint drawing](fingerprint-check.md) | First reading instructions | Sample text |
+| [Can a scanner read the label?](barcode-check.md) | First reading instructions | Sample text |
 
 ## Numbers, time and notation
 
 | Recipe | First input to edit | What you need |
 | --- | --- | --- |
-| [Add on an abacus](abacus-check.md) | Frame setting | Sample text |
-| [Solve a letter sum](alphametic-check.md) | Poster setting | Sample text |
-| [Trace a sorting network](sort-check.md) | Chart setting | Sample text |
-| [Sort objects into sets](venn-check.md) | Poster setting | Sample text |
-| [Lay out a month](calendar-check.md) | Calendar setting | Sample text |
-| [Read a clock face](clock-check.md) | Poster setting | Sample text |
-| [Read a digital clock](segment-check.md) | Panel setting | Sample text |
-| [Check a guitar chord chart](fret-check.md) | Chart setting | Sample text |
+| [Add on an abacus](abacus-check.md) | First reading instructions | Sample text |
+| [Solve a letter sum](alphametic-check.md) | First reading instructions | Sample text |
+| [Trace a sorting network](sort-check.md) | First reading instructions | Sample text |
+| [Sort objects into sets](venn-check.md) | First review instructions | Sample text |
+| [Lay out a month](calendar-check.md) | First reading instructions | Sample text |
+| [Read a clock face](clock-check.md) | First review instructions | Sample text |
+| [Read a digital clock](segment-check.md) | First reading instructions | Sample text |
+| [Check a guitar chord chart](fret-check.md) | First reading instructions | Sample text |
 
 ## Pictures that play tricks
 
 | Recipe | First input to edit | What you need |
 | --- | --- | --- |
-| [Stretch a hidden word](anamorphosis-check.md) | Panel setting | Sample text |
-| [Flip a wireframe cube](bistable-check.md) | Figure backdrop setting | Sample text |
-| [Camouflage an animal](blend-check.md) | Habitat setting | Sample text |
-| [Draw an impossible triangle](impossible-loop-check.md) | Studio setting | Sample text |
-| [Hide a number in color](ishihara-check.md) | Plate setting | Sample text |
-| [Suggest a shape with gaps](kanizsa-check.md) | Backdrop setting | Sample text |
+| [Stretch a hidden word](anamorphosis-check.md) | First reading instructions | Sample text |
+| [Flip a wireframe cube](bistable-check.md) | First impression prompt | Sample text |
+| [Camouflage an animal](blend-check.md) | First search instructions | Sample text |
+| [Draw an impossible triangle](impossible-loop-check.md) | First review instructions | Sample text |
+| [Hide a number in color](ishihara-check.md) | First review instructions | Sample text |
+| [Suggest a shape with gaps](kanizsa-check.md) | First impression prompt | Sample text |
 | [Make a shape from empty space](negative-space-check.md) | Setting | Sample text |
 | [Reveal a second word](red-reveal-check.md) | Poster setting | Sample text |
 | [Read a picture at two sizes](squint-test.md) | Surface | Sample text |
 | [Compare a stereo pair](stereo-check.md) | Setting | Sample text |
-| [Separate words from ink colors](stroop-check.md) | Poster backdrop setting | Sample text |
-| [Repeat a scene inside itself](droste-check.md) | Setting | Sample text |
+| [Separate words from ink colors](stroop-check.md) | Word reading instructions | Sample text |
+| [Check the picture inside the frame](droste-check.md) | Setting | Sample text |
 
 ## Composition and illustration
 
@@ -186,61 +197,61 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Show the inside of an object](cutaway-check.md) | Subject setting | Sample text |
 | [Take an object apart](exploded-check.md) | Setting | Sample text |
 | [Compare front and back views](turnaround-check.md) | Setting | Sample text |
-| [Show a change over time](metamorphosis-check.md) | Diptych setting | Sample text |
-| [Remove an object and its traces](vanish-check.md) | Stage setting | Sample text |
+| [Show a change over time](metamorphosis-check.md) | Left panel instructions | Sample text |
+| [Remove an object and its traces](vanish-check.md) | First reading instructions | Sample text |
 | [Place the focus in a scene](focus-check.md) | Setting | Sample text |
 | [Compare object sizes](scale-check.md) | Setting | Sample text |
 | [Balance a stack of objects](stack-check.md) | Setting | Sample text |
 | [Test a vanishing point](perspective-check.md) | Setting | Sample text |
 | [Match a reflection](mirror-check.md) | Shore brief | Sample text |
 | [Check the direction of shadows](shadow-check.md) | Scene | Sample text |
-| [Make a shadow picture](shadow-play-check.md) | Stage setting | Sample text |
-| [Compare water and rock detail](shutter-check.md) | Falls setting | Sample text |
-| [Freeze a moving ball](strobe-check.md) | Studio setting | Sample text |
+| [Make a shadow picture](shadow-play-check.md) | First review instructions | Sample text |
+| [Compare water and rock detail](shutter-check.md) | First reading instructions | Sample text |
+| [Freeze a moving ball](strobe-check.md) | First reading instructions | Sample text |
 
 ## Patterns and materials
 
 | Recipe | First input to edit | What you need |
 | --- | --- | --- |
-| [Test a repeating tile](tile-check.md) | Pattern setting | Sample text |
-| [Trace a woven pattern](weave-check.md) | Swatch setting | Sample text |
-| [Reflect a radial pattern](kaleidoscope-check.md) | Backdrop setting | Sample text |
-| [Check a paint chart](paint-mix-check.md) | Chart setting | Sample text |
-| [Show fluorescent colors](glow-check.md) | Bench setting | Sample text |
-| [Draw a heat map](thermal-check.md) | Bench setting | Sample text |
-| [Layer liquids by density](settle-check.md) | Jar setting | Sample text |
-| [Compare piles of material](repose-check.md) | Bench setting | Sample text |
-| [Read a tree’s rings](tree-ring-check.md) | Section setting | Sample text |
-| [Count spirals in a flower](phyllotaxis-check.md) | Flower setting | Sample text |
-| [Trace a drawn knot](knot-check.md) | Strand setting | Sample text |
+| [Test a repeating tile](tile-check.md) | First review instructions | Sample text |
+| [Trace a woven pattern](weave-check.md) | First review instructions | Sample text |
+| [Reflect a pattern across a square](kaleidoscope-check.md) | First review instructions | Sample text |
+| [Check a paint chart](paint-mix-check.md) | First review instructions | Sample text |
+| [Show fluorescent colors](glow-check.md) | First reading instructions | Sample text |
+| [Draw a heat map](thermal-check.md) | First review instructions | Sample text |
+| [Layer liquids by density](settle-check.md) | First review instructions | Sample text |
+| [Compare piles of material](repose-check.md) | First reading instructions | Sample text |
+| [Read a tree’s rings](tree-ring-check.md) | First reading instructions | Sample text |
+| [Count spirals in a flower](phyllotaxis-check.md) | First reading instructions | Sample text |
+| [Trace a drawn knot](knot-check.md) | Tracing instructions | Sample text |
 
 ## Science and diagrams
 
 | Recipe | First input to edit | What you need |
 | --- | --- | --- |
-| [Balance a beam](balance-check.md) | Rig setting | Sample text |
-| [Follow a Newton’s cradle](cradle-check.md) | Cradle poster setting | Sample text |
-| [Follow a gear train](gear-check.md) | Gear board setting | Sample text |
-| [Trace a pulley system](pulley-check.md) | Hoist setting | Sample text |
-| [Compare stretched springs](spring-check.md) | Bench setting | Sample text |
-| [Trace a ball in flight](trajectory-check.md) | Field setting | Sample text |
-| [Trace a rolling wheel](cycloid-check.md) | Roll setting | Sample text |
-| [Compare floating objects](float-check.md) | Tank setting | Sample text |
-| [Compare connected water levels](level-check.md) | Bench setting | Sample text |
-| [Compare liquid in narrow tubes](capillary-check.md) | Bench setting | Sample text |
-| [Track a spreading spot](diffusion-check.md) | Bench setting | Sample text |
-| [Draw a vibrating plate pattern](chladni-check.md) | Plate setting | Sample text |
-| [Trace an oscilloscope curve](lissajous-check.md) | Scope setting | Sample text |
-| [Add two waveforms](superposition-check.md) | Wave poster setting | Sample text |
-| [Trace a circuit diagram](circuit-check.md) | Board setting | Sample text |
-| [Read color bands](resistor-check.md) | Bench setting | Sample text |
-| [Compare compass directions](field-check.md) | Board setting | Sample text |
-| [Compare light at a distance](falloff-check.md) | Bench setting | Sample text |
-| [Draw light bending in glass](refraction-check.md) | Backdrop setting | Sample text |
-| [Check a lens diagram](lens-check.md) | Bench setting | Sample text |
-| [Split light with a prism](spectrum-check.md) | Bench setting | Sample text |
+| [Balance a beam](balance-check.md) | First review instructions | Sample text |
+| [Follow a Newton’s cradle](cradle-check.md) | First reading instructions | Sample text |
+| [Follow a gear train](gear-check.md) | Start panel instructions | Sample text |
+| [Trace a pulley system](pulley-check.md) | First reading instructions | Sample text |
+| [Compare stretched springs](spring-check.md) | First reading instructions | Sample text |
+| [Trace a ball in flight](trajectory-check.md) | First reading instructions | Sample text |
+| [Trace a rolling wheel](cycloid-check.md) | First reading instructions | Sample text |
+| [Compare floating objects](float-check.md) | First reading instructions | Sample text |
+| [Compare connected water levels](level-check.md) | First review instructions | Sample text |
+| [Compare liquid in narrow tubes](capillary-check.md) | First reading instructions | Sample text |
+| [Track a spreading spot](diffusion-check.md) | First reading instructions | Sample text |
+| [Draw a vibrating plate pattern](chladni-check.md) | First review instructions | Sample text |
+| [Trace an oscilloscope curve](lissajous-check.md) | First reading instructions | Sample text |
+| [Add two waveforms](superposition-check.md) | First reading instructions | Sample text |
+| [Trace a circuit diagram](circuit-check.md) | First review instructions | Sample text |
+| [Read color bands](resistor-check.md) | First reading instructions | Sample text |
+| [Compare compass directions](field-check.md) | First review instructions | Sample text |
+| [Compare light at a distance](falloff-check.md) | First reading instructions | Sample text |
+| [Draw light bending in glass](refraction-check.md) | First review instructions | Sample text |
+| [Check a lens diagram](lens-check.md) | First reading instructions | Sample text |
+| [Split light with a prism](spectrum-check.md) | First reading instructions | Sample text |
 | [Inspect a ball-and-stick model](molecule-check.md) | Model setting | Sample text |
-| [Read a contour map](contour-check.md) | Map setting | Sample text |
-| [Map a constellation](constellation-check.md) | Chart setting | Sample text |
-| [Light a crescent moon](moon-phase-check.md) | Night setting | Sample text |
-| [Compare seasons in orbit](solstice-check.md) | Solstice plate setting | Sample text |
+| [Read a contour map](contour-check.md) | First reading instructions | Sample text |
+| [Map a constellation](constellation-check.md) | First reading instructions | Sample text |
+| [Light a crescent moon](moon-phase-check.md) | First reading instructions | Sample text |
+| [Compare seasons in orbit](solstice-check.md) | First reading instructions | Sample text |

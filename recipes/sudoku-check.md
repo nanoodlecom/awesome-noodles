@@ -2,15 +2,21 @@
 
 Draw a small Sudoku and test the solution against its clues.
 
-[Open in Nanoodle](https://nanoodle.com/#library=sudoku-check) · [Graph JSON](../graphs/sudoku-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1bbW8bOZL-K4X-YhtoKVZLib1yLgevrZ0LNrEHkrMzwWk_UN2UxDFF9pBsy8ogv-N-0P2xQxXZL5JbftmZ2_2wBoJAVpPVZLH41FMPqd-iu2jYiyOlM26j4X__FoksGkZpL4ojt8k5ftarFVcuiqP7aDg4jqNNNBz0juNoLrjMbDT8LXL83kXD6GLJ01tgMPjf_xnApMj0bTFVU3Vp2BoY2BWTMnwNTGXguHXglhysloUTWgFbMKGsA-EspLLgtov9J44ZB2vhlvCjto4bsNw5oRZd8G90S-YNaSMWQjHpO4N1bMMzyAvXhQtdKAecpUvIxEI4EAr4HTcbMHodQ6plsVI0rJm-70bf42gdDfvJcRwptkI3-FEsueHR9zi4KYyj9hU5oumok9M2R52DZGbBYS6Zg9wI5XhWeib3U0RvQC6ZUJAazlYwY-ntwuhCZTFYZ5hYLF1HK7gTfD1E9_5aMMNhcD-AhREZ6Dn03sFMLCDlUtoY3FIoWBi-ASkUtzDjbs258o_9gixFegszydLb0IbRC73bkvsEfRODVjyMf6ZlFtp7p6ZcOcOz2rloPAalQbslN5DxVBtGa73hrnLzce3m7RWuXZ0Jw1OnTe1rKVfB1e-8r_snW75e6YzLaBh96zDxZiFXnbfdfmcumV1GcWQ31vFVNIy-6gLQbwzy4ts3yYFnwmnThR_EHcc1-PF6cjMaw2R0c_Px6ocYMm7FAh9Mvlxe__ULXJyPL2GuDbkFvb-1jhiiWlsO11ej8g1zo1foawsrrgq4vvr0NSb_pzrfUOwv8N3Wr-Po5_OLm09foRM8Ss_qGMbm_J6lLrjaN8q0A4b_D3ED3fzXCD6d_wSHOMyw4e64gfVSQ6pXuM5zdPpGF0dDakBvFhYGuDsszDYwCFvEnjW3TVjkevP4L0KowKqwDrjKoMhhqWUm1ILM0-gt9GJIYuhTx4GfhdyAVinvwghDjvwTvLZktmpyUnqIXln14zibXHKML0KOz6OrL3BIU8A19q5zOgenYaad06sz7yZYcaYsjQ3diMhh0LGr3G2OhlPV68LF9fhqNJ5MVQ-60IXBVHVhgB-nKoGe_0B_Q2-qki78-fr6r6Ory0n5uI8dur5d1bMPibfV78LF-HoyGV-fY5c-Nej5LgPfBY0k_psevawLk5vzj-OL88kIv-77r9Fg39selG_r-vdP1XXh8sJRyPnJMpPFtFuDEyks59qsmIspHsslS5fachUW42A7RBGadeEgXTK1wA5MbRB_BIaf3yZDeI9WwlriXv8wVT98_NvoajKcqvdGr6E3hLkuDDh9i5Ytz5lhCIyzDVihFpKDzVnKLW4FjA4WdkGvMwBt_EJ-CMaS5xorO_Rf2mHwgg40Ubi4_nJ1M4STqboq8RDzQTeKoxW7vyE70fAtgqHhzGol1GI0n2uDKUPqdUDL5LSBloLSHy9Bh_Iewpv4xgkES5zrvT3-XmHpL8c1iv6ihfIwehpg9N3xFoxankfDiPJwA_AOG6vZIRDCEdF-3AGwswZErbUhDCBcMLSINRzhPiun2EgIE58JyHQumWpkX7eRwrqWjNCjOfyelOAKQxh__elvo0v4YfzxEoRy2sO40avcEeYzBecfQazYgsOCK24Y5Y6bJQehcKcJi6kZ55c1kwNtm0OKn5BoCYAPGu8bHsQ-zKlVQMz9URZ7pN4Ct6Mu_GSEw-Tm23aw98KwfLk1iSYb2cpemO1WTNGaIXnTcwKI4VR14HwPO6GFqinCLi0RipZ8JbJM8jYms4-mYK_euwaZaacqRAMLdOZMm4wbGk4LjYFDFozcceNEyiTZqVmRz3aQkIF-DGXzpTbim1ZutwO5P7Q-6qKHRo3E5JEq54YmMCx9HhOFiv1EYnw-59RH8oWYSd5Cq3AOPtWzMN0QG-jmGsZ5GXXo9QMbGsU-veGqexuIZDNK5tDxW7jK7gd2K_TCwvm4oZxB_o3BaoqN3rvmQGzOpeQZLgX5okK8ku0iFNgYJHeOGxuDKlYzbiwCud2sZpoo6WaNfPsM-eOSKWyfc5UKDAC7ZBl6XDdJ5ZmPYY5pXmJYxZAaYXPg2YKKid3853duOSdcqGqHEGvNMbhnku9g9MlLMPqS29SIGd8qdZ7E6JwJ1YA2GqgHt-S4BLd3reC24o69WRWWd6jTG8wxHac7pQl8bzSMekOs8e6YEeQ6i1-1jR6Lt62R1_hbmDu-aaXkyeDxMS60Xkj-ZsFXQolOv3v6GDEPkCSUzakEwCjHfghKoYQKXBv7ZBqUdnCr9BrWWBiumaXEoXgGHTA818aBVnLjH2_wPakrmJQbsJzvo0PDqaI0MB6dXw6nanz9EzKW98-mLNVOpTdazrd2s4dWTvhNzFryuUMkNxjGJUvtgpjXJFUEgopPfy24pbJqxcwt_Ce2Y_6zsBjFlisHM0xIMkDLBz-HZHsOMVieapXhIEKL_m4LtxSm2WCw28Bnn9Bi9PPN-HwI75naILQvfLUuLK1SVWuUxKFGkQ6WZA2wQLwDfu9MSft04azIeGUDIToMvvyzRoa4YouYcbJM0kjW2ueTMzhQWvGD4F7Dw_hovGFlboXKcMKcZY1lm_mCLddWkPsDSvr8_jAjx1Ve2Vrfo5i8MdsEFQPzVnBDyly6xJAxwDe8C2Mfv9vR1Ixfj34C2TdkRS5FyhymR1BcLJYzNKQNSK1vLayNVgsoq8KKztEKrYRd0btFXXfRhiHyNuNwJyylKKH88PzO2kHKXu8lUEnOLf33NI3ttdHY5PT4eTwWNzKygJkUGHwVujjDlEfsrAETmIV1ITNycXM3b0kdSHZB4d9gS9wMzJyZDOrym6B0D-P9UTJfTOuZ5eYuwHM17RQ1L96Guv3e4A9RQkqNrghSSE1nkdfbHe3jMPyBo8dt5qu6SoQiZKCd0Gnw2ScRM24t7xAVVAbb9dRRyYQaqgwtLgktDxf4sMJxLyoSlONeJDArt7BFMkTDRK6R8xhyWVggODvyPpGMlLcgOmwzfJQ77PPEjh0p8glN5RD_68F_eJ_2OglhCn06owbJw2f9zsA_65fP-p3Bbr_Bw2f9ziBMFcP3wLZpMUiayoD2ZLByCJZ4mUeTW85zu6VgkdRqOLtFpIVCCUoK1LjSgzuEborzDNswZdfcwC3fdGGSasMfydReWYD3nlaWGB5mcdIU0cI7WZ5zZiAIybT4Psn6aMCZfEAzJ5TzHpoe-MmSA9eolWzF-S43346J2Eed1asA_vSmwVRdXH_68rllHuFlZS75w9735-ufR3vfNtP3_A-d2-cfP41uRkN4_3U0IcLiqwg_NS9Km9LcGVxd-wpiLSxyl9F4fD3GsfqYyo2eSb6KCYUITWj1mIUxqjUfLt57Z30oUShogZTQNNZJWBKhfsWzUHdXyZOerYRFfGoUcjND4NA8PtDGK-TUfyaZusWvKsrlx9TZRr2DM_q3wz9w5vhVg0CVYXgQQChG277fB0xqnz-fj78O4T1tyCWSBKpPFXLlhU9iSy491aK_5kxIjpzGbybrjKBFDPo0J36E1YMtD1q8r2mvYsq3XM7jigf5_BfoN7O2QD2o2thzXyunrLDc60UlHaFl3qUNyUtow4Ve5egwQnNiMqgTPUkfkjb60H87eB59OP9y-fGmPYH_RZBk4uVpw1HXqNM3ZdX6zRlPRRYqu_7paThea03fOTe55PfCbd7kubzv-K6mc9fr4lSwGdEDPG-I4qgsCaJhhAiei9QVhkIDacyM78tcvphqHClVGq_XZmi9g-ZSHRqV2Ym-95U0HQ7VHAm3RACUWsZpP4Erjb3oyKDWQyqNegfnC-V3uod04SUQ6_MbrUoJ9hjzYHFT2Io-lKwwp8QUJhLO6spjS2KuXvkkulcOKDhWsnV1HEQ8n0SyGZcehmZ4HDr3CYkDKVadXrlsuD90XhbqVYIkljFVuMlsAKSpCkOgyU6VR1ICo6mirRkoaRv_Zs4PbS6MdcCcwwKzuZPqoOr1G3vJH5q1UdIypN_96XdQ0oYT_ZtwpaoTu1zkHOPuCaIaV2vZ5IgkD0JzT5eLu7sCQUtFBZj7YLHOFCmtQ9CCvZwUhrjW5pbqx5Bmgh3SFyjrWAe9wbFXwrpT9dG_1keiXdKhVakI1pToMNDrEyIjMXLWCQwop8YQ-EL1N-XzxtMy434dTWIIeQUTyFGM1TT6bYtOoW_KKphLy4dwMOa50VmRct9i-8y6hBOJOSIkU0x3SKZ8SU4fA0bQ55YaqguXPodgAMfAsiwGw_GPOkfTCRP17R5M1XXJC4Ze9GxyvRAjZbryya1xRHH4OARRsYu77BHkOdu-xCAQacSvBfd1iXXVpiqkBIeyrz8U9U98LVkjsXfUli7rS5ssq-PjwKLCmoq5SCmNFwRVFlKtUoPMGx3ZkfyOyyDh27hkAp6cePKyjyRVmTSsT6j6MSq3ZWeoYhX1NjpgRnUulxgsljsYJxd9rK16dEwEaWEMV-g536t_cNSFKyqYmb0N-2izI_x4kbiWhsvDsyWr1ZZK4t5hEoO3LyASk2KxQBROtcHbBoS2T9GIubivcY_73I6XEpLTF6m0oWcQZ1nhdKs-cidC8vBq7gMtNmm9H_H4UF7F2Fcx9lWMfRVj94mxWMHY55xZ_TJoq6jeHp_-vwuyYaUDbuOdv1Dt_JOUWsXXVJtvXVkLQm0bJL8dJK9K7atS-6rUviq1r0rtq1L776PUhvv6LyAVzN623a-vbsGcJm037D_6HNJUjoJIEWCCOcfSZYMpKIyOuZZSr3EViEU1JJ4KRstL68mgKfgautCISu9Wp6g5jaT1dwJlnXja_9fPYxLKjccm4i9rtl26TH7vpcstTuPf00Zptm_ke60y3mEVxHeIM2zTHH_fsZH9W-qCM48KqL0I-_w7ya0sKAiDVBrSvjvqwqTSqHySHsJcSNm4uW-1h7sXUA2n8w5VMR6Ox71OAhdEK_AJ1TXhS-IMfqK-x7jfGYS24evQnL5HYvESihQ3Rtf8qQL-FseWP1jwMt9NXebsoynQQTjCahQ9LvVCpDEQr66UrBTvp2aopPkXNX9D1PbTnoeXABsXJR_RG5pXc3durD95OXf3VvqzO_Rf2mHwgg6P3UJ_GazvRvReUP97HEmhbhu_NJN4iQfzGLZV_gir_llV7t9KYPg9jpxutGr8Iig08_c4ozp3yOSh8YfdWq3THfnQYNY02Wux-bwBN02yLZP9hyabjVutVTi8d_ItVusr84-ZLu-e7rU8eGh5p08pT-6Mub4xWrVb9JqWT_7xBevt8e5pixsejONJk9sx0BK0zcat1up7W3v92mtx7JN26Ry7NazePrT2YBBPmtye-LuWASZPWCtPvLfaNGy2rPmzomnH7m4o9VoW_smxVgeZ-9foTw_N7vZqNe0PCvZD1fE_6IYtu6FJw2xLqLb12LNTk_3-TX4HuA72hGzShlkPh_Kk0a2gTdp21eB5uzV5FGBbQsGXK48C9wPwaQHYlmAIFcRzTD866l5_1uLknWzSbn43e1TG_x5HCq33E0zwmb_BQvdehr9FOVM_Y8EW46ev_pNNmeTR8LibJN-__x95Tw2EhT4AAA) · [Original notes and limitations](../graphs/sudoku-check.NOTE.txt)
+[Open in Nanoodle](https://nanoodle.com/#library=sudoku-check) · [Graph JSON](../graphs/sudoku-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1bbW8bOZL-K4X-YhtoKVZLib1yLgevrZ0NNrEHkrMzwWo_UN2UxDFF9pBsy8ogv-N-0P2xQxXZL5JbftmZvftwBoJAVpPVZLH41FMPqd-iu2jYiyOlM26j4T9-i0QWDaO0F8WR2-QcP-vViisXxdF9NBwcx9EmGg56x3E0F1xmNhr-Fjl-76JhdLHk6S0wGPz3fw1gUmT6tpiqqbo0bA0M7IpJGb4GpjJw3DpwSw5Wy8IJrYAtmFDWgXAWUllw28X-E8eMg7VwS_iLMNaB4XeCrwGbmiLFnrYL_uVuybxNbcRCKCa9HbCObXgGeeG6cKEL5YCzdAmZWAgHQgG_42YDRq9jSLUsVopGONP33eh7HK2jYT85jiPFVugRP6AlNzz6HgePWe6cUIvabeSTps9OTtt8dg6SmQWHuWQOciOU41nppFxbxw2gYyCXTChIDWcrmLH0dmF0obIYrDNMLJauoxWgV4bo6V8LZjgM7gewMCIDPYfeO5iJBaRcShuDWwoFC8M3IIXiFmbcrTlX_rFfm6VIb2EmWXob2jB6oXdbcp-gb2LQiofxz7TMQnvv1JQrZ3hWOxeNx6A0aLfkBjKeasNo2TfcVW4-rt38o59-6dnK1ZkwPHXa1L6WchVc_c77un-y5euVzriMhtG3DhNvFnLVedvtd-aS2WUUR3ZjHV9Fw-irLgD9xiAvvn2THHgmnDZd-EHccVyDH68nN6MxTEY3Nx-vfogh41Ys8MHky-X1377Axfn4EubakFvQ-1vriCGqteVwfTUq3zA3eoW-trDiqoDrq09fY_J_qvMNbYMFvtv6dRz9fH5x8-krdIJH6Vkdw9ic37PUBVf7Rpl2wPD_Ie6lm7-O4NP5T3CIwwx7744bWC81pHqF6zxHp290cTSkBvRmYWGAu8PCbAODsEXsWXPbhEWuN4__IoQKrArrgKsMihyWWmZCLcg8jd5CL4Ykhj51HPhZyA1olfIujDDkyD_Ba0tmqyYnpYfolVU_jrPJJcf4IhD5PLr6Aoc0BVxj7zqnc3AaZto5vTrzboIVZ8rS2NCNiBwGHbvK3eZoOFW9Llxcj69G48lU9aALXRhMVRcG-HGqEuj5D_Q39KYq6cKfr6__Nrq6nJSP-9ih69tVPfuQeFv9LlyMryeT8fU5dulTg57vMvBd0Ejiv-nRy7owuTn_OL44n4zw677_Gg32ve1B-bauf_9UXRcuLxyFnJ8sM1lMuzU4kcJyrs2KuZjisVyydKktV2ExDrZDFFFaFw7SJVML7MDUBvFHYPj5bTKE92glrCXu9Q9T9cPHv4-uJsOpem_0GnpDmOvCgNO3aNnynBmGwDjbgBVqITnYnKXc4lbA6GBhF_Q6A9DGL-SHYCx5rrGyQ_-lHQYv6EAThYvrL1c3QziZqqsSDzEfdKM4WrH7G7ITDd8iGBrOrFZCLUbzuTaYMqReB7RMThtoKSj98RJ0KO8hvIlvnECwxLne2-PvFZb-clyj6C9aKA-jpwFG3x1vwajleTSMKCU3AO-wsZodAiEcEe3HHQA7a0DUWhvCAMIFQ4tYwxHus3KKjYQw8ZmATOeSqUb2dRsprGvJCD2aw-9JCa4whPHXn_4-uoQfxh8vQSinPYwbvcodYT5TcP4RxIotOCy44oZR7rhZchAKd5qwmJpxflkzOdC2OaT4CYmWAPig8b7hQezDnFoFxNwfZbFH6i1wO-rCT0Y4TG6-bQd7LwzLl1uTaLKRreyF2W7FFK0Z8jg9J4AYTlUHzvewE1qomiLs0hKhaMlXIsskb2My-2gK9uq9a5CZdqpCNLBAZ860ybih4bTQGDhkwcgdN06kTJKdmhX5bAcJGejHUDZfaiO-aeV2O5D7Q-ujLnpo1EhMHqlybmgCw9LnMVGo2E8kxudzTn0kX4iZ5C20CufgUz0L0w2xgW6uYZyXUYdeP7ChUezTG666t4FINqNkDh2_havsfmC3Qi8snI8byhnk3xisptjovWsOxOZcSp7hUpAvKsQr2S5CgY1Bcue4sTGoYjXjxiKQ281qpomSbtbIt8-QPy6ZwvY5V6nAALBLlqHHdZNUnvkY5pjmJYZVDKkRNgeeLaiu2M1_fueWc8KFqnYIsdYcg3sm-Q5Gn7wEoy-5TY2Y8a2q50mMzplQDWijgXpwS45LcHvXCm4r7tibVWF5hzq9wRzTcbpTmsD3RsOoN8Ry744ZQa6z-FXb6LGO2xp5jb-FueObVkqeDB4f40LrheRvFnwllOj0u6ePEfMASULZnEoAjHLsh6AUSqjAtbFPpkFpB7dKr2GNheGaWUocimfQAcNzbRxoJTf-8Qbfk7qCSbkBy_k-OjScKkoD49H55XCqxtc_IWN5_2zKUu1UeqPlfGs3e2jlhN_ErCWfO0Ryg2FcstQuiHlNUkUgqPj014JbKqtWzNzCf2I75j8Li1FsuXIww4QkA7R88HNItucQg-WpVhkOIrTo77ZwS2GaDQa7DXz2CS1GP9-Mz4fwnqkNQvvCV-vC0ipVtUZJHGoU6WBJ1gALxDvg986UtE8XzoqMVzYQosPgyz9rZIgrtogZJ8skjWStfT45gwOlFT8I7jU8jI_GG1bmVqgMJ8xZ1li2mS_Ycm0FuT-gpM_vDzNyXOWVrfU9iskbs01QMTBvBTekzKVLDBkDfMO7MPbxux1Nzfj16CeQfUNW5FKkzGF6BMXFYjlDQ9qA1PrWwtpotYCyKqzoHK3QStgVvVvUdRdtGCJvMw53wlKKEsoPz--sHaTs9V4CleTc0n9P09heG41NTo-fx2NxIyMLmEmBwVehizNMecTOGjCBWVgXMiMXN3fzltSBZBcU_g22xM3AzJnJoC6_CUr3MN4fJfPFtJ5Zbu4CPFfTTlHz4m2o2-8N_hAlpJTriiCF1HQWeb3d0T4Owx84etxmvqqrRChCBtoJnQaffRIx49byDlFBZbBdTx2VTKihytDiktDycIEPKxz3-iJBOe5FArNyC1skQzRM5Bo5jyGXhQWCsyPvE8lIeQuiwzbDR7nDPk_s2JEin9BUDvG_HvyH92mvkxCm0KczapA8fNbvDPyzfvms3xns9hs8fNbvDMJUMXwPbJsWg6SpDGhPBiuHYImXeTS55Ty3WwoWSa2Gs1tEWiiUoKRAjStpuEPopjjPsA1Tds0N3PJNFyapNvyRTO2VBXjvaWWJ4WEWJ00RLbyT5TlnBoKQTIvvk6yPBpzJBzRzQjnvoemBnyw5cI1ayVac73Lz7ZiIfdRZvQrgT28aTNXF9acvn1vmEV5W5pI_7H1_vv55tPdtM33P_9C5ff7x0-hmNIT3X0cTIiy-ivBT86K0Kc2dwdW1ryDWwiJ3GY3H12Mcq4-p3OiZ5KuYUIjQhFaPWRijWvPh4r131ocShYIWSAlNY52EJRHqVzwLdXeVPOnZSljEp0YhNzMEDs3jA228Qk79Z5KpW_yqolx-TJ1t1Ds4o387_ANnjl81CFQZhgcBhGK07ft9wKT2-fP5-OsQ3tOGXCJJoPpUIVde-CS25NJTLfprzoTkyGn8ZrLOCFrEoE9z4kdYPVQHLd7XtFcx5Vsu53HFg3z-C_SbWVugHlRt7LmvlVNWWO71opKO0DLv0obkJbThQq9ydBihOTEZ1ImepA9JG33ovx08jz6cf7n8eNOewP8iSDLx8rQ_t6rTN2XV-s0ZT0UWKrv-6Wk4aWtN3zk3ueT3wm3e5Lm87_iupnPX6-JUsBnRAzxviOKoLAmiYYQInovUFYZCA2nMjO_LXL6YahwpVRqv12ZovYPmUh0aldmJvveVNB0O1RwJt0QAlFrGaT-BK4296Mig1kMqjXoH5wvld7qHdOElEOvzG61KCfYY82BxU9iKPpSsMKfEFCYSzurKE0xirl75JLpXDig4VrJ1dRxEPJ9EshmXHoZmeDI69wmJAylWnV65bLg_dF4W6lWCJJYxVbjJbACkqQpDoMlOlUdSAqOpoq0ZKGkb_2bOD21OR67MOSwwmzupDqpev7GX_KFZGyUtQ_rdn34HJW040b8JV6o6sctFzjHuniCqcbWWTY5I8iA093S5uLsrELRUVIC5D5bqJLrUgr2cFIa41uaW6seQZoId0hco61gHvcGxV8K6U_XRv9ZHol3SoVWpCNaU6DDQ6xMiIzFy1gkMKKfGEPhC9Tfl88bTMuN-HU1iCHkFE8hRjNU0-m2LTqFvyiqYS8uHcDDmudFZkXLfYvvMuoQTiTkiJFNMd0imfElOHwNG0OeWGqoLlz6HYADHwLIsBsPxjzpH0wkT9e0eTNV1yQuGXvRscr0QI2W68smtcURx-DgEUbGLu-wR5Dnbvs8gEGnErwX3dYl11aYqpASHsq8_FPVPfC1ZI7F31JYu60ubLKvj48CiwpqKuUgpjRcEVRZSrVKDzBsd2ZH8jssg4du4ZAKenHjyso8kVZk0rE-o-jEqt2VnqGIV9TY6YEZ1LpcYLJY7GCcXfaytenRMBGlhDFfoOd-rf3DUhSsqmJm9DftosyP8eJG4lobLw7Mlq9WWSuLeYRKDty8gEpNisUAUTrXB2waEtk_RiLm4r3GP-9yOlxKS0xeptKFnEGdZ4XSrPnInQvLwau4DLTZpvR_x-FBexdhXMfZVjH0VY_eJsVjB2OecWf0yaKuo3h6f_tsF2bDSAbfxzl-odv6XlFrF11Sbb11ZC0JtGyS_HSSvSu2rUvuq1L4qta9K7atS-_9HqQ339V9AKpi9bbtfX92COU3abth_9DmkqRyVdcm4regoaw0_NCLwPAsoVV5TTwZNiXfPbxKi5sCT1l8GlJXhaf__YuSTUFI8NnR_IbPtYmXyey9WbvEW_5422rJ9697rkfEOcyBOQ7xgm8r4O42NDN_C_c_8zkd9Rdjn3ztuZTpB_KPyj_bWURcmlQ7lE_EQ5kLKxu18qz2kvYBOOJ13qFLxkDvudRK4IOqAT6h2CV8SL_AT9T3G_c4gtA1fh-b0PZKHl9CguDG65s8R8Pc2tvxRgpfybupSZh8VgQ5CDlac6HGpFyKNgbhzpValeAc1Q7XMv6j5k6G2n-88vOjXuAz5iKbQvH67cyv9yQu4uzfPn92h_9IOgxd0eOym-cugezei9wL3P-NICnXb-GGZxIs6mKuwrfLHVPVPp3L_VoK_73HkdKNV41c_oZm_qxnV-UEmD40_7NZqne7Bhwazpslei83nDbhpkm2Z7D802Wzcaq3C4b2Tb7FaX4t_zHR5v3Sv5cFDyzt9SglyZ8z1rdCq3aLXtHzyry9Yb493T1vc8GAcT5rcjoGWoG02brVW383a69dei2OftEtn1a1h9fahtQeDeNLk9sTftQwwecJaeaq91aZhs2XNnxVNO3Z3Q6nXsvBPjrU6rNy_Rn96aHa3V6tpfxiwH6qO_0U3bNkNTRpmW0K1rceenZrs92_yO8B1sCdkkzbMejiUJ41uBW3StqsGz9utyaMA2xIKviR5FLgfgE8LwLYEQ6gZnmP60VH3-rMWJ-9kk3bzu9mjMv7POFJovZ9ggs_8LRW62zL8LcqZ-hmLshg_ffWfbMokj4bH3ST5_v1_ACEvBW50PgAA) · [Worked check](#check-the-result)
 
 ## Try it in the editor
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Poster setting**. Give the poster a new paper color. Keep the four rows, four columns and heavier lines around each group of four.
+1. Start with **First review instructions**. Add “Keep repeated digits in place, even if a row looks wrong for a Sudoku.” Make the same change in Second review instructions.
 2. This workflow has 11 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check that the original clues stayed put. Count each digit in every row, column and box.
+
+## Check the result
+
+The first row read 2, 1, 4, 3. All seven starting clues stayed put, and every row, column and box contained the digits 1 through 4 once. [Run notes](../graphs/sudoku-check.NOTE.txt#L12)
+
+Mark the original clues on your copy before checking the solution. A filled grid can obey all the Sudoku rules and still belong to a different puzzle.
 
 ## Inputs
 
@@ -18,9 +24,9 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
+| First review instructions | Inspect the Sudoku poster. Report only what you see, in the requested format. | `ask.text` |
+| Second review instructions | Inspect the Sudoku poster. Report only what you see, in the requested format. | `ask2.text` |
 | Poster setting | A large flat printed Sudoku poster on a plain cream background, straight-on view: a square 4x4 grid of 16… | `setting.text` |
-| First review instructions | Inspect the Sudoku poster in the attached picture now, following your instructions exactly. | `ask.text` |
-| Second review instructions | Inspect the Sudoku poster in the attached picture now, following your instructions exactly. | `ask2.text` |
 
 <details>
 <summary>How the 18 steps connect</summary>
@@ -29,22 +35,22 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 
 | Step | Action | Receives from |
 | --- | --- | --- |
-| 1. Poster setting | Supply text | — |
-| 2. First review instructions | Supply text | — |
-| 3. Second review instructions | Supply text | — |
-| 4. Pick the Sudoku clues | Write a response | 1 |
-| 5. Setting and plan | Join text | 1, 4 |
+| 1. First review instructions | Supply text | — |
+| 2. Second review instructions | Supply text | — |
+| 3. Poster setting | Supply text | — |
+| 4. Pick the Sudoku clues | Write a response | 3 |
+| 5. Setting and plan | Join text | 3, 4 |
 | 6. Solve the puzzle | Write a response | 5 |
 | 7. Describe the solution | Write a response | 6 |
 | 8. Draw the solution | Make a picture | 7 |
-| 9. Read the grid | Write a response | 8, 2 |
+| 9. Read the grid | Write a response | 8, 1 |
 | 10. Plan and observations | Join text | 4, 9 |
 | 11. Compare with the plan | Write a response | 10 |
 | 12. Findings and review | Join text | 10, 11 |
 | 13. Rate the first attempt | Choose a label | 12, 8 |
 | 14. Suggest corrections | Write a response | 12 |
 | 15. Revise the image | Edit a picture | 14, 8 |
-| 16. Read the revision | Write a response | 15, 3 |
+| 16. Read the revision | Write a response | 15, 2 |
 | 17. Plan and new reading | Join text | 4, 16 |
 | 18. Check the revision | Write a response | 17 |
 
@@ -85,7 +91,26 @@ nanoodle-py inspect graphs/sudoku-check.noodle-graph.json
 
 Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input setting.text=@input.txt` to one run command.
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment.
+
+<details>
+<summary>Try the edit from step 1 in the terminal</summary>
+
+Copy the full text below into the named file. Add “Keep repeated digits in place, even if a row looks wrong for a Sudoku.” Make the same change in Second review instructions.
+
+**First review instructions** → `input.txt`
+
+~~~text
+Inspect the Sudoku poster. Report only what you see, in the requested format.
+~~~
+
+Use the same file for **Second review instructions**.
+
+Add these options together before `--out` in one command below.
+
+`--input ask.text=@input.txt --input ask2.text=@input.txt`
+
+</details>
 
 Run **one** command.
 

@@ -1,16 +1,22 @@
 # Layer liquids by density
 
-Draw a jar of liquids and compare the layer order with the density list.
+Draw five layers in a clear cylinder and compare their order with the density list.
 
-[Open in Nanoodle](https://nanoodle.com/#library=settle-check) · [Graph JSON](../graphs/settle-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1bW3Mbt5L-K13zIrtqSEuUZMsjV6oUifEqRya9FB3HtToP4AxIwgKBCYARxaT837e6gbmRI0s52dqcOqWXxCJx7cvXX3eDf0R3UXIQR0pn3EbJ__wRiSxKovQgiiO3yTn-W69WXLkoju6j5Gg_jjb4v_04mgsuMxslf0SO37soia7YhhuQ4rdCZBZmG8i4ssJtbtSNujBsDQy-MgN6Xo1hKoNUr3JmOLglB0kraJNxA2vhlvRhWAWksK6Pa107Zpz__mdmwHLnhFr0YcJZVi9jYW70iv6eaef0Coq8D-dLnt6GDwuVMSN4eYxCOeAsXZanUCnvR9_iaB0lh4P9OFJshfLwuy-54dG3OMgrHKEWGkmkKbE3b7skdgaOSRmDdYaJxdLFkErODCwksxbSjRQqo6MAg1wyoSBnksOMq3QJbMGEsq76Ss_nvfVSOA4zlt4uDN4vBsu5qtbHlSqpWJHxPkyXvN5IWOCr3G36MNJuKdQCuLQchPITUq5qkezXImlooZZJJgxPnTa1UKRcBZm89kI5fNMSykpnXEZJ9HuPiVcLueod9w97c8nsMooju7GOr6Ik-qILQHthpWH0nF5zAxm3YqG48Vf6-WwC18Pp9HL0Hja6AMNTLu443pApf0kSU2Z0jlNTI3IntIpBaYdDxIotOFkGfUCW6zSsmEuXCQgHeHcLSlfGrBXkhcm15THMeMoK6406Z0I5MmgpYY7_cU2Zs7njZs1MZvtwoWE0noIzm2ovYLDiqij3Jz14UceQ-eGGzwvclA7L73BNewtzbVBGYj7nhisHQuWF68NHkd4Cv2epkxvQiterzw3ncgM9YGqDTopbzXVBVsEg1Qb1CelSi5TTKHSafIOy0IUDZv29mMnQzbS2HMajYViabE5Yv9t4dPUlbi5gweY8heGvZ-fTqy_QA7zFJkg2hlRLPAdOCDqPS5v0WIHQwDN4Qc4vrPNHznESDYhLuZDsJBo2ff4yQTz5MBx9Sm7UQR-tJoHJ2eXox_Fn_ONGXV3-96fLCzhIYM0cLpRteAY_Xn0aQg8uhqPry-kXOOjv71dDBwksteKb2Pvq2Ycfh5PW2KNBNfYwAVPMZngeJlO91DJsMBleNObs99-8reYcJZAJuwSrWR7Dx0-Tj1dbZ3ldjT1O4I4vuGMzyUELGcP78VV75bcHN-pieD7-kpA86ejQ82dHgS-0zLiKUctS61sLUtwGsEZE4daBR4qgkK_MxDBDe3B0V5wobAXkON6rlSCUtlgV1gFXGU7BcaR7j9n9GzUIahlPzv_rbHKxrZZUGwV2Y4o8iG48ORu9b0vk8LCpnadIpNbPk3V59JAu30-Gw9FD2jxuaXPXrl7_m2vnMGjn6uz9eDzaVk7jatPh2dVDZjp4SHS_XI6vhtOHZHfYof2Pl6N_PKT7oz-l--O2y4_Ofvmy4_IN1WxdAHp-GkYpnsew5Oxu00Md4aA7oSV322oTDuxSFzIDK9RtpSe8c0NPlWKfpCin8_6NOgpaGpIBbynpyRY-aEvkYjj8-F0kfBDddlz0OwC37T3_cfh2o8aFywtHUbEKoRTgyjBNkXOuzYohQ9T5Bs9DI5facoVn2gshFFkxRuN0ydSCJO-DuXDJjSIbeBduQQTmh6YhvAsHl0Lxam9m6Tw8-6FpB08devj0oUdPH3r8hKFB5--8YlK9eXTV8_Gn0TSB4xs10qDdkhtAmt6P4mjF7qf6lisbJW-Q9xrOrFZCLYbzuTbI5KVeB2I8OKmJcaBB3pqIJSKTFb9z4rslpT043v9W0eav-zVh_qqF8oz5JDDm1-3Ey_I8SiLKiYbT6dUQzjFCvig13CNqNUfeW5LUMqsSJrAq26BVgtu45FKYazT4E_LMNnc6pcVJnrDWJsMvyNINJVF4Bs-hV-y2ZFqliBq5w7Uns3SKXDLVSKrcBs_SkT8c0AJ_JYFwhcGcqik1oZwmwpobvcqd588Kzi7DNRZcccOcDgkG0Wlgcs02FlKtHCZjwOCOSZGRbXlZk_SDhaEFWnjBKmKLEmyQW_wzENyX9AEDMmOaeBo4rGf7j5B9z8I_G8wGGYaTheS9nBm2MCxftq5Y5dc-jcqX2mkaFUPGV0xlHr-lTwmETW5UD8aK_92pa0y5FIZYudKI0j458gGvB5cKB7VSrbhC170tr-gRGIbs3wMLKY_0QzAR1OSzltE44EMY2yNX8U7j9ILTdzhQ8jkdjDyHw_n4w8er4XR49SVp7YXQbltJmeR3XMZQKIHfwQwXoxMxmEuMAnbJDNIKbcTvaHwSKMmcs5RX0sXTKy4Wyxn6ub89XRuXs2AdS295Bj5Rp41ReqhnOpy_Iu2qNCxYbjE5hpW4p-RTabBrYaT_dFbMZpJbQG1JSxqYhlSVIEOyNdoKQ2gpLxoirbBlmk1xdqUNT2CvgZlgMKoKVVlqwKQuNhTugAs2Q3KIvD7o7lWJNh0I1ktR64KjaIoct_Of5xqRESsDId2mBLN5PKEoyt5x40TKZHk8wtUyQ885czSqvIMqVjOsuHhWERyy1yoYEJqutbltZLoY2ys3KA_glnxlubzjXvDD3wom4U7LYsVtsq12rJ3oORhdLJZyA5wGL9FMHJZ9QLIZD0rF8Ef_8If1H0q-4OidSoOefeWpQwGQr2k63o7bAb9PeR4U4N1fZQ1H7-8yII-4XigxOUSFXbRxbjhbzSTfis0nfyY2e3Dc3u3R-EzKqWMSzQ1R6XUZlV53RqUVd-zVqrC8R5NeoXR7TvfKJXDfKImOksMoju6YEQzNzkZJdNBxfCqoNsXcCJyFueObzsrbYP_7Z1xovZD81YKvhBK9w_7J9-pvtf0j9XQaNc1wIgaMRiBBc2PbgcEtmYMV25Sxs4KjkthRDbcPuF2mqQh3q_Qa1jhvzSyRBcURfA3PtcEAITf-ayz4sdQVTMoNRpGHyHRyo348G11cw3T8EaZj-HE8nY4_BNIY4nKJhpmwTqi0Ahp0prh2xQCcLbsPEcmDDoYzNGIEwNkG9uAV7JVxp2RiFAzlJgbex3L28AJe-YTmlc-zXpXlnlc-UTuFNRnxCGmLoN1RMYYTIqO3I7s9-zKceHIL18PhKFwv4I-e1zfz-IDCo2I4cePL0XQ4-ensfHidwLufrs6muA8PGQwV0Dcw426NodrPF7aMXhSjyNnrMHUKnzGRFvNW_d2EiEeJldVzh1hSIL1Rp_Dh8tfhBc4oxTSTnGKt081ApU0D4FbMzCRHDoEhimf4bSp1kW1-uFHDX6eTswTeMbXxIYdsUVgyMr9G1aMgcA8spVJsrwLJ3CBUZwEpazxswHNMVcdUU7WTTB2DQ851Lvkp7Cmt-F6tPH8KOlUwp1uhUBEjNJTaLm23kdeBYvtrChIxqg4DG8dbEasQFpZIVp32ttirpFE6DLkUxaIZhzthBSbbQuEOJvjeFg6__TM4vNW1eTxBOuhKkAZH-49kSNPx5-EEJsOzC2TgM1RlA7n8PdBQKhQRDv0AqzG8aoE0TIBc29ewvUIQApyu3L3uZ_nWUklJKp5mT6mNQBzeBjAPRBE554MZ00fJFK2mZ5abuxAlKvmk2OHineD_5uj_su8CrMjEVj60EHfoz63E6sXPZ5O4Iw8i31UYMBbw3ZQoFHPiVjoUQzNtf4nSQ5tuaJmweVfTLzogn8oBXo0xbANmDDUIxkDg8ZLqNj8JYx1k3ODVUHv8HvcgtAkuaCyX8wQsxqeKh4WMYrdRCgxbbJRwefuyKyYlp038gBmXWi1syWfxEltRpzQ8s2jw3nDLHuqnrB1Vh3U6RxoSmqRB9pb_VnDsgMJ1qk2dUxA4-Ctn1aDvxFeygKuzzwm8--Xs6vIiIJ1PkFNmCP_LqbuVCvqkClBVlYJMo_1ds5rBQsUnGBfyR11vW4v-1IeOtbAcLkd0vricRNaZGz2TfPXDjRpPLoZYPFM_4FJHwLKvLMVMO2fC2J3kBHqUXNMiraElkBjOMAtty76WJw4p8pz7mLZny2hUwjDpmFtfLqhu59b6NKBNyCMQllBjesaDZl4EBeABQg-TlUpvxkEvqdh_RicvAUzxe_xaUbSkaqaYC8zDqy46szBnQvLs5Y06H1-NP02uK9EdtxNqi1zecj8pEIhaQqc-JmHe1JoFK2FtWTXCb-k2D94C12YK3Xjy6WI4CZyoeaZeUynbAFAZ_3EMKctzTpXc4w5yFHt2o40nLVSsRdFUNBF3aBQnz8eTyfB8WjpFWadEVe9VMGgRA5lrVod6pQdiVblUPpVvetsV5hDlmxt0lqvjVs-gmrXbdziFz5Px6H3tOpXLrD2DaQB4xT-EQyoaosJwMhmT9D2PzLVQWHy3LkZF2SWCZSqxf263SPMpcWbyKqEw30ZVtNwrHCV4Qw3qNKe0Go1u6EyRcVPVdVoDKG7HsGZ36M9Y8vCEMwRujERro9XCC7TJ4kryhhkKXqmbbgb3w4hZEJ2gMS3LZRKHbMAi_GYxHsPvgnL89OHD2QQNCKHNC4yq25UiGL5Qkd4n6S_vjziX4Nw6IzzkVgnM2uf7tlU78WirVaO1P22DR-nGyJuS8GSBZNlySZ8J4WlbCOxtl5XovUUjfZn3ybX28I6oejdE1eRH2eSgi00eHhw9rd5-9unicvoQUftJUCz3EjX8TvB1TdOIPNV7ZzwVWSgkHB6dlM-sumhazk0u-b1wm1d5Lu97fqrp3R308TI4jGggth6iOPqt4BYpYpREqLpcpK4wvOw0zvh2BTghNWFxt7uiu9SSGAqFX7FaCZtSRtCohvk47hO6Mp3qqjcFryOs2bUNobrqryXt9lXB0Jjbjr1VVdCXA-PuOiD0AsmQzIVktenjqqyFhfKk7waR_ZPyykCFHwdKZLtoYOVi4SZtFkP-bSue2knGyJXqqm5SYV6PMC_UGyus84lU3LhMw6frCFPHlCqWVA93Sm8lAXgXnaH85jiB8Auz995BaU7ouTov61U-i8laTwDDoz5EzRsVHugRrt6oCkLm8xvlX1u1LLIraWShdjcnDs6c41vFu9rsDw4b_s4pZelIjiqne_32LyRHdSD2G_nyQfuhWi5yjmj9SN4UVzbRyGk8u22CTxn-S4XQHmXrB-tC3JuqdaZIUSBlY8tXPcMxscrsqbJX9m4vCC_igDotB4N96vhhtfnS7-4dwi71mh5ecTPHt2JV9f9FoM9HRJ5jqEjhMdGvkHM1_m4yK0-sAmUKjOlljKVmlFwr7Wj2EfDlYgJ7E54bnRVp6DS0m1349lRyh8_eCkUtcyooWirKVQkV_dmooJfPIfHjrbeqtlnOK53Oz0eQqT2SWhBo6yt9h0_3siwGw_EPoGpElQJ7ztDfu1HjknAlwep994K8oMBXhZjz-YcG_ptevbsvYNXV9wa87wD7Q3kqs08G9lJEJbRsNW4aJM0v0yqdIGyUCFWVV-BFI89-BFeTJ-L_Sy8hhdKvrTi8pBBzkRJrKgieqcebGu546IpaeDEPFe9clg2rmSy4fyPjgxpRd8zZfXUHn4dKTg9b6PsE7JrloTJHc9kMLcCP2zsl0teuGRHKIC9Ngh62arFkZrQ1xrO9l30Y0oC5uAfDSXA2ruzL4g60Tki-Trd6ymWdk2LcVo_Zctd4y73F3Y7-DHW7LhZUrQhvTCmKPEbc5uK-RnHuuRTC-MnJn2rChJmh98IKpztLlHfCNnpFu62WQdcr58H3j_Lca3nutTz3Wp57LX9HrwWzUYvs-NH8-KgrPz56ffL_0m3x8QCzv3-nvovia0rJWj93CW2XrkBwvD947rs8912e-y7PfZfnvstz3-W57_Lcd_lP6rtUv6h-Mqlk9rbrp9LVA8qTQdePpS89lWjIqCzjBeRizrF0ybOqx6H0Ooa5llKvUT1EohuV0CoAlr9pHhw1mzeGfsuAXZvWpKh5jUHXPaoaxMnh33-Pa58OdV7kn3Ekhbpt_PBf4uMqtE08r_KdpPrH7bm3A7rHtzhyujGq8XPvMCw8qK3VLge7i-9O61ydfhUTBsyaSx50rPm0AzeXZK0lD3eXbA7uXK3-scqDt-9YdmdW59rlk-MHVz7aXXlrTlm22jp0_VC4Grc4aK785l_X2MED4j3pEMPOOR5dsm0EHVbbHNy5Wv1O7kG5HnQI9tF1qaPcaVfHu6vtHOLRJdsXf91xwMEjq5Wd59aYxpodOn-SNW2tu21KBx2Kf_SsVbvuYR293V12e1bn0r6A_DBW7f-LYmitG4Y0lu0w1a4ZD3jq4GH5Dv4Cuh49YLKDLszaPcqji7aMdtDlVUdP89bBdwG2wxQ81fgucu-ATwfAdhhDiP5PWbrr1P-MI4WLHw4wCGf-sQc9EUn-iHKmfsXiU4z_-uL_ZVMmeZTs9weHr799-19RabFOuUcAAA) · [Original notes and limitations](../graphs/settle-check.NOTE.txt)
+[Open in Nanoodle](https://nanoodle.com/#library=settle-check) · [Graph JSON](../graphs/settle-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1cW28bObL-K4V-cQK0FFu2E6cdBPDYmhzPOlKOokwmON4HqpuSGFNkD8m2rBnkvx9UkX2T2rGzc3BmsfDLTizxWpevvqqi9s_oNkoO4kjpjNso-Z8_I5FFSZQeRHHkNjnHf-vViisXxdFdlBztx9EG_7MfR3PBZWaj5M_I8TsXJdEV23ADUvxeiMzCbAMZV1a4zbW6VheGrWEubjlIHGVBKGCQSs4MpBspVMYNMJVBqlc5MxzckgsD2uDna-GW-EG5IEhhXR-X_eiYcf77n4WxDgy_FXwNQllnitQJrWwfJpxlND_VUhsLc6NX4HQOTsNMO6dXfTiv913VG-aSqRgs7iLUov5ccmYdHYeHC_ejb3G0jpLDwX4cKbZC0fnTLbnh0bc4iNZyh0vV8iXhNYX76nWXcM_AMSnxLIaJxdLFQXgLyaytRahRrLlkQkHOJIcZV-kS2IKhRKqv9HzeWy-F4zBj6c3C6EJlMVjOVbU-ruTltORgRcb7MEUJlhsJC3yVu00fRtotUThcWo5qpQkpV7wSyX4tkl-YgVIElUwyYXjqtKmFIuUqyOSlF8rhq5ZQVjrjMkqiP3pMvFjIVe-4f9ibS2aXURzZjXV8FSXRF10A6pSVhtNzes0NZNyKheLGX-mXswl8HE6nl6N3sNEFGJ5yNFRhgSl_SRJTZnSOU1MjcjSsGJR2OESs2IKT8dIH8JUZtKwVc-kyAeEA725B6co3tIK8MLm2PIYZT1lhuTc3JpQjg5cS5vg_rilzNnfcrJnJbB8uNIzGU3BmU-0FDFZcFeX-pAcv6hgyP9zweYGb0mH5La5pb2CuDcpIzOfccOVAqLxwffgg0hvgdyx1cgNa8Xr1ueFcbqAHTG1Az2mruS7IKhik2qA-IV1qkXIahX6db1AWunDArL8XM1kfzpdaWw7j0TAsTTYnrN9tPLr6EjcXsGBznsLwt7Pz6dUX6AHeYhMkG5OHFx5Jgs7j0iY9liB08AyekRcL6_yRc5xEA-JSLiQ7iYZNnz9PEG_eD0efkmt10EerSWBydjn6afwZ_7hWV5f__enyAg4SWDOHC2UbnsFPV5-G0IOL4ejj5fQLHPT396uhgwSWWvFN7H317P1Pw0lr7NGgGnuYgClmMzwPk6leahk2mAwvGnP2-69eV3OOEsiEXYLVLI_hw6fJh6uts7ysxh4ncMsX3LGZ5KCFjOHd-Kq98uuDa3UxPB9_SUiedHTo-bOjwBdaZlzFqGWp9Y0FKW68XUtEFG4deKQICvnKTAwztAdHd8WJwlZAj-O9WglCaYtVYR1wleEUHEe6DxB-rQZBLePJ-X-dTS621ZJqo8BuTJEH0Y0nZ6N3bYkcHja18xiJ1Pp5tC6P7tPlu8lwOLpPm8ctbe7a1ct_c-0cBu1cnb0bj0fbymlcbTo8u7rPTAf3ie7Xy_HVcHqf7A47tP_hcvSP-3R_9EO6P267_Ojs1y87Lt9QzdYFoOenYZTieQxLzm43PdQRDroVWnK3rTbhwC51ITOwQt1UesI7N_RUKfZRinI671-ro6ClIRnwlpIebeGDtkQuhsMP30XCe9Ftx0W_A3Db3vMfh2_Xaly4vHAUFasQSgGuDNMUOefarBgyRJ1v8Dw0cqktV3imvRBCkcxiNE6XTC1I8j6YC5dcK7KBN-EWRGDeNg3hTTi4FIpXezNL5-HZ26YdPHbo4eOHHj1-6PEjhgadv_GKSfXmwVXPx59G0wSOr9VIg3ZLbgBpej-KoxW7m-obrmyUvELeazizWgm1GM7n2iCTl3odiPHgpCbGgQZ5ayKWiExW_MGJ75aU9uB4_1tFm7_u14T5qxbKM-aTwJhftnM0y_MoiShnGk6nV0M4xwj5rNRwj6iVT9ACSS2THWECq7INWiW4jUsuhblGgz8hz2xzp1NanOQJa20y_IIs3XCW-oTKc-gVuymZVimiRu7w0ZNZOgUmZo2kym3wLB35wwEt8FcSCFcYzKmaUhPKaSKsudGr3Hn-rODsMlxjwRU3zOmQYBCdBibXbGMh1cphMgYMbpkUGdmWlzVJP1gYWqCFZ6witijBBrnFPwPBfU4fMCAzpomngcN6tv8A2fcs_LPBbJBhOFlI3suZYQvD8mXrilX-7dOofKmdplExZHzFVObxW_qUQNjkWvVgrPjfnbrGlEthiJUrjSjtkyMf8HpwqXBQK9WKK3Td2_KKHoEhkOEGYCHlkX4IJoKafNYyGgd8CGN75CreaZxecPoOB0o-p4OR53A4H7__cDWcDq--JK29ENptKymT_JbLGAol8DuY4WJ0IgZziVHALplBWqGN-AONTwIlmXOW8kq6eHrFxWI5Qz_3t6dr43IWCyDpDc_AJ-q0MdVP9Nwfzl-RdlUaFiy3mBzDStxR8qk02LUw0n86K2YzyS2gtqQlDUxDqkqQIdmaSi4ILeVFQ6QVtkyzKc6utOEJ7DUwEwxGVaEqSw2Y1MWGwh1wwWZIDpHXB929KtGmA8F6KWpdcBRNkeN2_vNcIzJiZSCk25RgNo-HVS-1wbDuRMpkeTzC1TJDzzlzNKq8gypWM6y4eFYRHLLXKhgQmq61uWlkuhjbKzcoD4DlLcvlLfeCH_5eMAm3WhYrbpNttWPtRM_B6GKxlBvgNHiJZuKw7AOSzXhQKoY_-oc_rP9Q8gVH71Qa9OwrTx0KgHxN0_F23A74XcrzoADv_iprOHp_lwF5xPVCickhKuyijXPD2Wom-VZsPvmR2OzBcXu3B-MzKaeOSTQ3RKWXZVR62RmVVtyxF6vC8h5NeoHS7TndK5fAfaMkOkoOozi6ZUYwqnRGSXTQcXyqvTbF3Aichbnlm87K22D_-2dcaL2Q_MWCr4QSvcP-yffqb7X9I_V0GjXNcCIGjEYgQXNj24HBLZmDFduUsbOCo5LYUUW5D7hdpqkId6P0GtY4b80skQXFEXwNz7XBACE3_mss-LHUFUzKDUaR-8h0cq1-OhtdfITp-ANMx_DTeDodvw-kMcTlEg0zYZ1QaQU06Exx7YoBOFt2HyKSBx0MZ2jECICzDezBC9gr407JxCgYyk0MvL_oUw3ohU9oXvg860VZ7nnhE7VTWJMRj5C2CNodFWM4ITJ6O7Lbsy_DiSe38HE4HIXrBfzR8_pmHh9QeKkulCNufDmaDic_n50PPybw5uersynuw0MGU6iM4T-4W2Oo9vOFLaMXxShy9jpMncJnTKTFvJwuuIckmkOJldVzh1hSIL1Rp_D-8rfhBc4oxTSTnGKt081ApU0D4FbMzCRHDoEhimf4bSp1kW3eXqvhb9PJWQJvmNr4kEO2KCwZmV9Dz0s9i5rAVIrtVSCZG4TqLCBljYcNeI6p6phqqnaSqWNwyLnOJT-FPaUV36uV509BpwrmdCMUKmKEhlLbpe028jpQbH9NQSJG1WFg43grYhXCwhLJqtPeFnuVNEqHIZeiWDTjcCuswGRbKNzBBN_bwuHXP4LDVR_He_zDCdJBV4I0ONp_IEOajj8PJzAZnl0gA5-hKhvI5e-BhlKhiHDoB1iN4VULpGEC5Nq-hu0V0uo9xfWVvDdVlKTiafaU2gjE4W0A80AUkXPemzF9kEzRanpmubkNUaKST7rk6Q3vBP9XR_-XfRdgRSa28qGFuEV_biVWz345m8QdeRD5rsKAsYDvpkShmBO30qEYmmn7c5Qe2nRDy4TNu5p-1gH5VA7waoxhGzBjqEEwBgKP51S38c3JjBu8GmqP3-EehDbBBY3lcp6AxfhU8bCQUez2VIFhi40SLm9fdsWk5KEpiQNmXGq1sCWfxUtsRZ3S8MyiwXvDLXuon7J2VB3W6RxpiLfbUvaW_15wlfI-fEy1qXMKAgd_5awa9J34ShZwdfY5gTe_nl1dXgSk8wlyygzhfzl1t1JBn1QBqqpSkGm0v2tWM1io-ATjQv6o621r0Z_60LEWlsPliM4Xl5PIOnOjZ5Kv3l6r8eRiiMUz9RaXOgKWfWUpZto5E77x3UpOoEfJNS3SGloCieEMs9C27Gt54pAiz7mPaXu2jEYlDPt2tbWhWx1u59b6NKBNyCMQllBjesaDZp4FBeABQg-TlUpvxkEvqdh_RicvAUzxO_xaUbSkaqaYC8zDCQsJ6izMmZA8e36tzsdX40-Tj5XojtsJtUUub7mfFAhELaFTH5Mwb2rNgpWwtqwa4bd0m3tvgWszhW48-XQxnARO1DxTr6mUbQCojP84hpTlOadK7nEHOYo9u9HGkxYq1qJoKpqIOzSKk-fjyWR4Pi2doqxToqr3Khi0iIHMNatDvdIDsapcKp_KN73tCnOI8s0NOsvVcatnUM3a7TucwufJePSudp3KZdaewTQAvOIfwiEVDVFhOJmMSfqeR-ZaKCy-WxejouwSwTKV2D-3W6T5lDgzeZVQmG-jKlruFY4SvKEGdZpTWo1GN3SmyLip6jqtARS3Y1izW_RnLHl4whkCN0aitdFq4QXaZHElecMMBa_UTTeD-2HELIhO0JiW5TKJQzZgEX6zGI_hd0E5fnr__myCBoTQ5gVG1e1KEQxfqEjvk_SX90ecS3BunREecqsEZu3zfduqnXi01arR2p-2waN0Y-RNSXiyQLJsuaTPhPC0LQT2tstK9N6ikb7M--hae3jr03rm8zCbHHSxycODo8fV288-XVxO7yNqPwuK5V6i_g1TTdOIPNV7ZzwVWSgkHB6dlC-yumhazk0u-Z1wmxd5Lu96fqrp3R708TI4jGggth6iOPq94BYpYpREqLpcpK4wvOw0zvh2BTghNWFxt7uiu9SSGAqFX7FaCZtSRtCohvk47hO6Mp3qqjcFryOs2bUNobrqryXt9lXB0Jjbjr1VVdCXA-PuOiD0AsmQzIVktenjqqyFhfKk7waR_ZPyykCFHwdKZLtoYOVi4SZtFkP-bSue2knGyJXqqm5SYV6PMC_UGyus84lU3LhMw6frCFPHlCqWVA93Sm8lAXgXnaH85jiB8Auz995BaU7ouTov61U-i8larwXDoz9EzWsVngsSrl6rCkLm82vlX1u1LLIraWShdjcnDs6c41vFu9rsDw4b_s4pZelIjiqne_n6LyRHdSD2G_nyQfuhWi5yjmj9QN4UVzbRyGk8u22CTxn-S4XQHmXrB-tC3Jtq9XSybGz5qmc4JlaZPVX2yt7tBeFFHFCn5WCwTx0_rDZf-t29Q9ilXtPDK27m-Fasqv4_C_T5iMhzDBUpPCb6FXKuxt9NZuWJVaBMgTE9j7HUjJJrpR3NPgK-XExgb8Jzo7MiDZ2GdrML36VK7vDZW6GoZU4FRUtFuSqhoj8bFfTyOSR-vPWW1TbLeaXT-fkIMrVHUgsCbX2lb_HpXpbFYDj-AVSNqFJgzxn6e9dqXBKuJFi9716QFxT4qhBzPv_QwH_Tq3f3Bay6-t6A9x1gvy9PZfbRwF6KqISWrcZNg6T5ZVqlE4SNEqGq8go8a-TZD-Bq8kj8f-4lpFD6tRWHlxRiLlJiTQXBM_V4U8MdD11RC8_moeKdy7JhNZMF929kfFAj6o45u6_u4PNQyelhC32fgF2zPFTmaC6boQX4cXunRPraNSNCGeSlSdDDVi2WzIy2xni297wPQxowF3dgOAnOxpV9WdyB1gnJ1-lWT7msc1KM2-oxW-7qOqnd4m5HP0LdPhYLqlaEN6YURR4ibnNxV6M491wKYfzk5IeaMGFm6L2wwunOEuWtsI1e0W6rZdD1ynnw_aM89Vqeei1PvZanXsvf0WvBbNQiO34wPz7qyo-PXp78v3RbfDzA7O_fqe-i-JpSstbPXULbpSsQHO8PnvouT32Xp77LU9_lqe_y1Hd56rs89V3-k_ouSHx-jFQye9P1U-nqAeXJoOvH0peeSjRktCmrnZOurLTJ0w2nejDPQoQsf8U8OGq2a-75rXnUPPig6-RV1eHk8O84-Uef8nQe_Z9xJIW6afz_AEh8QIX2hydUvltU_4A997qmk3-LI6cboxo_6Q7DwqPZWrVysLv47rTO1emXL2HArLnkQceajztwc0nWWvJwd8nm4M7V6h-k3Hv7jmV3ZnWuXT4rvnflo92Vt-aUpamtQ9ePgatxi4Pmyq_-dY0d3CPekw4x7JzjwSXbRtBhtc3BnavVb-HuletBh2AfXJe6xp12dby72s4hHlyyffGXHQccPLBa2V1ujWms2aHzR1nT1rrbpnTQofgHz1q15O7X0evdZbdndS7ti8T3Y9X-vyiG1rphSGPZDlPtmnGPpw7ul-_gL6Dr0T0mO-jCrN2jPLhoy2gHXV519DhvHXwXYDtMwdOJ7yL3Dvh0AGyHMYR4_5ilu079zzhSuPjhAINw5h900DOQ5M8oZ-o3LDDF-K8v_l82ZZJHyX5_cPjy27f_Bdy4LDTIRwAA) · [Worked check](#check-the-result)
 
 ## Try it in the editor
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Jar setting**. Try a darker backdrop behind the clear cylinder. Keep the view level and leave room to count the layer boundaries.
+1. Start with **First review instructions**. Add “Start with the top band and work down, counting a new layer at each boundary.” Make the same change in Second review instructions.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
-3. Read the layers from the bottom up. Check the boundaries and count each layer once.
+3. Read the colors from top to bottom. Compare them with the plan, starting with the least dense liquid.
+
+## Check the result
+
+The edit swapped the navy and teal layers and left the other three in place. The reader called navy dark blue and gold yellow. All five colors matched once the names were compared. [Run notes](../graphs/settle-check.NOTE.txt#L10)
+
+List the colors from top to bottom. Put the planned liquids in order from least dense to most dense and compare the lists one boundary at a time.
 
 ## Inputs
 
@@ -18,9 +24,9 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
+| First review instructions | Inspect the density tower. Report only what you see, in the requested format. | `ask.text` |
+| Second review instructions | Inspect the density tower. Report only what you see, in the requested format. | `ask2.text` |
 | Jar setting | A tall, straight, clear glass cylinder on a plain pale bench against a plain off-white background, seen… | `setting.text` |
-| First review instructions | Inspect the density tower in the attached picture now, following your instructions exactly. | `ask.text` |
-| Second review instructions | Inspect the density tower in the attached picture now, following your instructions exactly. | `ask2.text` |
 
 <details>
 <summary>How the 17 steps connect</summary>
@@ -29,21 +35,21 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 
 | Step | Action | Receives from |
 | --- | --- | --- |
-| 1. Jar setting | Supply text | — |
-| 2. First review instructions | Supply text | — |
-| 3. Second review instructions | Supply text | — |
-| 4. Choose the liquids | Write a response | 1 |
-| 5. Setting and plan | Join text | 1, 4 |
+| 1. First review instructions | Supply text | — |
+| 2. Second review instructions | Supply text | — |
+| 3. Jar setting | Supply text | — |
+| 4. Choose the liquids | Write a response | 3 |
+| 5. Setting and plan | Join text | 3, 4 |
 | 6. Write the image prompt | Write a response | 5 |
 | 7. Draw the cylinder | Make a picture | 6 |
-| 8. Read the layers | Write a response | 7, 2 |
+| 8. Read the layers | Write a response | 7, 1 |
 | 9. Plan and observations | Join text | 4, 8 |
 | 10. Compare with the plan | Write a response | 9 |
 | 11. Findings and review | Join text | 9, 10 |
 | 12. Rate the first attempt | Choose a label | 11, 7 |
 | 13. Suggest corrections | Write a response | 11 |
 | 14. Revise the image | Edit a picture | 13, 7 |
-| 15. Read the revision | Write a response | 14, 3 |
+| 15. Read the revision | Write a response | 14, 2 |
 | 16. Plan and new reading | Join text | 4, 15 |
 | 17. Check the revision | Write a response | 16 |
 
@@ -83,7 +89,26 @@ nanoodle-py inspect graphs/settle-check.noodle-graph.json
 
 Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input setting.text=@input.txt` to one run command.
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment.
+
+<details>
+<summary>Try the edit from step 1 in the terminal</summary>
+
+Copy the full text below into the named file. Add “Start with the top band and work down, counting a new layer at each boundary.” Make the same change in Second review instructions.
+
+**First review instructions** → `input.txt`
+
+~~~text
+Inspect the density tower. Report only what you see, in the requested format.
+~~~
+
+Use the same file for **Second review instructions**.
+
+Add these options together before `--out` in one command below.
+
+`--input ask.text=@input.txt --input ask2.text=@input.txt`
+
+</details>
 
 Run **one** command.
 

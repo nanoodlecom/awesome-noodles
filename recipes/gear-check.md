@@ -2,15 +2,21 @@
 
 Draw two states of a set of gears and inspect how far each has turned.
 
-[Open in Nanoodle](https://nanoodle.com/#library=gear-check) · [Graph JSON](../graphs/gear-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1cW3PbOJb-K6f44riKUizZSRza6yrFVhLv-Fay0umu9TxAJCShTQEcALLs6cp_3zq4kKBEWUq6e3am10-WKeAAOPfzHVC_RQ9R0okjLjKqouR_fotYFiVR2oniSD8VFD-L2YxyHcXRY5Qc7MXRU5QcvNuLozGjeaai5LdI00cdJdFHkediAQQmlEjQkjB-x-_4mSQL0AsBShNNFYgxEFBU4wccqYDwDBhXBU01TMUCxkQCJekUpkSBnktOszZSutVEalgwPYVPuMRIEJkhKc34pA1DSVIKekohY5KmmgkORAN9oPIJUsE1SXUbTsWsIJLCjMh7moGmVE-BcTMPd_nA6EK1o29xtIiS_e5eHHEyQ0bY1adU0uhb7Bjl1q64ZVgRsurwbROrrjm1XHJHmIoFB71gKY1BsYzC6Mn-ZRyZxfgkp7DABwVL9VzSxOxXkRkeWFIKM6qmjE8cRwWvvjdLxDCWYlY9xFMWgnHtmF99k7PJVEPLPMjpWENBOM3NFpVlEgoWGSup0jCiYyEpEMgke6BGWrEZJg2dcDLTQMaaSiuicngbeqCnjEORI-EJKUDRgkijLF4qho5qw5UAZGEMXEBORjRX5iORElcg_GmBAirFt1eJb1VjKjFafRGykmOez5wY3zqVP6jJcSYymkdJ9M8WYa8n-az1pr3fGudETaM4Uk9K01mURL-IORDDHRRLy3LOL9aG4ZTCbX84PL_6BE9iDpKmFLmSUZVKNqIKCB6-ZZloOd0iPGtZNjpVsAZVaRMyRKPWpJRT0AJmRKfTBNmPrFDIL7sTwaGYy0IoGsOIpmSurPkUhHFcYMHy3P5jHqdToSj38sctLIjMVBvOBFxdD0HLp3I5IDCjfA6Uu6dGvyzfY8jsBEnHc1wbVZCjmQJR9zAWEtWJjcdUUq6B8WKu23DD0nugjyTV-RMITi19u5mxpDR_ghYqALLDaI0xC4Y8TIVEluMBWErNsAxSUTwhT8RcA7GKlhruMV4u4x_inmYElT0XC-OKhp_7cNH7Cq_G7JGa752fqU69m7g9WJNU2lkaASkWyHs8hFXIFlz0Pw5juDw_O7voxzA4__R56GwQv7HS9SZuHCB-5YdXn6vvDIk29NGNmtkpkZJRVZ7t-qpvfaCETGjgOIZpBZLNkmBRAoP-GY7wu3OPOfQuP_QH9hu7Xzd-2O9d4OM2nFu38qH_8XrQd67AcglXVLga0TC8voFXnS6InTQX6f2utYvKP4AUuvQF5caOSn6rKXy8OL-5XfL8rwy1BVMUdVug4qdijnpdfYESGZH0ftd8klSlJHcLEeNyR1YHbJCQRDMBr0rvxV2gm0uuAp9mZ2qGK5on0s3P2APLaIZE8ejG5eMXu05MgcEYRQOSS0qyp1J0Zg2KJDO3Km6b8gwKoRieWkHLKrae0pkXtbE39AkS-VDMNTUqfNm_-pLc8U4bPgx6t7dweX5xgTpn9mr43OmWQu8eeCl3upYFM5ZluYtizO5txCao1DGQEVqViWfmC6GnVKodyBiZUU3lbhvOBuc_9UNFswfqHO5BRieSUgWnF9enf_t6fttvw1kfh5-58dXQckjsdZnyzGjVh-vh8PryyO_fTnm_B6fXX66G_cH6ibjCkTvr9gu173i3DafXNzf9AdwM-re3S6x8W7LysOTk27WcVDOS5yEvpyQffycr32_NyffPnc_sdYmPhiObGOklELJy80rtO77fhvPB9RV86g37axUSP1rK3QPLRptw_Jn6uHTiZ9RyW96scvW72bmNPht7P-0NzuDj9eCyNwy8hI_q1u8gm3yAMEkhU6CmpKAxjFmeY_SxbjdnyFcutIlINFc0uePDQe_8KoHjwJ8IWTcKISvZntzxYb8__OzYd8xPSumaz_akx_zkjq-RzvH7PaTYOdw7KaV0XLLCLl5nz8kd7_980z8d9s9g-GVwdesXd9NP4LgMISfIQzwe0XDsPexJKbTvmeKOsvWMO37ZG_ytP_DbkzSrxWAyG9m47bmkKcnt_1WAdbHVZej1pPuOf7juDc4SODbuZkpwBZuM-KCYSVHEwDLKNUtJjvowEnrqUvGTKI5m5HEo7ilXUfIeM21JiRKc8Ul_PBYS65xcLFwq3j2sUvHTqRAu1bSJjcBDY-LM_klNeu0z6M6bvW9llv7rXpWf_yoYtwn6oUvQ39ZrUkWLKIlQ7z_1ewMwyv-qKl9aJgQb1xIvscbmo5aNuL0dVQu6Zcx1duZldmQoGuOBhZBGprO5wqiLwR3XYDMywcLznsrd5I57zgRFyq3NkM0aRU54UGnqp5wp3VChdAyB31-iZKzQT-kURpLRMSwk01S24ZegLiFltYL7I1Bytg1D5IxJOhjXwiSXhRSzQtt0nvuz455AT4m2dUVZ4Lkax5U0bRjMc6qSO96CMzrD1ZBiWACDKnKm7WpYINJ_zEluaubW6KllamerqJhukbDAfKDSKvSEFM687OL_FZS3Lmdd1gxrbOFwW4KbOb2Pw_4AmG7DbVB3BzW6KQTipQLc_T-WZOYlH9ThdaODFgju6pIqd1c7Qf5n66a25ZwtI4NyyJYivgiJXWx9YIqNcptL0wxMCY2TsHCbp9O4jJMKhVoIiUuR3Jd1WCHtOGOCV64UtYVIGXEdzKJWQnEZgmML-VSTtyhU8CT4EXdAsaTLxVzCK-8y6-4ydJW7hkGuPglUwEBUVk8Mm0v4KNiAr1twKvpXMTZ7MBuv1zGOfqg0dgFz0kzoHVXL3hGkSiXVWMuWcI3jbj1qxaZ4tAUX1vpYbcArU4U-klmRO3zI4DfOh7kQAlwsakcYCa3FzFfN5YwY3lYnQWZ9FHLEshjNCZ1VYmpti8V4ICYlhVHC2OExMfA5cl5hJDakYExSqo6APmpJvD3MmFIBdCUNPJgKbveLIB5_cjWfDxkK0inhE5yFMSP2oheVP_YYmA1qI6oXlHJnR0dQUFHkNIYpwTRJSNBC5Kp9x6_nuphruL66-KWGhVhvZsCmQlIyG-W0_TtC4Fd0r0FQsOQ3hkCzmyoGmLkuCrx1UcCsshoFZlST17O5oi0z6TVKrqVFy5PAdaMk6iQI_T4QyYgRJT5q2L7BdI1jsqBuEKfm8oE-NUJp3T0fqBp3OBFiktPXEzpjnLX224fPBatRztBwjE1hkexDlaK0Bpr5aGEDlqT_mCNoaZ0QGkFg--hZfbxDH2dd7WLq7GQZC00MVD3zumngzanIM1uUWx9aerQd5TSUZiuuRHDvzmIEohCumhVEqVKT7aYsQJYLcY-WKyRM5lSpZag1duMYf0DsjJhlEFtMCUcIQNE63pah1zQAP5FPSwp98D0KPaAkswHRwORlQNqo0jlrSmpKXTns_vsoS-jIN2jLCvr9b6QulSb_kdry9oe0pQZeba4AOqSpBOge7G2oAW6HvcEQBv3eGSYoVh-sJjjx0azKrAKf0HLYKQKHNvE3QF0pEiOoOvuPDNBu-KWw8eWLHIzja7L-m5zYsmLZdoKDN5773cGGc_evzrY9dajc_5pj9zLnMWywx53VujLplKb3tCmS7O8d_tFdGTLPmGnK1AuepuJx59nCEZ_VkzWXzgbG7evJhjJyNy4dVqC01iPZx5VMkWRitnhrZRVb3X3t897XTqrmFBZRWBGcisFAAbttuCmrCGRPNdAUai6d8tkkdgkw-2UKqpzXp9j71QMLW1XJpNvie_9_G25ThCd8tm8Rd4VA95hxu50EVbll-ZE4rSy9aa3dY5lp3ZxlH2qV03bfbWjDwLrsn3Hyvslub6h0aW_q-sNGjldnhsCOWhZT1Whx-Tl9xPY1rcPxpvg1VQTSTu44QAsue8PTz665UxvMVK3x1EixbWncDh1Y30DD9FMCUdmiCQ1zJh5otutIfB1cX32Cr71f1pAxOCkPUJqFmOeZQzNQSnOJjr6-Vdv7cO3k65ub69vzYT9sysyYlJjhp1K4aOTL8QQIvN9rWYjMIi0VMuYqtymFhRTYAiNPNYCzMj2JJ1X0CAjCgsvkAiQVKEMUGEnFoER9vHNd3DFuRCt21fnXu0SA0XYeKywUXjFtuR3DCMtdJF8y1ygEU8DdDpaFjUWGRDHaD-WpW-7Udge9ovAgLQUh0akbzYqtcsTVjuPaXo26O-jTmpJpHxqlNJlJk3n81B-cnZ8im3FVK3aGaABNaUZ5amRuNpHAl6sPX84vhuAMFk8657i9rqEXYzLiTu5sK_Bghi9Cu2Fo387wmIIrRAKwO1tNPoLhoHd1e3k-RG_rzoVj981aR_DfvcvL-jd75hvrUTXklChtACR3FUVSy78jGPauPl2snTumCyM6wptmh1BjoAfcDoSccMQrMI8LocXdI7i9OL-5QYRtRaPQFlEbysW0JFzNmNZI3aq-0qByVhTWystitv9z73Ro61lFDXSv4hLeN1JbgfKdrz22OnByx43XRkElcGyVRcjAh5T_OIMQ0jICkWwbi35obhW-vnuqU_HqBE6HEzgOdQZneJ4L6fUF7c-JX0iv0Uh0Sm3fHpmYwFl_2Du_SOAYH6kpGo2iXBuD4BbPMxVBRlPT-XX-LmOpXsLPLYi7NYDuYlQZhAxWvDF77jYlkfsHh9sA6L0vZ-dDTCM_XVz6ZAkUhu6svKSzXGcpIBPCuNLVRYpWVSPGtZTIQutueGgYYVyq3LxPxBw312SYH5mJIMq19xFzrdJLc4iKI1ZGjiem6nwyYmnKLwsqi5w-Mv30uijyx5adK1sPnTbyGIeZ_BXbHFEcmToSOxxJhFcbSgR7aiLqyMZZB79_78UuY8d4ua4B-W758BBgF7W-hrtY1lRrvpKmOFgGBW3jyT23jevYNp_cM1P47j4HksbhlbOwTvaoaG1yLS0xi-KFj5wsnIIomwbbx-OcFap-DyReucCxes3DXTkxClFeBaSP2uq32lK3k1C1y6Kppt7Kh-g1sbn0X20IemTG3yDEajOHEbr5MXO9EynmPGt1ys5JFEei8NBdECLKAH3H3X0kDBSMT-64DVO_ktmMZv4_bRiT3XF7l6y60dlUzBMHZY6ZRLxEa7qEZVYG0NkPHBI1XqSpvvP29-7dH1XfSVoQJoFuqPKCxpb1eK68WGZz2fAqtcZ1vTyEbxc019eUlvO0LAfKXpjdimsyZF6ei6nIN3TEzsfVwjvK52Ym9a8CW4y9_KJq5yewM6CFFNncNF4weXNuqLwlNOcGVKfopa0DKi9erraxmq6Yms9BX6p2rzSoN_HCZpY5f6PaOxZiChKQdnDM4HguDseQ2Z7gh-vh57LLhxwfzVmuw7ZU0uxEx-UAinEhJxr1wKhr07nMbcPKNRauVmzsPh2t9bmuJd_gEY-e9YakcjHP1pmemm9t2VXNVRdICd6zdGxbwrhGFO5pUd37IAabZAoVwvT_ML-0AdSYUBNilNgbkGUDrzKMjBnRWlfq3Z_bCO444OuI2lx5qa-4RWUd-2zL5EIN3bSwNQY7S5eudlR1n8Jz2_DH6UkwNK6Ai53dI5-Il4d1-ZBNVO8pLfA75ozB8zdorxJpVf2q_xNepXTiqfXUgg6abaodBWCswCoIeeZdtL06K7QfZA3afWsC_lKzLMcr82GnrKEF1uDJfk-n4HY-mWAIc7dytwJ-x-yxChPU5m14Obvb_a6ml5vpel1krkUjNv3AVNCbW-1tdRvviXdfmlt_6eYWp4sfaW49qywv3a2_bHdLGjeSfW-H66Cxw_Vmr_sndbh8LmSdMc1KNfkXt76arCvgSiNT9jdd_fvB9tf_MU-wL2bY8XxfrMmxvHn3x9wFfGmMvTTGXhpjL42xl8bYS2PspTH20hj7j2mMYWrk3R1T27xVQtR90-v75X3adwdNL_BfuNKjKZtmqqHqMolmC9iE-5dxwiIKY2tuoKrSyfiIN8Ysyqnmki4a95DA8VLthcZmr_TTVTDSopkWZbbYUqjDLhdyrwUtZ0Q-pXBvBK-0h9AjoHMeXt-0jIK6tMcnO63af-VTG6cs4mbcu3kCLfh1nk18JLXZdQ2vqjIuyNk9JqXVHXPjJa1fXLrYbn5Uggt_H75uh9udv3zzud4Ic3mSQY7xDSBVbqJmsNut4d-irvXVnl0hfKFr9U2udZpgjbOYSqLoibeog-VfvbBaGgCAQXFG1P3FsxbU2XuzyYRWqq8tbSjArf5sE6rhUC829P_ZhlZUYZMR9UuAbq0JdRt_Q8bj2529xp-ReYlCLxb0H2lB3xuFBg5MVUE0cq9M1eLQ81b07iUOvVjRX8iKvjsODcKeRM2I_h5HOeP3wW_A5fjKCb6FiqbC7Y226ufOCluFGRP6FkdaBKOCX9Nyw_wqVV-su0p8dVojdfMrAG7AKCTZaaC53YZDkqRGcn-VZDi4kVr1pv7a0zeQXZnVSNu__7mW8sEq5aU5vqe9tOnqtc1y3KQTUn7zg5Tt-31riO6_X6VqC_JnObyy2QZGNKivq1SeI13b7SrVdz-utubVtSYlO2xQhpUDbqZZs4UGttYGryG3zgz2VsnVGLWRXN1QG0QTDm6kVr0MtlY4nQbl30jXXIpuPHSDwq9sYiPJ-sHfNmywu4Gav6ZcGxPQbFDJrexyie6yZXYa1HLjXssLnetl1KCZy7MaSdsbQOvjSYOKbsWGGl03JCDboKpNM9Y4qO56_nYb1GsLyu5CyRqiBw1ccLXlNv60-6xDbQivPuXe4FGfpdv9HanAwTqf2m2KsKun3Ey1Zr_dJvs92OhWD9ZtssF069zaSK--vSb_d7CdX20S0d_jiCPlDuJ4efnJvEWR_BYVhP-MFxdi_PSL_WRu1kfJXrvb-fbtfwHqZBaTXVgAAA) · [Original notes and limitations](../graphs/gear-check.NOTE.txt)
+[Open in Nanoodle](https://nanoodle.com/#library=gear-check) · [Graph JSON](../graphs/gear-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1cW3PbOJb-K6f44riKUizZSRza6yrFVhLv-Fay0umu9TxAJCShTQEcALLs6cp_3zq4kKBEWUq6e3am10-WKeAAOPfzHVC_RQ9R0okjLjKqouR_fotYFiVR2oniSD8VFD-L2YxyHcXRY5Qc7MXRU5QcvNuLozGjeaai5LdI00cdJdFHkediAQQmlEjQkjB-x-_4mSQL0AsBShNNFYgxEFBU4wccqYDwDBhXBU01TMUCxkQCJekUpkSBnktOszZSutVEalgwPQX7sSCc5jhVy3mqmeCqDUNJUgp6SiFjkpqnQDTQByqfIBVck1S34VTMCiIpzIi8pxloSvUUGDfzcK8PjC5UO_oWR4so2e_uxREnM2SHXXhKJY2-xY5dimrN-KTimWFIyLDDt00Mu-bU8mokiMxATcWCg16wlMagWEZh9GT_Mo4sY3ySU1jgg4Klei5pYvaryAwPLCmFGVVTxieOr4JX35slYhhLMase4ikLwbh2Iqi-ydlkqqFlHuR07FmNW1SWSSheZKykSsOIjoWkQCCT7IEamcVmmDR0wslMAxlrKq2IyuFt6IGeMg5FjoQnpABFCyKNynipGDqqDVcCkIUxcAE5GdFcmY9ESlyB8KcFCqgU314lvk8Bu53USjFafRGykmOez5wY3zrFP6jJcSYymkdJ9M8WYa8n-az1pr3fGudETaM4Uk9K01mURL-IORDDHRRLy3LOL9aG4ZTCbX84PL_6BE9iDpKmFLmSUZVKNqIKCB6-ZZloOd0iPGtZNjpVsGZVaRMyRKPWpJRT0AJmRKfTBNmPrFDIL7sTwaGYy0IoGsOIpmSurPkUhHFcYMHy3P5jHqdToSj38sctLIjMVBvOBFxdD0HLp3I5IDCjfA6Uu6dGvyzfY8jsBEnHc1wbVZCjmQJR9zAWEtWJjcdUUq6B8WKu23DD0nugjyTV-RMITi19u5mxpDR_ghYqALLDaI0xC4Y8TIVEluMBWErNsAxSUTwhT8RcA7GKlhruMV4u4x_inmYElT0XC-OQhp_7cNH7Cq_G7JGa752fqU69m7g9WJNU2lkaASkWyHs8hFXIFlz0Pw5juDw_O7voxzA4__R56GwQv7HS9SZu3CB-5YdXn6vvDIk29NGZmtkpkZJRVZ7t-qpvfaCETGjgOIZpBZLNkmBRAoP-GY7wu3OPOfQuP_QH9hu7Xzd-2O9d4OM2nFu38qH_8XrQd67AcglXVLga0TC8voFXnS6InTQX6f2utYvKP4AUuvQF5caOSn6rKXy8OL-5XfL8rwy1BVMUdVug4qdijnpdfYESGZH0ftd8klSlJHcLEeNyR1YHbJCQRDMBr0rvxV24m0uuAp9mZ2qGK5on0s3P2APLaIZE8ejG5eMXu05MgcEYRQOSS0qyp1J0Zg2KJDO3Km6b8gwKoZiJgtCyiq2ndOZFbewNfYJEPhRzTY0KX_avviR3vNOGD4Pe7S1cnl9coM6ZvRo-d7ql0LsHXsqdrmXBjGVZ7qIYs3sbsQkqdQxkhFZl4pn5QugplWoHMkZmVFO524azwflP_VDR7IE6h3uQ0YmkVMHpxfXp376e3_bbcNbH4WdufDW0HBJ7XaY8M1r14Xo4vL488vu3U97vwen1l6thf7B-Iq5w5M66_ULtO95tw-n1zU1_ADeD_u3tEivflqw8LDn5di0n1YzkecjLKcnH38nK91tz8v1z5zN7XeKj4cgmRnoJhKzcvFL7ju-34XxwfQWfesP-WoXEj5Zy98Cy0SYcf6Y-Lp34GbXcljerXP1udm6jz8beT3uDM_h4PbjsDQMv4aO69TvIJh8gTFLIFKgpKWgMY5bnGH2s280Z8pULbSISzRVN7vhw0Du_SuA48CdC1o1CyEq2J3d82O8PPzv2HfOTUrrmsz3pMT-542ukc_x-Dyl2DvdOSikdl6ywi9fZc3LH-z_f9E-H_TMYfhlc3frF3fQTOC5DyAnyEI9HNBx7D3tSCu17prijbD3jjl_2Bn_rD_z2JM1qMZjMRjZuey5pSnL7fxVgXWx1GXo96b7jH657g7MEjo27mRJcwSYjPihmUhQxsIxyzVKCxRaMhJ66VPwkiqMZeRyKe8pVlLzHTFtSogRnfNIfj4XEOicXC5eKdw-rVPx0KoRLNW1iI_DQmDizf1KTXvsMuvNm71uZpf-6V-XnvwrGbYJ-6BL0t_XKVNEiSiLU-0_93gCM8r-qypeWCcHGtcRLrLH5qGUjbm9H1YJuGXOdnXmZHRmKxnhgIaSR6WyuMOpicMc12IxMsPC8p3I3ueOeM0GRcmszZLNGkRMeVJr6KWdKN1QoHUPg95coGSv0UzqFkWR0DAvJNJVt-CWoS0hZreD-CJScbcMQOWOSDsa1MMllIcWs0Dad5_7suCfQU6JtXVEWeK7GcSVNGwbznKrkjrfgjM5wNaQYFsCgipxpuxoWiPQfc5Kbmrk1emqZ2tkqKqZbJCwwH6i0Cj0hhTMvu_h_BeWty1mXNcMaWzjcluBmTu_jsD8ApttwG9TdQY1uCoF4qQB3_48lmXnJB3V43eigBYK7uqTK3dVOkP_ZuqltOWfLyKAcsqWIL0JiF1sfmGKj3ObSNANTQuMkLNzm6TQu46RCoRZC4lIk92UdVkg7zpjglStFbSFSRlwHs6iVUFyG4NgCP9XkLQoVPAl-xB1QLOlyMZfwyrvMursMXeWuYZCrTwIVMECV1RPD5hI-Cjbg6xaciv5VjM0ezMbrdYyjHyqNXcCcNBN6R9WydwSpUkk11rIlXOO4W49asSkebcGFtT5WG_DKVKGPZFbkDh8y-I3zYS6EABeL2hFGQmsx81VzOSOGt9VJkFkfhRyxLEZzQmeVmFrbYjEeiElJYZQwdnhMDHyOnFcYiQ0pGJOUqiOgj1oSbw8zplQAXUkDEqaC2_0iiMefXM3nQ4aCdEr4BGdhzIi96EXljz0GZoPaiOoFpdzZ0REUVBQ5jWFKME0SErQQuWrf8eu5LuYarq8ufqlhIdabGbCpkJTMRjlt_44Q-BXdaxAULPmNIdDspooBZq6LAm9dFDCrrEaBGdXk9WyuaMtMeo2Sa2nR8iRw3SiJOgkCwA9EMmJEiY8atm-QXeOYLLQbxKm5fKBPjVBad88HqsYdToSY5PT1hM4YZ6399uFzwWqUMzQcY1NYJPtQpSitgWY-WtiAJek_5ghaWieERhDYPnpWH-_Qx1lXu5g6O1nGQhMDWM-8bhp4cyryzBbl1oeWHm1HOQ2l2YorEdy7sxiBKISrZgVRqtRkuykLkOVC3KPlCgmTOVVqGWqN3TjGHxA7I2YZxBZTwhECULSOt2XoNQ3MT-TTkkIffI9CDyjJbEC0-LwPSBtVOmdNSU2pK4fdfx9lCR35Bm1ZQb__jdSl0uQ_Ulve_pC21MCrzRVAhzSVAN2DvQ01wO2wNxjCoN87wwTF6oPVBCc-mlWZVeATWg47ReDQJv4GqCtFYgRVZ_-RAdoNvxS2v3yRg3F8TdZ_kxNbVizbTnDwxnO_O9hw7v7V2banDpX7X3PsXuY8hg32uLNaVyad0vSeNkWS_b3DP7orQ-YZM02ZesHTVDzuPFs44rN6subS2cC4fT3ZUEbuxqXDCpTWeiT7uJIpkkzMFm-trGKru6993vvaSdWcwiIKK4JTMRgoYLcNN2UVgeypBppCzaVTPpvELgFmv0xBlfP6FHu_emBhqyqZdFt87_9vw22K8ITP9i3irhDoHjNut5OgKrcsPxKnlaU3rbV7LDOtm7PsQ61y2u67DW0YWJf9M07eN9ntDZUu7U1df9jI8erMENhRy2KqGi0uP6eP2MSmdTjeFL-mikDayR0HaMFlb3j62TV3aoOZqjWeGim2LY3boQPrG2iYfkogKls0oWHOxAPNdh2Jr4Prq0_wtffLGjIGJ-UBSrMQ8zxzaAZKaS7R0de3ansfrp18fXNzfXs-7IdNmRmTEjP8VAoXjXw5ngCB93stC5FZpKVCxlzlNqWwkAJbYOSpBnBWpifxpIoeAUFYcJlcgKQCZYgCI6kYlKiPd66LO8aNaMWuOv96lwgw2s5jhYXCK6Ytt2MYYbmL5EvmGoVgCrjbwbKwsciQKEb7oTx1y53a7qBXFB6kpSAkOnWjWbFVjrjacVzbq1F3B31aUzLtQ6OUJjNpMo-f-oOz81NkM65qxc4QDaApzShPjczNJhL4cvXhy_nFEJzB4knnHLfXNfRiTEbcyZ1tBR7M8EVoNwzt2xkeU3CFSAB2Z6vJRzAc9K5uL8-H6G3duXDsvlnrCP67d3lZ_2bPfGM9qoacEqUNgOQupEhq-XcEw97Vp4u1c8d0YURHeNPsEGoM9IDbgZATjngF5nEhtLh7BLcX5zc3iLCtaBTaImpDuZiWhKsZ0xqpW9VXGlTOisJaeVnM9n_unQ5tPauoge5VXML7RmorUL7ztcdWB07uuPHaKKgEjq2yCBn4kPIfZxBCWkYgkm1j0Q_NrcLXd091Kl6dwOlwAsehzuAMz3Mhvb6g_TnxC-k1GolOqe3bIxMTOOsPe-cXCRzjIzVFo1GUa2MQ3OJ5piLIaGo6v87fZSzVS_i5BXG3BtBdjCqDkMGKN2bP3aYkcv_gcBsAvffl7HyIaeSni0ufLIHC0J2Vl3SW6ywFZELwjlZ1kaJV1YhxLSWy0LobHhpGGJcqN-8TMcfNNRnmR2YiiHLtfcRcq_TSHKLiiJWR44mpOp-MWJryy4LKIqePTD-9Lor8sWXnytZDp408xmEmf8U2RxRHpo7EDkcS4dWGEsGemog6snHWwe_fe7HL2DFesWtAvls-PATYRa2v4S6WNdWar6QpDpZBQdt4cs9t4zq2zSf3zBS-u8-BpHF45Syskz0qWptcS0vMonjhIycLpyDKpsH28ThnharfA4lXLnCsXvNwV06MQpRXAemjtvqtttTtJFTtsmiqqbfyIXpNbC79VxuCHpnxNwix2sxhhG5-zFzvRIo5z1qdsnMSxZEoPHQXhIgyQN9xdx8JAwXjkztuw9SvZDajmf9PG8Zkd9zeJavudTYV88RBmWMmES_Rmi5hmZUBdPYDh0SNF2mq77z9vXv3R9V3khaESaAbqrygsWU9nisvltlcNrxKrXFdLw_h2wXN9bXyjmq9F2a34poMmZfnYiryDR2x83G18I7yuZlJ_avAFmMvv6ja-QnsDGghRTY3jRdM3pwbKm8JzbkB1Sl6aeuAyouXq22spium5nPQl6rdKw3qTbywmWXO36j2joWYggSkHRwzOJ6LwzFktif44Xr4uezyIcdHc5brsC2VNDvRcTmAYlzIiUY9MOradC5z27ByjYWrFRu7T0drfa5ryTd4xKNnvSGpXMyzdaan5ltbdlVz1QVSgvcsHduWMK4RhXtaVPc-iMEmmUKFMP0_zC9tADUm1IQYJfYGZNnAqwwjY0a01pV69-c2gjsO-DqiNlde6ituUVnHPtsyuVBDNy1sjcHO0qWrHVXdp_DcNvxxehIMjSvgYmf3yCfi5WFdPmQT1XtKC_yOOWPw_A3aq0RaVb_q_4RXKZ14aj21oINmm2pHARgrsApCnnkXba_OCu0HWYN235qAv9Qsy_HKfNgpa2iBNXiy39MpuJ1PJhjC3K3crYDfMXuswgS1eRtezu52v6vp5Wa6XheZa9GITT8wFfTmVntb3cZ74t2X5tZfurnF6eJHmlvPKstLd-sv292Sxo1k39vhOmjscL3Z6_5JHS6fC1lnTLNSTf7Fra8m6wq40siU_U1X_36w_fV_zBPsixl2PN8Xa3Isb979MXcBXxpjL42xl8bYS2PspTH20hh7aYy9NMb-YxpjmBp5d8fUNm-VEHXf9Pp-eZ_23UHTC_wXrvRoyqaZaqi6TKLZAjbh_mWcsIjC2JobqKp0Mj7ijTGLcqq5pIvGPSRwvFR7obHZK_10FYy0aKZFmS22FOqwy4Xca0HLGZFPKdwbwSvtIfQI6JyH1zcto6Au7fHJTqv2X_nUximLuBn3bp5AC36dZxMfSW12XcOrqowLcnaPSWl1x9x4SesXly62m5-W4MLfh6_b4XbnL998rjfCXJ5kkGN8A0iVm6gZ7HZr-Leoa321Z1cIX-hafZNrnSZY4yymkih64i3qYPlXL1Z_biMKDejiWQvq7L3ZZEIr1deWNhTgVn-2CdVwqBcb-v9sQyuqsMmI-iVAt9aEuo2_IePx7c5e48_IvEShFwv6j7Sg741CAwemqiAauVemanHoeSt69xKHXqzoL2RF3x2HBmFPomZEf4-jnPH74JfgcnzlBN9CRVPh9kZb9XNnha3CjAl9iyMtglHBr2m5YX6Vqi_WXSW-Oq2RuvkVADdgFJLsNNDcbsMhSVIjub9KMhzcSK16U3_t6RvIrsxqpO3f_1xL-WCV8tIc39Ne2nT12mY5btIJKb_5Qcr2_b41RPffr1K1BfmzHF7ZbAMjGtTXVSrPka7tdpXqux9XW_PqWpOSHTYow8oBN9Os2UIDW2uD15BbZwZ7q-RqjNpIrm6oDaIJBzdSq14GWyucToPyb6RrLkU3HrpB4Vc2sZFk_eBvGzbY3UDNX1OujQloNqjkVna5RHfZMjsNarlxr-WFzvUyatDM5VmNpO0NoPXxpEFFt2JDja4bEpBtUNWmGWscVHc9f7sN6rUFZXehZA3RgwYuuNpyG3_afdahNoRXn3Jv8KjP0u3-jlTgYJ1P7TZF2NVTbqZas99uk_0ebHSrB-s22WC6dW5tpFffXpP_O9jOrzaJ6O9xxJFyB3G8vPxk3qJIfosKwn_GiwsxfvrFfjI366Nkr93tfPv2v9OdyThjWAAA) · [Worked check](#check-the-result)
 
 ## Try it in the editor
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Gear board setting**. Keep both drawings at the same scale. Change the color behind the gears so you can see the teeth and position marks.
+1. Start with **Start panel instructions**. Add “Read each marker as a clock position before choosing the closest direction.” Make the same change in Revised start panel prompt.
 2. This workflow has 12 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Trace the direction at every contact. Compare marked teeth in the two views.
+
+## Check the result
+
+The final positions earned three out of three. In both starting panels the left marker sat near eleven o’clock, one tooth away from the planned twelve. [Run notes](../graphs/gear-check.NOTE.txt#L8)
+
+Draw a clock face over each gear. Mark the start and end separately. Check for a second faint mark on the large gear before deciding how far it turned.
 
 ## Inputs
 
@@ -18,10 +24,10 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Gear board setting | One gear board shown twice, side by side in a single wide picture: the same three meshing gears on the same… | `setting.text` |
 | Start panel instructions | Look at the LEFT panel of this two-panel picture only - ignore the right panel completely. Report exactly… | `ask.text` |
-| End panel instructions | Look at the RIGHT panel of this two-panel picture only - ignore the left panel completely. Report exactly… | `askL.text` |
 | Revised start panel prompt | Look at the LEFT panel of this two-panel picture only - ignore the right panel completely. Report exactly… | `ask2.text` |
+| Gear board setting | One gear board shown twice, side by side in a single wide picture: the same three meshing gears on the same… | `setting.text` |
+| End panel instructions | Look at the RIGHT panel of this two-panel picture only - ignore the left panel completely. Report exactly… | `askL.text` |
 | Revised end panel prompt | Look at the RIGHT panel of this two-panel picture only - ignore the left panel completely. Report exactly… | `askL2.text` |
 
 <details>
@@ -31,17 +37,17 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 
 | Step | Action | Receives from |
 | --- | --- | --- |
-| 1. Gear board setting | Supply text | — |
-| 2. Start panel instructions | Supply text | — |
-| 3. End panel instructions | Supply text | — |
-| 4. Revised start panel prompt | Supply text | — |
+| 1. Start panel instructions | Supply text | — |
+| 2. Revised start panel prompt | Supply text | — |
+| 3. Gear board setting | Supply text | — |
+| 4. End panel instructions | Supply text | — |
 | 5. Revised end panel prompt | Supply text | — |
-| 6. Choose the gear motion | Write a response | 1 |
-| 7. Setting and plan | Join text | 1, 6 |
+| 6. Choose the gear motion | Write a response | 3 |
+| 7. Setting and plan | Join text | 3, 6 |
 | 8. Write the image prompt | Write a response | 7 |
 | 9. Draw both states | Make a picture | 8 |
-| 10. Read the start positions | Write a response | 9, 2 |
-| 11. Read the end positions | Write a response | 9, 3 |
+| 10. Read the start positions | Write a response | 9, 1 |
+| 11. Read the end positions | Write a response | 9, 4 |
 | 12. Plan and start positions | Join text | 6, 10 |
 | 13. Add the second reading | Join text | 12, 11 |
 | 14. Compare with the plan | Write a response | 13 |
@@ -49,7 +55,7 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 | 16. Rate the first attempt | Choose a label | 15, 9 |
 | 17. Suggest corrections | Write a response | 15 |
 | 18. Revise the image | Edit a picture | 17, 9 |
-| 19. Read new start positions | Write a response | 18, 4 |
+| 19. Read new start positions | Write a response | 18, 2 |
 | 20. Read revised end positions | Write a response | 18, 5 |
 | 21. Plan and new start positions | Join text | 6, 19 |
 | 22. Add new second reading | Join text | 21, 20 |
@@ -93,7 +99,31 @@ nanoodle-py inspect graphs/gear-check.noodle-graph.json
 
 Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input setting.text=@input.txt` to one run command.
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment.
+
+<details>
+<summary>Try the edit from step 1 in the terminal</summary>
+
+Copy the full text below into the named file. Add “Read each marker as a clock position before choosing the closest direction.” Make the same change in Revised start panel prompt.
+
+**Start panel instructions** → `input.txt`
+
+~~~text
+Look at the LEFT panel of this two-panel picture only - ignore the right panel completely. Report exactly five lines, nothing else:
+GEARS: <how many gears are visible in the left panel, one whole number>
+LEFT GEAR MARKER: <the compass position of the RED dot on the left gear - TOP, TOP-RIGHT, RIGHT, BOTTOM-RIGHT, BOTTOM, BOTTOM-LEFT, LEFT or TOP-LEFT - judging the dot's place on the gear's rim like a clock face, or NONE if the left gear has no red dot>
+MIDDLE GEAR MARKER: <the compass position of the AMBER dot on the middle gear, same words, or NONE>
+RIGHT GEAR MARKER: <the compass position of the TEAL dot on the right gear, same words, or NONE>
+BOARD: <the board and backdrop in the left panel, one short phrase>
+~~~
+
+Use the same file for **Revised start panel prompt**.
+
+Add these options together before `--out` in one command below.
+
+`--input ask.text=@input.txt --input ask2.text=@input.txt`
+
+</details>
 
 Run **one** command.
 

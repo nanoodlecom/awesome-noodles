@@ -2,13 +2,19 @@
 
 Build a textured 3D model from a photo and reduce its face count.
 
-[Open in Nanoodle](https://nanoodle.com/#library=mesh-diet) · [Graph JSON](../graphs/mesh-diet.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA51X7W7cxg59FUJ_mgDa9a7XSROlCNDEG6dtGge20yC4LoyRREkTj4bqcOS1Ghi4D3GfsE9ScEb74a2bH_fX7mooziF5yMP9mtwk2TxNjC7Dp5XP79PEUomcZP_5msiDpJho69H6JE380KE8obaND6xq5cG5V85Dgw6TNKk0mpKT7GtSkCGXZMmAxtBK3sdbL-a67YyuBlCwOIYWubm0l_ZVr00JCsSod1iGMyrRQOWoBQVdQ55A2RIcln2BoD1DpQqEgnrrp-IkIllp38Bp_gULH9-awhl55RF8g2B03Xh04eIpvKa2Uy6esDYN9eg9puAbbaFTznO4ckQFjKrleIG8UfXGwA061mSnyV2arJJscThLk9skO5qlyZBkT57P7tIxl-yKbRr7zpAqt1ncBXwvj7pVtRg87P_5sx3_vbvBYXvFjRZgO4UK5wE5hdvu3ROynWRJTVQbPKix1VZPFtNnk8oobpI0-SPJks_UwyZhwR850BZUSOik1Oih0x0abXEK74iuQXlJJ-9UcOW0R1AWTl_9vHx9Aecfz35bfhY3wRBvVeGBG9VhdmljYjL4YdUET1IoW5t1DKA5BbJSWIsvL-35pooZ_CDWi8kToN7LMVSopI4MXny1PXtgr40Bh6oEVQkx5B2JBTRD0XsQzFDhCnxDPQc2OK0EAcNf__1fsO-IA2kQcl1H5Bx_d44qbQTYG6dqbRBK9EobHtFV92C1xB6MvkYzyL1MlUcLJGx1NUomDa0290fm88tL-wtiB9pDb0t08HwGK3IlT-GNKjwDWTOkYAlYCWijbN2rGjeMPRoZ9TRSar6YbzklmdgyKnBkscPa2LbrlD3IJ-7Q6dKonA90SeagVbcHvne5sDzYnHY-vIBW5QavutwlmXc9ppH6V-PdDpURxJ2jtvM7DfHsPvzDwy16oeM30G9G0TcDaIYO3aI8MLTqyAz7sGUGXYVKSFPOZmninbJcobsax8YmHNv1_kpeXif2G-E8Hxv8aBtN3esSt-EY025DORnPduCr2wu6RstJljyZzdawkyz5c6L0QW3ayZPpYtPcDhWT1bZeVhU5ARSnNg_ssR07PzauZCtgiW3Eje7GoaigVi1O8r6s0ccu6hzJuC4hH2J3r8hdV4ZW2WaoawaHea-NF6OfSjLwq7qFCyEJKN5VheCSqjgizACLWTqbzbYdGZrOwttQsmN4Ryv4QGYAh546MlTrP5GlU0JXe-UE51ZFQmg9owNGz_DoKHgPcwnBI3sswfX2xe5v6n3XS7CKo3Clz75_ujcjVO-pVV4XWyCD9GHJ8H7541nQsghG-tQDWdA-BSb4oyfJeDhjScb49XEQvIsGIbBKcrg7kr_jvdlKVTyn3hW4lsVPoZwPj91L--ntjxfw-fQjnJxeXNowrXbTGIuRAat2PYtTmZROFV6TXd-4U5qPv0U1_fDqbF1RhkI5pyWNN-im8F6cbQd9FCxWA-8P61RgbxUbPLqWpy8F94efXv8iuM_g1cfjk6VgF33ghpwXTVe1U10DftC23qk9CydKZK-tkgA4hV6URpAwQtfnRnMjRA7s5gzOKDd0C4XqhKOjKgWGKg-He8x8AS3lMv87Rx2DHzpdKCPU7C0sZrPJYt_-E-Yn7w584xCnX3h8by5Wk3lwPgWpv0QwiewNzb-mgsEbdJkIBjqoyEHhaFXGCkQoKTS6bsZTJRschVtiGi_eLuHt6fvl-QUsj0-W50KBFYkYBUjQGSUlQFkPC-QMHs0fP0x0zYHUTVzeNo9DY0DRKGFMEN61JpdYkWthZMEX0lKdWPuVku9Y1giGKCS-Q8dkpXS6tvwiJioFtDfakZVdFTqNBcbQ350ec9hgRpZpFnwVuSk8OnwcMhqWGHlud9krIbRYq3zwEm3YomLri8BDoSzkKB1qVNDqWIXYnTkWqmfc7JEOmUwf2kQH7qDw0o9Fm8KjxWN4I5vBuCyATPlyPYhiW3zH0mthpTCaZe01Zr0xVNqxH7shlGmj-fCeQAQt7AOd05KWHAeSrUwSoiXRSuaaLPTBStsbKXK5HnGSUd4sD0_vy9V8vpjd_S5_K-z1zt8IMxdtctSKMtmogHEd7qLYxC33Lk087ZqsN9r7VhtFNIf_l9tR6v_N6eKfTu-_EYV03-u4bNy32Xo9egDqXnjhH9K-27XqjzbjvnB39_vd375UdNbDDQAA) · [Saved result](https://nanoodle.com/guide/examples/mesh-diet) · [Original notes and limitations](../graphs/mesh-diet.NOTE.txt)
+[Open in Nanoodle](https://nanoodle.com/#library=mesh-diet) · [Graph JSON](../graphs/mesh-diet.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA51X3W7cxg5-FUI3TQDteu110kQpAjSx47TNiQPbaRAcF8asREkTj4bT4chrNTDQhzg3fb0-ScEZ7Y_3-OTiXO2uhuJ8JD_y437NbrJiP8-MruKnlc_v88xShZwV__6ayYOsnGgb0IYsz8LgUJ5Q16UHVnXy4DwoH6BFj1me1RpNxVnxNSvJkM-KbEBjaCnv420Qc905o-sBFMyPoENuL-2lfdVrU4ECMeo9VvGMKjRQe-pAgWspEChbgceqLxF0YKhViVBSb8NUnCQkSx1aOF18wTKkt6bwmjqnPEJoEcKSkmf--8-_IHitbGNGLxwvqLVBYP0HMjA65VVAM0zhjIIKCKjKdoQmxmWL5TWEVltwyo8euPcRWoVBacPT7C7PllkxP5jl2W1WHM7ybMiKJ89nd_mYZ_blJsW9M6SqTYa3g7mXY92pRgwe9v_82Zb_3t_gsLniRrMmu1XEeB4TRPG2e_fEcLMia4gag3sNdtrqyXz6bFIbxW2WZ79nRfaZelhlOd1HHrQFFas8qTQGcNqh0Ran8I7oGlSQ1PFWdZdeBwRl4fTVz8evL-D849mvx5_FTTTEW1UG4FY5LC5tSkwBPyzb6EnKFquZYgDNOZBFkBtfXtpzbVrqMQQs4Aexnk-eAPVBjqFGJcxjCOKr6zkAB20MeFQVqDqgjzdILKAZyj6AYIYalxBa6lngr_jE8Pef_4n2jhjz-G2hm4Sc02_nSaj28tK-8aoR0o18GdHV92B1xAGMvkYzyL1MdUAL5KFD36Bk0tByl88vL-0viA50gN5W6OH5DJbkK57CG1UGBrJmyMESsBLQRtmmVw2uGXs4MuppotT-fH_DKcnEhlGRI_Mt1qaWXqXsQT6xQ68roxa8pysye5263Qu9XwjLo82pC_EFtGph8MotfFYE32OeqH813u1RGUHsPHUubDXEs_vwDw426IWO30C_HlPfDKAdHPp5tWdo6cgMu7BlCFzFSkhTzmZ5FryyXKO_GgfdOhzr-nAlL68S-41wno8NfriJpul1hZtwjOk2oZyMZ1vw1e0FXaPlrMiezGYr2FmR_TFReq8x3eTJdL5ubo-KyWrbHNc1eQGUJjoPHLAbOz81rmQrYkltxK12nCaygkZ1OFn0VYMhdZHzJKO8gsWQuntJ_ro2tCzWA18zeFz02gQx-qkiA_9St3AhJAHF24oRXVKdRoQZYD7LZ7PZpiNj01l4G0t2BO9oCR_IDOAxkCNDTZz4euzqoLzg3ChMDK1n9MAYGB4dRu9xLiEE5IAV-N6-2P5NfXC9BKs4iVr-7PunOzNC9YE6FXS5ATJIH1YM749_PIs6l8BInwYgCzrkwAS_9yQZj2csyRi_Po5ieNEiRFZJDrdH8ne8M1upTufU-xJXkvkplvPhsXtpP7398QI-n36Ek9OLSxun1XYaUzEKYNWtZnEuk9KrMmiyqxu3SvPx16ScH16drSrKUCrvtaTxBv0U3ouzzaBPgsVq4N1hnQtsXs96COg7nr4U3B9-ev2L4D6DVx-PTo4Fu-gDt-SD6LdqvHIthEHbZqv2LJyokIO2SgLgHHpRGkHCCK5fGM2tEDmymws4o4WhWyiVE46OqhQZqgIc7DDzBXS0kPnvPDmGMDhdKiPU7C3MZ7PJfNf-Ey5O3u2F1iNOv_D43r5YTfaj8ylI_SWCSWJvbP4VFQzeoC9EMNBDTR5KT8sqVSBByaHVTTueKtnuKN6S0njx9hjenr4_Pr-A46OT43OhwJJEjCIkcEZJCVBWxxK5gEf7jx8muuZI6jYtduvHsTGgbJUwJgrvSpMrrMl3MLLgC2mpTqr9Usl3rBoEQxQT79AzWSmdbiy_SInKAe2N9mRljwWnscQU-rvTI44bzMgyzYKvJj-FRwePY0bjEiPP7TZ7JYQOG7UYgkQbt6jU-nGXLJWFBUqHGhW1OlUhdecCS9UzrlgPHplMH9tER-6MK2gq2hQezR_DG9kMxmUBZMpXq0GU2uI7ll6LK4XRLCuxMauNodaew9gNsUxrzYf3BCJocR9wXktaFjiQbGWSEC2JVjLXZNmPVtreSJGr1YiTjG7W3af35Wp_fz67-03-ctjrrb8YZl-0yVMnymSTAqZ12CWxSVvuXZ4F2jZZbbT3rdaKaA7-L7ej1P8vp_P_dnr_jSSku17HZeO-zcbr4QNQd8KL_5523a5Uf7QZ94W7u9_u_gF8loKD3w0AAA) · [Saved result](https://nanoodle.com/guide/examples/mesh-diet) · [Worked check](#check-the-result)
 
 ## Try it in the editor
 
-1. Start with **Object photo**. Use a well-lit photo of one object. In Mesh diet, choose a target face count.
+1. Start with **Object photo**. Choose a well-lit photo of one object. In Simplify the mesh, set a target number of triangles. The example asks for 4,000.
 2. This workflow has 4 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
-3. Rotate the lighter mesh. Compare the silhouette, thin parts and texture seams with the full version.
+3. Compare the two models’ triangle counts and file sizes separately. Rotate each model and check thin parts and surface details.
+
+## Check the result
+
+The saved model fell from 30,000 triangles to 3,929, yet its file grew from 10.0 to 11.8 MB. The textures still took up space. [Run notes](../graphs/mesh-diet.NOTE.txt#L34)
+
+Record the triangle count and file size of both models. Compare the dragon’s whiskers and teeth up close. Which small details survived the reduction?
 
 ## Inputs
 
@@ -59,7 +65,9 @@ nanoodle-py inspect graphs/mesh-diet.noodle-graph.json
 
 Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. Use the paths to your files after `@`.
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment.
+
+Use the paths to your files after `@`.
 
 Run **one** command.
 

@@ -20,7 +20,9 @@ test('every map identifies its inputs, including ordered joins and clips', () =>
       numbers.set(n.id, i + 1);
     }
     assert.equal(numbers.size, nodes.length, slug);
-    assert.equal(numbers.get(entry.first.nodeId), 1, slug);
+    for (const [i, input] of [entry.first, ...entry.also].entries()) {
+      assert.equal(numbers.get(input.nodeId), i + 1, slug + ' first edits');
+    }
     for (const n of nodes) {
       const i = numbers.get(n.id), text = rows[i - 1][2];
       const sources = graph.links.filter(l => l.to.node === n.id);

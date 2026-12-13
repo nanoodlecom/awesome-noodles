@@ -1,16 +1,22 @@
 # Compare voice and emotion
 
-Voice an announcement and ask listeners what emotion survives delivery.
+Make two recordings of an announcement. Does the second delivery sound closer to the intended emotion?
 
-[Open in Nanoodle](https://nanoodle.com/#library=feeling-check) · [Graph JSON](../graphs/feeling-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1bW2_bSLL-KwW-xAYojW3ZTqIEAbyOJmtsIge2JrPGenHQIotSx81uTnfTsnaQ_76ovpCURV_msnv2IS-BLJHFun5V9bHza3KbjPfTRKocTTL-x68Jz5Nxku0naWLXFdJnVZYobZImd8n4cC9N1sl49HovTQqOIjfJ-NfE4p1NxsmpKiumEW4VzxCYzAFLZbmS1_JafglfApNS1TJDEuouYuYGBDcWJWoDqyWz8T4wtb7lt2ggR8FvUa-HJOrSMm1hxe0STrrCDFrL5WIIH500mGOhNIJGlnO5ALtEMJnmlR1CVJW-s0qil0Z_cWlR5tjoPky-pckqGY8O9tJEspJc4hVYosbkWxpcFh7e-s05peu0l6_6nHYCZqm0BVOpG5RQ1XPBs00nFUoDA4pDLbldg1SWZzhXTOdjIOUrwbhMoWCZrZmAeS0EWi7BIBmTBeukijYxASulcwNcArfALDAhUrAK5t5dwISqc5ivgcVoZlZpWC0VlLWxMR50N5dOB2O1kgvImO44DwbOpwWioAgIF0su3ZcV6kLpkskMU5DopPlfnG7R7wevWr_3RbuNQM41kpZtCIQoQwSOQ94eb4SgVDmKZJz8a8D4DwtRDo6Go0EhmFkmaWLWxmKZjJMrVQPlSnRFfM4QPvBbpISGk-n0_Kfp6eTTZDqDy8lsdjb9kEKOhi8kMPhxMvl4Nv0ApycX7100ncN8wGOwhnC6VMognE8nYCrMoNCqBLvkBkqUNZxPP16lrmAyVa2BW-Mvm_z95HT28Sq4Ojg-9ZnNFv5Dkwh0O30R62lM9fRpMv1pfC33h_Dh_Pw9TCc_X8IAJp_OZ2fn0zF8VeuiFkOYnXwYwz_wLuMW838O4XIynU2mp5MxzJYIgs8102tYcSFAo6qQ8gI-KZmzNZRKS8oAZkFyiaBeZEJlN0N4P_l49mVycTWGueaLpUeEX2qe3aRQcZstQXNDd7oUJrUXS5sCA1NygbBWNWRMwhKZHl7LgyFcnmxbQL_auSZ_RzMM2zZBiRwK1NGIkt2gc7NgxkKmlXGKKAk_ak5G4S1KhzetEUaolTPBqMJGCwomRDDehUjmBlQB1VIzgyYl9W7XULHa_SVVcIVEY4bXcjSEv_TYVNSaq9pEe5hc6PWWRSVSai1gyQzMESWU6hZzKnRSRCtVdpQinejjkgnRtalgxqbgAMFln-BVhXkKS6ZzKns0hpxCt97g2levM2PFdGmXAV6G1_JwCJenJxdXW7ZY1JoXHPNoTeEcgLInzwql7FzzfIGgCDOcIR6LDGRCGcyhlpYL8pBdog5wuRGlJbtZO2PmGpldCjQm9VkHNUGRhIoRLJFwX_RWYzmnKLoONKHaaauKmxZZxRok1lYzQU6pal0pg2MCykxJy7g0zjVKUyFSObASDSgNpl4s0FjjUi42H29ygE-HvHMkjNUcHTx3a5lAW6LT77y2VW0dZLhLCJVTgle8Y5kVaw8rDn5t6vAkNshsqQxKjyxUcqq2kC2ZXLgElmtKEm7H1zJg2hjeOoCh68mUd9eyCevbDiC9u5YutG8bXJprlt0g2SszUeeYv7uWbajfdmHr3bVsg_d2w2bBJf08VaBcsKmrDpM0KdndjOrdJOOjvb000ciMomqdFIXS1HiFWvW0mADCLDqdGgH_F7p2ETvC_tHet6brfN1r-81XxaVvOK9CwznaHJQMVsk4oQhttISdxoWDbvRT76gN8I6Gv_EXUjhdMjX5oZFlfpJxLXt3fC2jmXudCcY3zw2RbSetFNqeLrrvJPxZbdRPFJXGimmPq5QYN-hznktK4IUbGB5osH543GyuO_EvsjONCJMSrKQNkKQNFOwOIZQKOezy82Ry-le4PL04-zxz0qWyS9INBdVwrKQXhuQ1tcQMrDS3FmVPUjsMCRNSgymyKypq1SvP4QRNDPQh9U2QAl9wGuKKWggwVlVDmCqw3Ap0wCuVDZ0E76xmHUj2RVLVkiZFN6G54kbjvW7ZgsCMgbFsEScduopUCEmK2RJcxF2y-qQz1sXCu7HQStrYTPzA3bUtmh6Cy--X6-i3lOvPmls_xRMQPFmsLvM6I7o1IbOPQ2YfHPVm9kRQUxBsbgZfRkka5IyTS6YZJblGUylp8P88pCbjpKxGPep-9jNvr8KVVmVlk3FHXZpb5iy76WismSSXzjEo_vqVV3z_da_iqyU3FeoB7XOCyUXNFiSG1Vb1qDdrpLtKpKxtQeHrfh_QHYxePYF0s4uTaSipHbfcMaBGmkO0pXIZRrbmsIrF4Z6_YqazjhDkhUXBsFU3u1wi-q5o2g0ClBTruFp01pCHINHLYhuadcw_6DN_tPcU0HvTU-i44WT6Hj6eXc4mU0Kqi8nn84tZ6AFBhwYBoOCapi8HGlT4910XftpwbFymg0_DVuVy9gHbPwu3mOf-caCxoqJrbM-WmN1g32I1OvxzWkKllVH5Glidc7dabfWAP4bzHdjdRPmdDhIT-hVKCLVqh6vYfKME1g3kAB5JaI-RLgRvHs5PGIQ2tpUQg76gujbfCt6ILeUHigJ2Gm9MppOLD1cpfD45nez2lI-D4YjsgRm5zIgz6R8Vx93h7tPJ7PSvwIsAZlE7nzsvTIyJG44bUY2vw69vYDo5uSApxCRQmN0ID5mqDZET3jzDSoSClVysYcevo8F-ZiBjoqRbp-czkMi0RwMnq-TGxEZUsbVQLH_TXQZ7hJA2SgKVz2IN89qCYWswqlGlLkum17tv4NPZ5aXvpytuaAb9-fzi_SX8bfJ5Noa3si7nqOPDnaNjWr4wIf5u_ndg1yROkyVdy5XOUbcMlfvulokaU-ALqdz0lLGKWya48V2dcqrT5d-RIhsjNaW7soEIIndL60d0uPx8_rcJBfhqchnD21UwbjFhkA_WtIXkZqO4OsR5KAUcLoYQyIMUDMuJy1jodQrtsrdLoWCRGXFimVyviGh7A9PzDW9f_vTp04nbB9xs5Tg0aqmECI4vIOcuUfil1f1VMC4w9xyKIszk2dLNP9INM1_Oz04nzaTTzOA-rPHr1hOkg6sVYzV36R0IG3RLiHHAFTa4jQDLUIWVVrfYfdaYgBB1gZnt3uEC75O5w6y5BA8qMy5q7UY_wouKGUMMZy0t3Au5z7tGT78W0l3NV-GZG90oz5top8Fr3ISHtRSj0vnuvVHu1W_avCIlS_F0MfNrzdMb2Ki3M7_ae-YKdvLT-7NZf1_8MbTDW46rth26JtU-M8eM52EeO9wPZO9hbzusUFcC77hd_1BV4m7gb9WD2_0hjRd0mWu3tIMmafJLjYaC7Wji7tbkhiLyUx_tsE3_uvEpDeM85r7xELkrm3Si3hdInEg3UHb49HUGR0ii5AZDmW-ePXYAWxBm2G4HaArskR56g1W7SdxL4zQUNvq9f9ldV8gaGh4Dkng222GLAxVSxXmwiCw0UU9h9SdJ5FrB5ig8Rs_RWCho_PK0WS3zwb5fVpM0UU5Xk4yTAoX13YRI8GsZPZlrXlj6wtefUMZeS9KxHW6vZSGoG7Ab7KmNC2Y7I3mnINoM2R91SgLdFNVHhMf8PH75B-a1Nq6RC6doN1PcwOdLxSsyv2-h3xjm0g2vboxnaWfmbeeu7rdbYxMlBf28Ud0ba_7p-cXF5HQ2eR8e4t-huN5xf-eHAS3N7WJdaWTlvLtlD6_lmc_PUCSmgfCdZlZyo1LsJDQg0GWu1GiBd83Xja5N752e76agWpWjcwIif5lc_OVkdvYpbam5oPXwWp7HJkmjGOO6ZQE7b1zC24Iug-lKU0mrlRCYwy3TnM0FNg71uTudfJlcBNJgfC0HcINYEROuPfPbnXg65Ea6PdCkRCa4R8Xv35A8L3qT2Az1OoYssnP-bRMNWBrmaC3qQcE9peWneN0zbPou17zBSP1bgDSS5-kG70y_0gjD5YI-h0U6_JXpdfgkWL1Yhs-G-48wCGTWYoMS8YBFbyxKtqau6l71lDRCeKcZd4-BkueDGJkUvnrW173KdFF0rw08MJGGIgdBgomOR2OdE-NDgjO7fA-5pnHsDms5JHorQA3hLhOs9NeWTN-k5GJ690jUjQIUglcGzS4MNsSGvG9f6CnPSxqnDy866e2Q-Wpy2byj6uz5EaLHIa_C4hDcmUZ_OuU7Tg2vatxvpYqElNtuJN4f6YYNP-76oM97HVpjqDCHW3-Al7rAWx56SdOVnsdOHfTQU4dHcarY_6_QU_ROmBr2M-mpg4f5qcPXB_9BfsquVIegOewbA49GB_8RfmorY57JVT1AwPh8yf1wRRkdDi10zDvqM-9476kp9zfxT1tW_f8xUQYz5fzQS0Ud9Mw2x6PD71zUdy7qOxf1nYv6zkV956L-FC4qThlPjW7M3PSd_GveK76mwe3eQz42OEX7ja4zTyP0nBEM5xndsR1uNg8Mbh2n9KC3weTQOkDwsgHRw6RVP_bpvpf-8Q3j0cibMNq7b4JLyJALSV_n_WWF8gf6ZzR8NVCl5I9TC83U4EiFYMTAdf4OqXAVjWpr7iGX9Kz0eGfjUSss3CdPd_kXyj0t8H4XMktWYeo3UpLttuwmdUNTLQrURC29aFrVC6hEbRqSKUZoq3GGZcqk7jJVhFN4abdlpPEQWNqeoEpd-0jDi_4BfK3z-9v0jjuVloYjTr67pO0BpzSc29pNXRtrrInlFoYkOnLaObz4wvf3xsCgtVCrFErMeV2msOSL5RBe0ARw_zrjL1Q5amYxdWfOHFzJlpx54RCmuZMyY9VML7BUq44XDREmBnZcZt6xshLYPWBIhwedqY502zjVRgf3wkvg4JDdIVz4mnJD0ip2SpoPFWXeyrxppwbDhcMgRQfPuME0Nu3ArnqYbNgmY-moIcEzVan2VCO7owMZHcpKt8_fPtz07UmC_Lj3zf3L7mZ0bww_ybtTnmO6kv79YnuReDYp7FP9WbOg3xa28KpvDWhWzkcAi5C0hfbvgPUdsL4D1v8SYL3spXKOjx8HrEAZ_A_i1j_TRHB50_kfNoIYL6o-0kr6937tfyGp_HDqxr9vaWJV56rOf3MIlwVqrgOPB79XuDvNGi5gXYmjbYnbijwpct4Vebgtsnttr7BwMvVBw4-2ZW7e0is1Hgt8UOzxtth797ja2hLcOcC3eV0r-uXv0tgdxuuL06ttcdtKPClyI06vf3_oDx7Qcn-vJ_bHv0HahoL7PbXUvbhXWnum7cGo7_eU0ZNy3WmEXpt7SmhLiSdFbhreV0KjJ6TF0wsb13Rk9pTQkzKb980P-7KnhO7f9XBtHjwquqeE7t_1eHluX9iR3lNRz1LcvY_oTYSegurR5EmhG6lw0FNRz63SowcUPeirq5e_Qdqmhn3VdPS8Kn00_gc9heX5mMckdyiPhyX31NezcH9b-FZeHfTV2f5Tzj1-KFQ95bWtxJMyNwPWU1fP9-vjIespqueVbI_4bdf2FFi3cPrd8PIB1456KqtHiyeFzv0cKEkqDbKCPtAbK3e4jN6wMvl3GmpT-nTlP5mMCUzGe8P919--_RsfqewkrT0AAA) · [Original notes and limitations](../graphs/feeling-check.NOTE.txt)
+[Open in Nanoodle](https://nanoodle.com/#library=feeling-check) · [Graph JSON](../graphs/feeling-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1bW2_bSLL-KwW-xAYojW3ZTqIEOfA6mqyxiRzYmswa68VBiyxKHTe7Od1Ny9pB_vui-kJSFn2Zy56zD3kJZIks1vWrqo-dX5PbZLyfJlLlaJLxP35NeJ6Mk2w_SRO7rpA-q7JEaZM0uUvGh3tpsk7Go9d7aVJwFLlJxr8mFu9sMk5OVVkxjXCreIbAZA5YKsuVvJbX8hO7QbArBRozpXMuFwZUAUwCk1LVMkN6yhDeKzRglwgGMyVzyFHwW9RrMKqWOWRCGdRglbuGS4syx-ZB_0NPurRMW1hxu4SP3FiUXC6AS2N1ndFFZhi-hzkWSiNoZKSPf2qmeWWHEG2h76yS6OX1PXOYfEuTVTIeHeyliWQl-cyrsESNybc0-NSgtVwuWsc6r3W9-vJVn1dPwCyVtmAqdYMSqnoueLbhNCiUBgYUqFpyuwapLM9wrpjOx0DKV4JxmULBMlszAfNaCLRcgkEyJgvWSRVtYgJWSucGuARugVlgQqTk9bl3FzCh6hzma2Ax3JlVGlZLBWVtbAwb3c2l08FYreQCMqY7zoOB82mBKCgCdI97KH1ZoS6ULpnMMAWJTpr_xekW_X7wqvX7Sdcr0eFNBHKukbRsQyBEGSJwHBL7eCMEpcpRJOPkXwPGf1iIcnA0HA0KwcwySROzNhbLZJxcqRooV6Ir4nOG8IHfIiU4nEyn5z9NTyefJtMZXE5ms7PphxRyNHwhgcGPk8nHs-kHOD25eO-i6RzmAx6DNYTTpVIG4Xw6AVNhBoVWJdglN1CirOF8-vEqdWWXqWoN3Bp_2eTvJ6ezj1fB1cHxqc9stkhDsYVEoNvpi1h2Y1e7k-lP42u5P4QP5-fvYTr5-RIGMPl0Pjs7n47hq1oXtRjC7OTDGP6Bdxm3mP9zCJeT6WwyPZ2MYbZEEHyumV7DigsBGlWFlBfwScmcraFU2tUpsyC5RFAvMqGymyG8n3w8-zK5uBrDXPPF0joNf6l5dpNCxW22BM0N3elSmNReLG0KDEzJBcJa1ZAxCUtkengtD4ZwebJtAf1q55r8Hc0wbNsEJXIoUEcjSoI0crNgxkKmlXGKKAk_ak5G4a0Dn64RRqiVM8GowkYLCiZEMN6FSOYOG6ulZgZNSurdrqFitftLquAKicYMr-VoCH_psamoNVe1ifYwudDrLYtKpNRawJIZmCNKKNUt5hFetVJlRynSiT4umRBdmwpmbAoOEFz2CV5VmKewZDqnskdjyCl06w2uffU6M1ZMl3YZ4GV4LQ-HcHl6cnG1ZYtFrXnBMY_WFM4BKHvyrFDKzjXPFwiKMMMZ4rHI-PaRQy0tF-Qhu0Qd4HIjSkt2s3bGzDUyuxRoTOqzDmqCIgkVI1gi4b7orcZyTlEcUsVMfMuKVcVNi6xiDRJrq5kgp1S1rpTBMQFlpqRlXBrnGqWpEKkcWIkGlAZTLxZorHEpF5uPNznAp0PeORLGao4Onru1TKAt0el3Xtuqtg4y3CWEyinBK96xzIq1hxUHvzZ1eBIbZLZUBqVHFio5VVvIlkwuXALLNSUJt-NrGTBtDG8dwND1ZMq7a9mE9W0HkN5dSxfatw0uzTXLbpDslZmoc8zfXcs21G-7sPXuWrbBe7ths-CSfp4qUC7Y1FWHSZqU7G5G9W6S8dHeXppoZEZRtU6KQmlqvEKtelpMAGEWnU6NgP8LXbuIHWH_aO9b03W-7rX95qvi0jecV6HhHG1OUgarZJxQhDZawk7jwkE3-ql31AZ4R8Pf-AspnC6ZmvzQyDI_ybiWvTu-ltHMvc4E45vnhsi2k1YKbU8X3XcS_qw26ieKSmPFtMdVSowb9DnPJSXwwg0MDzRYp_y95roT_yI704gwKcFK2gBJ2kDB7hBCqZDDLj9PJqd_hcvTi7PPMyddKrsk3VBQDcdKemFIXlNLzMBKc2tR9iS1w5AwITWYIruiola98hxO0MRAH1LfBCnwBachrqiFAGNVNYSpAsutQAe8UtnQSfDOataBZF8kVS1pUnQTmituNN7rli0IzBgYyxZx0qGrSIWQpJgtwUXcJatPOmNdLLwbC62kjc3ED9xd26LpIbj8frmOfku5_qy59VM8AcGTxeoyrzOiWxMy-zhk9sFRb2ZPBDUFweZm8GWUpEHOOLlkmlGSazSVkgb_10NqMk7KatSj7mc_8_YqXGlVVjYZd9SluWXOspuOxppJcukcg-KvX3nF91_3Kr5aclOhHtDCJ5hc1GxBYlhtVY96s0a6q0TK2hYUvu73Ad3B6NUTSDe7OJmGktpZUcdjQI00h2hL5TKMbM1hFYvDPX_FTGcdIcgLi4Jhq252uUT0XdG0GwQoKdZxteisIQ9BopfFNjTrmH_QZ_5o7ymg96an0HHDyfQ9fDy7nE2mhFQXk8_nF7PQA4IODQJAwTVNXw40qPDvuy78tOFY4dZf1MGnYatyOfuA7Z-FW9Rz_zjQWFHRNbZnS8xusG-xGh3-OS2h0sqofA2szrlbrbZ6wB_D-Q7sbqL8TgeJCf0KJYRatcNVbL5RAusGcgCPJLTHSBeCNw_nJwxCG9tKiEFfUF2bbwVvxJbyA0UBO403JtPJxYerFD6fnE52e8rHwXBE9sCMXGbEmfSPiuPucPfpZHb6V-BFALOonc-dFybGxA3HjajG1-HXNzCdnFyQFGISKMxuhIdM1YbICW-eYSVCwUou1rDj19FgPzOQMVHSrdPzGUhk2qOBk1VyY2IjqthaKJa_6S6DPUJIGyWBymexhnltwTAipxpV6rJker37Bj6dXV76frrihmbQn88v3l_C3yafZ2N4K-tyjjo-3Dk6puULE-Lv5n8Hdk3iNFnStVzpHHXLULnvbpmoMQW-kMpNTxmruGWCG9_VKac6Xf4dKbIxUlO6KxuIIHK3tH5Eh8vP53-bUICvJpcxvF0F4xYTBvlgTVtIbjaKq0Och1LA4WIIgTxIwbCcuIyFXqfQLnu7FAoWmREnlsn1ioi2NzA93_D25U-fPp24fcDNVo5Do5ZKiOD4AnLuEoVfWt1fBeMCc8-hKMJMni3d_CPdMPPl_Ox00kw6zQzuwxq_bj1BOrhaMVZzl96BsEG3hBgHXGGD2wiwDFVYaXWL3WeNCQhRF5jZ7h0u8D6ZO8yaS_CgMuOi1m70I7yomDHEcNbSwr2Q-7xr9PRrId3VfBWeudGN8ryJdhq8xk14WEsxKp3v3hvlXv2mzStSshRPFzO_1jy9gY16O_OrvWeuYCc_vT-b9ffFH0M7vOW4atuha1LtM3PMeB7mscP9QPYe9rbDCnUl8I7b9Q9VJe4G_lY9uN0f0nhBl7l2Sztokia_1Ggo2I4m7m5NbigiP_XRDtv0rxuf0jDOY-4bD5G7skkn6n2BxIl0A2WHT19ncIQkSm4wlPnm2WMHsAVhhu12gKbAHumhN1i1m8S9NE5DYaPf-5fddYWsoeExIIlnsx22OFAhVZwHi8hCE_UUVn-SRK4VbI7CY_QcjYWCxi9Pm9UyH-z7ZTVJE-V0Nck4KVBY302IBL-W0ZO55oWlL3z9CWXstSQd2-H2WhaCugG7wZ7auGC2M5J3CqLNkP1RpyTQTVF9RHjMz-OXf2Bea-MauXCKdjPFDXy-VLwi8_sW-o1hLt3w6sZ4lnZm3nbu6n67NTZRUtDPG9W9seafnl9cTE5nk_fhIf4diusd93d-GNDS3C7WlUZWzrtb9vBanvn8DEViGgjfaWYlNyrFTkIDAl3mSo0WeNd83eja9N7p-W4KqlU5Oicg8pfJxV9OZmef0paaC1oPr-V5bJI0ijGuWxaw88YlvC3oMpiuNJW0WgmBOdwyzdlcYONQn7vTyZfJRSANxtdyADeIFTHh2jO_3YmnQ26k2wNNSmSCe1T8_g3J86I3ic1Qr2PIIjvn3zbRgKVhjtaiHhTcU1p-itc9w6bvcs0bjNS_BUgjeZ5u8M70K40wXC7oc1ikw1-ZXodPgtWLZfhsuP8Ig0BmLTYoEQ9Y9MaiZGvqqu5VT0kjhHeacfcYKHk-iJFJ4atnfd2rTBdF99rAAxNpKHIQJJjoeDTWOTE-JDizy_eQaxrH7rCWQ6K3AtQQ7jLBSn9tyfRNSi6md49E3ShAIXhl0OzCYENsyPv2hZ7yvKRx-vCik94Oma8ml807qs6eHyF6HPIqLA7BnWn0p1O-49Twqsb9VqpISLntRuL9kW7Y8OOuD_q816E1hgpzuPUHeKkLvOWhlzRd6Xns1EEPPXV4FKeK_f8TeoreCVPDfiY9dfAwP3X4-uA_yE_ZleoQNId9Y-DR6OA_wk9tZcwzuaoHCBifL7kfriijw6GFjnlHfeYd7z015f4m_mnLqv8_JiqcD3mAijromW2OR4ffuajvXNR3Luo7F_Wdi_rORf0pXFScMp4a3Zi56Tv517xXfE2D272H9J9eTHrOCIbzjO7YDjebBwY3TgqypmNuMDm0DhC8bED0MGnVj32676V_fMN4NPImjPbum-ASMuRC0td5f1mh_IH-GQ1fDVQp-ePUQjM1OFIhGDFwnb9DKlxFo9qae8glPSs93tl41AoL98nTXf6Fck8LvN-FzJJVmPqNlGS7LbtJ3dBUiwI1UUsvmlb1AipRm4ZkihHaapxhmTKpu0wV4RRe2m0ZaTwElrYnqFLXPtLwon8AX-v8_ja9406lpeGIk-8uaXvAKQ3ntnZT18Yaa2K5hSGJjpx2Di--8P29MTBoLdQqhRJzXpcpLPliOYQXNAHcv874C1WOmllM3ZkzB1eyJWdeOIRp7qTMWDXTCyzVquNFd5rYwI7LzDtWVgK7Bwzp8KAz1ZFuG6fa6OBeeAkcHLI7hAtfU25IWsVOSfOhosxbmTft1GC4cBik6OAZN5jGph3YVQ-TDdtkLB01JHimKtWeamR3dCCjQ1np9vnbh5u-PUmQH_e-uX_Z3YzujeEneXfKc0xX0r9fbC8SzyaFfao_axb028IWXvWtAc3K-QhgEZK20P4dsL4D1nfA-m8CrJe9VM7x8eOAFSiD_0Lc-meaCC5vOv8FRxDjRdVHWkn_3q_9LySVH07d-PctTazqXNX5bw7hskDNdeDx4PcKd6dZwwWsK3G0LXFbkSdFzrsiD7dFdq_tFRZOpj5o-NG2zM1beqXGY4EPij3eFnvvHldbW4I7B_g2r2tFv_xdGrvDeH1xerUtbluJJ0VuxOn17w_9wQNa7u_1xP74N0jbUHC_p5a6F_dKa8-0PRj1_Z4yelKuO43Qa3NPCW0p8aTITcP7Smj0hLR4emHjmo7MnhJ6UmbzvvlhX_aU0P27Hq7Ng0dF95TQ_bseL8_tCzvSeyrqWYq79xG9idBTUD2aPCl0IxUOeirquVV69ICiB3119fI3SNvUsK-ajp5XpY_G_6CnsDwf85jkDuXxsOSe-noW7m8L38qrg74623_KuccPhaqnvLaVeFLmZsB66ur5fn08ZD1F9byS7RG_7dqeAusWTr8bXj7g2lFPZfVo8aTQuZ8DJUmlQVbQB3pj5Q6X0RtWJv9OQ21Kn678J5Mxgcl4b7j_-tu3fwM956R9zj0AAA) · [Worked check](#check-the-result)
 
 ## Try it in the editor
 
 **Before running** A full run requests a second reading even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Announcement setting**. Set the announcement in a library or school. Keep the words neutral and let the voice carry the feeling.
+1. Start with **Listening instructions**. Ask the listener to focus on the pace and tone of the voice. Keep the intended emotion a surprise.
 2. This workflow has 12 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Listen before reading the script. Compare the tone with the intended emotion.
+
+## Check the result
+
+An extra pause helped stretch a 3.55-second announcement to 4.83 seconds. The listener called both takes calm, even though the brief asked for joy. [Run notes](../graphs/feeling-check.NOTE.txt#L8)
+
+Listen before reading the brief. For each take, write down one word for the mood and the point where the voice pauses. Did your impression change with the timing?
 
 ## Inputs
 
@@ -18,8 +24,8 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Announcement setting | A short spoken public announcement for a community noticeboard: one plain, factual bulletin sentence with no… | `setting.text` |
 | Listening instructions | Listen to this short spoken announcement and report the feeling you hear in the voice. | `ask.text` |
+| Announcement setting | A short spoken public announcement for a community noticeboard: one plain, factual bulletin sentence with no… | `setting.text` |
 
 <details>
 <summary>How the 22 steps connect</summary>
@@ -28,14 +34,14 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 
 | Step | Action | Receives from |
 | --- | --- | --- |
-| 1. Announcement setting | Supply text | — |
-| 2. Listening instructions | Supply text | — |
-| 3. Choose a feeling | Write a response | 1 |
-| 4. Setting and delivery | Join text | 1, 3 |
+| 1. Listening instructions | Supply text | — |
+| 2. Announcement setting | Supply text | — |
+| 3. Choose a feeling | Write a response | 2 |
+| 4. Setting and delivery | Join text | 2, 3 |
 | 5. Write the line | Write a response | 4 |
 | 6. Perform the line | Read aloud | 5 |
 | 7. Transcribe take one | Transcribe audio | 6 |
-| 8. Listen for emotion | Write a response | 2, 6 |
+| 8. Listen for emotion | Write a response | 1, 6 |
 | 9. Script and transcript | Join text | 5, 7 |
 | 10. Add listening notes | Join text | 9, 8 |
 | 11. Plan and first report | Join text | 3, 10 |
@@ -45,7 +51,7 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 | 15. Revise the direction | Write a response | 13 |
 | 16. Perform it again | Read aloud | 15 |
 | 17. Transcribe take two | Transcribe audio | 16 |
-| 18. Listen to take two | Write a response | 2, 16 |
+| 18. Listen to take two | Write a response | 1, 16 |
 | 19. Revised text and reading | Join text | 15, 17 |
 | 20. Add second listening notes | Join text | 19, 18 |
 | 21. Plan and second report | Join text | 3, 20 |
@@ -89,7 +95,24 @@ nanoodle-py inspect graphs/feeling-check.noodle-graph.json
 
 Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input setting.text=@input.txt` to one run command.
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment.
+
+<details>
+<summary>Try the edit from step 1 in the terminal</summary>
+
+Copy the full text below into the named file. Ask the listener to focus on the pace and tone of the voice. Keep the intended emotion a surprise.
+
+**Listening instructions** → `input.txt`
+
+~~~text
+Listen to this short spoken announcement and report the feeling you hear in the voice.
+~~~
+
+Add this option before `--out` in one command below.
+
+`--input ask.text=@input.txt`
+
+</details>
 
 Run **one** command.
 
