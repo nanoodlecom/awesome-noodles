@@ -6,7 +6,7 @@ Read the spines in a shelf photo and suggest one book to read next.
 
 ## Try it in the editor
 
-1. Start with **Shelf photo**. Take a straight-on picture with readable spines. Add a genre or a book you enjoyed to Reading brief.
+1. Find **Shelf photo** on the canvas or use the magnifier beside its name in **Outline**. Take a straight-on picture with readable spines. Add a genre or a book you enjoyed to Reading brief.
 2. This workflow has 7 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Find the suggested title on the shelf and check the author against the spine.
 
@@ -18,7 +18,7 @@ Match the title and author to the same spine. Then look for every other word or 
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -28,22 +28,22 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 12 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Shelf photo | Supply a picture | — |
 | 2. Reading brief | Supply text | — |
-| 3. Read the spines | Read a picture | 1 |
-| 4. Books and preferences | Join text | 2, 3 |
-| 5. Recommend one book | Write a response | 4 |
-| 6. Describe a reading scene | Write a response | 5 |
-| 7. Shelf and suggestion | Join text | 3, 5 |
-| 8. Draw the scene | Make a picture | 6 |
-| 9. Rate the illustration | Choose a label | 7, 8 |
-| 10. Read the drawn cover | Read a picture | 8 |
-| 11. Suggested and drawn books | Join text | 7, 10 |
-| 12. Compare the titles | Write a response | 11 |
+| 3. Read the spines | Read a picture | Shelf photo |
+| 4. Books and preferences | Join text | Reading brief<br>Read the spines |
+| 5. Recommend one book | Write a response | Books and preferences |
+| 6. Describe a reading scene | Write a response | Recommend one book |
+| 7. Shelf and suggestion | Join text | Read the spines<br>Recommend one book |
+| 8. Draw the scene | Make a picture | Describe a reading scene |
+| 9. Rate the illustration | Choose a label | Shelf and suggestion<br>Draw the scene |
+| 10. Read the drawn cover | Read a picture | Draw the scene |
+| 11. Suggested and drawn books | Join text | Shelf and suggestion<br>Read the drawn cover |
+| 12. Compare the titles | Write a response | Suggested and drawn books |
 
 </details>
 

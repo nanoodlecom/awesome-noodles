@@ -6,7 +6,7 @@ Try a new hairstyle on a portrait and compare the face before and after.
 
 ## Try it in the editor
 
-1. Start with **Portrait photo**. Use a clear front view. In Haircut brief, describe the length, part and fringe you want while keeping the face visible.
+1. Find **Portrait photo** on the canvas or use the magnifier beside its name in **Outline**. Use a clear front view. In Haircut brief, describe the length, part and fringe you want while keeping the face visible.
 2. This workflow has 7 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check the hairline, ears and face shape for unintended edits.
 
@@ -18,7 +18,7 @@ Crop both versions to the same face size. Cover the hair and compare the outline
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -28,21 +28,21 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 11 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Portrait photo | Supply a picture | — |
 | 2. Haircut brief | Supply text | — |
-| 3. Describe the face | Read a picture | 1 |
-| 4. Request and portrait | Join text | 2, 3 |
-| 5. Plan the haircut | Write a response | 4 |
-| 6. Write the edit | Write a response | 5 |
-| 7. Preview the cut | Edit a picture | 1, 6 |
-| 8. Rate the preview | Choose a label | 3, 7 |
-| 9. Describe the result | Read a picture | 7 |
-| 10. Before and after | Join text | 3, 9 |
-| 11. Compare the face | Write a response | 10 |
+| 3. Describe the face | Read a picture | Portrait photo |
+| 4. Request and portrait | Join text | Haircut brief<br>Describe the face |
+| 5. Plan the haircut | Write a response | Request and portrait |
+| 6. Write the edit | Write a response | Plan the haircut |
+| 7. Preview the cut | Edit a picture | Portrait photo<br>Write the edit |
+| 8. Rate the preview | Choose a label | Describe the face<br>Preview the cut |
+| 9. Describe the result | Read a picture | Preview the cut |
+| 10. Before and after | Join text | Describe the face<br>Describe the result |
+| 11. Compare the face | Write a response | Before and after |
 
 </details>
 

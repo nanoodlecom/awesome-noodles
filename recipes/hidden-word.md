@@ -6,7 +6,7 @@ Arrange objects so the first letters of their names spell a word.
 
 ## Try it in the editor
 
-1. Start with **Target word**. Replace DREAM with another short word, such as PLANT. Avoid punctuation and spaces.
+1. Find **Target word** on the canvas or use the magnifier beside its name in **Outline**. Replace DREAM with another short word, such as PLANT. Avoid punctuation and spaces.
 2. This workflow has 6 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Name each object from left to right. Check whether another plausible name changes the answer.
 
@@ -25,19 +25,19 @@ Ask someone to name the middle object before seeing the other four. Write the in
 <details>
 <summary>How the 9 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Target word | Supply text | — |
-| 2. Choose an object per letter | Write a response | 1 |
-| 3. Plan the shelf | Write a response | 2 |
-| 4. Draw the objects | Make a picture | 3 |
-| 5. Name the objects | Read a picture | 4 |
-| 6. Plan and reading | Join text | 2, 5 |
-| 7. Decode the initials | Write a response | 6 |
-| 8. Findings and review | Join text | 6, 7 |
-| 9. Rate the spelling | Choose a label | 8, 4 |
+| 2. Choose an object per letter | Write a response | Target word |
+| 3. Plan the shelf | Write a response | Choose an object per letter |
+| 4. Draw the objects | Make a picture | Plan the shelf |
+| 5. Name the objects | Read a picture | Draw the objects |
+| 6. Plan and reading | Join text | Choose an object per letter<br>Name the objects |
+| 7. Decode the initials | Write a response | Plan and reading |
+| 8. Findings and review | Join text | Plan and reading<br>Decode the initials |
+| 9. Rate the spelling | Choose a label | Findings and review<br>Draw the objects |
 
 </details>
 

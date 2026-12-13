@@ -6,7 +6,7 @@ Draw the same tabletop scene from two slightly different viewpoints.
 
 ## Try it in the editor
 
-1. Start with **Setting**. Change the painted scenery behind the five pieces. Keep the sun on the backdrop and the pieces on the board.
+1. Find **Setting** on the canvas or use the magnifier beside its name in **Outline**. Change the painted scenery behind the five pieces. Keep the sun on the backdrop and the pieces on the board.
 2. This workflow has 6 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the horizontal shift of near and far objects. Look for changes in size or height.
 
@@ -18,7 +18,7 @@ Measure from the left edge of each panel to the same point on a near object and 
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -27,20 +27,20 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 10 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Setting | Supply text | — |
-| 2. Plan the depth order | Write a response | 1 |
-| 3. Setting and plan | Join text | 1, 2 |
-| 4. Write the image prompt | Write a response | 3 |
-| 5. Draw both viewpoints | Make a picture | 4 |
-| 6. Locate each piece | Read a picture | 5 |
-| 7. Plan and observations | Join text | 2, 6 |
-| 8. Compare with the plan | Write a response | 7 |
-| 9. Findings and review | Join text | 7, 8 |
-| 10. Rate the first attempt | Choose a label | 9, 5 |
+| 2. Plan the depth order | Write a response | Setting |
+| 3. Setting and plan | Join text | Setting<br>Plan the depth order |
+| 4. Write the image prompt | Write a response | Setting and plan |
+| 5. Draw both viewpoints | Make a picture | Write the image prompt |
+| 6. Locate each piece | Read a picture | Draw both viewpoints |
+| 7. Plan and observations | Join text | Plan the depth order<br>Locate each piece |
+| 8. Compare with the plan | Write a response | Plan and observations |
+| 9. Findings and review | Join text | Plan and observations<br>Compare with the plan |
+| 10. Rate the first attempt | Choose a label | Findings and review<br>Draw both viewpoints |
 
 </details>
 

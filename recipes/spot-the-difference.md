@@ -6,7 +6,7 @@ Edit five details in one scene and ask a fresh reader to find them.
 
 ## Try it in the editor
 
-1. Start with **Scene brief**. Describe a new desk with distinct objects that can move or change color. Keep the five-change rule.
+1. Find **Scene brief** on the canvas or use the magnifier beside its name in **Outline**. Describe a new desk with distinct objects that can move or change color. Keep the five-change rule.
 2. This workflow has 8 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the images yourself before opening the answer list. Look for extra changes.
 
@@ -18,7 +18,7 @@ Put the two images side by side and cover the answer list. Check the edges and t
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -28,22 +28,22 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 12 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Scene brief | Supply text | — |
 | 2. Comparison instructions | Supply text | — |
-| 3. Draw the scene | Make a picture | 1 |
-| 4. List visible objects | Read a picture | 3 |
-| 5. Plan five changes | Write a response | 4 |
-| 6. Write the edit | Write a response | 5 |
-| 7. Change the scene | Edit a picture | 6, 3 |
-| 8. Find the differences | Write a response | 2, 3, 7 |
-| 9. Plan and discoveries | Join text | 5, 8 |
-| 10. Compare the lists | Write a response | 9 |
-| 11. Findings and review | Join text | 9, 10 |
-| 12. Rate the puzzle | Choose a label | 11, 7, 3 |
+| 3. Draw the scene | Make a picture | Scene brief |
+| 4. List visible objects | Read a picture | Draw the scene |
+| 5. Plan five changes | Write a response | List visible objects |
+| 6. Write the edit | Write a response | Plan five changes |
+| 7. Change the scene | Edit a picture | Write the edit<br>Draw the scene |
+| 8. Find the differences | Write a response | Comparison instructions<br>Draw the scene<br>Change the scene |
+| 9. Plan and discoveries | Join text | Plan five changes<br>Find the differences |
+| 10. Compare the lists | Write a response | Plan and discoveries |
+| 11. Findings and review | Join text | Plan and discoveries<br>Compare the lists |
+| 12. Rate the puzzle | Choose a label | Findings and review<br>Change the scene<br>Draw the scene |
 
 </details>
 

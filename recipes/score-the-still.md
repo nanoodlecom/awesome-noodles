@@ -6,7 +6,7 @@ Translate a picture into a music brief and compare the track with the intended m
 
 ## Try it in the editor
 
-1. Start with **Scene brief**. Keep the lighthouse, rocks and boat. Replace the storm, waves and rain with calm water and a clear dusk sky.
+1. Find **Scene brief** on the canvas or use the magnifier beside its name in **Outline**. Keep the lighthouse, rocks and boat. Replace the storm, waves and rain with calm water and a clear dusk sky.
 2. This workflow has 7 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Listen before reading the ratings. Compare the lead instrument, tempo and ending.
 
@@ -18,7 +18,7 @@ Replay just the final seconds. Listen for a drop in intensity, then compare your
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -28,20 +28,20 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 10 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Scene brief | Supply text | — |
 | 2. Listening instructions | Supply text | — |
-| 3. Draw the scene | Make a picture | 1 |
-| 4. Plan its sound | Read a picture | 3 |
-| 5. Write a music prompt | Write a response | 4 |
-| 6. Compose a track | Make music | 5 |
-| 7. Describe the music | Write a response | 2, 6 |
-| 8. Intent and listening notes | Join text | 4, 7 |
-| 9. Compare the mood | Write a response | 8 |
-| 10. Rate the match | Choose a label | 8, 3 |
+| 3. Draw the scene | Make a picture | Scene brief |
+| 4. Plan its sound | Read a picture | Draw the scene |
+| 5. Write a music prompt | Write a response | Plan its sound |
+| 6. Compose a track | Make music | Write a music prompt |
+| 7. Describe the music | Write a response | Listening instructions<br>Compose a track |
+| 8. Intent and listening notes | Join text | Plan its sound<br>Describe the music |
+| 9. Compare the mood | Write a response | Intent and listening notes |
+| 10. Rate the match | Choose a label | Intent and listening notes<br>Draw the scene |
 
 </details>
 

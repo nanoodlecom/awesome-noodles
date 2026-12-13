@@ -6,7 +6,7 @@ Change a product photo’s background, add props and set the offer text.
 
 ## Try it in the editor
 
-1. Start with **Product photo**. Choose a product photo. In Edit 1, Edit 2 and Edit 3, replace the candle and label with your product and its exact wording. Then try a different backdrop.
+1. Find **Product photo** on the canvas or use the magnifier beside its name in **Outline**. Choose a product photo. In Edit 1, Edit 2 and Edit 3, replace the candle and label with your product and its exact wording. Then try a different backdrop.
 2. This workflow has 6 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Read every label and price against your brief. Check for stray punctuation.
 
@@ -18,7 +18,7 @@ Read the label and offer character by character, including punctuation. If a rep
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 14 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
@@ -38,16 +38,16 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 | 2. Edit 1 · backdrop | Supply text | — |
 | 3. Edit 2 · props | Supply text | — |
 | 4. Edit 3 · offer text | Supply text | — |
-| 5. List product details | Read a picture | 1 |
-| 6. Swap the backdrop | Edit a picture | 1, 2 |
-| 7. Edits 1 + 2 | Join text | 2, 3 |
-| 8. Add the props | Edit a picture | 6, 3 |
-| 9. All three edits | Join text | 7, 4 |
-| 10. Add the offer text | Edit a picture | 8, 4 |
-| 11. Anchors + edits | Join text | 5, 9 |
-| 12. Read the poster | Read a picture | 10 |
-| 13. Plan and observed details | Join text | 11, 12 |
-| 14. Check the finished poster | Write a response | 13 |
+| 5. List product details | Read a picture | Product photo |
+| 6. Swap the backdrop | Edit a picture | Product photo<br>Edit 1 · backdrop |
+| 7. Edits 1 + 2 | Join text | Edit 1 · backdrop<br>Edit 2 · props |
+| 8. Add the props | Edit a picture | Swap the backdrop<br>Edit 2 · props |
+| 9. All three edits | Join text | Edits 1 + 2<br>Edit 3 · offer text |
+| 10. Add the offer text | Edit a picture | Add the props<br>Edit 3 · offer text |
+| 11. Anchors + edits | Join text | List product details<br>All three edits |
+| 12. Read the poster | Read a picture | Add the offer text |
+| 13. Plan and observed details | Join text | Anchors + edits<br>Read the poster |
+| 14. Check the finished poster | Write a response | Plan and observed details |
 
 </details>
 

@@ -8,7 +8,7 @@ Layer two words in different colors and see what a simulated red filter reveals.
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Poster setting**. Ask for a pattern of red stars and ribbons around the words. Keep both ink colors and the Red filter instructions unchanged.
+1. Find **Poster setting** on the canvas or use the magnifier beside its name in **Outline**. Ask for a pattern of red stars and ribbons around the words. Keep both ink colors and the Red filter instructions unchanged.
 2. This workflow has 14 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Read the poster before and after filtering. Check for letters that show through too soon.
 
@@ -20,7 +20,7 @@ Take a quick look at the original poster and write down the first word you see. 
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -30,32 +30,32 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 22 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Poster setting | Supply text | — |
 | 2. Red filter instructions | Supply text | — |
-| 3. Pick the two words | Write a response | 1 |
-| 4. Setting and plan | Join text | 1, 3 |
-| 5. Write the print prompt | Write a response | 4 |
-| 6. Draw the poster | Make a picture | 5 |
-| 7. Read the original | Read a picture | 6 |
-| 8. Simulate a red filter | Edit a picture | 2, 6 |
-| 9. Plan and first reading | Join text | 3, 7 |
-| 10. Read through the filter | Read a picture | 8 |
-| 11. Add filtered reading | Join text | 9, 10 |
-| 12. Compare the words | Write a response | 11 |
-| 13. Findings and review | Join text | 11, 12 |
-| 14. Rate the first attempt | Choose a label | 13, 6 |
-| 15. Write revision notes | Write a response | 13 |
-| 16. Revise the poster | Edit a picture | 15, 6 |
-| 17. Filter the revision | Edit a picture | 2, 16 |
-| 18. Read the revision | Read a picture | 16 |
-| 19. Read filtered revision | Read a picture | 17 |
-| 20. Plan and new reading | Join text | 3, 18 |
-| 21. Add filtered revision | Join text | 20, 19 |
-| 22. Check the revision | Write a response | 21 |
+| 3. Pick the two words | Write a response | Poster setting |
+| 4. Setting and plan | Join text | Poster setting<br>Pick the two words |
+| 5. Write the print prompt | Write a response | Setting and plan |
+| 6. Draw the poster | Make a picture | Write the print prompt |
+| 7. Read the original | Read a picture | Draw the poster |
+| 8. Simulate a red filter | Edit a picture | Red filter instructions<br>Draw the poster |
+| 9. Plan and first reading | Join text | Pick the two words<br>Read the original |
+| 10. Read through the filter | Read a picture | Simulate a red filter |
+| 11. Add filtered reading | Join text | Plan and first reading<br>Read through the filter |
+| 12. Compare the words | Write a response | Add filtered reading |
+| 13. Findings and review | Join text | Add filtered reading<br>Compare the words |
+| 14. Rate the first attempt | Choose a label | Findings and review<br>Draw the poster |
+| 15. Write revision notes | Write a response | Findings and review |
+| 16. Revise the poster | Edit a picture | Write revision notes<br>Draw the poster |
+| 17. Filter the revision | Edit a picture | Red filter instructions<br>Revise the poster |
+| 18. Read the revision | Read a picture | Revise the poster |
+| 19. Read filtered revision | Read a picture | Filter the revision |
+| 20. Plan and new reading | Join text | Pick the two words<br>Read the revision |
+| 21. Add filtered revision | Join text | Plan and new reading<br>Read filtered revision |
+| 22. Check the revision | Write a response | Add filtered revision |
 
 </details>
 

@@ -8,7 +8,7 @@ Hide an animal in a habitat and see whether a fresh viewer can find it.
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **First search instructions**. Add “Scan the edges as carefully as the center. Flag any uncertain sighting.” Make the same change in Second search instructions.
+1. Find **First search instructions** on the canvas or use the magnifier beside its name in **Outline**. Add “Scan the edges as carefully as the center. Flag any uncertain sighting.” Make the same change in Second search instructions.
 2. This workflow has 12 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Look without the answer first. Trace the outline and check the markings after the reveal.
 
@@ -20,7 +20,7 @@ Show only the revised picture to someone who hasn’t seen the answer. Ask what 
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 25 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
@@ -42,26 +42,26 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 | 3. Habitat setting | Supply text | — |
 | 4. Search clue | Supply text | — |
 | 5. Revised search clue | Supply text | — |
-| 6. Choose a hidden animal | Write a response | 3 |
-| 7. Setting and plan | Join text | 3, 6 |
-| 8. Clue and question | Join text | 6, 4 |
-| 9. Clue and new question | Join text | 6, 5 |
-| 10. Write the image prompt | Write a response | 7 |
-| 11. Paint the habitat | Make a picture | 10 |
-| 12. Search without a clue | Write a response | 11, 1 |
-| 13. Search with a clue | Write a response | 8, 11 |
-| 14. Plan and observations | Join text | 6, 12 |
-| 15. Add the guided search | Join text | 14, 13 |
-| 16. Compare with the plan | Write a response | 15 |
-| 17. Findings and review | Join text | 15, 16 |
-| 18. Rate the first attempt | Choose a label | 17, 11 |
-| 19. Suggest corrections | Write a response | 17 |
-| 20. Revise the image | Edit a picture | 19, 11 |
-| 21. Search revision unaided | Write a response | 20, 2 |
-| 22. Search revision with clue | Write a response | 9, 20 |
-| 23. Plan and new reading | Join text | 6, 21 |
-| 24. Add new guided search | Join text | 23, 22 |
-| 25. Check the revision | Write a response | 24 |
+| 6. Choose a hidden animal | Write a response | Habitat setting |
+| 7. Setting and plan | Join text | Habitat setting<br>Choose a hidden animal |
+| 8. Clue and question | Join text | Choose a hidden animal<br>Search clue |
+| 9. Clue and new question | Join text | Choose a hidden animal<br>Revised search clue |
+| 10. Write the image prompt | Write a response | Setting and plan |
+| 11. Paint the habitat | Make a picture | Write the image prompt |
+| 12. Search without a clue | Write a response | Paint the habitat<br>First search instructions |
+| 13. Search with a clue | Write a response | Clue and question<br>Paint the habitat |
+| 14. Plan and observations | Join text | Choose a hidden animal<br>Search without a clue |
+| 15. Add the guided search | Join text | Plan and observations<br>Search with a clue |
+| 16. Compare with the plan | Write a response | Add the guided search |
+| 17. Findings and review | Join text | Add the guided search<br>Compare with the plan |
+| 18. Rate the first attempt | Choose a label | Findings and review<br>Paint the habitat |
+| 19. Suggest corrections | Write a response | Findings and review |
+| 20. Revise the image | Edit a picture | Suggest corrections<br>Paint the habitat |
+| 21. Search revision unaided | Write a response | Revise the image<br>Second search instructions |
+| 22. Search revision with clue | Write a response | Clue and new question<br>Revise the image |
+| 23. Plan and new reading | Join text | Choose a hidden animal<br>Search revision unaided |
+| 24. Add new guided search | Join text | Plan and new reading<br>Search revision with clue |
+| 25. Check the revision | Write a response | Add new guided search |
 
 </details>
 

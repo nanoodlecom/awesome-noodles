@@ -26,12 +26,13 @@ test('every map identifies its inputs, including ordered joins and clips', () =>
     for (const n of nodes) {
       const i = numbers.get(n.id), text = rows[i - 1][2];
       const sources = graph.links.filter(l => l.to.node === n.id);
-      const actual = text === '—' ? [] : text.split(', ').map(Number);
-      assert.deepEqual(new Set(actual), new Set(sources.map(l => numbers.get(l.from.node))), slug + ' ' + n.id);
-      assert(actual.every(s => s < i), slug + ' forward reference');
+      const actual = text === '—' ? [] : text.split('<br>');
+      const name = link => nodes.find(node => node.id === link?.from.node)?.name;
+      assert.deepEqual(new Set(actual), new Set(sources.map(name)), slug + ' ' + n.id);
+      assert(sources.every(l => numbers.get(l.from.node) < i), slug + ' forward reference');
       if (n.type === 'join' || n.type === 'combine') {
         const ports = n.type === 'join' ? ['a', 'b'] : sources.map((_, j) => 'vid' + (j + 1));
-        const byPort = ports.map(port => numbers.get(sources.find(l => l.to.port === port)?.from.node));
+        const byPort = ports.map(port => name(sources.find(l => l.to.port === port)));
         assert.deepEqual(actual, byPort, slug + ' input order');
       }
     }
@@ -43,11 +44,13 @@ test('every map identifies its inputs, including ordered joins and clips', () =>
       assert(preview && saved.startsWith(preview), slug + ' input preview ' + input.nodeId);
       if (shown !== saved) assert(shown.endsWith('…') && recipe.includes('**Read text**'), slug);
     }
-    assert.equal(recipe.includes('**Connections**'), nodes.length > 2, slug);
+    assert(recipe.includes('**Outline**') && recipe.includes('**Receives from**'), slug);
+    assert.doesNotMatch(recipe, /step menu|\*\*(?:Connections|Overview|Next|Previous|Start with [^*]+)\*\*/, slug);
+    assert.equal(entry.first.key, nodes.find(n => n.id === entry.first.nodeId).name, slug + ' input name');
   }
 });
 
-test('numbering follows the editor when a branch arrives out of file order', () => {
+test('recipe numbers follow dependencies when a branch arrives out of file order', () => {
   const nodes = ['last', 'left', 'right', 'a', 'b'].map(id => ({ id, type: 'text' }));
   const links = [['a', 'right'], ['a', 'left'], ['right', 'last'], ['left', 'last']]
     .map(([from, to]) => ({ from: { node: from, port: 'text' }, to: { node: to, port: 'a' } }));

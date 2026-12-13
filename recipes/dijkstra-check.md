@@ -8,7 +8,7 @@ Draw six stations. Each line has a price. Mark the cheapest route from A to F in
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Map background**. Change the frame color. Keep the station letters and prices easy to read where lines cross.
+1. Find **Map background** on the canvas or use the magnifier beside its name in **Outline**. Change the frame color. Keep the station letters and prices easy to read where lines cross.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check the ten lines and their prices against the chosen card. Then add the prices along the red route. On COPPER LINE, A to C to E to F costs 3 + 2 + 1 = 6.
 
@@ -22,7 +22,7 @@ On COPPER LINE, compare three trips. A to F costs 9. Taking the cheapest next li
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -33,27 +33,27 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 17 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Map background | Supply text | — |
 | 2. First reading instructions | Supply text | — |
 | 3. Second reading instructions | Supply text | — |
-| 4. Choose a route card | Write a response | 1 |
-| 5. Scene and route card | Join text | 1, 4 |
-| 6. Write the image prompt | Write a response | 5 |
-| 7. Draw the route map | Make a picture | 6 |
-| 8. Read the first drawing | Write a response | 7, 2 |
-| 9. Card and first reading | Join text | 4, 8 |
-| 10. Check the first reading | Write a response | 9 |
-| 11. First reading and checks | Join text | 9, 10 |
-| 12. Rate the first attempt | Choose a label | 11, 7 |
-| 13. Write repair instructions | Write a response | 11 |
-| 14. Revise the route map | Edit a picture | 13, 7 |
-| 15. Read the revised drawing | Write a response | 14, 3 |
-| 16. Card and second reading | Join text | 4, 15 |
-| 17. Check the second reading | Write a response | 16 |
+| 4. Choose a route card | Write a response | Map background |
+| 5. Scene and route card | Join text | Map background<br>Choose a route card |
+| 6. Write the image prompt | Write a response | Scene and route card |
+| 7. Draw the route map | Make a picture | Write the image prompt |
+| 8. Read the first drawing | Write a response | Draw the route map<br>First reading instructions |
+| 9. Card and first reading | Join text | Choose a route card<br>Read the first drawing |
+| 10. Check the first reading | Write a response | Card and first reading |
+| 11. First reading and checks | Join text | Card and first reading<br>Check the first reading |
+| 12. Rate the first attempt | Choose a label | First reading and checks<br>Draw the route map |
+| 13. Write repair instructions | Write a response | First reading and checks |
+| 14. Revise the route map | Edit a picture | Write repair instructions<br>Draw the route map |
+| 15. Read the revised drawing | Write a response | Revise the route map<br>Second reading instructions |
+| 16. Card and second reading | Join text | Choose a route card<br>Read the revised drawing |
+| 17. Check the second reading | Write a response | Card and second reading |
 
 </details>
 

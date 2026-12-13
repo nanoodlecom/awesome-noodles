@@ -8,7 +8,7 @@ Paint a before-and-after pair for a transformation in one setting.
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Left panel instructions**. Add “Record what belongs to the subject in the left panel before judging how much remains.” Make the same change in Revised left panel prompt.
+1. Find **Left panel instructions** on the canvas or use the magnifier beside its name in **Outline**. Add “Record what belongs to the subject in the left panel before judging how much remains.” Make the same change in Revised left panel prompt.
 2. This workflow has 12 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Separate changes caused by the transformation from accidental changes to the background.
 
@@ -20,7 +20,7 @@ List the small things you can pick out in the first panel. Find each one in the 
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 23 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
@@ -42,24 +42,24 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 | 3. Diptych setting | Supply text | — |
 | 4. Right panel instructions | Supply text | — |
 | 5. Revised right panel prompt | Supply text | — |
-| 6. Choose a transformation | Write a response | 3 |
-| 7. Setting and plan | Join text | 3, 6 |
-| 8. Write the image prompt | Write a response | 7 |
-| 9. Draw the two stages | Make a picture | 8 |
-| 10. Read the left panel | Write a response | 9, 1 |
-| 11. Read the right panel | Write a response | 9, 4 |
-| 12. Plan and left panel | Join text | 6, 10 |
-| 13. Add the second reading | Join text | 12, 11 |
-| 14. Compare with the plan | Write a response | 13 |
-| 15. Findings and review | Join text | 13, 14 |
-| 16. Rate the first attempt | Choose a label | 15, 9 |
-| 17. Suggest corrections | Write a response | 15 |
-| 18. Revise the image | Edit a picture | 17, 9 |
-| 19. Read revised left panel | Write a response | 18, 2 |
-| 20. Read revised right panel | Write a response | 18, 5 |
-| 21. Plan and new left panel | Join text | 6, 19 |
-| 22. Add new second reading | Join text | 21, 20 |
-| 23. Check the revision | Write a response | 22 |
+| 6. Choose a transformation | Write a response | Diptych setting |
+| 7. Setting and plan | Join text | Diptych setting<br>Choose a transformation |
+| 8. Write the image prompt | Write a response | Setting and plan |
+| 9. Draw the two stages | Make a picture | Write the image prompt |
+| 10. Read the left panel | Write a response | Draw the two stages<br>Left panel instructions |
+| 11. Read the right panel | Write a response | Draw the two stages<br>Right panel instructions |
+| 12. Plan and left panel | Join text | Choose a transformation<br>Read the left panel |
+| 13. Add the second reading | Join text | Plan and left panel<br>Read the right panel |
+| 14. Compare with the plan | Write a response | Add the second reading |
+| 15. Findings and review | Join text | Add the second reading<br>Compare with the plan |
+| 16. Rate the first attempt | Choose a label | Findings and review<br>Draw the two stages |
+| 17. Suggest corrections | Write a response | Findings and review |
+| 18. Revise the image | Edit a picture | Suggest corrections<br>Draw the two stages |
+| 19. Read revised left panel | Write a response | Revise the image<br>Revised left panel prompt |
+| 20. Read revised right panel | Write a response | Revise the image<br>Revised right panel prompt |
+| 21. Plan and new left panel | Join text | Choose a transformation<br>Read revised left panel |
+| 22. Add new second reading | Join text | Plan and new left panel<br>Read revised right panel |
+| 23. Check the revision | Write a response | Add new second reading |
 
 </details>
 

@@ -122,7 +122,8 @@ test('the paper-fold walkthrough starts on the two reading prompts and explains 
   const { title, graph, first, also } = rows.find(e => e.slug === 'fold-check');
   const [second] = also;
   assert(guide.includes(`[${title}](https://nanoodle.com/#library=fold-check)`));
-  assert(guide.includes(`**Start with ${first.key}**. **Next** takes you to **${second.key}**`));
+  assert(guide.includes(`In **Outline**, expand **${first.key}** and **${second.key}**`));
+  assert(guide.includes('**Receives from**') && guide.includes('**Read text**'));
   const name = id => graph.nodes.find(n => n.id === id).name;
   for (const id of ['audit', 'editor', 'j2', 'fix', 'checker2']) assert(guide.includes('**' + name(id) + '**'), id);
   const outgoing = id => graph.links.filter(link => link.from.node === id).map(link => link.to.node);

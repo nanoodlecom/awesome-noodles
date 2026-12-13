@@ -2,12 +2,12 @@
 
 Open [Fold a sheet twice and check the dots](https://nanoodle.com/#library=fold-check) and follow the wires without choosing **Run**. A full run can spend model credit.
 
-1. Choose **Start with First reading instructions**. **Next** takes you to **Second reading instructions**. Both readers get the same request. Use the step menu to find **Rate the first attempt**.
-2. Open **Connections**. Two inputs feed this rating. It has no outgoing wire, so its answer ends here.
-3. Go to **Write repair instructions**. Follow its incoming connection back to **Findings and review**. This step contains the first comparison.
+1. In **Outline**, expand **First reading instructions** and **Second reading instructions**. Choose **Read text** on each to check that both readers get the same request.
+2. Expand **Rate the first attempt**. Two names appear under **Receives from**. It has no outgoing wire, so its answer ends here.
+3. Expand **Write repair instructions**. Under **Receives from**, choose **Findings and review** to trace the first comparison.
 4. Follow the instructions forward to **Revise the drawing**. The model requests another picture even when the comparison says the first one is right. In that case the instruction asks for an unchanged copy.
 
-The two branches can run at the same time. The order of the steps in the menu helps you read the workflow. It doesn't decide whether a branch runs. Some original run notes call the editor “gated” because the result changes what the editor asks for. That still sends a request.
+The two branches can run at the same time. The wires determine which results each branch needs. Some original run notes call the editor “gated” because the result changes what the editor asks for. That still sends a request.
 
 ## Keep both drawings
 

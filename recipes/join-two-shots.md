@@ -12,7 +12,7 @@ Cut from one camera angle to another while keeping the sound from each shot.
 
 **With the sample** The toy train crosses the kitchen table. Around 5 seconds, the view drops to track level. Listen for the wheels in both shots. [Watch the cut at five seconds](https://nanoodle.com/guide/local-edits#join-two-shots).
 
-**With your own files** Start with **First shot**. Add two short clips in the order you want them to play. Leave “trim duplicate seam frame” off for separate takes.
+**With your own files** Find **First shot** on the canvas or use the magnifier beside its name in **Outline**. Add two short clips in the order you want them to play. Leave “trim duplicate seam frame” off for separate takes.
 
 ## Inputs
 
@@ -26,13 +26,13 @@ Use your own files or save the examples in the table. They come from the [origin
 <details>
 <summary>How the 3 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. First shot | Supply a video | — |
 | 2. Second shot | Supply a video | — |
-| 3. Both shots | Join clips | 1, 2 |
+| 3. Both shots | Join clips | First shot<br>Second shot |
 
 </details>
 

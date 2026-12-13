@@ -6,7 +6,7 @@ Pair a portrait with a short script and generate a talking clip.
 
 ## Try it in the editor
 
-1. Start with **Subject photo**. Use a photo you have permission to animate. In Script, replace the emperor’s line with a sentence under five seconds and update the voice direction.
+1. Find **Subject photo** on the canvas or use the magnifier beside its name in **Outline**. Use a photo you have permission to animate. In Script, replace the emperor’s line with a sentence under five seconds and update the voice direction.
 2. This workflow has 3 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Listen for dropped words. Compare the mouth movements with the first and last sounds.
 
@@ -18,7 +18,7 @@ Pick a pause and a word with a clear ending. Listen once without watching, then 
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -28,16 +28,16 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 6 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Subject photo | Supply a picture | — |
 | 2. Script — what the photo says | Supply text | — |
-| 3. Record the script | Read aloud | 2 |
-| 4. Explain the finished clip | Write a response | 2 |
-| 5. Voice clip — first 5 seconds | Trim audio | 3 |
-| 6. Match the lips to the voice | Sync speech to a face | 1, 5 |
+| 3. Record the script | Read aloud | Script — what the photo says |
+| 4. Explain the finished clip | Write a response | Script — what the photo says |
+| 5. Voice clip — first 5 seconds | Trim audio | Record the script |
+| 6. Match the lips to the voice | Sync speech to a face | Subject photo<br>Voice clip — first 5 seconds |
 
 </details>
 

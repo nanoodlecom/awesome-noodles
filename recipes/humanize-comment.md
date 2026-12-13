@@ -6,7 +6,7 @@ Give five writers the same draft and context, then compare their rewrites.
 
 ## Try it in the editor
 
-1. Start with **Draft**. Replace the bookshop reply with a short draft. Give the reader’s question in Context and your preferred tone in Guidance.
+1. Find **Draft** on the canvas or use the magnifier beside its name in **Outline**. Replace the bookshop reply with a short draft. Give the reader’s question in Context and your preferred tone in Guidance.
 2. This workflow has 6 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. In the JSON result, read “text” and check who is promising what, where and when.
 
@@ -29,27 +29,27 @@ Read the selected text aloud. In the bookshop example, can you still name what w
 <details>
 <summary>How the 17 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Draft | Supply text | — |
 | 2. Context | Supply text | — |
 | 3. Guidance | Supply text | — |
-| 4. Context and tone | Join text | 2, 3 |
-| 5. Complete writing brief | Join text | 4, 1 |
-| 6. Original and context | Join text | 4, 1 |
-| 7. A · Friendly | Write a response | 5 |
-| 8. B · Forum reply | Write a response | 5 |
-| 9. C · Peer reply | Write a response | 5 |
-| 10. D · Plain language | Write a response | 5 |
-| 11. E · Quick reply | Write a response | 5 |
-| 12. Include draft A | Join text | 6, 7 |
-| 13. Include draft B | Join text | 12, 8 |
-| 14. Include draft C | Join text | 13, 9 |
-| 15. Include draft D | Join text | 14, 10 |
-| 16. Include draft E | Join text | 15, 11 |
-| 17. Compare the replies | Write a response | 16 |
+| 4. Context and tone | Join text | Context<br>Guidance |
+| 5. Complete writing brief | Join text | Context and tone<br>Draft |
+| 6. Original and context | Join text | Context and tone<br>Draft |
+| 7. A · Friendly | Write a response | Complete writing brief |
+| 8. B · Forum reply | Write a response | Complete writing brief |
+| 9. C · Peer reply | Write a response | Complete writing brief |
+| 10. D · Plain language | Write a response | Complete writing brief |
+| 11. E · Quick reply | Write a response | Complete writing brief |
+| 12. Include draft A | Join text | Original and context<br>A · Friendly |
+| 13. Include draft B | Join text | Include draft A<br>B · Forum reply |
+| 14. Include draft C | Join text | Include draft B<br>C · Peer reply |
+| 15. Include draft D | Join text | Include draft C<br>D · Plain language |
+| 16. Include draft E | Join text | Include draft D<br>E · Quick reply |
+| 17. Compare the replies | Write a response | Include draft E |
 
 </details>
 

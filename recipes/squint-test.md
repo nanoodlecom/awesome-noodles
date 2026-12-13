@@ -6,7 +6,7 @@ Arrange small objects to form a larger shape that stays clear in a tiny preview.
 
 ## Try it in the editor
 
-1. Start with **Surface**. Swap the linen for another plain tablecloth. Look at a tiny thumbnail before opening the full image.
+1. Find **Surface** on the canvas or use the magnifier beside its name in **Outline**. Swap the linen for another plain tablecloth. Look at a tiny thumbnail before opening the full image.
 2. This workflow has 7 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the full picture with the small preview. Name each shape before checking the prompt.
 
@@ -18,7 +18,7 @@ Look at the small preview first. Name the shape without zooming, then open the l
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -27,23 +27,23 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 13 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Surface | Supply text | — |
-| 2. Choose the hidden shape | Write a response | 1 |
-| 3. Surface and plan | Join text | 1, 2 |
-| 4. Describe the arrangement | Write a response | 3 |
-| 5. Draw the scene | Make a picture | 4 |
-| 6. Read it up close | Read a picture | 5 |
-| 7. Make a thumbnail | Resize a picture | 5 |
-| 8. Plan and close view | Join text | 2, 6 |
-| 9. Read the thumbnail | Read a picture | 7 |
-| 10. Add the distant view | Join text | 8, 9 |
-| 11. Compare the readings | Write a response | 10 |
-| 12. Findings and review | Join text | 10, 11 |
-| 13. Rate the illusion | Choose a label | 12, 5 |
+| 2. Choose the hidden shape | Write a response | Surface |
+| 3. Surface and plan | Join text | Surface<br>Choose the hidden shape |
+| 4. Describe the arrangement | Write a response | Surface and plan |
+| 5. Draw the scene | Make a picture | Describe the arrangement |
+| 6. Read it up close | Read a picture | Draw the scene |
+| 7. Make a thumbnail | Resize a picture | Draw the scene |
+| 8. Plan and close view | Join text | Choose the hidden shape<br>Read it up close |
+| 9. Read the thumbnail | Read a picture | Make a thumbnail |
+| 10. Add the distant view | Join text | Plan and close view<br>Read the thumbnail |
+| 11. Compare the readings | Write a response | Add the distant view |
+| 12. Findings and review | Join text | Add the distant view<br>Compare the readings |
+| 13. Rate the illusion | Choose a label | Findings and review<br>Draw the scene |
 
 </details>
 

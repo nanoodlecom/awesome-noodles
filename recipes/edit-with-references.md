@@ -6,7 +6,7 @@ Combine a portrait, outfit, accessory and companion in one picture.
 
 ## Try it in the editor
 
-1. Start with **Main photo**. Add the portrait, outfit, accessory and companion in order. In How to use each photo, update the descriptions to match your four pictures. Keep the picture numbers.
+1. Find **Main photo** on the canvas or use the magnifier beside its name in **Outline**. Add the portrait, outfit, accessory and companion in order. In How to use each photo, update the descriptions to match your four pictures. Keep the picture numbers.
 2. This workflow has 4 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check the face and pose against the portrait. Find each requested addition.
 
@@ -18,7 +18,7 @@ Cover the written review. Find one feature from each reference in the edited por
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -31,7 +31,7 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 11 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
@@ -40,12 +40,12 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 | 3. Reference 2 · accessory | Supply a picture | — |
 | 4. Reference 3 · companion | Supply a picture | — |
 | 5. How to use each photo | Supply text | — |
-| 6. List identifying details | Read a picture | 1 |
-| 7. Combine the photos | Edit a picture | 1, 2, 3, 4, 5 |
-| 8. Instructions and details | Join text | 5, 6 |
-| 9. Describe the result | Read a picture | 7 |
-| 10. Plan and observed details | Join text | 8, 9 |
-| 11. Verify the details | Write a response | 10 |
+| 6. List identifying details | Read a picture | Main photo |
+| 7. Combine the photos | Edit a picture | Main photo<br>Reference 1 · outfit<br>Reference 2 · accessory<br>Reference 3 · companion<br>How to use each photo |
+| 8. Instructions and details | Join text | How to use each photo<br>List identifying details |
+| 9. Describe the result | Read a picture | Combine the photos |
+| 10. Plan and observed details | Join text | Instructions and details<br>Describe the result |
+| 11. Verify the details | Write a response | Plan and observed details |
 
 </details>
 

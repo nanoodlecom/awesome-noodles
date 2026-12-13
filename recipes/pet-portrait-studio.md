@@ -6,7 +6,7 @@ Turn a pet photo into a painting and compare the animal’s distinctive markings
 
 ## Try it in the editor
 
-1. Start with **Pet photo**. Choose a photo with clear markings. In Portrait brief, ask for a playful portrait in bright colors and keep the pose.
+1. Find **Pet photo** on the canvas or use the magnifier beside its name in **Outline**. Choose a photo with clear markings. In Portrait brief, ask for a playful portrait in bright colors and keep the pose.
 2. This workflow has 7 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check which ear, paw or side has each marking. Compare with the original photo.
 
@@ -18,7 +18,7 @@ Compare both eyes, the patches on each side and the tail. For each reported chan
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -28,21 +28,21 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 11 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Pet photo | Supply a picture | — |
 | 2. Portrait brief | Supply text | — |
-| 3. Describe the pet | Read a picture | 1 |
-| 4. Request and markings | Join text | 2, 3 |
-| 5. Choose a painting style | Write a response | 4 |
-| 6. Write the edit | Write a response | 5 |
-| 7. Paint the portrait | Edit a picture | 1, 6 |
-| 8. Rate the portrait | Choose a label | 3, 7 |
-| 9. Describe the painting | Read a picture | 7 |
-| 10. Before and after | Join text | 3, 9 |
-| 11. Compare the markings | Write a response | 10 |
+| 3. Describe the pet | Read a picture | Pet photo |
+| 4. Request and markings | Join text | Portrait brief<br>Describe the pet |
+| 5. Choose a painting style | Write a response | Request and markings |
+| 6. Write the edit | Write a response | Choose a painting style |
+| 7. Paint the portrait | Edit a picture | Pet photo<br>Write the edit |
+| 8. Rate the portrait | Choose a label | Describe the pet<br>Paint the portrait |
+| 9. Describe the painting | Read a picture | Paint the portrait |
+| 10. Before and after | Join text | Describe the pet<br>Describe the painting |
+| 11. Compare the markings | Write a response | Before and after |
 
 </details>
 

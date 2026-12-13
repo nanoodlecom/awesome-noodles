@@ -6,7 +6,7 @@ Turn an object photo into a cloud of colored points you can orbit.
 
 ## Try it in the editor
 
-1. Start with **Object photo**. Use one sharply focused object. Leave a margin around its outline.
+1. Find **Object photo** on the canvas or use the magnifier beside its name in **Outline**. Use one sharply focused object. Leave a margin around its outline.
 2. This workflow has 3 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Rotate the point preview. Check the back for gaps. This representation has no polygon surfaces.
 
@@ -25,14 +25,14 @@ Start at the camera angle of the photo. Orbit past the tip of a wing and watch w
 <details>
 <summary>How the 4 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Object photo | Supply a picture | — |
-| 2. Describe the object | Read a picture | 1 |
-| 3. Build the splat | Build a 3D model | 1 |
-| 4. Explain how to view the splat | Write a response | 2 |
+| 2. Describe the object | Read a picture | Object photo |
+| 3. Build the splat | Build a 3D model | Object photo |
+| 4. Explain how to view the splat | Write a response | Describe the object |
 
 </details>
 

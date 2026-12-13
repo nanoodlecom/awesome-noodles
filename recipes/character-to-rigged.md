@@ -6,7 +6,7 @@ Turn a character brief into a picture and a 3D model with a skeleton.
 
 ## Try it in the editor
 
-1. Start with **Character brief**. Describe an original two-legged figure. Keep its arms and legs apart so you can inspect the joints.
+1. Find **Character brief** on the canvas or use the magnifier beside its name in **Outline**. Describe an original two-legged figure. Keep its arms and legs apart so you can inspect the joints.
 2. This workflow has 4 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check the joints and skin weights in a 3D viewer. Watch how the limbs bend.
 
@@ -18,7 +18,7 @@ Open the rigged file and bend one elbow. Watch the wrist and sleeve. The forearm
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -28,17 +28,17 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 7 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Character brief | Supply text | — |
 | 2. Rig-ready reference rules | Supply text | — |
-| 3. Design the character | Write a response | 1 |
-| 4. Pose and appearance | Join text | 3, 2 |
-| 5. Draw the character | Make a picture | 4 |
-| 6. Build a 3D model | Build a 3D model | 5 |
-| 7. Add a skeleton | Rig a character | 6 |
+| 3. Design the character | Write a response | Character brief |
+| 4. Pose and appearance | Join text | Design the character<br>Rig-ready reference rules |
+| 5. Draw the character | Make a picture | Pose and appearance |
+| 6. Build a 3D model | Build a 3D model | Draw the character |
+| 7. Add a skeleton | Rig a character | Build a 3D model |
 
 </details>
 

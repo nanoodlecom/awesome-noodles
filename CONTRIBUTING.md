@@ -61,8 +61,9 @@ npm run recipes
 npm test
 ```
 
-Check **How the steps connect** against the numbered menu in the editor.
-Use **Connections** to follow each branch. In a Join, input a comes before b.
+Compare **How the steps connect** with the names in **Outline**.
+Expand a name and follow **Receives from** to check each source.
+The numbers tie the recipe tables together. In a Join, input a comes before b.
 The preview shows the beginning of each text input on one line. The graph
 keeps the full text.
 

@@ -6,7 +6,7 @@ Translate a photographed menu, pick a dish for a brief and picture the plate.
 
 ## Try it in the editor
 
-1. Start with **Menu photo**. Use a sharp, evenly lit menu photo. In Dining brief, describe a price range and a flavor you like.
+1. Find **Menu photo** on the canvas or use the magnifier beside its name in **Outline**. Use a sharp, evenly lit menu photo. In Dining brief, describe a price range and a flavor you like.
 2. This workflow has 7 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check the dish number and price on the menu. Confirm ingredients with the restaurant.
 
@@ -18,7 +18,7 @@ Underline what the menu actually promises. Use a different color for details add
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -28,21 +28,21 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 11 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Menu photo | Supply a picture | — |
 | 2. Dining brief | Supply text | — |
-| 3. Read the menu | Read a picture | 1 |
-| 4. Menu and preferences | Join text | 2, 3 |
-| 5. Pick a dish | Write a response | 4 |
-| 6. Describe the plate | Write a response | 5 |
-| 7. Picture the dish | Make a picture | 6 |
-| 8. Rate the match | Choose a label | 5, 7 |
-| 9. Describe the picture | Read a picture | 7 |
-| 10. Order and picture | Join text | 5, 9 |
-| 11. Compare the dish | Write a response | 10 |
+| 3. Read the menu | Read a picture | Menu photo |
+| 4. Menu and preferences | Join text | Dining brief<br>Read the menu |
+| 5. Pick a dish | Write a response | Menu and preferences |
+| 6. Describe the plate | Write a response | Pick a dish |
+| 7. Picture the dish | Make a picture | Describe the plate |
+| 8. Rate the match | Choose a label | Pick a dish<br>Picture the dish |
+| 9. Describe the picture | Read a picture | Picture the dish |
+| 10. Order and picture | Join text | Pick a dish<br>Describe the picture |
+| 11. Compare the dish | Write a response | Order and picture |
 
 </details>
 

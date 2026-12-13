@@ -8,7 +8,7 @@ Draw a molecular illustration and compare its atoms and bonds with the supplied 
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Model setting**. Change the studio backdrop. Keep the color key fixed and leave gaps between the spheres so you can count the connections.
+1. Find **Model setting** on the canvas or use the magnifier beside its name in **Outline**. Change the studio backdrop. Keep the color key fixed and leave gaps between the spheres so you can count the connections.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Count each color and trace the visible connections. Look for missing or extra bonds.
 
@@ -20,7 +20,7 @@ Compare the colors with the key twice, once for each picture. Then trace the rod
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -29,25 +29,25 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 15 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Model setting | Supply text | — |
-| 2. Choose a reference model | Write a response | 1 |
-| 3. Setting and plan | Join text | 1, 2 |
-| 4. Write the image prompt | Write a response | 3 |
-| 5. Draw the model | Make a picture | 4 |
-| 6. Count shapes and links | Read a picture | 5 |
-| 7. Plan and observations | Join text | 2, 6 |
-| 8. Compare with the plan | Write a response | 7 |
-| 9. Findings and review | Join text | 7, 8 |
-| 10. Rate the first attempt | Choose a label | 9, 5 |
-| 11. Suggest corrections | Write a response | 9 |
-| 12. Revise the image | Edit a picture | 11, 5 |
-| 13. Read the revision | Read a picture | 12 |
-| 14. Plan and new reading | Join text | 2, 13 |
-| 15. Check the revision | Write a response | 14 |
+| 2. Choose a reference model | Write a response | Model setting |
+| 3. Setting and plan | Join text | Model setting<br>Choose a reference model |
+| 4. Write the image prompt | Write a response | Setting and plan |
+| 5. Draw the model | Make a picture | Write the image prompt |
+| 6. Count shapes and links | Read a picture | Draw the model |
+| 7. Plan and observations | Join text | Choose a reference model<br>Count shapes and links |
+| 8. Compare with the plan | Write a response | Plan and observations |
+| 9. Findings and review | Join text | Plan and observations<br>Compare with the plan |
+| 10. Rate the first attempt | Choose a label | Findings and review<br>Draw the model |
+| 11. Suggest corrections | Write a response | Findings and review |
+| 12. Revise the image | Edit a picture | Suggest corrections<br>Draw the model |
+| 13. Read the revision | Read a picture | Revise the image |
+| 14. Plan and new reading | Join text | Choose a reference model<br>Read the revision |
+| 15. Check the revision | Write a response | Plan and new reading |
 
 </details>
 

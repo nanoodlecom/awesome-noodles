@@ -6,7 +6,7 @@ Make two frames, review their continuity and revise the second frame.
 
 ## Try it in the editor
 
-1. Start with **First scene**. Give the robot a blue satchel. Use the same color in Next beat and Continuity rules. Keep the seedling and glass capsule in the story.
+1. Find **First scene** on the canvas or use the magnifier beside its name in **Outline**. Give the robot a blue satchel. Use the same color in Next beat and Continuity rules. Keep the seedling and glass capsule in the story.
 2. This workflow has 5 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the draft and revision. Count recurring objects and check their positions.
 
@@ -18,7 +18,7 @@ Count the plants in all three frames. Then check the hatch, the robot’s pose a
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -29,24 +29,24 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 14 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. First scene | Supply text | — |
 | 2. Next beat | Supply text | — |
 | 3. Continuity rules | Supply text | — |
-| 4. Draw the opening scene | Make a picture | 1 |
-| 5. Opening brief + next beat | Join text | 1, 2 |
-| 6. Frame 1 | Resize a picture | 4 |
-| 7. Next beat + continuity rules | Join text | 5, 3 |
-| 8. Draw the next scene | Edit a picture | 7, 4 |
-| 9. Draft continuity check | Write a response | 7, 4, 8 |
-| 10. Draft frame 2 | Resize a picture | 8 |
-| 11. Story + observed repair notes | Join text | 7, 9 |
-| 12. Repair the second scene | Edit a picture | 11, 8, 4 |
-| 13. Frame 2 | Resize a picture | 12 |
-| 14. Continuity notes | Write a response | 7, 4, 12 |
+| 4. Draw the opening scene | Make a picture | First scene |
+| 5. Opening brief + next beat | Join text | First scene<br>Next beat |
+| 6. Frame 1 | Resize a picture | Draw the opening scene |
+| 7. Next beat + continuity rules | Join text | Opening brief + next beat<br>Continuity rules |
+| 8. Draw the next scene | Edit a picture | Next beat + continuity rules<br>Draw the opening scene |
+| 9. Draft continuity check | Write a response | Next beat + continuity rules<br>Draw the opening scene<br>Draw the next scene |
+| 10. Draft frame 2 | Resize a picture | Draw the next scene |
+| 11. Story + observed repair notes | Join text | Next beat + continuity rules<br>Draft continuity check |
+| 12. Repair the second scene | Edit a picture | Story + observed repair notes<br>Draw the next scene<br>Draw the opening scene |
+| 13. Frame 2 | Resize a picture | Repair the second scene |
+| 14. Continuity notes | Write a response | Next beat + continuity rules<br>Draw the opening scene<br>Repair the second scene |
 
 </details>
 

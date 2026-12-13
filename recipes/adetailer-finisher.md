@@ -6,7 +6,7 @@ Inspect a portrait, make two rounds of edits and enlarge the chosen version.
 
 ## Try it in the editor
 
-1. Start with **Portrait**. Choose a portrait with the hands in view. In Watch for, name one detail to protect and one to inspect.
+1. Find **Portrait** on the canvas or use the magnifier beside its name in **Outline**. Choose a portrait with the hands in view. In Watch for, name one detail to protect and one to inspect.
 2. This workflow has 8 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare eyes and fingers with the original. Check that the face still looks like the same person.
 
@@ -26,22 +26,22 @@ Choose one small feature that was already clear, such as a freckle. Compare all 
 <details>
 <summary>How the 12 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Portrait | Supply a picture | — |
 | 2. Watch for | Supply text | — |
-| 3. Find face and hand issues | Read a picture | 1 |
-| 4. Focus and findings | Join text | 2, 3 |
-| 5. Plan the first edit | Write a response | 4 |
-| 6. Retouch the portrait | Edit a picture | 1, 5 |
-| 7. Inspect the first edit | Read a picture | 6 |
-| 8. Remaining issues | Join text | 2, 7 |
-| 9. Plan a second edit | Write a response | 8 |
-| 10. Retouch again | Edit a picture | 6, 1, 9 |
-| 11. Choose a version | Choose a picture | 3, 1, 6, 10 |
-| 12. Enlarge the selection | Edit a picture | 11 |
+| 3. Find face and hand issues | Read a picture | Portrait |
+| 4. Focus and findings | Join text | Watch for<br>Find face and hand issues |
+| 5. Plan the first edit | Write a response | Focus and findings |
+| 6. Retouch the portrait | Edit a picture | Portrait<br>Plan the first edit |
+| 7. Inspect the first edit | Read a picture | Retouch the portrait |
+| 8. Remaining issues | Join text | Watch for<br>Inspect the first edit |
+| 9. Plan a second edit | Write a response | Remaining issues |
+| 10. Retouch again | Edit a picture | Retouch the portrait<br>Portrait<br>Plan a second edit |
+| 11. Choose a version | Choose a picture | Find face and hand issues<br>Portrait<br>Retouch the portrait<br>Retouch again |
+| 12. Enlarge the selection | Edit a picture | Choose a version |
 
 </details>
 

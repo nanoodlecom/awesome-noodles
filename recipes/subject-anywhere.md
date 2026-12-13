@@ -6,7 +6,7 @@ Cut out a product and put it into a scene you describe.
 
 ## Try it in the editor
 
-1. Start with **Product photo**. Choose a product photo. In New scene, describe a different location and the direction of the light.
+1. Find **Product photo** on the canvas or use the magnifier beside its name in **Outline**. Choose a product photo. In New scene, describe a different location and the direction of the light.
 2. This workflow has 5 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the smallest label text, shadows and reflections with the original.
 
@@ -18,7 +18,7 @@ Zoom to the same size in both images. Compare the smallest lettering one line at
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -29,20 +29,20 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 10 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Product photo | Supply a picture | — |
 | 2. New scene | Supply text | — |
 | 3. Placement brief | Supply text | — |
-| 4. List product details | Read a picture | 1 |
-| 5. Remove the background | Edit a picture | 1 |
-| 6. Brief + scene | Join text | 3, 2 |
-| 7. Place the product | Edit a picture | 6, 5 |
-| 8. Read the product in context | Read a picture | 7 |
-| 9. Before and after | Join text | 4, 8 |
-| 10. Check the product details | Write a response | 9 |
+| 4. List product details | Read a picture | Product photo |
+| 5. Remove the background | Edit a picture | Product photo |
+| 6. Brief + scene | Join text | Placement brief<br>New scene |
+| 7. Place the product | Edit a picture | Brief + scene<br>Remove the background |
+| 8. Read the product in context | Read a picture | Place the product |
+| 9. Before and after | Join text | List product details<br>Read the product in context |
+| 10. Check the product details | Write a response | Before and after |
 
 </details>
 

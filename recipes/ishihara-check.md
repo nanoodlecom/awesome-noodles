@@ -8,7 +8,7 @@ Design a dotted plate and test how much the number depends on color.
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **First review instructions**. Add “Check whether outlines, dot size or shading give the digits away.” Make the same change in Second review instructions.
+1. Find **First review instructions** on the canvas or use the magnifier beside its name in **Outline**. Add “Check whether outlines, dot size or shading give the digits away.” Make the same change in Second review instructions.
 2. This workflow has 14 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the color and grayscale versions. This is an illustration exercise only.
 
@@ -20,7 +20,7 @@ Look at the gray image first. Can you trace any outline before seeing the colors
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -34,7 +34,7 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 26 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
@@ -44,26 +44,26 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 | 4. Greyscale instruction | Supply text | — |
 | 5. Grayscale review prompt | Supply text | — |
 | 6. Grayscale follow-up prompt | Supply text | — |
-| 7. Choose a hidden number | Write a response | 3 |
-| 8. Setting and plan | Join text | 3, 7 |
-| 9. Write the image prompt | Write a response | 8 |
-| 10. Draw the dots | Make a picture | 9 |
-| 11. Read in color | Write a response | 10, 1 |
-| 12. Remove the colors | Edit a picture | 10, 4 |
-| 13. Plan and observations | Join text | 7, 11 |
-| 14. Read in grayscale | Write a response | 12, 5 |
-| 15. Add grayscale reading | Join text | 13, 14 |
-| 16. Compare with the plan | Write a response | 15 |
-| 17. Findings and review | Join text | 15, 16 |
-| 18. Rate the first attempt | Choose a label | 17, 10 |
-| 19. Suggest corrections | Write a response | 17 |
-| 20. Revise the image | Edit a picture | 19, 10 |
-| 21. Read the color revision | Write a response | 20, 2 |
-| 22. Make revision grayscale | Edit a picture | 20, 4 |
-| 23. Plan and new reading | Join text | 7, 21 |
-| 24. Read the gray revision | Write a response | 22, 6 |
-| 25. Add new grayscale reading | Join text | 23, 24 |
-| 26. Check the revision | Write a response | 25 |
+| 7. Choose a hidden number | Write a response | Plate setting |
+| 8. Setting and plan | Join text | Plate setting<br>Choose a hidden number |
+| 9. Write the image prompt | Write a response | Setting and plan |
+| 10. Draw the dots | Make a picture | Write the image prompt |
+| 11. Read in color | Write a response | Draw the dots<br>First review instructions |
+| 12. Remove the colors | Edit a picture | Draw the dots<br>Greyscale instruction |
+| 13. Plan and observations | Join text | Choose a hidden number<br>Read in color |
+| 14. Read in grayscale | Write a response | Remove the colors<br>Grayscale review prompt |
+| 15. Add grayscale reading | Join text | Plan and observations<br>Read in grayscale |
+| 16. Compare with the plan | Write a response | Add grayscale reading |
+| 17. Findings and review | Join text | Add grayscale reading<br>Compare with the plan |
+| 18. Rate the first attempt | Choose a label | Findings and review<br>Draw the dots |
+| 19. Suggest corrections | Write a response | Findings and review |
+| 20. Revise the image | Edit a picture | Suggest corrections<br>Draw the dots |
+| 21. Read the color revision | Write a response | Revise the image<br>Second review instructions |
+| 22. Make revision grayscale | Edit a picture | Revise the image<br>Greyscale instruction |
+| 23. Plan and new reading | Join text | Choose a hidden number<br>Read the color revision |
+| 24. Read the gray revision | Write a response | Make revision grayscale<br>Grayscale follow-up prompt |
+| 25. Add new grayscale reading | Join text | Plan and new reading<br>Read the gray revision |
+| 26. Check the revision | Write a response | Add new grayscale reading |
 
 </details>
 

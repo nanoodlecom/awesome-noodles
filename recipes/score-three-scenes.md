@@ -12,7 +12,7 @@ Join three clips and play one piece of music over the whole sequence.
 
 **With the sample** The cable car repeats its trip in summer, winter and autumn. The music should play across both cuts for about 15 seconds. [Watch the three trips](https://nanoodle.com/guide/local-edits#score-three-scenes).
 
-**With your own files** Start with **Opening scene**. Add three clips in order, then a music file. Turn off “trim duplicate seam frame” for separate takes.
+**With your own files** Find **Opening scene** on the canvas or use the magnifier beside its name in **Outline**. Add three clips in order, then a music file. Turn off “trim duplicate seam frame” for separate takes.
 
 ## Inputs
 
@@ -28,7 +28,7 @@ Use your own files or save the examples in the table. They come from the [origin
 <details>
 <summary>How the 6 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
@@ -36,8 +36,8 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 | 2. Middle scene | Supply a video | — |
 | 3. Last scene | Supply a video | — |
 | 4. Music | Supply audio | — |
-| 5. Three scenes | Join clips | 1, 2, 3 |
-| 6. Scored video | Add a soundtrack | 5, 4 |
+| 5. Three scenes | Join clips | Opening scene<br>Middle scene<br>Last scene |
+| 6. Scored video | Add a soundtrack | Three scenes<br>Music |
 
 </details>
 

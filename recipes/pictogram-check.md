@@ -8,7 +8,7 @@ Design five signs for a venue and see what a reader thinks each one means.
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Venue**. Try a ferry terminal with one blank wall. Leave room for five signs side by side.
+1. Find **Venue** on the canvas or use the magnifier beside its name in **Outline**. Try a ferry terminal with one blank wall. Leave room for five signs side by side.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Hide the brief and try to name the action from the icon alone.
 
@@ -20,7 +20,7 @@ Describe each sign without looking at the plan. Cover a smaller detail and see w
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -29,25 +29,25 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 15 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Venue | Supply text | — |
-| 2. Choose a set of signs | Write a response | 1 |
-| 3. Setting and plan | Join text | 1, 2 |
-| 4. Write the image prompt | Write a response | 3 |
-| 5. Draw the wall of signs | Make a picture | 4 |
-| 6. Interpret the signs | Read a picture | 5 |
-| 7. Plan and observations | Join text | 2, 6 |
-| 8. Compare with the plan | Write a response | 7 |
-| 9. Findings and review | Join text | 7, 8 |
-| 10. Rate the first attempt | Choose a label | 9, 5 |
-| 11. Suggest corrections | Write a response | 9 |
-| 12. Revise the image | Edit a picture | 11, 5 |
-| 13. Read the revision | Read a picture | 12 |
-| 14. Plan and new reading | Join text | 2, 13 |
-| 15. Check the revision | Write a response | 14 |
+| 2. Choose a set of signs | Write a response | Venue |
+| 3. Setting and plan | Join text | Venue<br>Choose a set of signs |
+| 4. Write the image prompt | Write a response | Setting and plan |
+| 5. Draw the wall of signs | Make a picture | Write the image prompt |
+| 6. Interpret the signs | Read a picture | Draw the wall of signs |
+| 7. Plan and observations | Join text | Choose a set of signs<br>Interpret the signs |
+| 8. Compare with the plan | Write a response | Plan and observations |
+| 9. Findings and review | Join text | Plan and observations<br>Compare with the plan |
+| 10. Rate the first attempt | Choose a label | Findings and review<br>Draw the wall of signs |
+| 11. Suggest corrections | Write a response | Findings and review |
+| 12. Revise the image | Edit a picture | Suggest corrections<br>Draw the wall of signs |
+| 13. Read the revision | Read a picture | Revise the image |
+| 14. Plan and new reading | Join text | Choose a set of signs<br>Read the revision |
+| 15. Check the revision | Write a response | Plan and new reading |
 
 </details>
 

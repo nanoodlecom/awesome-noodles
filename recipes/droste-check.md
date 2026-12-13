@@ -8,7 +8,7 @@ Hang a painting in a plain room. Check that its five objects stay inside the fra
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Setting**. Change the wall color. Keep the frame large, facing you, with a clear view of the wall and floor around it.
+1. Find **Setting** on the canvas or use the magnifier beside its name in **Outline**. Change the wall color. Keep the frame large, facing you, with a clear view of the wall and floor around it.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Read the plan, then list the five objects from left to right. Look outside the frame too. Did any of the objects appear in the room?
 
@@ -20,7 +20,7 @@ Cover the room with paper, leaving the painting visible. Write down the five obj
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -29,25 +29,25 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 15 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Setting | Supply text | — |
-| 2. Plan the framed picture | Write a response | 1 |
-| 3. Setting and plan | Join text | 1, 2 |
-| 4. Write the image prompt | Write a response | 3 |
-| 5. Draw the room and painting | Make a picture | 4 |
-| 6. List objects inside and outside | Read a picture | 5 |
-| 7. Plan and observations | Join text | 2, 6 |
-| 8. Compare with the plan | Write a response | 7 |
-| 9. Findings and review | Join text | 7, 8 |
-| 10. Rate the first attempt | Choose a label | 9, 5 |
-| 11. Suggest corrections | Write a response | 9 |
-| 12. Revise the image | Edit a picture | 11, 5 |
-| 13. Read the revision | Read a picture | 12 |
-| 14. Plan and new reading | Join text | 2, 13 |
-| 15. Check the revision | Write a response | 14 |
+| 2. Plan the framed picture | Write a response | Setting |
+| 3. Setting and plan | Join text | Setting<br>Plan the framed picture |
+| 4. Write the image prompt | Write a response | Setting and plan |
+| 5. Draw the room and painting | Make a picture | Write the image prompt |
+| 6. List objects inside and outside | Read a picture | Draw the room and painting |
+| 7. Plan and observations | Join text | Plan the framed picture<br>List objects inside and outside |
+| 8. Compare with the plan | Write a response | Plan and observations |
+| 9. Findings and review | Join text | Plan and observations<br>Compare with the plan |
+| 10. Rate the first attempt | Choose a label | Findings and review<br>Draw the room and painting |
+| 11. Suggest corrections | Write a response | Findings and review |
+| 12. Revise the image | Edit a picture | Suggest corrections<br>Draw the room and painting |
+| 13. Read the revision | Read a picture | Revise the image |
+| 14. Plan and new reading | Join text | Plan the framed picture<br>Read the revision |
+| 15. Check the revision | Write a response | Plan and new reading |
 
 </details>
 

@@ -6,7 +6,7 @@ Create a still, describe one movement and check which details moved in the clip.
 
 ## Try it in the editor
 
-1. Start with **Scene brief**. Move the watering can over the middle pot. In Motion brief, direct the stream into that same pot. Keep the cat and camera still.
+1. Find **Scene brief** on the canvas or use the magnifier beside its name in **Outline**. Move the watering can over the middle pot. In Motion brief, direct the stream into that same pot. Keep the cat and camera still.
 2. This workflow has 7 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the first and last frames. Watch the camera and the objects meant to stay still.
 
@@ -18,7 +18,7 @@ Number the three pots from left to right before playing the clip. Pause where th
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -29,23 +29,23 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 13 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Scene brief | Supply text | — |
 | 2. Motion brief | Supply text | — |
 | 3. Movement instructions | Supply text | — |
-| 4. Draw the starting scene | Make a picture | 1 |
-| 5. Describe the still | Read a picture | 4 |
-| 6. Scene and movement | Join text | 5, 2 |
-| 7. Write the motion prompt | Write a response | 6 |
-| 8. Animate the scene | Animate a picture | 7, 4 |
-| 9. Sample five frames | Take stills | 8 |
-| 10. Describe the movement | Write a response | 3, 9 |
-| 11. Rate the match | Choose a label | 6, 9 |
-| 12. Plan and observed action | Join text | 6, 10 |
-| 13. Compare the movement | Write a response | 12 |
+| 4. Draw the starting scene | Make a picture | Scene brief |
+| 5. Describe the still | Read a picture | Draw the starting scene |
+| 6. Scene and movement | Join text | Describe the still<br>Motion brief |
+| 7. Write the motion prompt | Write a response | Scene and movement |
+| 8. Animate the scene | Animate a picture | Write the motion prompt<br>Draw the starting scene |
+| 9. Sample five frames | Take stills | Animate the scene |
+| 10. Describe the movement | Write a response | Movement instructions<br>Sample five frames |
+| 11. Rate the match | Choose a label | Scene and movement<br>Sample five frames |
+| 12. Plan and observed action | Join text | Scene and movement<br>Describe the movement |
+| 13. Compare the movement | Write a response | Plan and observed action |
 
 </details>
 

@@ -6,7 +6,7 @@ Paint a lakeshore and compare the landmarks with their reflections.
 
 ## Try it in the editor
 
-1. Start with **Shore brief**. Change one landmark along the shore. Leave all five in a row with enough still water below to see each reflection.
+1. Find **Shore brief** on the canvas or use the magnifier beside its name in **Outline**. Change one landmark along the shore. Leave all five in a row with enough still water below to see each reflection.
 2. This workflow has 6 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Trace one object at a time across the waterline. Look for missing and extra reflections.
 
@@ -18,7 +18,7 @@ Compare the real object with the brief before checking its reflection. Which det
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -27,19 +27,19 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 9 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Shore brief | Supply text | — |
-| 2. Describe the lakeshore | Write a response | 1 |
-| 3. Paint the lake | Make a picture | 2 |
-| 4. Read above the water | Read a picture | 3 |
-| 5. Read the reflection | Read a picture | 3 |
-| 6. Both readings | Join text | 4, 5 |
-| 7. Compare landmarks | Write a response | 6 |
-| 8. Findings and review | Join text | 6, 7 |
-| 9. Rate the reflection | Choose a label | 8, 3 |
+| 2. Describe the lakeshore | Write a response | Shore brief |
+| 3. Paint the lake | Make a picture | Describe the lakeshore |
+| 4. Read above the water | Read a picture | Paint the lake |
+| 5. Read the reflection | Read a picture | Paint the lake |
+| 6. Both readings | Join text | Read above the water<br>Read the reflection |
+| 7. Compare landmarks | Write a response | Both readings |
+| 8. Findings and review | Join text | Both readings<br>Compare landmarks |
+| 9. Rate the reflection | Choose a label | Findings and review<br>Paint the lake |
 
 </details>
 

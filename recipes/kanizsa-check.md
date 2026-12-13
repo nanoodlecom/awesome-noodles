@@ -8,7 +8,7 @@ Arrange cutout disks so an unwritten shape appears between them.
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **First impression prompt**. Add “Go with your first impression before looking at individual disks.” Make the same change in Revised image prompt.
+1. Find **First impression prompt** on the canvas or use the magnifier beside its name in **Outline**. Add “Go with your first impression before looking at individual disks.” Make the same change in Revised image prompt.
 2. This workflow has 12 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Trace the implied edges. Check that the picture did not add a literal outline.
 
@@ -20,7 +20,7 @@ Glance once and write down your first impression. For the square example, put a 
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 23 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
@@ -42,24 +42,24 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 | 3. Backdrop setting | Supply text | — |
 | 4. Shape reading prompt | Supply text | — |
 | 5. Revised shape prompt | Supply text | — |
-| 6. Plan the missing shape | Write a response | 3 |
-| 7. Setting and plan | Join text | 3, 6 |
-| 8. Write the image prompt | Write a response | 7 |
-| 9. Draw the cutout disks | Make a picture | 8 |
-| 10. Describe the illusion | Write a response | 9, 1 |
-| 11. Inspect the cutouts | Write a response | 9, 4 |
-| 12. Plan and illusion | Join text | 6, 10 |
-| 13. Add the second reading | Join text | 12, 11 |
-| 14. Compare with the plan | Write a response | 13 |
-| 15. Findings and review | Join text | 13, 14 |
-| 16. Rate the first attempt | Choose a label | 15, 9 |
-| 17. Suggest corrections | Write a response | 15 |
-| 18. Revise the image | Edit a picture | 17, 9 |
-| 19. Recheck the illusion | Write a response | 18, 2 |
-| 20. Inspect revised cutouts | Write a response | 18, 5 |
-| 21. Plan and new illusion | Join text | 6, 19 |
-| 22. Add new second reading | Join text | 21, 20 |
-| 23. Check the revision | Write a response | 22 |
+| 6. Plan the missing shape | Write a response | Backdrop setting |
+| 7. Setting and plan | Join text | Backdrop setting<br>Plan the missing shape |
+| 8. Write the image prompt | Write a response | Setting and plan |
+| 9. Draw the cutout disks | Make a picture | Write the image prompt |
+| 10. Describe the illusion | Write a response | Draw the cutout disks<br>First impression prompt |
+| 11. Inspect the cutouts | Write a response | Draw the cutout disks<br>Shape reading prompt |
+| 12. Plan and illusion | Join text | Plan the missing shape<br>Describe the illusion |
+| 13. Add the second reading | Join text | Plan and illusion<br>Inspect the cutouts |
+| 14. Compare with the plan | Write a response | Add the second reading |
+| 15. Findings and review | Join text | Add the second reading<br>Compare with the plan |
+| 16. Rate the first attempt | Choose a label | Findings and review<br>Draw the cutout disks |
+| 17. Suggest corrections | Write a response | Findings and review |
+| 18. Revise the image | Edit a picture | Suggest corrections<br>Draw the cutout disks |
+| 19. Recheck the illusion | Write a response | Revise the image<br>Revised image prompt |
+| 20. Inspect revised cutouts | Write a response | Revise the image<br>Revised shape prompt |
+| 21. Plan and new illusion | Join text | Plan the missing shape<br>Recheck the illusion |
+| 22. Add new second reading | Join text | Plan and new illusion<br>Inspect revised cutouts |
+| 23. Check the revision | Write a response | Add new second reading |
 
 </details>
 

@@ -8,7 +8,7 @@ Paint a word so wide it becomes readable only after squeezing the image.
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **First reading instructions**. Add “Look at the shape in the corner separately from the letters.” Make the same change in Second reading instructions.
+1. Find **First reading instructions** on the canvas or use the magnifier beside its name in **Outline**. Add “Look at the shape in the corner separately from the letters.” Make the same change in Second reading instructions.
 2. This workflow has 12 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the wide and compressed views. Try reading the letters before seeing the answer.
 
@@ -20,7 +20,7 @@ Cover the word and compare the disc in the two views. Then uncover the word. Doe
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 25 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
@@ -42,26 +42,26 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 | 3. Panel setting | Supply text | — |
 | 4. Full view instructions | Supply text | — |
 | 5. Revised full view instructions | Supply text | — |
-| 6. Choose the hidden word | Write a response | 3 |
-| 7. Setting and plan | Join text | 3, 6 |
-| 8. Write the image prompt | Write a response | 7 |
-| 9. Paint the wide panel | Make a picture | 8 |
-| 10. Narrow the panel | Resize a picture | 9 |
-| 11. Read the wide panel | Write a response | 9, 4 |
-| 12. Read the narrow panel | Write a response | 10, 1 |
-| 13. Plan and observations | Join text | 6, 12 |
-| 14. Add the wide reading | Join text | 13, 11 |
-| 15. Compare with the plan | Write a response | 14 |
-| 16. Findings and review | Join text | 14, 15 |
-| 17. Rate the first attempt | Choose a label | 16, 10 |
-| 18. Suggest corrections | Write a response | 16 |
-| 19. Revise the image | Edit a picture | 18, 9 |
-| 20. Narrow the revision | Resize a picture | 19 |
-| 21. Read the wide revision | Write a response | 19, 5 |
-| 22. Read the narrow revision | Write a response | 20, 2 |
-| 23. Plan and new reading | Join text | 6, 22 |
-| 24. Add new wide reading | Join text | 23, 21 |
-| 25. Check the revision | Write a response | 24 |
+| 6. Choose the hidden word | Write a response | Panel setting |
+| 7. Setting and plan | Join text | Panel setting<br>Choose the hidden word |
+| 8. Write the image prompt | Write a response | Setting and plan |
+| 9. Paint the wide panel | Make a picture | Write the image prompt |
+| 10. Narrow the panel | Resize a picture | Paint the wide panel |
+| 11. Read the wide panel | Write a response | Paint the wide panel<br>Full view instructions |
+| 12. Read the narrow panel | Write a response | Narrow the panel<br>First reading instructions |
+| 13. Plan and observations | Join text | Choose the hidden word<br>Read the narrow panel |
+| 14. Add the wide reading | Join text | Plan and observations<br>Read the wide panel |
+| 15. Compare with the plan | Write a response | Add the wide reading |
+| 16. Findings and review | Join text | Add the wide reading<br>Compare with the plan |
+| 17. Rate the first attempt | Choose a label | Findings and review<br>Narrow the panel |
+| 18. Suggest corrections | Write a response | Findings and review |
+| 19. Revise the image | Edit a picture | Suggest corrections<br>Paint the wide panel |
+| 20. Narrow the revision | Resize a picture | Revise the image |
+| 21. Read the wide revision | Write a response | Revise the image<br>Revised full view instructions |
+| 22. Read the narrow revision | Write a response | Narrow the revision<br>Second reading instructions |
+| 23. Plan and new reading | Join text | Choose the hidden word<br>Read the narrow revision |
+| 24. Add new wide reading | Join text | Plan and new reading<br>Read the wide revision |
+| 25. Check the revision | Write a response | Add new wide reading |
 
 </details>
 

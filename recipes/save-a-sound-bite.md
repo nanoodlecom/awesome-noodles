@@ -12,7 +12,7 @@ Extract a video’s audio, then save a three-second section as a WAV file.
 
 **With the sample** The cut stops mid-sentence. In the last step, set start to 1.6 and length to 4.4 seconds to hear the full line about the train. [Listen to both cuts](https://nanoodle.com/guide/local-edits#save-a-sound-bite).
 
-**With your own files** Start with **Video with sound**. Choose a clip with speech. The last step takes three seconds of audio starting one second in.
+**With your own files** Find **Video with sound** on the canvas or use the magnifier beside its name in **Outline**. Choose a clip with speech. The last step takes three seconds of audio starting one second in.
 
 ## Inputs
 
@@ -25,13 +25,13 @@ Use your own files or save the examples in the table. They come from the [origin
 <details>
 <summary>How the 3 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Video with sound | Supply a video | — |
-| 2. Full audio | Extract audio | 1 |
-| 3. Three-second clip | Trim audio | 2 |
+| 2. Full audio | Extract audio | Video with sound |
+| 3. Three-second clip | Trim audio | Full audio |
 
 </details>
 
