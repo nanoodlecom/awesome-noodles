@@ -103,6 +103,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Check a spoken announcement](say-it-back.md) | Announcement brief | Sample text |
 | [Clean speech in a noisy clip](clean-voice-rescue.md) | Filming brief | Sample text |
 | [Dub a clip into another language](dub-the-clip.md) | Your clip | Your clip |
+| [Foley a silent clip](foley-the-clip.md) | Your clip | Your clip |
 | [Change a song’s style](cover-version.md) | Song brief | Sample text |
 | [Draw a scene from its sound](hear-it-paint-it.md) | Sound script | Sample text |
 | [Turn a picture into music and back](paint-through-music.md) | Scene brief | Sample text |

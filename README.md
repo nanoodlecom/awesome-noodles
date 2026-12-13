@@ -1,6 +1,6 @@
 # Awesome Noodles
 
-Pick one of 160 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. Follow the wires to see where its result goes.
+Pick one of 161 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. Follow the wires to see where its result goes.
 
 - **First visit?** [Join two train shots](recipes/join-two-shots.md) or [animate a pixel fox](https://nanoodle.com/guide/examples/slice-3d) in your browser without a key. You can also [compare saved storyboard frames](evidence/README.md#storyboard-relay) or [try rewriting a short reply](recipes/humanize-comment.md).
 - **Explore a workflow.** Open a title to see the full canvas. In **Outline**, expand any name to trace its wires or choose **Read text** to copy a prompt. Use the magnifier beside a name to zoom to that box. “Sample text” means you can keep the supplied inputs.
@@ -75,6 +75,7 @@ Pick one of 160 editable [Nanoodle](https://nanoodle.com/) workflows. Each box d
 | [Check a spoken announcement](https://nanoodle.com/#library=say-it-back) | Write an announcement, read it aloud and transcribe the recording. | Sample text | [Recipe](recipes/say-it-back.md) · [JSON](graphs/say-it-back.noodle-graph.json) |
 | [Clean speech in a noisy clip](https://nanoodle.com/#library=clean-voice-rescue) | Make a noisy market scene and compare transcripts before and after isolating the voice. | Sample text | [Recipe](recipes/clean-voice-rescue.md) · [JSON](graphs/clean-voice-rescue.noodle-graph.json) |
 | [Dub a clip into another language](https://nanoodle.com/#library=dub-the-clip) | Upload a clip with speech. Re-voice it in another language, then check every fact survived the round trip. | Your clip | [Recipe](recipes/dub-the-clip.md) · [JSON](graphs/dub-the-clip.noodle-graph.json) |
+| [Foley a silent clip](https://nanoodle.com/#library=foley-the-clip) | Upload a silent clip. Card the sounds its picture calls for, generate the foley track, and check a blind listener hears every one. | Your clip | [Recipe](recipes/foley-the-clip.md) · [JSON](graphs/foley-the-clip.noodle-graph.json) |
 | [Change a song’s style](https://nanoodle.com/#library=cover-version) | Write and sing an original song, make a cover and compare the words in both recordings. | Sample text | [Recipe](recipes/cover-version.md) · [JSON](graphs/cover-version.noodle-graph.json) |
 | [Draw a scene from its sound](https://nanoodle.com/#library=hear-it-paint-it) | Make a soundscape, describe the events by ear and illustrate the description. | Sample text | [Recipe](recipes/hear-it-paint-it.md) · [JSON](graphs/hear-it-paint-it.noodle-graph.json) |
 | [Turn a picture into music and back](https://nanoodle.com/#library=paint-through-music) | Score a scene, listen to the result and paint a second scene from the music. | Sample text | [Recipe](recipes/paint-through-music.md) · [JSON](graphs/paint-through-music.noodle-graph.json) |
