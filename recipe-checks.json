@@ -768,5 +768,10 @@
     "source": "a clay gardener is the same gardener",
     "observation": "Both repaints kept every subject on the pixels, but the blind reader left the sunflowers off its subject list, so both audits returned SUBJECTS LOST.",
     "try": "Compare a restyled frame with the source frame. Are the sunflowers and all three pots in both? Then check whether the reader listed them as subjects."
+  },
+  "dub-the-clip": {
+    "source": "fewer words, longer audio",
+    "observation": "The German script fit its word budget, but the voice needed 7.37 seconds for a 6.04-second clip, so the dub's transcript stops before the stall number. The compressed repair script was spoken even more slowly.",
+    "try": "Read the fact card, then the back-translation. Which facts are missing? Is the last fact there? Then listen to the dubbed clip's final seconds - does the voice finish before the picture ends?"
   }
 }
