@@ -137,6 +137,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Fold a sheet twice and check the dots](fold-check.md) | First reading instructions | Sample text |
 | [Check a mosaic one tile at a time](rewrite-check.md) | First reading instructions | Sample text |
 | [Check each line in a binary search tree](bst-check.md) | Chart background | Sample text |
+| [Find the cheapest route and check it](dijkstra-check.md) | Map background | Sample text |
 
 ## Words, symbols and codes
 

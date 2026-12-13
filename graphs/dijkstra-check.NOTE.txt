@@ -1,0 +1,113 @@
+# recipe-note
+Can a map show every line and still send you the wrong way?
+
+Try COPPER LINE on paper
+
+Write the six stations in their places. Put A at the far left in
+the middle, B above and to its right, C below and to its right,
+D upper right, E lower right and F at the far right in the
+middle. Join the ten pairs below and write each digit beside
+its line.
+
+A-B 1, A-C 3, A-F 9, B-D 2, B-E 6, C-D 1, C-E 2, D-E 3,
+D-F 8, E-F 1.
+
+The hasty way is to always take the cheapest line out of the
+station you are standing on. From A that is B for 1. From B
+the cheapest unused line is D for 2, from D it is C for 1,
+from C it is E for 2 and from E it is F for 1. That route,
+A-B-D-C-E-F, totals 7 and visits every station on the map.
+
+The direct way is one line, A-F, and totals 9.
+
+The cheapest way is A-C-E-F. It starts by refusing the
+cheapest line on the map: 3 to C, 2 to E, 1 to F, total 6.
+No other route totals 6.
+
+        B           D
+
+     A                 F
+
+        C           E
+
+Count six stations and ten lines. Cover the crimson route from A to F.
+The stations and digits are still there, but nothing on the map
+says which route the painter chose, or whether it is the
+cheapest. That choice is the whole picture.
+
+Check the card you got
+
+Read “Choose a route card” to find your ten lines. Each row
+below gives the lines, then the three routes the card carries.
+Trace the crimson route with your finger on both pictures
+and add its digits yourself.
+
+COPPER LINE  A-B 1, A-C 3, A-F 9, B-D 2, B-E 6, C-D 1, C-E 2, D-E 3, D-F 8, E-F 1  CHEAPEST A-C-E-F 6  GREEDY A-B-D-C-E-F 7  FEWEST A-F 9
+HARBOR LINE  A-B 2, A-C 4, A-F 8, B-D 1, B-E 5, C-D 2, C-E 3, D-E 3, D-F 7, E-F 1  CHEAPEST A-B-D-E-F 7  GREEDY A-B-D-C-E-F 9  FEWEST A-F 8
+ORCHARD LINE  A-B 1, A-C 4, A-F 9, B-D 3, B-E 5, C-D 2, C-E 1, D-E 4, D-F 6, E-F 3  CHEAPEST A-C-E-F 8  GREEDY A-B-D-C-E-F 10  FEWEST A-F 9
+MIDNIGHT LINE  A-B 3, A-C 2, A-F 9, B-D 4, B-E 2, C-D 3, C-E 4, D-E 1, D-F 5, E-F 1  CHEAPEST A-B-E-F 6  GREEDY A-C-D-E-F 7  FEWEST A-F 9
+
+How to read the results
+
+EDGES counts a line only when both its stations and its digit
+match the card. That gives ten lines. TOTAL adds the card's
+digits along the reported crimson route.
+
+CHEAPEST ROUTE means the crimson route is the card's cheapest
+route. GREEDY ROUTE means the painter always took the cheapest
+line out of the station it was on. That route is a real route
+and it still pays more on all four cards. FEWEST HOPS is the
+single direct line from A to F, the most expensive route on
+every card. COSTLY DETOUR is any other complete route.
+BROKEN ROUTE means the crimson lines do not form one path
+from A to F. Check LINES WRONG for a missing line or a wrong
+digit. With UNREADABLE, inspect the picture before trusting
+any count.
+
+“Rate the first attempt” is a separate opinion. The written
+check goes to “Write repair instructions”. A full run requests
+an edit even if the check passes. A pass asks for an exact
+copy, which can still change the picture. A failure asks for
+a redraw. Check the revised picture yourself. There is no
+third attempt.
+
+What happened on 12 December 2026
+
+The contributor reported a COPPER LINE run. The drawing prompt
+gave the ten lines and the rule without any computed route.
+The painter solved the optimisation at the first attempt: the
+crimson route on both maps is A-C-E-F, the cheapest route,
+total 6, and the separate rating said “cheapest route”.
+
+The map under the route is wrong in the same way twice.
+Neither picture draws the line from D to E. Its digit, 3,
+sits instead on the long line from A to F, which carries both
+9 and 3. The first reader marked its scene complete while
+reporting only eight lines, with A-F and D-E unknown; the
+written check followed the count and returned UNREADABLE.
+The repair editor demanded a full redraw with every line and
+digit spelled out, and the edit kept the route and the
+defect: the second reader counted nine lines, still found
+no D to E line, and the second check again returned
+UNREADABLE, so the corrected map stands not audit-verified.
+
+One more blemish sits upstream. The card step did not copy
+out its six lines. It returned a drawn web page whose code
+comments carried COPPER LINE's ten lines and digits, and the
+next steps recovered the card from those comments, so the
+run stayed on the card it dealt. The format promises a plain
+card; this run's card arrived as a picture of one.
+
+Still unproven live: GREEDY ROUTE, FEWEST HOPS, COSTLY
+DETOUR, BROKEN ROUTE and LINES WRONG as returned verdicts
+(checked offline only), a CHEAPEST ROUTE verdict from the
+written checker, and the HARBOR LINE, ORCHARD LINE and
+MIDNIGHT LINE cards, which have not been dealt yet.
+
+Run python3 test/validate_dijkstra.py after the offline setup
+described in CONTRIBUTING.md. The test rebuilds each card's
+three routes from its ten lines, checks the table above and
+classifies greedy, fewest-hops, detour and broken readings.
+Two simulated runs check which picture and instructions each
+step receives after a greedy first drawing or a correct one.
+They use no model credit.

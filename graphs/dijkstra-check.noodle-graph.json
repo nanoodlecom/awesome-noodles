@@ -1,0 +1,505 @@
+{
+  "v": 1,
+  "nodes": [
+    {
+      "id": "c1",
+      "type": "comment",
+      "x": 40,
+      "y": 400,
+      "fields": {
+        "text": "Find the cheapest route and check it\n\nDraw a route map with six stations and ten priced lines. Add up the lines on each route from A to F and colour the cheapest one crimson.\n\nStart with Map background. Follow the crimson route on each drawing from A to F and add its digits. For COPPER LINE, follow A to C to E to F. The total is 6."
+      },
+      "w": 320,
+      "name": "Start here"
+    },
+    {
+      "id": "setting",
+      "type": "text",
+      "x": 40,
+      "y": 790,
+      "fields": {
+        "text": "Draw one framed route map on a pale cream wall. Show it straight on. Fill the frame with a network diagram. Use exactly six large round ivory stations in fixed places: A at the far left in the middle, B upper middle left, C lower middle left, D upper middle right, E lower middle right and F at the far right in the middle. Each station bears one bold dark letter. Join the stations with exactly ten straight thin lines and put one small dark digit beside the middle of each line. Draw one route from A to F as a thick crimson line laid over its lines. Space the stations so each letter, digit and both ends of every line are clear. Keep everything else out of the picture, including people, hands, words, titles and numbers outside the stations and the line digits."
+      },
+      "w": 300,
+      "name": "Map background"
+    },
+    {
+      "id": "director",
+      "type": "llm",
+      "x": 460,
+      "y": 370,
+      "fields": {
+        "model": "z-ai/glm-5.3-flash",
+        "system": "Choose one of the four cards. The setting describes how the map looks. It does not change the lines or their costs. Copy the six lines of your chosen card, starting with CARD and ending with KEEP. Return only those six lines.\n\nHow to read a card\n\nEvery card uses the same six stations in the same places: A at the far left in the middle, B upper middle left, C lower middle left, D upper middle right, E lower middle right and F at the far right in the middle. EDGES lists ten straight lines, each joining one pair of stations and carrying one cost digit. A route from A to F follows lines from station to station and never uses a station twice. The total of a route is the sum of the costs of its lines.\n\nEach card also lists three routes, worked out in code before any model saw them. CHEAPEST is the route with the smallest total. GREEDY is the route a hasty traveller builds by always taking the cheapest line out of the current station to a station not yet used - it looks careful and still pays more on all four cards. FEWEST is the route with the fewest lines, the single direct line from A to F, and it costs the most on all four cards. The three routes are different on every card, and no other route ties CHEAPEST.\n\nChoose one card\n1. COPPER LINE\nCARD: COPPER LINE\nEDGES: A-B 1, A-C 3, A-F 9, B-D 2, B-E 6, C-D 1, C-E 2, D-E 3, D-F 8, E-F 1 (the ten lines and their costs, each cost one digit)\nCHEAPEST: A-C-E-F, TOTAL 6 (the route from A to F with the smallest total, computed in code by checking every route; no other route totals 6)\nGREEDY: A-B-D-C-E-F, TOTAL 7 (the route built by always taking the cheapest line out of the current station to a station not yet used)\nFEWEST: A-F, TOTAL 9 (the route with the fewest lines - the single direct line)\nKEEP: the finished map's crimson route reads exactly CHEAPEST, and it does not read GREEDY or FEWEST.\n2. HARBOR LINE\nCARD: HARBOR LINE\nEDGES: A-B 2, A-C 4, A-F 8, B-D 1, B-E 5, C-D 2, C-E 3, D-E 3, D-F 7, E-F 1 (the ten lines and their costs, each cost one digit)\nCHEAPEST: A-B-D-E-F, TOTAL 7 (the route from A to F with the smallest total, computed in code by checking every route; no other route totals 7)\nGREEDY: A-B-D-C-E-F, TOTAL 9 (the route built by always taking the cheapest line out of the current station to a station not yet used)\nFEWEST: A-F, TOTAL 8 (the route with the fewest lines - the single direct line)\nKEEP: the finished map's crimson route reads exactly CHEAPEST, and it does not read GREEDY or FEWEST.\n3. ORCHARD LINE\nCARD: ORCHARD LINE\nEDGES: A-B 1, A-C 4, A-F 9, B-D 3, B-E 5, C-D 2, C-E 1, D-E 4, D-F 6, E-F 3 (the ten lines and their costs, each cost one digit)\nCHEAPEST: A-C-E-F, TOTAL 8 (the route from A to F with the smallest total, computed in code by checking every route; no other route totals 8)\nGREEDY: A-B-D-C-E-F, TOTAL 10 (the route built by always taking the cheapest line out of the current station to a station not yet used)\nFEWEST: A-F, TOTAL 9 (the route with the fewest lines - the single direct line)\nKEEP: the finished map's crimson route reads exactly CHEAPEST, and it does not read GREEDY or FEWEST.\n4. MIDNIGHT LINE\nCARD: MIDNIGHT LINE\nEDGES: A-B 3, A-C 2, A-F 9, B-D 4, B-E 2, C-D 3, C-E 4, D-E 1, D-F 5, E-F 1 (the ten lines and their costs, each cost one digit)\nCHEAPEST: A-B-E-F, TOTAL 6 (the route from A to F with the smallest total, computed in code by checking every route; no other route totals 6)\nGREEDY: A-C-D-E-F, TOTAL 7 (the route built by always taking the cheapest line out of the current station to a station not yet used)\nFEWEST: A-F, TOTAL 9 (the route with the fewest lines - the single direct line)\nKEEP: the finished map's crimson route reads exactly CHEAPEST, and it does not read GREEDY or FEWEST.",
+        "maxTokens": 1100,
+        "reasoningEffort": "low"
+      },
+      "w": 280,
+      "name": "Choose a route card",
+      "sizes": {
+        "system": 150
+      }
+    },
+    {
+      "id": "j0",
+      "type": "join",
+      "x": 860,
+      "y": 600,
+      "fields": {
+        "sep": "\n\nROUTE CARD (use the lines and the rule for drawing, keep the answers out of the prompt)\n\n"
+      },
+      "w": 200,
+      "name": "Scene and route card"
+    },
+    {
+      "id": "stylist",
+      "type": "llm",
+      "x": 1200,
+      "y": 370,
+      "fields": {
+        "model": "z-ai/glm-5.3-flash",
+        "system": "Write one paragraph for an image model. Use the setting and give the ten lines in EDGES exactly, each pair of stations with its cost digit, and say where each of the six stations stands. Give the model this rule once.\n\nFind the route from A to F with the smallest total cost, where the total is the sum of the digits on the lines used and a station may be used at most once. Draw exactly that route's lines thick crimson. Draw every other line thin grey.\n\nAsk for only the finished map, straight on, filling the frame. Show six large round stations, each bearing one letter, A at the far left in the middle and F at the far right in the middle, joined by exactly ten straight lines, each line bearing its one cost digit beside its middle. Keep every letter, digit and both ends of every line visible. Avoid extra stations, extra lines, words, titles and any other letters or numbers.\n\nDo not give away the answer. Leave out the card name, the CHEAPEST, GREEDY and FEWEST routes and every total. The lines and their digits are the only numbers in the prompt. Return only the image prompt.",
+        "maxTokens": 1100,
+        "reasoningEffort": "low"
+      },
+      "w": 280,
+      "name": "Write the image prompt",
+      "sizes": {
+        "system": 150
+      }
+    },
+    {
+      "id": "paint",
+      "type": "image",
+      "x": 1600,
+      "y": 360,
+      "fields": {
+        "model": "meta/muse-image/text-to-image",
+        "size": "16:9",
+        "variations": "1"
+      },
+      "w": 280,
+      "name": "Draw the route map"
+    },
+    {
+      "id": "surveyor",
+      "type": "llm",
+      "x": 2000,
+      "y": 360,
+      "fields": {
+        "model": "google/gemini-3.8-flash",
+        "system": "Read the drawing as it appears. Report only visible stations, lines and digits. Never fill a gap because two stations look as if they belong together.\n\nSCENE is COMPLETE if you can see one map, six legible station letters, ten lines and the digit and both endpoints of every line. If you cannot tell where a line goes, what a digit says or which lines are crimson, write ? for that part and mark the scene INCOMPLETE.\n\nList every visible line once, in this order: A-B, A-C, A-F, B-D, B-E, C-D, C-E, D-E, D-F, E-F. For each line give its two station letters, its digit and whether it is drawn thick crimson (RED) or thin grey (GREY). Write NONE for a line you cannot see. Then follow the crimson lines from A: ROUTE gives the station letters in the order the crimson path visits them, joined by -, or NONE if no crimson line leaves A, or BROKEN if the crimson lines do not form one single path. Never add a line, move a digit or tidy the route toward a cheaper one you can work out.\n\nUse this format. Repeat the line below LINES for every visible line.\n\nSCENE: <COMPLETE or INCOMPLETE>\nSTATIONS: <the station letters you can see, in the order A B C D E F, or ?>\nLINES:\n<letter>-<letter> <digit, NONE or ?> <RED, GREY or ?>\nROUTE: <letters joined by -, NONE, BROKEN or ?>\nCOUNT: <number of lines>\nDETAIL: <one short observation>",
+        "maxTokens": 4000,
+        "reasoningEffort": "low"
+      },
+      "w": 280,
+      "name": "Read the first drawing",
+      "sizes": {
+        "system": 150
+      }
+    },
+    {
+      "id": "j1",
+      "type": "join",
+      "x": 2400,
+      "y": 600,
+      "fields": {
+        "sep": "\n\nROUTE READ (first drawing)\n\n"
+      },
+      "w": 200,
+      "name": "Card and first reading"
+    },
+    {
+      "id": "checker",
+      "type": "llm",
+      "x": 2740,
+      "y": 370,
+      "fields": {
+        "model": "z-ai/glm-5.3-flash",
+        "system": "Compare ROUTE READ, the report of a drawing, with ROUTE CARD. The target is CHEAPEST. A route follows lines from A to F without using a station twice, and its total is the sum of its lines' costs on the card.\n\nCheck the reported drawing\n\n1. SCENE is COMPLETE only for a COMPLETE reading with COUNT 10 and no unknown station, digit or colour. Use INCOMPLETE otherwise.\n2. STATIONS counts the card's six letters reported present, each at most once.\n3. EDGES counts the reported lines whose station pair and digit both match the card's EDGES, colour ignored. Sum the matches out of ten.\n4. ROUTE is VALID only if it starts at A, ends at F, uses no station twice, and every step is a card line that the read marks RED. The crimson lines must form exactly that one path and no other crimson line may be reported.\n5. TOTAL is the sum of the card costs of the read route's steps. Use the card's digits, not the read digits. Write 0 if the route is not VALID.\n6. GREEDY and FEWEST compare the reported route, letter for letter, with the card's two named routes. Require an exact match.\n\nChoose the first applicable verdict\n\nUNREADABLE if SCENE is INCOMPLETE.\nLINES WRONG if STATIONS is under 6 or EDGES is under 10.\nBROKEN ROUTE if ROUTE is not VALID.\nCHEAPEST ROUTE only for an exact match to the card's CHEAPEST route.\nGREEDY ROUTE for an exact match to GREEDY.\nFEWEST HOPS for an exact match to FEWEST.\nCOSTLY DETOUR for any other valid route.\n\nReturn exactly these nine lines. In DETAIL, name the first wrong line or route step when there is one.\n\nSTATIONS: <a numeral> of 6\nEDGES: <a numeral> of 10\nROUTE: <the reported route, or NONE>\nTOTAL: <a numeral>\nGREEDY: <MATCH or NO>\nFEWEST: <MATCH or NO>\nSCENE: <COMPLETE or INCOMPLETE>\nVERDICT: <CHEAPEST ROUTE, GREEDY ROUTE, FEWEST HOPS, COSTLY DETOUR, BROKEN ROUTE, LINES WRONG or UNREADABLE>\nDETAIL: <one short sentence naming what the scores rest on>",
+        "maxTokens": 1300,
+        "reasoningEffort": "low"
+      },
+      "w": 280,
+      "name": "Check the first reading",
+      "sizes": {
+        "system": 150
+      }
+    },
+    {
+      "id": "j2",
+      "type": "join",
+      "x": 3140,
+      "y": 600,
+      "fields": {
+        "sep": "\n\nROUTE AUDIT (check of the first reading against the card)\n\n"
+      },
+      "w": 200,
+      "name": "First reading and checks"
+    },
+    {
+      "id": "audit",
+      "type": "decide",
+      "x": 3480,
+      "y": 40,
+      "fields": {
+        "model": "perplexity/pplx-decider-v1.2",
+        "mode": "choose",
+        "question": "Check the first drawing against CHEAPEST on the card. Look at the crimson route and the digits yourself. The written check may be wrong. A route follows lines from A to F without using a station twice, and the cheapest route has the smallest sum of its lines' digits.\n\nChoose one rating. Use unreadable if you cannot see the stations, lines or digits clearly, lines wrong if a line or digit differs from the card, or broken route if the crimson lines do not form one path from A to F. Use cheapest route only if the crimson path is exactly the card's CHEAPEST route. Use greedy route for the exact GREEDY route and fewest hops for the exact FEWEST route. Use costly detour for any other complete route from A to F.",
+        "options": "cheapest route\ngreedy route\nfewest hops\ncostly detour\nbroken route\nlines wrong\nunreadable"
+      },
+      "w": 280,
+      "name": "Rate the first attempt",
+      "sizes": {
+        "question": 130
+      }
+    },
+    {
+      "id": "editor",
+      "type": "llm",
+      "x": 3480,
+      "y": 690,
+      "fields": {
+        "model": "z-ai/glm-5.3-flash",
+        "system": "You are a route-map repair editor. You receive a ROUTE CARD, a ROUTE READ and a ROUTE AUDIT of a drawn route map. Turn the audit into ONE concrete repaint instruction for an image editor working on that same map picture, in plain visual words only:\n- If the audit's VERDICT is CHEAPEST ROUTE, output exactly this one line and nothing else:\nReproduce this route map exactly, unchanged - same six stations with the same letters in the same places, same ten lines with the same cost digits, same crimson route, same framing and scene, and no other changes.\n- For any other VERDICT, demand the map be redrawn to the card: spell out the card's ten EDGES one by one (each pair of stations with its cost digit), say which stations stand where, name the crimson route station by station with its total, demand every other line thin grey, and demand the same six stations in the same framed map and scene, with no words, title, extra stations, extra lines or extra numbers.\n- NEVER demand any route outside the card's CHEAPEST, and never add people, hands, text or any extra object.\nOutput ONLY the repaint instruction, one paragraph, no preamble.",
+        "maxTokens": 900,
+        "reasoningEffort": "low"
+      },
+      "w": 280,
+      "name": "Write repair instructions",
+      "sizes": {
+        "system": 150
+      }
+    },
+    {
+      "id": "fix",
+      "type": "edit",
+      "x": 3880,
+      "y": 360,
+      "fields": {
+        "model": "meta/muse-image/edit",
+        "size": "auto"
+      },
+      "w": 280,
+      "name": "Revise the route map"
+    },
+    {
+      "id": "surveyor2",
+      "type": "llm",
+      "x": 4280,
+      "y": 360,
+      "fields": {
+        "model": "google/gemini-3.8-flash",
+        "system": "Read the drawing as it appears. Report only visible stations, lines and digits. Never fill a gap because two stations look as if they belong together.\n\nSCENE is COMPLETE if you can see one map, six legible station letters, ten lines and the digit and both endpoints of every line. If you cannot tell where a line goes, what a digit says or which lines are crimson, write ? for that part and mark the scene INCOMPLETE.\n\nList every visible line once, in this order: A-B, A-C, A-F, B-D, B-E, C-D, C-E, D-E, D-F, E-F. For each line give its two station letters, its digit and whether it is drawn thick crimson (RED) or thin grey (GREY). Write NONE for a line you cannot see. Then follow the crimson lines from A: ROUTE gives the station letters in the order the crimson path visits them, joined by -, or NONE if no crimson line leaves A, or BROKEN if the crimson lines do not form one single path. Never add a line, move a digit or tidy the route toward a cheaper one you can work out.\n\nUse this format. Repeat the line below LINES for every visible line.\n\nSCENE: <COMPLETE or INCOMPLETE>\nSTATIONS: <the station letters you can see, in the order A B C D E F, or ?>\nLINES:\n<letter>-<letter> <digit, NONE or ?> <RED, GREY or ?>\nROUTE: <letters joined by -, NONE, BROKEN or ?>\nCOUNT: <number of lines>\nDETAIL: <one short observation>",
+        "maxTokens": 4000,
+        "reasoningEffort": "low"
+      },
+      "w": 280,
+      "name": "Read the revised drawing",
+      "sizes": {
+        "system": 150
+      }
+    },
+    {
+      "id": "j4",
+      "type": "join",
+      "x": 4680,
+      "y": 600,
+      "fields": {
+        "sep": "\n\nROUTE READ (revised drawing)\n\n"
+      },
+      "w": 200,
+      "name": "Card and second reading"
+    },
+    {
+      "id": "checker2",
+      "type": "llm",
+      "x": 5020,
+      "y": 370,
+      "fields": {
+        "model": "z-ai/glm-5.3-flash",
+        "system": "Compare ROUTE READ, the report of a drawing, with ROUTE CARD. The target is CHEAPEST. A route follows lines from A to F without using a station twice, and its total is the sum of its lines' costs on the card.\n\nCheck the reported drawing\n\n1. SCENE is COMPLETE only for a COMPLETE reading with COUNT 10 and no unknown station, digit or colour. Use INCOMPLETE otherwise.\n2. STATIONS counts the card's six letters reported present, each at most once.\n3. EDGES counts the reported lines whose station pair and digit both match the card's EDGES, colour ignored. Sum the matches out of ten.\n4. ROUTE is VALID only if it starts at A, ends at F, uses no station twice, and every step is a card line that the read marks RED. The crimson lines must form exactly that one path and no other crimson line may be reported.\n5. TOTAL is the sum of the card costs of the read route's steps. Use the card's digits, not the read digits. Write 0 if the route is not VALID.\n6. GREEDY and FEWEST compare the reported route, letter for letter, with the card's two named routes. Require an exact match.\n\nChoose the first applicable verdict\n\nUNREADABLE if SCENE is INCOMPLETE.\nLINES WRONG if STATIONS is under 6 or EDGES is under 10.\nBROKEN ROUTE if ROUTE is not VALID.\nCHEAPEST ROUTE only for an exact match to the card's CHEAPEST route.\nGREEDY ROUTE for an exact match to GREEDY.\nFEWEST HOPS for an exact match to FEWEST.\nCOSTLY DETOUR for any other valid route.\n\nReturn exactly these nine lines. In DETAIL, name the first wrong line or route step when there is one.\n\nSTATIONS: <a numeral> of 6\nEDGES: <a numeral> of 10\nROUTE: <the reported route, or NONE>\nTOTAL: <a numeral>\nGREEDY: <MATCH or NO>\nFEWEST: <MATCH or NO>\nSCENE: <COMPLETE or INCOMPLETE>\nVERDICT: <CHEAPEST ROUTE, GREEDY ROUTE, FEWEST HOPS, COSTLY DETOUR, BROKEN ROUTE, LINES WRONG or UNREADABLE>\nDETAIL: <one short sentence naming what the scores rest on>",
+        "maxTokens": 1300,
+        "reasoningEffort": "low"
+      },
+      "w": 280,
+      "name": "Check the second reading",
+      "sizes": {
+        "system": 150
+      }
+    },
+    {
+      "id": "ask",
+      "type": "text",
+      "x": 1600,
+      "y": 820,
+      "fields": {
+        "text": "Read each station letter, every line and its digit, and say which lines are crimson."
+      },
+      "w": 240,
+      "name": "First reading instructions"
+    },
+    {
+      "id": "ask2",
+      "type": "text",
+      "x": 3880,
+      "y": 830,
+      "fields": {
+        "text": "Read each station letter, every line and its digit, and say which lines are crimson."
+      },
+      "w": 240,
+      "name": "Second reading instructions"
+    }
+  ],
+  "links": [
+    {
+      "id": "l1",
+      "from": {
+        "node": "setting",
+        "port": "text"
+      },
+      "to": {
+        "node": "director",
+        "port": "prompt"
+      }
+    },
+    {
+      "id": "l2",
+      "from": {
+        "node": "director",
+        "port": "text"
+      },
+      "to": {
+        "node": "j0",
+        "port": "b"
+      }
+    },
+    {
+      "id": "l12",
+      "from": {
+        "node": "setting",
+        "port": "text"
+      },
+      "to": {
+        "node": "j0",
+        "port": "a"
+      }
+    },
+    {
+      "id": "l13",
+      "from": {
+        "node": "j0",
+        "port": "text"
+      },
+      "to": {
+        "node": "stylist",
+        "port": "prompt"
+      }
+    },
+    {
+      "id": "l3",
+      "from": {
+        "node": "stylist",
+        "port": "text"
+      },
+      "to": {
+        "node": "paint",
+        "port": "prompt"
+      }
+    },
+    {
+      "id": "l4",
+      "from": {
+        "node": "paint",
+        "port": "image"
+      },
+      "to": {
+        "node": "surveyor",
+        "port": "img1"
+      }
+    },
+    {
+      "id": "l7",
+      "from": {
+        "node": "director",
+        "port": "text"
+      },
+      "to": {
+        "node": "j1",
+        "port": "a"
+      }
+    },
+    {
+      "id": "l8",
+      "from": {
+        "node": "surveyor",
+        "port": "text"
+      },
+      "to": {
+        "node": "j1",
+        "port": "b"
+      }
+    },
+    {
+      "id": "l11",
+      "from": {
+        "node": "j1",
+        "port": "text"
+      },
+      "to": {
+        "node": "checker",
+        "port": "prompt"
+      }
+    },
+    {
+      "id": "l14",
+      "from": {
+        "node": "j1",
+        "port": "text"
+      },
+      "to": {
+        "node": "j2",
+        "port": "a"
+      }
+    },
+    {
+      "id": "l15",
+      "from": {
+        "node": "checker",
+        "port": "text"
+      },
+      "to": {
+        "node": "j2",
+        "port": "b"
+      }
+    },
+    {
+      "id": "l16",
+      "from": {
+        "node": "j2",
+        "port": "text"
+      },
+      "to": {
+        "node": "audit",
+        "port": "text"
+      }
+    },
+    {
+      "id": "l17",
+      "from": {
+        "node": "paint",
+        "port": "image"
+      },
+      "to": {
+        "node": "audit",
+        "port": "img1"
+      }
+    },
+    {
+      "id": "l18",
+      "from": {
+        "node": "j2",
+        "port": "text"
+      },
+      "to": {
+        "node": "editor",
+        "port": "prompt"
+      }
+    },
+    {
+      "id": "l19",
+      "from": {
+        "node": "editor",
+        "port": "text"
+      },
+      "to": {
+        "node": "fix",
+        "port": "prompt"
+      }
+    },
+    {
+      "id": "l20",
+      "from": {
+        "node": "paint",
+        "port": "image"
+      },
+      "to": {
+        "node": "fix",
+        "port": "image"
+      }
+    },
+    {
+      "id": "l21",
+      "from": {
+        "node": "fix",
+        "port": "image"
+      },
+      "to": {
+        "node": "surveyor2",
+        "port": "img1"
+      }
+    },
+    {
+      "id": "l22",
+      "from": {
+        "node": "director",
+        "port": "text"
+      },
+      "to": {
+        "node": "j4",
+        "port": "a"
+      }
+    },
+    {
+      "id": "l23",
+      "from": {
+        "node": "surveyor2",
+        "port": "text"
+      },
+      "to": {
+        "node": "j4",
+        "port": "b"
+      }
+    },
+    {
+      "id": "l24",
+      "from": {
+        "node": "j4",
+        "port": "text"
+      },
+      "to": {
+        "node": "checker2",
+        "port": "prompt"
+      }
+    },
+    {
+      "id": "l39",
+      "from": {
+        "node": "ask",
+        "port": "text"
+      },
+      "to": {
+        "node": "surveyor",
+        "port": "prompt"
+      }
+    },
+    {
+      "id": "l40",
+      "from": {
+        "node": "ask2",
+        "port": "text"
+      },
+      "to": {
+        "node": "surveyor2",
+        "port": "prompt"
+      }
+    }
+  ],
+  "nid": 32,
+  "lid": 40,
+  "view": {
+    "panX": 20,
+    "panY": 20,
+    "scale": 0.236
+  }
+}
