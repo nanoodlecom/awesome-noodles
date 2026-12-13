@@ -710,13 +710,13 @@
       "caution": "Both recorded COPPER BEECH drawings lacked the line from 28 to 41. The first check gave full marks. Only 13 of the 14 child positions matched."
     },
     "dijkstra-check": {
-      "title": "Find the cheapest route and check it",
-      "task": "Draw a route map with six stations and ten priced lines. Add up the lines on each route from A to F and colour the cheapest one crimson.",
+      "title": "Find the cheapest route on a map",
+      "task": "Draw six stations. Each line has a price. Mark the cheapest route from A to F in red, then check whether the map shows all ten lines.",
       "revision": "edit",
       "first": "setting",
-      "edit": "Change the frame color. Keep all six stations and all ten line digits, and leave room for one crimson route.",
-      "check": "Follow the crimson route on each drawing from A to F and add its digits. For COPPER LINE, follow A to C to E to F. The total is 6.",
-      "caution": "Both recorded COPPER LINE maps missed the line from D to E. Its digit 3 appeared on the line from A to F. The crimson route was still the cheapest."
+      "edit": "Change the frame color. Keep the station letters and prices easy to read where lines cross.",
+      "check": "Check the ten lines and their prices against the chosen card. Then add the prices along the red route. On COPPER LINE, A to C to E to F costs 3 + 2 + 1 = 6.",
+      "caution": "Both COPPER LINE maps showed the cheapest route. Both left out the line from D to E. The first rating accepted the route, but the written checks could not verify either map."
     }
   },
   "Words, symbols and codes": {
