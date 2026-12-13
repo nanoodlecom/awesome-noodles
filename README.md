@@ -107,7 +107,7 @@ Pick one of 157 editable [Nanoodle](https://nanoodle.com/) workflows. Each box d
 | [Fold a paper cube](https://nanoodle.com/#library=cube-net-check) | Illustrate a flat cube pattern and compare the markings with the folded cube. | Sample text | [Recipe](recipes/cube-net-check.md) · [JSON](graphs/cube-net-check.noodle-graph.json) |
 | [Fold a sheet twice and check the dots](https://nanoodle.com/#library=fold-check) | Predict which dots stay visible on a folded sheet. Compare your answer with two drawings. | Sample text | [Recipe](recipes/fold-check.md) · [JSON](graphs/fold-check.noodle-graph.json) |
 | [Check a mosaic one tile at a time](https://nanoodle.com/#library=rewrite-check) | Turn a letter pattern into a row of tiles. A means a gold circle and B means a teal square. | Sample text | [Recipe](recipes/rewrite-check.md) · [JSON](graphs/rewrite-check.noodle-graph.json) |
-| [Build a search tree and check its shape](https://nanoodle.com/#library=bst-check) | Insert seven keys into a binary search tree and compare the drawn tree with the tree the insertions build. | Sample text | [Recipe](recipes/bst-check.md) · [JSON](graphs/bst-check.noodle-graph.json) |
+| [Check each line in a binary search tree](https://nanoodle.com/#library=bst-check) | Draw a tree with seven numbers. Start each number at the top. Go left if it’s smaller than the number there and right if it’s larger. | Sample text | [Recipe](recipes/bst-check.md) · [JSON](graphs/bst-check.noodle-graph.json) |
 
 ## Words, symbols and codes
 

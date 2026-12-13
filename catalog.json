@@ -567,12 +567,13 @@
       "caution": "In the recorded run, both rows showed four circles, two squares and one circle. Check which card your run chose. Each has its own pattern."
     },
     "bst-check": {
-      "title": "Build a search tree and check its shape",
-      "task": "Insert seven keys into a binary search tree and compare the drawn tree with the tree the insertions build.",
+      "title": "Check each line in a binary search tree",
+      "task": "Draw a tree with seven numbers. Start each number at the top. Go left if it’s smaller than the number there and right if it’s larger.",
       "revision": "edit",
       "first": "setting",
-      "edit": "Change the frame or the backdrop. Keep seven discs, one number on each, and every connecting line plainly visible.",
-      "check": "Start at the root. Every key in a left subtree is smaller and every key in a right subtree is larger. Then compare each disc's two children with the insertion order."
+      "edit": "Change the frame color. Keep all seven numbers and leave room for six lines between them.",
+      "check": "Trace every number from the top of each drawing. For COPPER BEECH, follow 52 to 28 to 41 to 35. Count six lines in the whole tree.",
+      "caution": "Both recorded COPPER BEECH drawings lacked the line from 28 to 41. The first check gave full marks. Only 13 of the 14 child positions matched."
     }
   },
   "Words, symbols and codes": {
