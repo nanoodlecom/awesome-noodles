@@ -398,6 +398,18 @@
         "line"
       ]
     },
+    "dub-the-clip": {
+      "title": "Dub a clip into another language",
+      "task": "Upload a clip with speech. Re-voice it in another language, then check every fact survived the round trip.",
+      "first": "clip",
+      "edit": "Change Dub language to the language you need. Keep the clip short and its speech clear - the dub must fit the same seconds.",
+      "check": "Compare the back-translation with the fact card fact by fact. Watch the END line: a missing last fact means the dub ran long.",
+      "revision": "tts",
+      "also": [
+        "lang"
+      ],
+      "caution": "On the recorded run both German dubs ran longer than the clip, so both audits returned END CUT OFF - the word budget is a proxy, not a stopwatch."
+    },
     "cover-version": {
       "title": "Change a song’s style",
       "task": "Write and sing an original song, make a cover and compare the words in both recordings.",
