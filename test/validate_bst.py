@@ -1,18 +1,15 @@
 #!/usr/bin/env python3
-"""Offline mock-run validation for bst-check (closed loop). No network, no spend.
-The tree states are verified in code from the director's own prompt: four
-cards, each card's TREE re-built by simulating the insertions from its parsed
-SEQUENCE, its BALANCED tree by the median construction and its MIRRORED tree
-by swapping left and right; the three are pairwise distinct, the first two
-satisfy the search-tree invariant and the mirrored tree breaks it. The
-auditor's classification (TREE TRUE / MIRRORED / BALANCED / ORDER BROKEN /
-SHAPE DRIFTED / KEYS WRONG / UNREADABLE) is exercised on canned reads. Canned
-round 1: COPPER BEECH read back with one key hung on the wrong side, so the
-invariant breaks and the gated editor must demand the disc-by-disc redraw;
-round 2 reads exactly and re-audits TREE TRUE. The painter brief is asserted
-blind to the answer: it carries the sequence and the law, never any computed
-tree."""
+"""Rebuild the four trees from their sequences and test both readings offline.
+
+Two different image fixtures check the wiring. They stand in for pictures,
+so the assertions cover requests, replies and routing rather than vision.
+"""
+import base64
 import re
+from io import BytesIO
+from pathlib import Path
+
+from PIL import Image
 
 from recipe_validation import MockNanoGPT, Workflow, chat_response, graph_path, image_response, read_graph
 
@@ -21,7 +18,14 @@ GRAPH = read_graph(GRAPH_PATH)
 NODES = {n["id"]: n for n in GRAPH["nodes"]}
 assert NODES["audit"]["fields"]["mode"] == "choose"
 assert not any(link["from"]["node"] == "audit" for link in GRAPH["links"])
+assert {e["from"]["node"] for e in GRAPH["links"] if e["to"]["node"] == "editor"} == {"j2"}
+for first, second in (("checker", "checker2"), ("surveyor", "surveyor2")):
+    assert NODES[first]["fields"]["system"] == NODES[second]["fields"]["system"]
+# An example row of real keys used to give both readers the first answer.
+reader = NODES["surveyor"]["fields"]["system"]
+assert not re.search(r"\b\d{2}\b", reader), "the reader should see no card numbers"
 DIRECTOR_SYS = NODES["director"]["fields"]["system"]
+
 
 def insert_tree(seq):
     tree = {seq[0]: [None, None]}
@@ -37,8 +41,10 @@ def insert_tree(seq):
             cur = tree[cur][side]
     return root, tree
 
+
 def balanced_tree(seq):
     tree = {}
+
     def build(vs):
         if not vs:
             return None
@@ -46,28 +52,30 @@ def balanced_tree(seq):
         r = vs[m]
         tree[r] = [build(vs[:m]), build(vs[m + 1:])]
         return r
+
     return build(sorted(seq)), tree
+
 
 def mirror_tree(tree):
     return {k: [v[1], v[0]] for k, v in tree.items()}
 
+
 def invariant_ok(root, tree):
-    def rec(n, lo, hi):
+    # Carry the ancestors' bounds down the entire path. A correct local
+    # comparison alone cannot catch a disconnected branch or an old limit.
+    seen = set()
+
+    def visit(n, lo, hi):
         if n is None:
             return True
-        if n not in tree or not (lo < n < hi):
+        if n in seen or n not in tree or not lo < n < hi:
             return False
-        l, r = tree[n]
-        return rec(l, lo, n) and rec(r, n, hi)
-    seen = set()
-    def walk(n):
-        if n is None or n in seen:
-            return
         seen.add(n)
-        if n in tree:
-            walk(tree[n][0]); walk(tree[n][1])
-    walk(root)
-    return seen == set(tree) and rec(root, -10**9, 10**9)
+        left, right = tree[n]
+        return visit(left, lo, n) and visit(right, n, hi)
+
+    return visit(root, 9, 100) and seen == set(tree)
+
 
 def fmt(root, tree):
     order, q = [], [root]
@@ -83,12 +91,17 @@ def fmt(root, tree):
         parts.append(f"{n} LEFT {l if l is not None else 'NONE'} RIGHT {r if r is not None else 'NONE'}")
     return "; ".join(parts)
 
+
 def parse_tree(text):
     root = int(re.search(r"ROOT (\d+)", text).group(1))
     tree = {}
-    for num, l, r in re.findall(r"(\d+) LEFT (\d+|NONE) RIGHT (\d+|NONE)", text):
+    rows = re.findall(r"(\d+) LEFT (\d+|NONE) RIGHT (\d+|NONE)", text)
+    assert len(rows) == 7
+    for num, l, r in rows:
+        assert int(num) not in tree
         tree[int(num)] = [None if l == "NONE" else int(l), None if r == "NONE" else int(r)]
     return root, tree
+
 
 blocks = re.split(r"\n\d\. [A-Z ]+\n", DIRECTOR_SYS)[1:]
 assert len(blocks) == 4, len(blocks)
@@ -96,7 +109,8 @@ CARDS = {}
 for block in blocks:
     name = re.search(r"CARD: (.+)", block).group(1).strip()
     seq = [int(v) for v in re.search(r"SEQUENCE: ([\d, ]+?) \(", block).group(1).split(",")]
-    assert len(seq) == 7 and len(set(seq)) == 7, name
+    assert len(seq) == len(set(seq)) == 7 and all(10 <= x <= 99 for x in seq), name
+    assert name not in CARDS, name
     root, tree = parse_tree(re.search(r"TREE: (.+?) \(", block).group(1))
     broot, btree = parse_tree(re.search(r"BALANCED: (.+?) \(", block).group(1))
     mroot, mtree = parse_tree(re.search(r"MIRRORED: (.+?) \(", block).group(1))
@@ -111,13 +125,12 @@ for block in blocks:
 print("card menu OK: 4 cards verified in code -", ", ".join(CARDS),
       "; every insertion tree re-simulated from its parsed sequence, balanced and mirrored trees recomputed")
 
+
 def audit(seq, root, tree, broot, btree, mtree, rroot, rtree, scene="COMPLETE"):
-    if scene != "COMPLETE" or rroot is None:
+    if scene != "COMPLETE" or rroot is None or len(rtree) != 7:
         return "UNREADABLE", None, None, None
-    keys = sum(1 for v in seq if list(rtree).count(v) == 1)
-    slots = sum(1 for n in tree for s in (0, 1) if rtree.get(n, [None, None])[s] == tree[n][s]) \
-        if set(rtree) == set(tree) else \
-        sum(1 for n in tree if n in rtree for s in (0, 1) if rtree[n][s] == tree[n][s])
+    keys = len(set(seq) & set(rtree))
+    slots = sum(rtree[n][side] == tree[n][side] for n in tree if n in rtree for side in (0, 1))
     inv = invariant_ok(rroot, rtree)
     if keys != 7:
         return "KEYS WRONG", keys, slots, inv
@@ -131,32 +144,67 @@ def audit(seq, root, tree, broot, btree, mtree, rroot, rtree, scene="COMPLETE"):
         return "ORDER BROKEN", keys, slots, inv
     return "SHAPE DRIFTED", keys, slots, inv
 
+
+notes = Path(GRAPH_PATH).with_name("bst-check.NOTE.txt").read_text(encoding="utf-8")
+for name, card in CARDS.items():
+    seq, root, tree, broot, btree, mtree = card
+    # Every line is necessary. Removing just one leaves the right numbers
+    # and 13 good positions, but makes part of the tree unreachable.
+    assert audit(*card, root, tree) == ("TREE TRUE", 7, 14, True)
+    assert audit(*card, root, mtree)[0] == "MIRRORED"
+    assert audit(*card, broot, btree)[0] == "BALANCED"
+    assert audit(*card, seq[1], tree) == ("ORDER BROKEN", 7, 14, False)
+    edges = []
+    for parent in seq:
+        for side, child in enumerate(tree[parent]):
+            if child is not None:
+                broken = {k: v.copy() for k, v in tree.items()}
+                broken[parent][side] = None
+                assert audit(*card, root, broken) == ("ORDER BROKEN", 7, 13, False)
+                edges.append(f"{parent}{'LR'[side]}{child}")
+    assert len(edges) == 6
+    row = name + "  " + " ".join(map(str, seq)) + "  " + " ".join(edges)
+    assert row in notes.splitlines(), row
+
 SEQ, ROOT, TREE, BROOT, BTREE, MTREE = CARDS["COPPER BEECH"]
-assert audit(SEQ, ROOT, TREE, BROOT, BTREE, MTREE, ROOT, TREE)[:2] == ("TREE TRUE", 7)
-assert audit(SEQ, ROOT, TREE, BROOT, BTREE, MTREE, ROOT, MTREE)[0] == "MIRRORED"
-assert audit(SEQ, ROOT, TREE, BROOT, BTREE, MTREE, BROOT, BTREE)[0] == "BALANCED"
+assert SEQ == [52, 28, 76, 19, 41, 63, 35]
+assert ROOT == 52 and TREE[28] == [19, 41] and TREE[41] == [35, None]
+# The contributor's first read showed seven numbers, but no 28 to 41 line.
+detached = {k: v.copy() for k, v in TREE.items()}
+detached[28][1] = None
+assert audit(*CARDS["COPPER BEECH"], ROOT, detached) == ("ORDER BROKEN", 7, 13, False)
+assert audit(*CARDS["COPPER BEECH"], ROOT, detached, "INCOMPLETE")[0] == "UNREADABLE"
 bad = {k: list(v) for k, v in TREE.items()}
-bad[41] = [None, 35]; bad[35] = [None, None]  # 35 hung on the wrong side of 41
+bad[41] = [None, 35]  # 35 hung on the wrong side of 41
 assert audit(SEQ, ROOT, TREE, BROOT, BTREE, MTREE, ROOT, bad)[0] == "ORDER BROKEN"
+# 35 is smaller than 76 but cannot be under the right branch of 52.
+drift = {k: v.copy() for k, v in TREE.items()}
+drift[41][0] = None
+drift[63][0] = 35
+assert audit(*CARDS["COPPER BEECH"], ROOT, drift)[0] == "ORDER BROKEN"
 chain = {}
 vals = sorted(SEQ)
 for i, v in enumerate(vals):
     chain[v] = [None, vals[i + 1] if i + 1 < len(vals) else None]
 assert audit(SEQ, ROOT, TREE, BROOT, BTREE, MTREE, vals[0], chain)[0] == "SHAPE DRIFTED"
 missing = {k: list(v) for k, v in TREE.items() if k != 35}
-assert audit(SEQ, ROOT, TREE, BROOT, BTREE, MTREE, ROOT, missing)[0] == "KEYS WRONG"
+assert audit(*CARDS["COPPER BEECH"], ROOT, missing)[0] == "UNREADABLE"
+# All seven discs are legible, but the last number changed from 35 to 34.
+wrong = {k: v.copy() for k, v in missing.items()}
+wrong[41][0] = 34
+wrong[34] = [None, None]
+assert audit(*CARDS["COPPER BEECH"], ROOT, wrong) == ("KEYS WRONG", 6, 11, True)
+# Extra lines can introduce a second parent, a cycle or a missing endpoint.
+for target in (35, ROOT, 99):
+    extra = {k: v.copy() for k, v in TREE.items()}
+    extra[19][1] = target
+    assert audit(*CARDS["COPPER BEECH"], ROOT, extra) == ("ORDER BROKEN", 7, 13, False)
 assert audit(SEQ, ROOT, TREE, BROOT, BTREE, MTREE, None, TREE)[0] == "UNREADABLE"
 print("auditor classification OK: exact tree TREE TRUE; mirrored read MIRRORED; balanced read BALANCED; "
-      "wrong-side key ORDER BROKEN; sorted chain SHAPE DRIFTED; missing key KEYS WRONG; ? UNREADABLE")
+      "wrong-side key ORDER BROKEN; sorted chain SHAPE DRIFTED; wrong number KEYS WRONG; missing disc UNREADABLE")
 
-CARD = "\n".join([
-    "CARD: COPPER BEECH",
-    "SEQUENCE: 52, 28, 76, 19, 41, 63, 35 (the seven keys in insertion order, first key first)",
-    f"TREE: {fmt(ROOT, TREE)} (the tree the insertions build, computed in code by simulating the law; 7 discs, 14 child slots)",
-    f"BALANCED: {fmt(BROOT, BTREE)} (the same keys rebuilt around their median - obeys the invariant, but not the insertion tree)",
-    f"MIRRORED: {fmt(ROOT, MTREE)} (the insertion tree with left and right swapped at every disc)",
-    "KEEP: the finished diagram reads exactly the TREE, and it does not read the BALANCED tree or the MIRRORED tree.",
-])
+CARD = next(block.split("\n\n")[0].strip() for block in blocks if block.startswith("CARD: COPPER BEECH\n"))
+assert len(CARD.splitlines()) == 6
 BRIEF = ("One finished tree diagram in a framed wall chart on a pale cream background, seen straight-on and filling the frame: exactly seven large round ivory discs "
          "in horizontal rows, each disc bearing one two-digit number in bold dark ink, joined by straight dark lines from each parent disc down to its children, a left child "
          "down-left and a right child down-right. Insert these keys in this order: 52, 28, 76, 19, 41, 63, 35. Under the insertion law the first key becomes the root; each next "
@@ -164,26 +212,29 @@ BRIEF = ("One finished tree diagram in a framed wall chart on a pale cream backg
          "key never moves and the tree is never rebalanced. Insert the keys one by one first, tracking the whole growing tree after each insertion, and draw only the finished "
          "tree: no intermediate tree, no balanced tree, no words, letters or title, no number except the seven keys each exactly once inside its own disc, no extra discs, "
          "no curved or crossing lines, no second diagram.")
-def read_of(root, tree):
-    order, q = [], [root]
-    while q:
-        n = q.pop(0)
-        order.append(n)
-        for c in tree[n]:
-            if c is not None:
-                q.append(c)
-    lines = [f"{n} LEFT {tree[n][0] if tree[n][0] is not None else 'NONE'} RIGHT {tree[n][1] if tree[n][1] is not None else 'NONE'}" for n in order]
-    return "\n".join(["SCENE: COMPLETE", f"ROOT: {root}", "TREE:"] + lines + ["COUNT: 7", "DETAIL: root at the top, deepest disc four rows down"])
-READ1 = read_of(ROOT, bad)
-slots1 = audit(SEQ, ROOT, TREE, BROOT, BTREE, MTREE, ROOT, bad)[2]
+
+
+def read_of(tree):
+    # Use the discs as seen on the page. A breadth-first walk from the
+    # root alone would hide the orphan 41 and 35 in the first reading.
+    rows = [f"{n} LEFT {tree[n][0] or 'NONE'} RIGHT {tree[n][1] or 'NONE'}" for n in SEQ]
+    return "\n".join(["SCENE: COMPLETE", f"ROOT: {ROOT}", "TREE:", *rows, "COUNT: 7",
+                      "DETAIL: 52 at the top, 35 in the fourth row."])
+
+
+READ1 = read_of(detached)
 CHECK1 = "\n".join([
-    "KEYS: 7 of 7", f"SLOTS: {slots1} of 14", "ROOT: MATCH", "INVARIANT: BROKEN",
+    "KEYS: 7 of 7", "SLOTS: 13 of 14", "ROOT: MATCH", "INVARIANT: BROKEN",
     "MIRRORED: NO", "BALANCED: NO", "SCENE: COMPLETE", "VERDICT: ORDER BROKEN",
-    "DETAIL: 35 hangs as the right child of 41, but a right subtree must hold only larger keys."])
+    "DETAIL: The right line from 28 to 41 is missing, so 41 and 35 are disconnected."])
+
+
 def childwords(n, tree):
     l, r = tree[n]
     return (f"{n} has left child {l}" if l is not None else f"{n} has no left child") + " and " + \
            (f"right child {r}" if r is not None else "no right child")
+
+
 order, q = [], [ROOT]
 while q:
     n = q.pop(0)
@@ -194,68 +245,89 @@ while q:
 NOTES = ("Redraw the tree diagram to the card exactly, disc by disc: root " + str(ROOT) + "; " +
          "; ".join(childwords(n, TREE) for n in order) +
          ". Keep the same seven discs in the same framed chart and scene, with no words, letters, title, extra discs or extra numbers.")
-READ2 = read_of(ROOT, TREE)
+READ2 = read_of(TREE)
 CHECK2 = "\n".join([
     "KEYS: 7 of 7", "SLOTS: 14 of 14", "ROOT: MATCH", "INVARIANT: HOLDS",
     "MIRRORED: NO", "BALANCED: NO", "SCENE: COMPLETE", "VERDICT: TREE TRUE",
     "DETAIL: every disc's two slots match the card's insertion tree."])
-PNG = ("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk"
-       "+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==")
+# Use two different one-pixel images to catch a second reader accidentally
+# wired to the original picture. The fixtures do not test visual accuracy.
+FIRST = "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGN4t8EBAARuAd91Bbt1AAAAAElFTkSuQmCC"
+REVISED = "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNgSE8FAAE3AM25/ytHAAAAAElFTkSuQmCC"
 
-mock = MockNanoGPT().start()
-try:
-    mock.script("POST", "/api/v1/chat/completions", [
-        chat_response(CARD), chat_response(BRIEF), chat_response(READ1),
-        chat_response(CHECK1), chat_response(NOTES),
-        chat_response(READ2), chat_response(CHECK2)])
-    mock.script("POST", "/v1/images/generations", [
-        image_response(b64_list=[PNG]), image_response(b64_list=[PNG])])
-    def decision(probs):
-        return {"status": 200, "json": {"answers": {"answer": {
-            "type": "choice", "choice": max(probs, key=probs.get), "probabilities": probs}},
-            "usage": {"input_tokens": 40, "output_tokens": 0, "cost": 0.00001}}}
-    mock.script("POST", "/api/v1/decisions", [
-        decision({"tree true": 0.05, "mirrored": 0.05, "balanced": 0.05,
-                  "order broken": 0.70, "shape drifted": 0.05,
-                  "keys wrong": 0.05, "unreadable": 0.05})])
-    wf = Workflow.load(GRAPH_PATH, base_url=mock.base_url, api_key="<redacted>")
-    assert not wf.warnings, wf.warnings
-    result = wf.run({})
-    for nid, run in result.nodes.items():
-        print(f"  node {nid:12s} status={run.status} cost={run.cost_usd}")
-    assert not result.errors, result.errors
-    chats = mock.requests_to("/api/v1/chat/completions")
-    assert len(chats) == 7, len(chats)
-    models = [r.json["model"] for r in chats]
-    assert models == ["z-ai/glm-5.3-flash", "z-ai/glm-5.3-flash",
-                      "google/gemini-3.8-flash", "z-ai/glm-5.3-flash",
-                      "z-ai/glm-5.3-flash", "google/gemini-3.8-flash",
-                      "z-ai/glm-5.3-flash"], models
-    gens = mock.requests_to("/v1/images/generations")
-    assert len(gens) == 2, len(gens)
-    pp = str(gens[0].json)
-    assert "52, 28, 76, 19, 41, 63, 35" in pp and "never rebalanced" in pp, "painter prompt must carry the sequence and the law"
-    for frag in ("LEFT 28 RIGHT 76", "ROOT 41", "BALANCED", "MIRRORED", "TREE:"):
-        assert frag not in pp, ("painter prompt leaks a computed tree", frag)
-    assert gens[0].json["model"] == "meta/muse-image/text-to-image"
-    assert gens[1].json.get("model") == "meta/muse-image/edit", gens[1].json.get("model")
-    ep = str(gens[1].json)
-    assert "left child 28" in ep and PNG[:40] in ep, "edit must carry the disc-by-disc notes and the round-1 picture"
-    rd = str(chats[2].json)
-    assert PNG[:40] in rd and "SEQUENCE" not in rd, "reader must be blind to the card"
-    ed = str(chats[4].json)
-    assert "ORDER BROKEN" in ed, ed[:1200]
-    assert result.nodes["editor"].out["text"] == NOTES
-    dec = mock.requests_to("/api/v1/decisions")
-    assert len(dec) == 1
-    q = dec[0].json["questions"]["answer"]
-    assert q["type"] == "choice" and list(q["criteria"]) == [
-        "tree true", "mirrored", "balanced", "order broken",
-        "shape drifted", "keys wrong", "unreadable"], q
-    assert result.nodes["audit"].out["text"] == "order broken"
-    assert "VERDICT: ORDER BROKEN" in result.nodes["checker"].out["text"]
-    assert "VERDICT: TREE TRUE" in result.nodes["checker2"].out["text"]
-    print("blindness OK: painter brief carries sequence + law, no computed tree in any form")
-    print("MOCK RUN OK: card -> blind brief -> drawn tree -> blind disc read -> tree audit (ORDER BROKEN) -> gated editor disc-by-disc redraw -> Muse Edit -> blind re-read -> re-audit (TREE TRUE)")
-finally:
-    mock.stop()
+COPY = next(line for line in NODES["editor"]["fields"]["system"].splitlines()
+            if line.startswith("Reproduce this tree diagram exactly"))
+for first_read, first_check, instructions, verdict in (
+    (READ1, CHECK1, NOTES, "order broken"),
+    (READ2, CHECK2, COPY, "tree true"),
+):
+    mock = MockNanoGPT().start()
+    try:
+        mock.script("POST", "/api/v1/chat/completions", [
+            chat_response(CARD), chat_response(BRIEF), chat_response(first_read),
+            chat_response(first_check), chat_response(instructions),
+            chat_response(READ2), chat_response(CHECK2)])
+        mock.script("POST", "/v1/images/generations", [
+            image_response(b64_list=[FIRST]), image_response(b64_list=[REVISED])])
+
+        def decision(probs):
+            return {"status": 200, "json": {"answers": {"answer": {
+                "type": "choice", "choice": max(probs, key=probs.get), "probabilities": probs}},
+                "usage": {"input_tokens": 40, "output_tokens": 0, "cost": 0.00001}}}
+
+        choices = ["tree true", "mirrored", "balanced", "order broken",
+                   "shape drifted", "keys wrong", "unreadable"]
+        probabilities = dict.fromkeys(choices, 0.05)
+        probabilities[verdict] = 0.70
+        mock.script("POST", "/api/v1/decisions", [decision(probabilities)])
+        wf = Workflow.load(GRAPH_PATH, base_url=mock.base_url, api_key="<redacted>")
+        assert not wf.warnings, wf.warnings
+        result = wf.run({})
+        assert not result.errors, result.errors
+        chats = mock.requests_to("/api/v1/chat/completions")
+        assert len(chats) == 7, len(chats)
+        models = [r.json["model"] for r in chats]
+        assert models == ["z-ai/glm-5.3-flash", "z-ai/glm-5.3-flash",
+                          "google/gemini-3.8-flash", "z-ai/glm-5.3-flash",
+                          "z-ai/glm-5.3-flash", "google/gemini-3.8-flash",
+                          "z-ai/glm-5.3-flash"], models
+        gens = mock.requests_to("/v1/images/generations")
+        assert len(gens) == 2, len(gens)
+        pp = str(gens[0].json)
+        assert "52, 28, 76, 19, 41, 63, 35" in pp and "never rebalanced" in pp, "painter prompt must carry the sequence and the law"
+        for frag in ("LEFT 28 RIGHT 76", "ROOT 41", "BALANCED", "MIRRORED", "TREE:"):
+            assert frag not in pp, ("painter prompt leaks a computed tree", frag)
+        assert gens[0].json["model"] == "meta/muse-image/text-to-image"
+        assert gens[1].json.get("model") == "meta/muse-image/edit", gens[1].json.get("model")
+        ep = str(gens[1].json)
+        assert instructions in ep and FIRST in ep, "edit needs both instructions and the first picture"
+
+        def prompt(index):
+            return chats[index].json["messages"][-1]["content"]
+
+        assert CARD in prompt(1) and "TREE CARD" in prompt(1)
+        for index, reading in ((3, first_read), (4, first_read), (6, READ2)):
+            assert CARD in prompt(index) and "TREE READ" in prompt(index) and reading in prompt(index)
+        assert "TREE AUDIT" in prompt(4) and first_check in prompt(4)
+        for index, expected, other in ((2, FIRST, REVISED), (5, REVISED, FIRST)):
+            payload = str(chats[index].json)
+            assert expected in payload and other not in payload
+            assert all(key not in payload for key in ("COPPER BEECH", "TREE CARD", "SEQUENCE", "52 LEFT 28"))
+        assert result.nodes["editor"].out["text"] == instructions
+        dec = mock.requests_to("/api/v1/decisions")
+        assert len(dec) == 1
+        # The decision step converts its input to JPEG. Check that the
+        # orange original reached it before the teal revision.
+        state = dec[0].json["state"]
+        assert len(state) == 2 and first_check in state[0]
+        with Image.open(BytesIO(base64.b64decode(state[1]["image_url"]["url"].split(",")[1]))) as im:
+            red, green, blue = im.convert("RGB").getpixel((0, 0))
+            assert red > green > blue and red > 200
+        q = dec[0].json["questions"]["answer"]
+        assert q["type"] == "choice" and list(q["criteria"]) == choices
+        assert result.nodes["audit"].out["text"] == verdict
+        assert result.nodes["checker"].out["text"] == first_check
+        assert result.nodes["checker2"].out["text"] == CHECK2
+        print("Simulated", verdict, "and verified both pictures, the edit and the second reading")
+    finally:
+        mock.stop()
