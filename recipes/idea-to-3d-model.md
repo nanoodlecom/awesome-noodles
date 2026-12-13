@@ -6,7 +6,7 @@ Describe an object, draw a reference and turn it into a downloadable 3D model.
 
 ## Try it in the editor
 
-1. Start with **Object idea**. Name a single object, its material and one feature that should survive the conversion.
+1. Find **Object idea** on the canvas or use the magnifier beside its name in **Outline**. Name a single object, its material and one feature that should survive the conversion.
 2. This workflow has 3 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the reference with several angles of the model. Look for missing parts.
 
@@ -18,7 +18,7 @@ Set the model beside its reference. Rotate it halfway around. Which details on t
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -28,16 +28,16 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 6 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Object idea | Supply text | — |
 | 2. 3D-ready render rules | Supply text | — |
-| 3. Concept description | Write a response | 1 |
-| 4. Concept prompt | Join text | 3, 2 |
-| 5. Concept art | Make a picture | 4 |
-| 6. TRELLIS.2 → GLB | Build a 3D model | 5 |
+| 3. Concept description | Write a response | Object idea |
+| 4. Concept prompt | Join text | Concept description<br>3D-ready render rules |
+| 5. Concept art | Make a picture | Concept prompt |
+| 6. TRELLIS.2 → GLB | Build a 3D model | Concept art |
 
 </details>
 

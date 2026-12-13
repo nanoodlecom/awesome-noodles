@@ -6,7 +6,7 @@ Compare music written from sampled frames with music written from text alone.
 
 ## Try it in the editor
 
-1. Start with **Shot**. Describe a ten-second scene with a sudden event. In Music brief without pictures, describe the same event without saying when it happens.
+1. Find **Shot** on the canvas or use the magnifier beside its name in **Outline**. Describe a ten-second scene with a sudden event. In Music brief without pictures, describe the same event without saying when it happens.
 2. This workflow has 4 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Listen to both scores over the clip. Note where either one follows the change of pace.
 
@@ -18,7 +18,7 @@ Open the domino variation under Saved result. Watch once on mute and mark when t
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -29,20 +29,20 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 10 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Shot | Supply text | — |
 | 2. Music brief without pictures | Supply text | — |
 | 3. Task for the composer | Supply text | — |
-| 4. Make a silent clip | Make a video | 1 |
-| 5. Compose from text only | Make music | 2 |
-| 6. 10 frames, one per second | Take stills | 4 |
-| 7. Film with the text-only score | Add a soundtrack | 4, 5 |
-| 8. Describe music for the clip | Write a response | 3, 6 |
-| 9. Compose from the pictures | Make music | 8 |
-| 10. Film with the fitted score | Add a soundtrack | 4, 9 |
+| 4. Make a silent clip | Make a video | Shot |
+| 5. Compose from text only | Make music | Music brief without pictures |
+| 6. 10 frames, one per second | Take stills | Make a silent clip |
+| 7. Film with the text-only score | Add a soundtrack | Make a silent clip<br>Compose from text only |
+| 8. Describe music for the clip | Write a response | Task for the composer<br>10 frames, one per second |
+| 9. Compose from the pictures | Make music | Describe music for the clip |
+| 10. Film with the fitted score | Add a soundtrack | Make a silent clip<br>Compose from the pictures |
 
 </details>
 

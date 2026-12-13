@@ -6,7 +6,7 @@ Show the same display from opposite sides and check which details should reverse
 
 ## Try it in the editor
 
-1. Start with **Setting**. Try a darker toy shelf. Keep all five pieces in a single row so you can compare the views from opposite sides.
+1. Find **Setting** on the canvas or use the magnifier beside its name in **Outline**. Try a darker toy shelf. Keep all five pieces in a single row so you can compare the views from opposite sides.
 2. This workflow has 9 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the order, markings and hidden surfaces in the two views.
 
@@ -18,7 +18,7 @@ Write the front row backward before inspecting the rear view. Score each positio
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -27,24 +27,24 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 14 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Setting | Supply text | — |
-| 2. Plan the display | Write a response | 1 |
-| 3. Setting and display | Join text | 1, 2 |
-| 4. Predict the back view | Write a response | 2 |
-| 5. Describe the front | Write a response | 3 |
-| 6. Setting and prediction | Join text | 1, 4 |
-| 7. Draw the front view | Make a picture | 5 |
-| 8. Describe the back | Write a response | 6 |
-| 9. Draw the back view | Make a picture | 8 |
-| 10. Read the back view | Read a picture | 9 |
-| 11. Prediction and reading | Join text | 4, 10 |
-| 12. Compare the views | Write a response | 11 |
-| 13. Findings and review | Join text | 11, 12 |
-| 14. Rate the arrangement | Choose a label | 13, 9 |
+| 2. Plan the display | Write a response | Setting |
+| 3. Setting and display | Join text | Setting<br>Plan the display |
+| 4. Predict the back view | Write a response | Plan the display |
+| 5. Describe the front | Write a response | Setting and display |
+| 6. Setting and prediction | Join text | Setting<br>Predict the back view |
+| 7. Draw the front view | Make a picture | Describe the front |
+| 8. Describe the back | Write a response | Setting and prediction |
+| 9. Draw the back view | Make a picture | Describe the back |
+| 10. Read the back view | Read a picture | Draw the back view |
+| 11. Prediction and reading | Join text | Predict the back view<br>Read the back view |
+| 12. Compare the views | Write a response | Prediction and reading |
+| 13. Findings and review | Join text | Prediction and reading<br>Compare the views |
+| 14. Rate the arrangement | Choose a label | Findings and review<br>Draw the back view |
 
 </details>
 

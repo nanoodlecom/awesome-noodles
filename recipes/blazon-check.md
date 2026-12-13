@@ -8,7 +8,7 @@ Paint a shield from a written description and compare the symbols and colors.
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **First reading instructions**. Add “Work one region at a time. Look closely where a shape crosses a boundary.” Make the same change in Second reading instructions.
+1. Find **First reading instructions** on the canvas or use the magnifier beside its name in **Outline**. Add “Work one region at a time. Look closely where a shape crosses a boundary.” Make the same change in Second reading instructions.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Count each symbol. Check left and right from the bearer’s perspective.
 
@@ -20,7 +20,7 @@ Fold a piece of paper down the middle to make a straight edge. Place it on the d
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -31,27 +31,27 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 17 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. First reading instructions | Supply text | — |
 | 2. Second reading instructions | Supply text | — |
 | 3. Shield setting | Supply text | — |
-| 4. Choose shield details | Write a response | 3 |
-| 5. Setting and plan | Join text | 3, 4 |
-| 6. Write the image prompt | Write a response | 5 |
-| 7. Paint the shield | Make a picture | 6 |
-| 8. Describe the design | Write a response | 7, 1 |
-| 9. Plan and observations | Join text | 4, 8 |
-| 10. Compare with the plan | Write a response | 9 |
-| 11. Findings and review | Join text | 9, 10 |
-| 12. Rate the first attempt | Choose a label | 11, 7 |
-| 13. Suggest corrections | Write a response | 11 |
-| 14. Revise the image | Edit a picture | 13, 7 |
-| 15. Read the revision | Write a response | 14, 2 |
-| 16. Plan and new reading | Join text | 4, 15 |
-| 17. Check the revision | Write a response | 16 |
+| 4. Choose shield details | Write a response | Shield setting |
+| 5. Setting and plan | Join text | Shield setting<br>Choose shield details |
+| 6. Write the image prompt | Write a response | Setting and plan |
+| 7. Paint the shield | Make a picture | Write the image prompt |
+| 8. Describe the design | Write a response | Paint the shield<br>First reading instructions |
+| 9. Plan and observations | Join text | Choose shield details<br>Describe the design |
+| 10. Compare with the plan | Write a response | Plan and observations |
+| 11. Findings and review | Join text | Plan and observations<br>Compare with the plan |
+| 12. Rate the first attempt | Choose a label | Findings and review<br>Paint the shield |
+| 13. Suggest corrections | Write a response | Findings and review |
+| 14. Revise the image | Edit a picture | Suggest corrections<br>Paint the shield |
+| 15. Read the revision | Write a response | Revise the image<br>Second reading instructions |
+| 16. Plan and new reading | Join text | Choose shield details<br>Read the revision |
+| 17. Check the revision | Write a response | Plan and new reading |
 
 </details>
 

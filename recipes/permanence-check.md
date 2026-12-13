@@ -8,7 +8,7 @@ Animate an object passing behind an obstacle and check what emerges.
 
 **Before running** A full run requests a second video even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **First reading instructions**. Add “Check every frame for a visible edge of the moving object before marking it absent.” Make the same change in Second reading instructions.
+1. Find **First reading instructions** on the canvas or use the magnifier beside its name in **Outline**. Add “Check every frame for a visible edge of the moving object before marking it absent.” Make the same change in Second reading instructions.
 2. This workflow has 14 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the shape, color and direction just before it disappears and after it returns.
 
@@ -20,7 +20,7 @@ Find the last clear view before the obstacle and the first one after it. Check t
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -31,36 +31,36 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 26 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. First reading instructions | Supply text | — |
 | 2. Second reading instructions | Supply text | — |
 | 3. Stage shape | Supply text | — |
-| 4. Plan the crossing | Write a response | 3 |
-| 5. Setting and plan | Join text | 3, 4 |
-| 6. Describe the first frame | Write a response | 5 |
-| 7. Draw the first frame | Make a picture | 6 |
-| 8. Describe the stage | Read a picture | 7 |
-| 9. Stage and plan | Join text | 8, 4 |
-| 10. Describe the motion | Write a response | 9 |
-| 11. Animate the crossing | Animate a picture | 10, 7 |
-| 12. Sample eight frames | Take stills | 11 |
-| 13. Track the object | Write a response | 12, 1 |
-| 14. Plan and observations | Join text | 4, 13 |
-| 15. Check the crossing | Write a response | 14 |
-| 16. First review | Join text | 4, 15 |
-| 17. Issues for the next take | Join text | 14, 15 |
-| 18. Rate the first crossing | Choose a label | 16, 12 |
-| 19. Suggest motion changes | Write a response | 17 |
-| 20. Stage and corrections | Join text | 8, 19 |
-| 21. Revise the motion | Write a response | 20 |
-| 22. Animate a second take | Animate a picture | 21, 7 |
-| 23. Sample the new frames | Take stills | 22 |
-| 24. Track the object again | Write a response | 23, 2 |
-| 25. Plan and second take | Join text | 4, 24 |
-| 26. Check the revision | Write a response | 25 |
+| 4. Plan the crossing | Write a response | Stage shape |
+| 5. Setting and plan | Join text | Stage shape<br>Plan the crossing |
+| 6. Describe the first frame | Write a response | Setting and plan |
+| 7. Draw the first frame | Make a picture | Describe the first frame |
+| 8. Describe the stage | Read a picture | Draw the first frame |
+| 9. Stage and plan | Join text | Describe the stage<br>Plan the crossing |
+| 10. Describe the motion | Write a response | Stage and plan |
+| 11. Animate the crossing | Animate a picture | Describe the motion<br>Draw the first frame |
+| 12. Sample eight frames | Take stills | Animate the crossing |
+| 13. Track the object | Write a response | Sample eight frames<br>First reading instructions |
+| 14. Plan and observations | Join text | Plan the crossing<br>Track the object |
+| 15. Check the crossing | Write a response | Plan and observations |
+| 16. First review | Join text | Plan the crossing<br>Check the crossing |
+| 17. Issues for the next take | Join text | Plan and observations<br>Check the crossing |
+| 18. Rate the first crossing | Choose a label | First review<br>Sample eight frames |
+| 19. Suggest motion changes | Write a response | Issues for the next take |
+| 20. Stage and corrections | Join text | Describe the stage<br>Suggest motion changes |
+| 21. Revise the motion | Write a response | Stage and corrections |
+| 22. Animate a second take | Animate a picture | Revise the motion<br>Draw the first frame |
+| 23. Sample the new frames | Take stills | Animate a second take |
+| 24. Track the object again | Write a response | Sample the new frames<br>Second reading instructions |
+| 25. Plan and second take | Join text | Plan the crossing<br>Track the object again |
+| 26. Check the revision | Write a response | Plan and second take |
 
 </details>
 

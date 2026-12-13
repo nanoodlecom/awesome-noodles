@@ -6,7 +6,7 @@ Describe a photo, repaint it from the description alone and compare the results.
 
 ## Try it in the editor
 
-1. Start with **Scene photo**. Pick a photo with a clear foreground and background. Note where three objects are before reading the description.
+1. Find **Scene photo** on the canvas or use the magnifier beside its name in **Outline**. Pick a photo with a clear foreground and background. Note where three objects are before reading the description.
 2. This workflow has 6 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Look for missing objects and changed positions. Check what the description left out.
 
@@ -27,18 +27,18 @@ List each object and its position in the photo, the description and the repaint.
 <details>
 <summary>How the 8 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Scene photo | Supply a picture | — |
-| 2. Describe the scene | Read a picture | 1 |
-| 3. Write the image prompt | Write a response | 2 |
-| 4. Repaint from words | Make a picture | 3 |
-| 5. Rate the match | Choose a label | 2, 4 |
-| 6. Describe the new scene | Read a picture | 4 |
-| 7. Both descriptions | Join text | 2, 6 |
-| 8. Check what changed | Write a response | 7 |
+| 2. Describe the scene | Read a picture | Scene photo |
+| 3. Write the image prompt | Write a response | Describe the scene |
+| 4. Repaint from words | Make a picture | Write the image prompt |
+| 5. Rate the match | Choose a label | Describe the scene<br>Repaint from words |
+| 6. Describe the new scene | Read a picture | Repaint from words |
+| 7. Both descriptions | Join text | Describe the scene<br>Describe the new scene |
+| 8. Check what changed | Write a response | Both descriptions |
 
 </details>
 

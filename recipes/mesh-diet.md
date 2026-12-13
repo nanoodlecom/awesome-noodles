@@ -6,7 +6,7 @@ Build a textured 3D model from a photo and reduce its face count.
 
 ## Try it in the editor
 
-1. Start with **Object photo**. Choose a well-lit photo of one object. In Simplify the mesh, set a target number of triangles. The example asks for 4,000.
+1. Find **Object photo** on the canvas or use the magnifier beside its name in **Outline**. Choose a well-lit photo of one object. In Simplify the mesh, set a target number of triangles. The example asks for 4,000.
 2. This workflow has 4 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the two models’ triangle counts and file sizes separately. Rotate each model and check thin parts and surface details.
 
@@ -25,15 +25,15 @@ Record the triangle count and file size of both models. Compare the dragon’s w
 <details>
 <summary>How the 5 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Object photo | Supply a picture | — |
-| 2. Survey the object | Read a picture | 1 |
-| 3. Build the mesh | Build a 3D model | 1 |
-| 4. Guide | Write a response | 2 |
-| 5. Simplify the mesh | Reduce mesh detail | 3 |
+| 2. Survey the object | Read a picture | Object photo |
+| 3. Build the mesh | Build a 3D model | Object photo |
+| 4. Guide | Write a response | Survey the object |
+| 5. Simplify the mesh | Reduce mesh detail | Build the mesh |
 
 </details>
 

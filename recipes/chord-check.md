@@ -8,7 +8,7 @@ Generate a short performance and compare the notes a listener hears with the req
 
 **Before running** A full run requests a second music track even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **First reading instructions**. Add “Listen for the last sound separately. Is it one note or several?” Make the same change in Second reading instructions.
+1. Find **First reading instructions** on the canvas or use the magnifier beside its name in **Outline**. Add “Listen for the last sound separately. Is it one note or several?” Make the same change in Second reading instructions.
 2. This workflow has 11 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check each pitch against a reference instrument. Treat the model’s hearing as an estimate.
 
@@ -20,7 +20,7 @@ Play the three notes together on a keyboard. Wait for them to fade and play E on
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -31,28 +31,28 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 18 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. First reading instructions | Supply text | — |
 | 2. Second reading instructions | Supply text | — |
 | 3. Performance setting | Supply text | — |
-| 4. Choose a chord | Write a response | 3 |
-| 5. Room and chord | Join text | 3, 4 |
-| 6. Describe the performance | Write a response | 5 |
-| 7. Play the notes | Make music | 6 |
-| 8. Identify the notes | Write a response | 7, 1 |
-| 9. Plan and listening notes | Join text | 4, 8 |
-| 10. Compare the pitches | Write a response | 9 |
-| 11. First review | Join text | 9, 10 |
-| 12. Rate the first take | Choose a label | 11 |
-| 13. Suggest corrections | Write a response | 11 |
-| 14. Rewrite the music prompt | Write a response | 13 |
-| 15. Play the revised chord | Make music | 14 |
-| 16. Listen to take two | Write a response | 15, 2 |
-| 17. Plan and new reading | Join text | 4, 16 |
-| 18. Compare take two | Write a response | 17 |
+| 4. Choose a chord | Write a response | Performance setting |
+| 5. Room and chord | Join text | Performance setting<br>Choose a chord |
+| 6. Describe the performance | Write a response | Room and chord |
+| 7. Play the notes | Make music | Describe the performance |
+| 8. Identify the notes | Write a response | Play the notes<br>First reading instructions |
+| 9. Plan and listening notes | Join text | Choose a chord<br>Identify the notes |
+| 10. Compare the pitches | Write a response | Plan and listening notes |
+| 11. First review | Join text | Plan and listening notes<br>Compare the pitches |
+| 12. Rate the first take | Choose a label | First review |
+| 13. Suggest corrections | Write a response | First review |
+| 14. Rewrite the music prompt | Write a response | Suggest corrections |
+| 15. Play the revised chord | Make music | Rewrite the music prompt |
+| 16. Listen to take two | Write a response | Play the revised chord<br>Second reading instructions |
+| 17. Plan and new reading | Join text | Choose a chord<br>Listen to take two |
+| 18. Compare take two | Write a response | Plan and new reading |
 
 </details>
 

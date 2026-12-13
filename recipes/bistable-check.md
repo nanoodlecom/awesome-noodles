@@ -8,7 +8,7 @@ Draw a Necker cube and test whether the same lines suggest two orientations.
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **First impression prompt**. Add “Record the first face you see before looking for clues in the lines.” Make the same change in Revised image prompt.
+1. Find **First impression prompt** on the canvas or use the magnifier beside its name in **Outline**. Add “Record the first face you see before looking for clues in the lines.” Make the same change in Revised image prompt.
 2. This workflow has 14 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Pick one corner as the front, then try the other reading. Look for depth cues that force a choice.
 
@@ -20,7 +20,7 @@ Draw two overlapping squares and connect their matching corners with four straig
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -35,7 +35,7 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 29 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
@@ -46,28 +46,28 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 | 5. Try lower left on revision | Supply text | — |
 | 6. Try the top right face | Supply text | — |
 | 7. Try top right on revision | Supply text | — |
-| 8. Choose the cube view | Write a response | 3 |
-| 9. Setting and plan | Join text | 3, 8 |
-| 10. Write the image prompt | Write a response | 9 |
-| 11. Draw the wireframe | Make a picture | 10 |
-| 12. Report the first view | Write a response | 11, 1 |
-| 13. Check the lower left face | Write a response | 11, 4 |
-| 14. Check the top right face | Write a response | 11, 6 |
-| 15. Plan and first view | Join text | 8, 12 |
-| 16. Add the second reading | Join text | 15, 13 |
-| 17. Add the third reading | Join text | 16, 14 |
-| 18. Compare with the plan | Write a response | 17 |
-| 19. Findings and review | Join text | 17, 18 |
-| 20. Rate the first attempt | Choose a label | 19, 11 |
-| 21. Suggest corrections | Write a response | 19 |
-| 22. Revise the image | Edit a picture | 21, 11 |
-| 23. Report the new first view | Write a response | 22, 2 |
-| 24. Try lower left again | Write a response | 22, 5 |
-| 25. Try top right again | Write a response | 22, 7 |
-| 26. Plan and new first view | Join text | 8, 23 |
-| 27. Add new second reading | Join text | 26, 24 |
-| 28. Add new third reading | Join text | 27, 25 |
-| 29. Check the revision | Write a response | 28 |
+| 8. Choose the cube view | Write a response | Figure backdrop setting |
+| 9. Setting and plan | Join text | Figure backdrop setting<br>Choose the cube view |
+| 10. Write the image prompt | Write a response | Setting and plan |
+| 11. Draw the wireframe | Make a picture | Write the image prompt |
+| 12. Report the first view | Write a response | Draw the wireframe<br>First impression prompt |
+| 13. Check the lower left face | Write a response | Draw the wireframe<br>Try the lower left face |
+| 14. Check the top right face | Write a response | Draw the wireframe<br>Try the top right face |
+| 15. Plan and first view | Join text | Choose the cube view<br>Report the first view |
+| 16. Add the second reading | Join text | Plan and first view<br>Check the lower left face |
+| 17. Add the third reading | Join text | Add the second reading<br>Check the top right face |
+| 18. Compare with the plan | Write a response | Add the third reading |
+| 19. Findings and review | Join text | Add the third reading<br>Compare with the plan |
+| 20. Rate the first attempt | Choose a label | Findings and review<br>Draw the wireframe |
+| 21. Suggest corrections | Write a response | Findings and review |
+| 22. Revise the image | Edit a picture | Suggest corrections<br>Draw the wireframe |
+| 23. Report the new first view | Write a response | Revise the image<br>Revised image prompt |
+| 24. Try lower left again | Write a response | Revise the image<br>Try lower left on revision |
+| 25. Try top right again | Write a response | Revise the image<br>Try top right on revision |
+| 26. Plan and new first view | Join text | Choose the cube view<br>Report the new first view |
+| 27. Add new second reading | Join text | Plan and new first view<br>Try lower left again |
+| 28. Add new third reading | Join text | Add new second reading<br>Try top right again |
+| 29. Check the revision | Write a response | Add new third reading |
 
 </details>
 

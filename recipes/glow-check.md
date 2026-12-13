@@ -8,7 +8,7 @@ Illustrate different materials under ultraviolet light and check the colors they
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **First reading instructions**. Add “Look for color throughout the material. Check for reflections along the edges.” Make the same change in Second reading instructions.
+1. Find **First reading instructions** on the canvas or use the magnifier beside its name in **Outline**. Add “Look for color throughout the material. Check for reflections along the edges.” Make the same change in Second reading instructions.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Match each item to its requested glow. Look for unrelated surfaces that light up too.
 
@@ -20,7 +20,7 @@ Compare the stripe on the edge of the glass with the color in the middle of the 
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -31,27 +31,27 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 17 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. First reading instructions | Supply text | — |
 | 2. Second reading instructions | Supply text | — |
 | 3. Bench setting | Supply text | — |
-| 4. Choose the materials | Write a response | 3 |
-| 5. Setting and plan | Join text | 3, 4 |
-| 6. Write the image prompt | Write a response | 5 |
-| 7. Draw the room | Make a picture | 6 |
-| 8. Describe each glow | Write a response | 7, 1 |
-| 9. Plan and observations | Join text | 4, 8 |
-| 10. Compare with the plan | Write a response | 9 |
-| 11. Findings and review | Join text | 9, 10 |
-| 12. Rate the first attempt | Choose a label | 11, 7 |
-| 13. Suggest corrections | Write a response | 11 |
-| 14. Revise the image | Edit a picture | 13, 7 |
-| 15. Read the revision | Write a response | 14, 2 |
-| 16. Plan and new reading | Join text | 4, 15 |
-| 17. Check the revision | Write a response | 16 |
+| 4. Choose the materials | Write a response | Bench setting |
+| 5. Setting and plan | Join text | Bench setting<br>Choose the materials |
+| 6. Write the image prompt | Write a response | Setting and plan |
+| 7. Draw the room | Make a picture | Write the image prompt |
+| 8. Describe each glow | Write a response | Draw the room<br>First reading instructions |
+| 9. Plan and observations | Join text | Choose the materials<br>Describe each glow |
+| 10. Compare with the plan | Write a response | Plan and observations |
+| 11. Findings and review | Join text | Plan and observations<br>Compare with the plan |
+| 12. Rate the first attempt | Choose a label | Findings and review<br>Draw the room |
+| 13. Suggest corrections | Write a response | Findings and review |
+| 14. Revise the image | Edit a picture | Suggest corrections<br>Draw the room |
+| 15. Read the revision | Write a response | Revise the image<br>Second reading instructions |
+| 16. Plan and new reading | Join text | Choose the materials<br>Read the revision |
+| 17. Check the revision | Write a response | Plan and new reading |
 
 </details>
 

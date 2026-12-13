@@ -6,7 +6,7 @@ Sample six frames and retell the action as a four-panel comic.
 
 ## Try it in the editor
 
-1. Start with **Clip**. Choose a short clip with a clear action. In Frame reading instructions, ask for one object to follow across the six pictures.
+1. Find **Clip** on the canvas or use the magnifier beside its name in **Outline**. Choose a short clip with a clear action. In Frame reading instructions, ask for one object to follow across the six pictures.
 2. This workflow has 6 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Read the panels in order. Check that each caption agrees with the action in the clip.
 
@@ -26,20 +26,20 @@ Pause on the opening frame and compare it with panel one. Find the first frame t
 <details>
 <summary>How the 10 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Clip | Supply a video | — |
 | 2. Frame reading instructions | Supply text | — |
-| 3. Sample six frames | Take stills | 1 |
-| 4. List the events | Write a response | 2, 3 |
-| 5. Plan the comic page | Write a response | 4 |
-| 6. Draw four panels | Make a picture | 5 |
-| 7. Rate the sequence | Choose a label | 4, 6 |
-| 8. Read the panels | Read a picture | 6 |
-| 9. Events and panels | Join text | 4, 8 |
-| 10. Check the order | Write a response | 9 |
+| 3. Sample six frames | Take stills | Clip |
+| 4. List the events | Write a response | Frame reading instructions<br>Sample six frames |
+| 5. Plan the comic page | Write a response | List the events |
+| 6. Draw four panels | Make a picture | Plan the comic page |
+| 7. Rate the sequence | Choose a label | List the events<br>Draw four panels |
+| 8. Read the panels | Read a picture | Draw four panels |
+| 9. Events and panels | Join text | List the events<br>Read the panels |
+| 10. Check the order | Write a response | Events and panels |
 
 </details>
 

@@ -6,7 +6,7 @@ Rebuild a single object from a photo and inspect the textured GLB.
 
 ## Try it in the editor
 
-1. Start with **Object photo**. Pick a clean view of the whole object with a plain background.
+1. Find **Object photo** on the canvas or use the magnifier beside its name in **Outline**. Pick a clean view of the whole object with a plain background.
 2. This workflow has 3 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Rotate the model and inspect the back, underside and thin edges. A single view leaves these areas uncertain.
 
@@ -25,14 +25,14 @@ Turn the object until a fine detail crosses the outer edge. Does it change the s
 <details>
 <summary>How the 4 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Object photo | Supply a picture | — |
-| 2. Describe the object | Read a picture | 1 |
-| 3. Build the mesh | Build a 3D model | 1 |
-| 4. Explain how to check the mesh | Write a response | 2 |
+| 2. Describe the object | Read a picture | Object photo |
+| 3. Build the mesh | Build a 3D model | Object photo |
+| 4. Explain how to check the mesh | Write a response | Describe the object |
 
 </details>
 

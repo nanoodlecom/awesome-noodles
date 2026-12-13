@@ -6,7 +6,7 @@ Pass a scene between writers and painters using only descriptions.
 
 ## Try it in the editor
 
-1. Start with **Seed scene**. Try a different harbor or street. Include a landmark and a small object to follow through the retellings.
+1. Find **Seed scene** on the canvas or use the magnifier beside its name in **Outline**. Try a different harbor or street. Include a landmark and a small object to follow through the retellings.
 2. This workflow has 12 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Track each original detail across generations and note where it first changes.
 
@@ -25,28 +25,28 @@ Choose a detail with a count. Make a row for each picture and write the actual c
 <details>
 <summary>How the 18 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Seed scene | Supply text | — |
-| 2. Choose six details | Write a response | 1 |
-| 3. Scene and checklist | Join text | 1, 2 |
-| 4. Write the first prompt | Write a response | 3 |
-| 5. Draw version one | Make a picture | 4 |
-| 6. Describe version one | Read a picture | 5 |
-| 7. Extract a new prompt | Write a response | 6 |
-| 8. Plan and first reading | Join text | 2, 6 |
-| 9. Draw version two | Make a picture | 7 |
-| 10. Describe version two | Read a picture | 9 |
-| 11. Extract the next prompt | Write a response | 10 |
-| 12. Add second reading | Join text | 8, 10 |
-| 13. Draw version three | Make a picture | 11 |
-| 14. Describe version three | Read a picture | 13 |
-| 15. Add third reading | Join text | 12, 14 |
-| 16. Compare the versions | Write a response | 15 |
-| 17. Findings and review | Join text | 15, 16 |
-| 18. Rate the last version | Choose a label | 17, 13 |
+| 2. Choose six details | Write a response | Seed scene |
+| 3. Scene and checklist | Join text | Seed scene<br>Choose six details |
+| 4. Write the first prompt | Write a response | Scene and checklist |
+| 5. Draw version one | Make a picture | Write the first prompt |
+| 6. Describe version one | Read a picture | Draw version one |
+| 7. Extract a new prompt | Write a response | Describe version one |
+| 8. Plan and first reading | Join text | Choose six details<br>Describe version one |
+| 9. Draw version two | Make a picture | Extract a new prompt |
+| 10. Describe version two | Read a picture | Draw version two |
+| 11. Extract the next prompt | Write a response | Describe version two |
+| 12. Add second reading | Join text | Plan and first reading<br>Describe version two |
+| 13. Draw version three | Make a picture | Extract the next prompt |
+| 14. Describe version three | Read a picture | Draw version three |
+| 15. Add third reading | Join text | Add second reading<br>Describe version three |
+| 16. Compare the versions | Write a response | Add third reading |
+| 17. Findings and review | Join text | Add third reading<br>Compare the versions |
+| 18. Rate the last version | Choose a label | Findings and review<br>Draw version three |
 
 </details>
 

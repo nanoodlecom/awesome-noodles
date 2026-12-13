@@ -8,7 +8,7 @@ Make two recordings of an announcement. Does the second delivery sound closer to
 
 **Before running** A full run requests a second reading even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Listening instructions**. Ask the listener to focus on the pace and tone of the voice. Keep the intended emotion a surprise.
+1. Find **Listening instructions** on the canvas or use the magnifier beside its name in **Outline**. Ask the listener to focus on the pace and tone of the voice. Keep the intended emotion a surprise.
 2. This workflow has 12 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Listen before reading the script. Compare the tone with the intended emotion.
 
@@ -20,7 +20,7 @@ Listen before reading the brief. For each take, write down one word for the mood
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -30,32 +30,32 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 22 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Listening instructions | Supply text | — |
 | 2. Announcement setting | Supply text | — |
-| 3. Choose a feeling | Write a response | 2 |
-| 4. Setting and delivery | Join text | 2, 3 |
-| 5. Write the line | Write a response | 4 |
-| 6. Perform the line | Read aloud | 5 |
-| 7. Transcribe take one | Transcribe audio | 6 |
-| 8. Listen for emotion | Write a response | 1, 6 |
-| 9. Script and transcript | Join text | 5, 7 |
-| 10. Add listening notes | Join text | 9, 8 |
-| 11. Plan and first report | Join text | 3, 10 |
-| 12. Compare tone and wording | Write a response | 11 |
-| 13. First review | Join text | 11, 12 |
-| 14. Rate take one | Choose a label | 13 |
-| 15. Revise the direction | Write a response | 13 |
-| 16. Perform it again | Read aloud | 15 |
-| 17. Transcribe take two | Transcribe audio | 16 |
-| 18. Listen to take two | Write a response | 1, 16 |
-| 19. Revised text and reading | Join text | 15, 17 |
-| 20. Add second listening notes | Join text | 19, 18 |
-| 21. Plan and second report | Join text | 3, 20 |
-| 22. Compare take two | Write a response | 21 |
+| 3. Choose a feeling | Write a response | Announcement setting |
+| 4. Setting and delivery | Join text | Announcement setting<br>Choose a feeling |
+| 5. Write the line | Write a response | Setting and delivery |
+| 6. Perform the line | Read aloud | Write the line |
+| 7. Transcribe take one | Transcribe audio | Perform the line |
+| 8. Listen for emotion | Write a response | Listening instructions<br>Perform the line |
+| 9. Script and transcript | Join text | Write the line<br>Transcribe take one |
+| 10. Add listening notes | Join text | Script and transcript<br>Listen for emotion |
+| 11. Plan and first report | Join text | Choose a feeling<br>Add listening notes |
+| 12. Compare tone and wording | Write a response | Plan and first report |
+| 13. First review | Join text | Plan and first report<br>Compare tone and wording |
+| 14. Rate take one | Choose a label | First review |
+| 15. Revise the direction | Write a response | First review |
+| 16. Perform it again | Read aloud | Revise the direction |
+| 17. Transcribe take two | Transcribe audio | Perform it again |
+| 18. Listen to take two | Write a response | Listening instructions<br>Perform it again |
+| 19. Revised text and reading | Join text | Revise the direction<br>Transcribe take two |
+| 20. Add second listening notes | Join text | Revised text and reading<br>Listen to take two |
+| 21. Plan and second report | Join text | Choose a feeling<br>Add second listening notes |
+| 22. Compare take two | Write a response | Plan and second report |
 
 </details>
 

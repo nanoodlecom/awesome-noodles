@@ -6,7 +6,7 @@ Upload a short clip. Restyle every frame in one new look, then check that the sa
 
 ## Try it in the editor
 
-1. Start with **Restyle brief**. Change the brief to ask for a quieter look. Keep the promise that the subjects, the action and the camera stay the same.
+1. Find **Restyle brief** on the canvas or use the magnifier beside its name in **Outline**. Change the brief to ask for a quieter look. Keep the promise that the subjects, the action and the camera stay the same.
 2. This workflow has 11 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the two action cards subject by subject, then step by step. On CLAY STORY, every source subject must appear in the restyled card and the steps must keep their order.
 
@@ -20,7 +20,7 @@ Compare a restyled frame with the source frame. Are the sunflowers and all three
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -32,7 +32,7 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 25 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
@@ -40,27 +40,27 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 | 2. Your clip | Supply a video | — |
 | 3. First reading instructions | Supply text | — |
 | 4. Second reading instructions | Supply text | — |
-| 5. Choose a restyle card | Write a response | 1 |
-| 6. Sample the original frames | Take stills | 2 |
-| 7. Take the original sound | Extract audio | 2 |
-| 8. Brief and restyle card | Join text | 1, 5 |
-| 9. Read the original action | Write a response | 3, 6 |
-| 10. Write the edit instruction | Write a response | 8 |
-| 11. Card and source action | Join text | 5, 9 |
-| 12. Restyle the clip | Edit a video | 10, 2 |
-| 13. Sample the restyled frames | Take stills | 12 |
-| 14. Read the restyled action | Write a response | 4, 13 |
-| 15. Add the restyled action | Join text | 11, 14 |
-| 16. Check the restyle | Write a response | 15 |
-| 17. Cards and first audit | Join text | 15, 16 |
-| 18. Rate the first restyle | Choose a label | 17, 13 |
-| 19. Write the repair instruction | Write a response | 17 |
-| 20. Repair the restyle | Edit a video | 19, 12 |
-| 21. Sample the repaired frames | Take stills | 20 |
-| 22. Repaired clip with the original sound | Add a soundtrack | 7, 20 |
-| 23. Read the repaired action | Write a response | 4, 21 |
-| 24. Add the repaired action | Join text | 11, 23 |
-| 25. Check the repaired restyle | Write a response | 24 |
+| 5. Choose a restyle card | Write a response | Restyle brief |
+| 6. Sample the original frames | Take stills | Your clip |
+| 7. Take the original sound | Extract audio | Your clip |
+| 8. Brief and restyle card | Join text | Restyle brief<br>Choose a restyle card |
+| 9. Read the original action | Write a response | First reading instructions<br>Sample the original frames |
+| 10. Write the edit instruction | Write a response | Brief and restyle card |
+| 11. Card and source action | Join text | Choose a restyle card<br>Read the original action |
+| 12. Restyle the clip | Edit a video | Write the edit instruction<br>Your clip |
+| 13. Sample the restyled frames | Take stills | Restyle the clip |
+| 14. Read the restyled action | Write a response | Second reading instructions<br>Sample the restyled frames |
+| 15. Add the restyled action | Join text | Card and source action<br>Read the restyled action |
+| 16. Check the restyle | Write a response | Add the restyled action |
+| 17. Cards and first audit | Join text | Add the restyled action<br>Check the restyle |
+| 18. Rate the first restyle | Choose a label | Cards and first audit<br>Sample the restyled frames |
+| 19. Write the repair instruction | Write a response | Cards and first audit |
+| 20. Repair the restyle | Edit a video | Write the repair instruction<br>Restyle the clip |
+| 21. Sample the repaired frames | Take stills | Repair the restyle |
+| 22. Repaired clip with the original sound | Add a soundtrack | Take the original sound<br>Repair the restyle |
+| 23. Read the repaired action | Write a response | Second reading instructions<br>Sample the repaired frames |
+| 24. Add the repaired action | Join text | Card and source action<br>Read the repaired action |
+| 25. Check the repaired restyle | Write a response | Add the repaired action |
 
 </details>
 

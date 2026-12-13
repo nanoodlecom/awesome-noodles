@@ -6,7 +6,7 @@ Score a scene, listen to the result and paint a second scene from the music.
 
 ## Try it in the editor
 
-1. Start with **Scene brief**. Replace the festival with a quieter scene. Choose one mood and a few objects you can check in the final picture.
+1. Find **Scene brief** on the canvas or use the magnifier beside its name in **Outline**. Replace the festival with a quieter scene. Choose one mood and a few objects you can check in the final picture.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the mood, energy and setting of the two pictures. Look for clues the music lost.
 
@@ -18,7 +18,7 @@ Listen before you read the report. Write down the mood and one instrument, then 
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -28,24 +28,24 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 14 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Scene brief | Supply text | — |
 | 2. Listening instructions | Supply text | — |
-| 3. Draw the first scene | Make a picture | 1 |
-| 4. Plan the sound | Read a picture | 3 |
-| 5. Write a music prompt | Write a response | 4 |
-| 6. Compose the music | Make music | 5 |
-| 7. Describe the music | Write a response | 2, 6 |
-| 8. Write a new image prompt | Write a response | 7 |
-| 9. Plan and music reading | Join text | 4, 7 |
-| 10. Draw from the music | Make a picture | 8 |
-| 11. Describe the new picture | Read a picture | 10 |
-| 12. Add the new scene | Join text | 9, 11 |
-| 13. Compare the scenes | Write a response | 12 |
-| 14. Rate the match | Choose a label | 12, 3, 10 |
+| 3. Draw the first scene | Make a picture | Scene brief |
+| 4. Plan the sound | Read a picture | Draw the first scene |
+| 5. Write a music prompt | Write a response | Plan the sound |
+| 6. Compose the music | Make music | Write a music prompt |
+| 7. Describe the music | Write a response | Listening instructions<br>Compose the music |
+| 8. Write a new image prompt | Write a response | Describe the music |
+| 9. Plan and music reading | Join text | Plan the sound<br>Describe the music |
+| 10. Draw from the music | Make a picture | Write a new image prompt |
+| 11. Describe the new picture | Read a picture | Draw from the music |
+| 12. Add the new scene | Join text | Plan and music reading<br>Describe the new picture |
+| 13. Compare the scenes | Write a response | Add the new scene |
+| 14. Rate the match | Choose a label | Add the new scene<br>Draw the first scene<br>Draw from the music |
 
 </details>
 

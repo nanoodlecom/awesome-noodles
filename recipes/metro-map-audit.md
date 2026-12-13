@@ -6,7 +6,7 @@ Draw a two-line network and compare the stops with the route plan.
 
 ## Try it in the editor
 
-1. Start with **Metro brief**. Give the fictional city a theme for its station names. Keep five stops on each route and the transfer in the middle.
+1. Find **Metro brief** on the canvas or use the magnifier beside its name in **Outline**. Give the fictional city a theme for its station names. Keep five stops on each route and the transfer in the middle.
 2. This workflow has 6 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Trace both lines in order. Check that they meet only at the intended station.
 
@@ -18,7 +18,7 @@ Trace five stops in each direction. Count the shared stop once to get nine disti
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -27,18 +27,18 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 8 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Metro brief | Supply text | — |
-| 2. Plan the routes | Write a response | 1 |
-| 3. Describe the layout | Write a response | 2 |
-| 4. Draw the map | Make a picture | 3 |
-| 5. Rate the map | Choose a label | 2, 4 |
-| 6. Read the routes | Read a picture | 4 |
-| 7. Plan and reading | Join text | 2, 6 |
-| 8. Compare the stops | Write a response | 7 |
+| 2. Plan the routes | Write a response | Metro brief |
+| 3. Describe the layout | Write a response | Plan the routes |
+| 4. Draw the map | Make a picture | Describe the layout |
+| 5. Rate the map | Choose a label | Plan the routes<br>Draw the map |
+| 6. Read the routes | Read a picture | Draw the map |
+| 7. Plan and reading | Join text | Plan the routes<br>Read the routes |
+| 8. Compare the stops | Write a response | Plan and reading |
 
 </details>
 

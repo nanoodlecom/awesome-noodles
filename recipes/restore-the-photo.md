@@ -6,7 +6,7 @@ Repair a scan, then compare the repaired face with the original.
 
 ## Try it in the editor
 
-1. Start with **Damaged photo**. Choose a scan with one face, visible scratches and no private information.
+1. Find **Damaged photo** on the canvas or use the magnifier beside its name in **Outline**. Choose a scan with one face, visible scratches and no private information.
 2. This workflow has 5 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Look closely at the eyes, ears and jewelry. The repair may invent details that the review misses.
 
@@ -25,16 +25,16 @@ Place the original beside the repair. Cover the damaged areas on both. Check the
 <details>
 <summary>How the 6 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Damaged photo | Supply a picture | — |
-| 2. Damage survey | Read a picture | 1 |
-| 3. Repair the photo | Edit a picture | 1 |
-| 4. Enlarge the repair | Edit a picture | 3 |
-| 5. Identity guard + repair ledger | Write a response | 1, 4, 2 |
-| 6. Guide — your restored photo | Write a response | 5 |
+| 2. Damage survey | Read a picture | Damaged photo |
+| 3. Repair the photo | Edit a picture | Damaged photo |
+| 4. Enlarge the repair | Edit a picture | Repair the photo |
+| 5. Identity guard + repair ledger | Write a response | Damaged photo<br>Enlarge the repair<br>Damage survey |
+| 6. Guide — your restored photo | Write a response | Identity guard + repair ledger |
 
 </details>
 

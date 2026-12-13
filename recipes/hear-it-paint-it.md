@@ -6,7 +6,7 @@ Make a soundscape, describe the events by ear and illustrate the description.
 
 ## Try it in the editor
 
-1. Start with **Sound script**. Replace the last event, the train whistle, with a bicycle bell. Keep the earlier church bell. Can the listener tell the two bells apart?
+1. Find **Sound script** on the canvas or use the magnifier beside its name in **Outline**. Replace the last event, the train whistle, with a bicycle bell. Keep the earlier church bell. Can the listener tell the two bells apart?
 2. This workflow has 7 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Listen without looking first. Compare the order of events with the objects in the picture.
 
@@ -18,7 +18,7 @@ Make one list from the script, another from the audio and a third from the pictu
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -28,21 +28,21 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 11 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Sound script | Supply text | — |
 | 2. Listening instructions | Supply text | — |
-| 3. Make the soundscape | Make music | 1 |
-| 4. Identify the sounds | Write a response | 2, 3 |
-| 5. Describe a scene | Write a response | 4 |
-| 6. Script and sounds | Join text | 1, 4 |
-| 7. Draw what was heard | Make a picture | 5 |
-| 8. Describe the drawing | Read a picture | 7 |
-| 9. Add picture description | Join text | 6, 8 |
-| 10. Compare words and image | Write a response | 9 |
-| 11. Rate the match | Choose a label | 9, 7 |
+| 3. Make the soundscape | Make music | Sound script |
+| 4. Identify the sounds | Write a response | Listening instructions<br>Make the soundscape |
+| 5. Describe a scene | Write a response | Identify the sounds |
+| 6. Script and sounds | Join text | Sound script<br>Identify the sounds |
+| 7. Draw what was heard | Make a picture | Describe a scene |
+| 8. Describe the drawing | Read a picture | Draw what was heard |
+| 9. Add picture description | Join text | Script and sounds<br>Describe the drawing |
+| 10. Compare words and image | Write a response | Add picture description |
+| 11. Rate the match | Choose a label | Add picture description<br>Draw what was heard |
 
 </details>
 

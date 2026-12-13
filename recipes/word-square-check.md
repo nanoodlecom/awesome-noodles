@@ -8,7 +8,7 @@ Fill a four-letter grid and compare each row with the matching column.
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **First review instructions**. Add “Keep an odd spelling if that is what the letters show, even in a familiar word.” Make the same change in Second review instructions.
+1. Find **First review instructions** on the canvas or use the magnifier beside its name in **Outline**. Add “Keep an odd spelling if that is what the letters show, even in a familiar word.” Make the same change in Second review instructions.
 2. This workflow has 11 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare row 1 with column 1, row 2 with column 2 and so on. Each pair should spell the same word.
 
@@ -20,7 +20,7 @@ Write the four rows on paper. Read the second column from the top and check it a
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -31,28 +31,28 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 18 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. First review instructions | Supply text | — |
 | 2. Second review instructions | Supply text | — |
 | 3. Poster setting | Supply text | — |
-| 4. Pick the word clues | Write a response | 3 |
-| 5. Setting and plan | Join text | 3, 4 |
-| 6. Solve the puzzle | Write a response | 5 |
-| 7. Describe the solution | Write a response | 6 |
-| 8. Draw the filled square | Make a picture | 7 |
-| 9. Read every letter | Write a response | 8, 1 |
-| 10. Plan and observations | Join text | 4, 9 |
-| 11. Compare with the plan | Write a response | 10 |
-| 12. Findings and review | Join text | 10, 11 |
-| 13. Rate the first attempt | Choose a label | 12, 8 |
-| 14. Suggest corrections | Write a response | 12 |
-| 15. Revise the image | Edit a picture | 14, 8 |
-| 16. Read the revision | Write a response | 15, 2 |
-| 17. Plan and new reading | Join text | 4, 16 |
-| 18. Check the revision | Write a response | 17 |
+| 4. Pick the word clues | Write a response | Poster setting |
+| 5. Setting and plan | Join text | Poster setting<br>Pick the word clues |
+| 6. Solve the puzzle | Write a response | Setting and plan |
+| 7. Describe the solution | Write a response | Solve the puzzle |
+| 8. Draw the filled square | Make a picture | Describe the solution |
+| 9. Read every letter | Write a response | Draw the filled square<br>First review instructions |
+| 10. Plan and observations | Join text | Pick the word clues<br>Read every letter |
+| 11. Compare with the plan | Write a response | Plan and observations |
+| 12. Findings and review | Join text | Plan and observations<br>Compare with the plan |
+| 13. Rate the first attempt | Choose a label | Findings and review<br>Draw the filled square |
+| 14. Suggest corrections | Write a response | Findings and review |
+| 15. Revise the image | Edit a picture | Suggest corrections<br>Draw the filled square |
+| 16. Read the revision | Write a response | Revise the image<br>Second review instructions |
+| 17. Plan and new reading | Join text | Pick the word clues<br>Read the revision |
+| 18. Check the revision | Write a response | Plan and new reading |
 
 </details>
 

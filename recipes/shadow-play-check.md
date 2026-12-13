@@ -8,7 +8,7 @@ Arrange objects so their combined shadow takes a recognizable shape.
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **First review instructions**. Add “Describe the outline on the wall before trying to name the objects on the table.” Make the same change in Second review instructions.
+1. Find **First review instructions** on the canvas or use the magnifier beside its name in **Outline**. Add “Describe the outline on the wall before trying to name the objects on the table.” Make the same change in Second review instructions.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Name the shadow by its outline and check the parts of that shape. The score does not test whether the objects could cast it.
 
@@ -20,7 +20,7 @@ Hide the props and name the shadow. Uncover the table and check each prop. How m
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -31,27 +31,27 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 17 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. First review instructions | Supply text | — |
 | 2. Second review instructions | Supply text | — |
 | 3. Stage setting | Supply text | — |
-| 4. Plan the shadow shape | Write a response | 3 |
-| 5. Setting and plan | Join text | 3, 4 |
-| 6. Write the image prompt | Write a response | 5 |
-| 7. Draw objects and shadow | Make a picture | 6 |
-| 8. Read the silhouette | Write a response | 7, 1 |
-| 9. Plan and observations | Join text | 4, 8 |
-| 10. Compare with the plan | Write a response | 9 |
-| 11. Findings and review | Join text | 9, 10 |
-| 12. Rate the first attempt | Choose a label | 11, 7 |
-| 13. Suggest corrections | Write a response | 11 |
-| 14. Revise the image | Edit a picture | 13, 7 |
-| 15. Read the revision | Write a response | 14, 2 |
-| 16. Plan and new reading | Join text | 4, 15 |
-| 17. Check the revision | Write a response | 16 |
+| 4. Plan the shadow shape | Write a response | Stage setting |
+| 5. Setting and plan | Join text | Stage setting<br>Plan the shadow shape |
+| 6. Write the image prompt | Write a response | Setting and plan |
+| 7. Draw objects and shadow | Make a picture | Write the image prompt |
+| 8. Read the silhouette | Write a response | Draw objects and shadow<br>First review instructions |
+| 9. Plan and observations | Join text | Plan the shadow shape<br>Read the silhouette |
+| 10. Compare with the plan | Write a response | Plan and observations |
+| 11. Findings and review | Join text | Plan and observations<br>Compare with the plan |
+| 12. Rate the first attempt | Choose a label | Findings and review<br>Draw objects and shadow |
+| 13. Suggest corrections | Write a response | Findings and review |
+| 14. Revise the image | Edit a picture | Suggest corrections<br>Draw objects and shadow |
+| 15. Read the revision | Write a response | Revise the image<br>Second review instructions |
+| 16. Plan and new reading | Join text | Plan the shadow shape<br>Read the revision |
+| 17. Check the revision | Write a response | Plan and new reading |
 
 </details>
 

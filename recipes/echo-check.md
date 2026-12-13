@@ -8,7 +8,7 @@ Make two recordings of a single strike followed by three echoes. Count the sound
 
 **Before running** A full run requests a second music track even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **First reading instructions**. Add “Count the original strike separately from the repeats.” Make the same change in Second reading instructions.
+1. Find **First reading instructions** on the canvas or use the magnifier beside its name in **Outline**. Add “Count the original strike separately from the repeats.” Make the same change in Second reading instructions.
 2. This workflow has 11 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Listen for four sounds in total. The three repeats should arrive at even intervals, each quieter than the last. Check for silence at the end.
 
@@ -20,7 +20,7 @@ Tap once for every sound you hear. Set the first tap aside. Do three repeats rem
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -31,28 +31,28 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 18 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. First reading instructions | Supply text | — |
 | 2. Second reading instructions | Supply text | — |
 | 3. Echo setting | Supply text | — |
-| 4. Choose the sound and room | Write a response | 3 |
-| 5. Setting and echo plan | Join text | 3, 4 |
-| 6. Describe the echoes | Write a response | 5 |
-| 7. Make the echoes | Make music | 6 |
-| 8. Listen for repeats | Write a response | 7, 1 |
-| 9. Plan and listening notes | Join text | 4, 8 |
-| 10. Compare echo spacing | Write a response | 9 |
-| 11. First review | Join text | 9, 10 |
-| 12. Rate the first take | Choose a label | 11 |
-| 13. Suggest corrections | Write a response | 11 |
-| 14. Rewrite the sound prompt | Write a response | 13 |
-| 15. Make a second recording | Make music | 14 |
-| 16. Listen to take two | Write a response | 15, 2 |
-| 17. Plan and new reading | Join text | 4, 16 |
-| 18. Compare take two | Write a response | 17 |
+| 4. Choose the sound and room | Write a response | Echo setting |
+| 5. Setting and echo plan | Join text | Echo setting<br>Choose the sound and room |
+| 6. Describe the echoes | Write a response | Setting and echo plan |
+| 7. Make the echoes | Make music | Describe the echoes |
+| 8. Listen for repeats | Write a response | Make the echoes<br>First reading instructions |
+| 9. Plan and listening notes | Join text | Choose the sound and room<br>Listen for repeats |
+| 10. Compare echo spacing | Write a response | Plan and listening notes |
+| 11. First review | Join text | Plan and listening notes<br>Compare echo spacing |
+| 12. Rate the first take | Choose a label | First review |
+| 13. Suggest corrections | Write a response | First review |
+| 14. Rewrite the sound prompt | Write a response | Suggest corrections |
+| 15. Make a second recording | Make music | Rewrite the sound prompt |
+| 16. Listen to take two | Write a response | Make a second recording<br>Second reading instructions |
+| 17. Plan and new reading | Join text | Choose the sound and room<br>Listen to take two |
+| 18. Compare take two | Write a response | Plan and new reading |
 
 </details>
 

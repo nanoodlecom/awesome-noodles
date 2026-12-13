@@ -6,7 +6,7 @@ Draw a maze from a plan and see whether the pictured path is walkable.
 
 ## Try it in the editor
 
-1. Start with **Maze theme**. Try a winter garden with dark hedges and snowy paths. Keep the entrance and exit markers distinct.
+1. Find **Maze theme** on the canvas or use the magnifier beside its name in **Outline**. Try a winter garden with dark hedges and snowy paths. Keep the entrance and exit markers distinct.
 2. This workflow has 6 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Trace the route from entrance to exit. Mark any step through a wall.
 
@@ -18,7 +18,7 @@ Replay the directions with a finger on the plan. Repeat on the drawing. Circle t
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -27,20 +27,20 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 10 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Maze theme | Supply text | — |
-| 2. Plan the maze | Write a response | 1 |
-| 3. Theme and paths | Join text | 1, 2 |
-| 4. Write the map prompt | Write a response | 3 |
-| 5. Draw the maze | Make a picture | 4 |
-| 6. Trace a route | Read a picture | 5 |
-| 7. Plan and route | Join text | 2, 6 |
-| 8. Check the route | Write a response | 7 |
-| 9. Findings and review | Join text | 7, 8 |
-| 10. Rate the puzzle | Choose a label | 9, 5 |
+| 2. Plan the maze | Write a response | Maze theme |
+| 3. Theme and paths | Join text | Maze theme<br>Plan the maze |
+| 4. Write the map prompt | Write a response | Theme and paths |
+| 5. Draw the maze | Make a picture | Write the map prompt |
+| 6. Trace a route | Read a picture | Draw the maze |
+| 7. Plan and route | Join text | Plan the maze<br>Trace a route |
+| 8. Check the route | Write a response | Plan and route |
+| 9. Findings and review | Join text | Plan and route<br>Check the route |
+| 10. Rate the puzzle | Choose a label | Findings and review<br>Draw the maze |
 
 </details>
 

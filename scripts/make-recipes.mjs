@@ -100,7 +100,8 @@ export function collectRecipes(root = ROOT) {
   return entries;
 }
 
-// Match the editor's step menu. Independent inputs start in file order.
+// Keep the same numbers in the connection, model and result tables.
+// Put independent inputs first, beginning with the suggested edits.
 // When a step finishes, its outgoing wires decide which steps are ready
 // next. A single source can supply several ports, such as four stills.
 export function orderedSteps(graph, firstId, also = []) {
@@ -165,8 +166,8 @@ function action(n) {
 }
 
 function connections(graph, steps) {
-  const numbers = new Map(steps.map((n, i) => [n.id, i + 1]));
-  return steps.map(n => {
+  const names = new Map(steps.map(n => [n.id, n.name]));
+  return steps.map((n, i) => {
     const incoming = graph.links.filter(l => l.to.node === n.id);
     if (n.type === "join") {
       if (!["a", "b"].every(port => incoming.some(l => l.to.port === port)))
@@ -175,11 +176,14 @@ function connections(graph, steps) {
     }
     if (n.type === "combine") incoming.sort((x, y) =>
       x.to.port.localeCompare(y.to.port, "en", { numeric: true }));
-    const sources = incoming.map(l => numbers.get(l.from.node));
-    if (sources.includes(undefined)) throw new Error("Missing step for input of " + n.id);
+    const sources = incoming.map(l => l.from.node);
     const from = ["join", "combine"].includes(n.type) ? sources : [...new Set(sources)];
-    return "| " + numbers.get(n.id) + ". " + cell(n.name) + " | " +
-      action(n) + " | " + (from.join(", ") || "—") + " |";
+    const labels = from.map(id => {
+      if (!names.get(id)) throw new Error("Missing step for input of " + n.id);
+      return cell(names.get(id));
+    });
+    return "| " + (i + 1) + ". " + cell(n.name) + " | " +
+      action(n) + " | " + (labels.join("<br>") || "—") + " |";
   }).join("\n");
 }
 
@@ -215,9 +219,9 @@ export function renderReadme(entries) {
 Pick one of ${entries.length} editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. Follow the wires to see where its result goes.
 
 - **First visit?** [Join two train shots](recipes/join-two-shots.md) or [animate a pixel fox](https://nanoodle.com/guide/examples/slice-3d) in your browser without a key. You can also [compare saved storyboard frames](evidence/README.md#storyboard-relay) or [try rewriting a short reply](recipes/humanize-comment.md).
-- **Try a workflow.** Open a title and choose **Details** to see when a run can cost money and what to check. Start with the suggested input. Use **Next** for related edits, **Connections** to follow one branch and **Read text** to read or copy a full prompt. “Sample text” means you can keep the supplied inputs.
+- **Explore a workflow.** Open a title to see the full canvas. In **Outline**, expand any name to trace its wires or choose **Read text** to copy a prompt. Use the magnifier beside a name to zoom to that box. “Sample text” means you can keep the supplied inputs.
 - **Read a result before spending.** A recipe pairs an observation from a contributor’s notes with a check you can do yourself. In the [tree example](recipes/bst-check.md#check-the-result), all seven numbers are present but one missing line cuts off a branch.
-- **Run with care.** Opening a workflow doesn’t run it. Generating new results sends the relevant inputs to the provider and can spend NanoGPT balance. Review the models and estimate first. A model’s own review can miss mistakes.
+- **Run with care.** Check **Details** for what a run involves and how to judge the result. Generating new results sends the relevant inputs to the provider and can spend NanoGPT balance. Review the models and estimate first. A model’s own review can miss mistakes.
 
 [Five free edits with previews](https://nanoodle.com/guide/local-edits) · [Search all workflows](https://nanoodle.com/examples/library/) · [Run from a terminal](recipes/) · [Contribute](CONTRIBUTING.md) · [Curation notes](CURATION.md)
 
@@ -413,7 +417,7 @@ export function renderRecipe(e) {
     ? "**Before running** A full run requests " + extra[e.revision] + " even if the first attempt passes. " +
       "[The rating is a separate result](../docs/check-a-revision.md).\n\n"
     : "";
-  const own = "Start with **" + e.first.key + "**. " + e.edit;
+  const own = "Find **" + e.first.key + "** on the canvas or use the magnifier beside its name in **Outline**. " + e.edit;
   const first = e.practice ? "Choose **Use sample** to fill the empty inputs." : own;
   const run = e.practice
     ? "Choose **Run** and keep the tab visible. These steps run on this device without a model or API key."
@@ -422,11 +426,11 @@ export function renderRecipe(e) {
     "Generating results sends the relevant inputs to the provider and **spends balance**. Set " + code("NANOGPT_API_KEY") + " in your environment.";
   const practice = e.practice ? "\nUse your own files or save the examples in the table. They come from the [original run](https://nanoodle.com/guide/field-notes/#" + e.practice.story + "). Save each file under its linked name in the repository root for the commands below.\n" : "";
   const joinTip = steps.some(n => n.type === "join")
-    ? " For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions." : "";
+    ? " **Join text** takes the inputs in the order shown. Its separator can include instructions." : "";
   const details = `<details>
 <summary>${steps.length === 1 ? "The only step" : "How the " + steps.length + " steps connect"}</summary>
 
-Numbers match the editor’s step menu.${steps.length > 2 ? " Use **Connections** to trace the inputs of a step." : ""}${joinTip}
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.${joinTip}
 
 | Step | Action | Receives from |
 | --- | --- | --- |
@@ -497,7 +501,7 @@ ${costNote}1. ${first}
 ${e.practice ? "\n**With the sample** " + e.practice.result + comparison + "\n\n**With your own files** " + own + "\n" : ""}${e.caution ? "\n" + e.caution + "\n" : ""}
 ${worked}## Inputs
 ${practice}
-${previews ? "An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.\n\n" : ""}| Input | ${e.practice ? "Saved file" : "Sample or file"} | Command-line key |
+${previews ? "An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.\n\n" : ""}| Input | ${e.practice ? "Saved file" : "Sample or file"} | Command-line key |
 | --- | --- | --- |
 ${inputRows}
 

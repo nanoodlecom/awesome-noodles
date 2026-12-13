@@ -8,7 +8,7 @@ Upload a clip with speech. Re-voice it in another language, then check every fac
 
 **Before running** A full run requests a second reading even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Your clip**. Change Dub language to the language you need. Keep the clip short and its speech clear - the dub must fit the same seconds.
+1. Find **Your clip** on the canvas or use the magnifier beside its name in **Outline**. Change Dub language to the language you need. Keep the clip short and its speech clear - the dub must fit the same seconds.
 2. This workflow has 13 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the back-translation with the fact card fact by fact. Watch the END line: a missing last fact means the dub ran long.
 
@@ -30,36 +30,36 @@ Read the fact card, then the back-translation. Which facts are missing? Is the l
 <details>
 <summary>How the 26 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Your clip | Supply a video | — |
 | 2. Dub language | Supply text | — |
-| 3. Original sound - the clip's own audio track | Extract audio | 1 |
-| 4. What was said - Whisper transcribes the original | Transcribe audio | 3 |
-| 5. Fact card - GLM lists what the speech must keep | Write a response | 4 |
-| 6. Join Fact card + dub language | Join text | 5, 2 |
-| 7. Dub script - GLM translates to fit the same seconds | Write a response | 6 |
-| 8. First voice - MiniMax speaks the dub | Read aloud | 7 |
-| 9. First dub - the new voice on the original picture | Add a soundtrack | 1, 8 |
-| 10. Dub sound - the first dub's audio track | Extract audio | 9 |
-| 11. What the dub says - Whisper transcribes the dub | Transcribe audio | 10 |
-| 12. Back-translation - GLM renders the dub back into English | Write a response | 11 |
-| 13. Join Fact card + back-translation | Join text | 5, 12 |
-| 14. Dub audit - GLM scores every fact on the round trip | Write a response | 13 |
-| 15. Join Card, back-translation + dub audit | Join text | 13, 14 |
-| 16. Meaning kept - audited | Choose a label | 15 |
-| 17. Join Audit bundle + dub script | Join text | 15, 7 |
-| 18. Repair script - GLM restores lost facts and fits the ending | Write a response | 17 |
-| 19. Second voice - MiniMax speaks the repaired dub | Read aloud | 18 |
-| 20. Repair dub - the corrected voice on the original picture | Add a soundtrack | 1, 19 |
-| 21. Dubbed clip - the corrected voice on the original picture | Add a soundtrack | 1, 19 |
-| 22. Final sound - the dubbed clip's audio track | Extract audio | 20 |
-| 23. What the final dub says - Whisper transcribes it | Transcribe audio | 22 |
-| 24. Final back-translation - GLM renders it back into English | Write a response | 23 |
-| 25. Join Fact card + final back-translation | Join text | 5, 24 |
-| 26. Dub re-audit - GLM re-scores the corrected dub | Write a response | 25 |
+| 3. Original sound - the clip's own audio track | Extract audio | Your clip |
+| 4. What was said - Whisper transcribes the original | Transcribe audio | Original sound - the clip's own audio track |
+| 5. Fact card - GLM lists what the speech must keep | Write a response | What was said - Whisper transcribes the original |
+| 6. Join Fact card + dub language | Join text | Fact card - GLM lists what the speech must keep<br>Dub language |
+| 7. Dub script - GLM translates to fit the same seconds | Write a response | Join Fact card + dub language |
+| 8. First voice - MiniMax speaks the dub | Read aloud | Dub script - GLM translates to fit the same seconds |
+| 9. First dub - the new voice on the original picture | Add a soundtrack | Your clip<br>First voice - MiniMax speaks the dub |
+| 10. Dub sound - the first dub's audio track | Extract audio | First dub - the new voice on the original picture |
+| 11. What the dub says - Whisper transcribes the dub | Transcribe audio | Dub sound - the first dub's audio track |
+| 12. Back-translation - GLM renders the dub back into English | Write a response | What the dub says - Whisper transcribes the dub |
+| 13. Join Fact card + back-translation | Join text | Fact card - GLM lists what the speech must keep<br>Back-translation - GLM renders the dub back into English |
+| 14. Dub audit - GLM scores every fact on the round trip | Write a response | Join Fact card + back-translation |
+| 15. Join Card, back-translation + dub audit | Join text | Join Fact card + back-translation<br>Dub audit - GLM scores every fact on the round trip |
+| 16. Meaning kept - audited | Choose a label | Join Card, back-translation + dub audit |
+| 17. Join Audit bundle + dub script | Join text | Join Card, back-translation + dub audit<br>Dub script - GLM translates to fit the same seconds |
+| 18. Repair script - GLM restores lost facts and fits the ending | Write a response | Join Audit bundle + dub script |
+| 19. Second voice - MiniMax speaks the repaired dub | Read aloud | Repair script - GLM restores lost facts and fits the ending |
+| 20. Repair dub - the corrected voice on the original picture | Add a soundtrack | Your clip<br>Second voice - MiniMax speaks the repaired dub |
+| 21. Dubbed clip - the corrected voice on the original picture | Add a soundtrack | Your clip<br>Second voice - MiniMax speaks the repaired dub |
+| 22. Final sound - the dubbed clip's audio track | Extract audio | Repair dub - the corrected voice on the original picture |
+| 23. What the final dub says - Whisper transcribes it | Transcribe audio | Final sound - the dubbed clip's audio track |
+| 24. Final back-translation - GLM renders it back into English | Write a response | What the final dub says - Whisper transcribes it |
+| 25. Join Fact card + final back-translation | Join text | Fact card - GLM lists what the speech must keep<br>Final back-translation - GLM renders it back into English |
+| 26. Dub re-audit - GLM re-scores the corrected dub | Write a response | Join Fact card + final back-translation |
 
 </details>
 

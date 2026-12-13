@@ -12,7 +12,7 @@ Save pictures at 0, 2.5, 5 and 7.5 seconds to see how a video changes.
 
 **With the sample** Look for the dark lighthouse, a breaking wave, a cat at the switch and the bright beam, in that order. [Compare all four pictures](https://nanoodle.com/guide/local-edits#inspect-four-frames).
 
-**With your own files** Start with **Video**. Choose a video longer than 7.5 seconds. To compare closer moments, try a gap of 1 second.
+**With your own files** Find **Video** on the canvas or use the magnifier beside its name in **Outline**. Choose a video longer than 7.5 seconds. To compare closer moments, try a gap of 1 second.
 
 ## Inputs
 
@@ -25,12 +25,12 @@ Use your own files or save the examples in the table. They come from the [origin
 <details>
 <summary>How the 2 steps connect</summary>
 
-Numbers match the editor’s step menu.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Video | Supply a video | — |
-| 2. Four stills | Take stills | 1 |
+| 2. Four stills | Take stills | Video |
 
 </details>
 

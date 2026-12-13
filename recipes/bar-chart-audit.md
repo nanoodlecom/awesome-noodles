@@ -6,7 +6,7 @@ Turn a short brief into a dataset, draw the bars and read their values back.
 
 ## Try it in the editor
 
-1. Start with **Chart brief**. Replace Saturday with another day in the title and the brief. Keep five drinks, one unit and a common baseline.
+1. Find **Chart brief** on the canvas or use the magnifier beside its name in **Outline**. Replace Saturday with another day in the title and the brief. Keep five drinks, one unit and a common baseline.
 2. This workflow has 6 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Match each label, color and height to the table. Recheck the numbers yourself.
 
@@ -18,7 +18,7 @@ Read the title from the brief first. Then cover the printed numbers. Cold Brew a
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -27,18 +27,18 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 8 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Chart brief | Supply text | — |
-| 2. Choose the figures | Write a response | 1 |
-| 3. Write the chart prompt | Write a response | 2 |
-| 4. Draw the bars | Make a picture | 3 |
-| 5. Rate the chart | Choose a label | 2, 4 |
-| 6. Read the chart | Read a picture | 4 |
-| 7. Table and chart reading | Join text | 2, 6 |
-| 8. Compare every bar | Write a response | 7 |
+| 2. Choose the figures | Write a response | Chart brief |
+| 3. Write the chart prompt | Write a response | Choose the figures |
+| 4. Draw the bars | Make a picture | Write the chart prompt |
+| 5. Rate the chart | Choose a label | Choose the figures<br>Draw the bars |
+| 6. Read the chart | Read a picture | Draw the bars |
+| 7. Table and chart reading | Join text | Choose the figures<br>Read the chart |
+| 8. Compare every bar | Write a response | Table and chart reading |
 
 </details>
 

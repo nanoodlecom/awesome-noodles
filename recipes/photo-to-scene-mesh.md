@@ -6,7 +6,7 @@ Estimate depth in a scene photo and turn the visible surfaces into a 3D mesh.
 
 ## Try it in the editor
 
-1. Start with **Scene photo**. Choose a wide picture of one room or street with distinct objects near and far. Avoid faces and addresses.
+1. Find **Scene photo** on the canvas or use the magnifier beside its name in **Outline**. Choose a wide picture of one room or street with distinct objects near and far. Avoid faces and addresses.
 2. This workflow has 3 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Move the camera sideways. Inspect gaps behind objects and along the image edges.
 
@@ -25,14 +25,14 @@ Start from the original viewpoint and move slightly to one side. Look for a thin
 <details>
 <summary>How the 4 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Scene photo | Supply a picture | — |
-| 2. Describe the scene | Read a picture | 1 |
-| 3. Build the scene model | Build a 3D model | 1 |
-| 4. Write a viewing guide | Write a response | 2 |
+| 2. Describe the scene | Read a picture | Scene photo |
+| 3. Build the scene model | Build a 3D model | Scene photo |
+| 4. Write a viewing guide | Write a response | Describe the scene |
 
 </details>
 

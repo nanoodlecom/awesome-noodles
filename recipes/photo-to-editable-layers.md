@@ -6,7 +6,7 @@ Turn one picture into PNG layers you can move independently.
 
 ## Try it in the editor
 
-1. Start with **Photo**. Choose a photo with separated objects. In Layer instruction, name the object you want to move.
+1. Find **Photo** on the canvas or use the magnifier beside its name in **Outline**. Choose a photo with separated objects. In Layer instruction, name the object you want to move.
 2. This workflow has 3 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Stack the layers in an editor. Look for halos, missing edges and gaps behind the subject.
 
@@ -18,7 +18,7 @@ Hide each layer in turn to find the object you want. Move it a few pixels to che
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -28,15 +28,15 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 5 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Photo | Supply a picture | — |
 | 2. Layer instruction | Supply text | — |
-| 3. Survey — what will separate | Read a picture | 1 |
-| 4. Separate the layers | Edit a picture | 1, 2 |
-| 5. Guide — your layer stack | Write a response | 3 |
+| 3. Survey — what will separate | Read a picture | Photo |
+| 4. Separate the layers | Edit a picture | Photo<br>Layer instruction |
+| 5. Guide — your layer stack | Write a response | Survey — what will separate |
 
 </details>
 

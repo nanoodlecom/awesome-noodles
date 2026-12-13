@@ -6,7 +6,7 @@ Write and sing an original song, make a cover and compare the words in both reco
 
 ## Try it in the editor
 
-1. Start with **Song brief**. Choose a subject for an original song. In Cover style, ask for a different tempo or instrumentation.
+1. Find **Song brief** on the canvas or use the magnifier beside its name in **Outline**. Choose a subject for an original song. In Cover style, ask for a different tempo or instrumentation.
 2. This workflow has 8 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Listen to each chorus. Check omissions and repeated lines against the written lyrics.
 
@@ -18,7 +18,7 @@ Play the opening of each recording before reading the transcripts. Write the fir
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -28,25 +28,25 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 15 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Song brief | Supply text | — |
 | 2. Cover style | Supply text | — |
-| 3. Write original lyrics | Write a response | 1 |
-| 4. Brief and lyrics | Join text | 1, 3 |
-| 5. Plan the sound | Write a response | 4 |
-| 6. Generate the song | Make music | 5, 3 |
-| 7. Trim the original | Trim audio | 6 |
-| 8. Make the cover | Remix audio | 6, 2, 3 |
-| 9. Transcribe the song | Transcribe audio | 7 |
-| 10. Trim the cover | Trim audio | 8 |
-| 11. Lyrics and original | Join text | 3, 9 |
-| 12. Transcribe the cover | Transcribe audio | 10 |
-| 13. Add the cover transcript | Join text | 11, 12 |
-| 14. Compare the lyrics | Write a response | 13 |
-| 15. Rate the match | Choose a label | 13 |
+| 3. Write original lyrics | Write a response | Song brief |
+| 4. Brief and lyrics | Join text | Song brief<br>Write original lyrics |
+| 5. Plan the sound | Write a response | Brief and lyrics |
+| 6. Generate the song | Make music | Plan the sound<br>Write original lyrics |
+| 7. Trim the original | Trim audio | Generate the song |
+| 8. Make the cover | Remix audio | Generate the song<br>Cover style<br>Write original lyrics |
+| 9. Transcribe the song | Transcribe audio | Trim the original |
+| 10. Trim the cover | Trim audio | Make the cover |
+| 11. Lyrics and original | Join text | Write original lyrics<br>Transcribe the song |
+| 12. Transcribe the cover | Transcribe audio | Trim the cover |
+| 13. Add the cover transcript | Join text | Lyrics and original<br>Transcribe the cover |
+| 14. Compare the lyrics | Write a response | Add the cover transcript |
+| 15. Rate the match | Choose a label | Add the cover transcript |
 
 </details>
 

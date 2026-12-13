@@ -8,7 +8,7 @@ Erase one object from a scene and look for signs that it was there.
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **First reading instructions**. Add “Check the wall and tabletop separately for a patch of light with no visible source.” Make the same change in Second reading instructions.
+1. Find **First reading instructions** on the canvas or use the magnifier beside its name in **Outline**. Add “Check the wall and tabletop separately for a patch of light with no visible source.” Make the same change in Second reading instructions.
 2. This workflow has 13 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Check the surface below it, its reflection and its shadow. Compare nearby objects too.
 
@@ -20,7 +20,7 @@ Cover the place where the object stood. Inspect nearby surfaces for a reflection
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -32,7 +32,7 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 22 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
@@ -40,24 +40,24 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 | 2. Second reading instructions | Supply text | — |
 | 3. Stage setting | Supply text | — |
 | 4. Inventory instructions | Supply text | — |
-| 5. Pick the object to erase | Write a response | 3 |
-| 6. Setting and plan | Join text | 3, 5 |
-| 7. Write the image prompt | Write a response | 6 |
-| 8. Draw the still life | Make a picture | 7 |
-| 9. Look for traces | Write a response | 8, 4 |
-| 10. Plan and visible traces | Join text | 5, 9 |
-| 11. Plan the removal | Write a response | 10 |
-| 12. Erase the object | Edit a picture | 11, 8 |
-| 13. Look for leftover traces | Write a response | 1, 12 |
-| 14. Plan and observations | Join text | 5, 13 |
-| 15. Compare with the plan | Write a response | 14 |
-| 16. Findings and review | Join text | 14, 15 |
-| 17. Rate the first attempt | Choose a label | 16, 12 |
-| 18. Suggest corrections | Write a response | 16 |
-| 19. Revise the image | Edit a picture | 18, 12 |
-| 20. Read the revision | Write a response | 19, 2 |
-| 21. Plan and new reading | Join text | 5, 20 |
-| 22. Check the revision | Write a response | 21 |
+| 5. Pick the object to erase | Write a response | Stage setting |
+| 6. Setting and plan | Join text | Stage setting<br>Pick the object to erase |
+| 7. Write the image prompt | Write a response | Setting and plan |
+| 8. Draw the still life | Make a picture | Write the image prompt |
+| 9. Look for traces | Write a response | Draw the still life<br>Inventory instructions |
+| 10. Plan and visible traces | Join text | Pick the object to erase<br>Look for traces |
+| 11. Plan the removal | Write a response | Plan and visible traces |
+| 12. Erase the object | Edit a picture | Plan the removal<br>Draw the still life |
+| 13. Look for leftover traces | Write a response | First reading instructions<br>Erase the object |
+| 14. Plan and observations | Join text | Pick the object to erase<br>Look for leftover traces |
+| 15. Compare with the plan | Write a response | Plan and observations |
+| 16. Findings and review | Join text | Plan and observations<br>Compare with the plan |
+| 17. Rate the first attempt | Choose a label | Findings and review<br>Erase the object |
+| 18. Suggest corrections | Write a response | Findings and review |
+| 19. Revise the image | Edit a picture | Suggest corrections<br>Erase the object |
+| 20. Read the revision | Write a response | Revise the image<br>Second reading instructions |
+| 21. Plan and new reading | Join text | Pick the object to erase<br>Read the revision |
+| 22. Check the revision | Write a response | Plan and new reading |
 
 </details>
 

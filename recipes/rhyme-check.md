@@ -8,7 +8,7 @@ Write a four-line poem, perform it and compare the rhyme pattern with the plan.
 
 **Before running** A full run requests a second reading even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Poem setting**. Replace the lighthouse keeper’s cat with a small train climbing to a hill town at dawn. Keep four lines of eight syllables.
+1. Find **Poem setting** on the canvas or use the magnifier beside its name in **Outline**. Replace the lighthouse keeper’s cat with a small train climbing to a hill town at dawn. Keep four lines of eight syllables.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Listen to each line ending. Similar spelling can hide a different sound.
 
@@ -20,7 +20,7 @@ Write down the four end words as you hear them. Join the rhyming pairs, then tap
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -29,27 +29,27 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 17 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Poem setting | Supply text | — |
-| 2. Choose a rhyme scheme | Write a response | 1 |
-| 3. Setting and verse form | Join text | 1, 2 |
-| 4. Write four lines | Write a response | 3 |
-| 5. Read the poem | Read aloud | 4 |
-| 6. Transcribe take one | Transcribe audio | 5 |
-| 7. Poem and transcript | Join text | 4, 6 |
-| 8. Plan and first report | Join text | 2, 7 |
-| 9. Check the rhyme scheme | Write a response | 8 |
-| 10. First review | Join text | 8, 9 |
-| 11. Rate take one | Choose a label | 10 |
-| 12. Revise the poem | Write a response | 10 |
-| 13. Read the revision | Read aloud | 12 |
-| 14. Transcribe take two | Transcribe audio | 13 |
-| 15. New poem and transcript | Join text | 12, 14 |
-| 16. Plan and second report | Join text | 2, 15 |
-| 17. Check the revision | Write a response | 16 |
+| 2. Choose a rhyme scheme | Write a response | Poem setting |
+| 3. Setting and verse form | Join text | Poem setting<br>Choose a rhyme scheme |
+| 4. Write four lines | Write a response | Setting and verse form |
+| 5. Read the poem | Read aloud | Write four lines |
+| 6. Transcribe take one | Transcribe audio | Read the poem |
+| 7. Poem and transcript | Join text | Write four lines<br>Transcribe take one |
+| 8. Plan and first report | Join text | Choose a rhyme scheme<br>Poem and transcript |
+| 9. Check the rhyme scheme | Write a response | Plan and first report |
+| 10. First review | Join text | Plan and first report<br>Check the rhyme scheme |
+| 11. Rate take one | Choose a label | First review |
+| 12. Revise the poem | Write a response | First review |
+| 13. Read the revision | Read aloud | Revise the poem |
+| 14. Transcribe take two | Transcribe audio | Read the revision |
+| 15. New poem and transcript | Join text | Revise the poem<br>Transcribe take two |
+| 16. Plan and second report | Join text | Choose a rhyme scheme<br>New poem and transcript |
+| 17. Check the revision | Write a response | Plan and second report |
 
 </details>
 

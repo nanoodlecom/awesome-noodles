@@ -8,7 +8,7 @@ Draw a closed strand and compare the crossings with a knot diagram.
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Tracing instructions**. Ask the reader to follow the edges of both strands at every crossing. Keep the same wording for both pictures.
+1. Find **Tracing instructions** on the canvas or use the magnifier beside its name in **Outline**. Ask the reader to follow the edges of both strands at every crossing. Keep the same wording for both pictures.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Start at one point and follow the strand. Record each over and under crossing in order.
 
@@ -20,7 +20,7 @@ Use a finger to follow the strand. At each crossing stop and mark the direction 
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -30,26 +30,26 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 16 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Tracing instructions | Supply text | — |
 | 2. Strand setting | Supply text | — |
-| 3. Plan the rope crossings | Write a response | 2 |
-| 4. Setting and plan | Join text | 2, 3 |
-| 5. Write the image prompt | Write a response | 4 |
-| 6. Draw the knot | Make a picture | 5 |
-| 7. Follow the strand | Write a response | 6, 1 |
-| 8. Plan and observations | Join text | 3, 7 |
-| 9. Compare with the plan | Write a response | 8 |
-| 10. Findings and review | Join text | 8, 9 |
-| 11. Rate the first attempt | Choose a label | 10, 6 |
-| 12. Suggest corrections | Write a response | 10 |
-| 13. Revise the image | Edit a picture | 12, 6 |
-| 14. Read the revision | Write a response | 13, 1 |
-| 15. Plan and new reading | Join text | 3, 14 |
-| 16. Check the revision | Write a response | 15 |
+| 3. Plan the rope crossings | Write a response | Strand setting |
+| 4. Setting and plan | Join text | Strand setting<br>Plan the rope crossings |
+| 5. Write the image prompt | Write a response | Setting and plan |
+| 6. Draw the knot | Make a picture | Write the image prompt |
+| 7. Follow the strand | Write a response | Draw the knot<br>Tracing instructions |
+| 8. Plan and observations | Join text | Plan the rope crossings<br>Follow the strand |
+| 9. Compare with the plan | Write a response | Plan and observations |
+| 10. Findings and review | Join text | Plan and observations<br>Compare with the plan |
+| 11. Rate the first attempt | Choose a label | Findings and review<br>Draw the knot |
+| 12. Suggest corrections | Write a response | Findings and review |
+| 13. Revise the image | Edit a picture | Suggest corrections<br>Draw the knot |
+| 14. Read the revision | Write a response | Revise the image<br>Tracing instructions |
+| 15. Plan and new reading | Join text | Plan the rope crossings<br>Read the revision |
+| 16. Check the revision | Write a response | Plan and new reading |
 
 </details>
 

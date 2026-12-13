@@ -8,7 +8,7 @@ Predict which dots stay visible on a folded sheet. Compare your answer with two 
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **First reading instructions**. Add “Check the paper side and the dot on every square separately.” Make the same change in Second reading instructions.
+1. Find **First reading instructions** on the canvas or use the magnifier beside its name in **Outline**. Add “Check the paper side and the dot on every square separately.” Make the same change in Second reading instructions.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. For each square, compare the exposed side of the paper and the dot with the plan. Count a match only if both are right.
 
@@ -20,7 +20,7 @@ Copy the six dots from the FIRST EDITION grid at the start of the run notes. Tuc
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -31,27 +31,27 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 17 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. First reading instructions | Supply text | — |
 | 2. Second reading instructions | Supply text | — |
 | 3. Paper setting | Supply text | — |
-| 4. Choose a fold card | Write a response | 3 |
-| 5. Setting and folds | Join text | 3, 4 |
-| 6. Write the image prompt | Write a response | 5 |
-| 7. Draw the folded sheet | Make a picture | 6 |
-| 8. Read the four squares | Write a response | 7, 1 |
-| 9. Plan and observations | Join text | 4, 8 |
-| 10. Check the first reading | Write a response | 9 |
-| 11. Findings and review | Join text | 9, 10 |
-| 12. Rate the first attempt | Choose a label | 11, 7 |
-| 13. Write repair instructions | Write a response | 11 |
-| 14. Revise the drawing | Edit a picture | 13, 7 |
-| 15. Read the revised drawing | Write a response | 14, 2 |
-| 16. Plan and new reading | Join text | 4, 15 |
-| 17. Check the second reading | Write a response | 16 |
+| 4. Choose a fold card | Write a response | Paper setting |
+| 5. Setting and folds | Join text | Paper setting<br>Choose a fold card |
+| 6. Write the image prompt | Write a response | Setting and folds |
+| 7. Draw the folded sheet | Make a picture | Write the image prompt |
+| 8. Read the four squares | Write a response | Draw the folded sheet<br>First reading instructions |
+| 9. Plan and observations | Join text | Choose a fold card<br>Read the four squares |
+| 10. Check the first reading | Write a response | Plan and observations |
+| 11. Findings and review | Join text | Plan and observations<br>Check the first reading |
+| 12. Rate the first attempt | Choose a label | Findings and review<br>Draw the folded sheet |
+| 13. Write repair instructions | Write a response | Findings and review |
+| 14. Revise the drawing | Edit a picture | Write repair instructions<br>Draw the folded sheet |
+| 15. Read the revised drawing | Write a response | Revise the drawing<br>Second reading instructions |
+| 16. Plan and new reading | Join text | Choose a fold card<br>Read the revised drawing |
+| 17. Check the second reading | Write a response | Plan and new reading |
 
 </details>
 

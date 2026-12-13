@@ -6,7 +6,7 @@ Write an announcement, read it aloud and transcribe the recording.
 
 ## Try it in the editor
 
-1. Start with **Announcement brief**. Give the event a new name, opening time and date. Include a number that would matter if it were misheard.
+1. Find **Announcement brief** on the canvas or use the magnifier beside its name in **Outline**. Give the event a new name, opening time and date. Include a number that would matter if it were misheard.
 2. This workflow has 5 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare names, dates and numbers with the brief. Listen to each disputed word.
 
@@ -18,7 +18,7 @@ Mark each fact on the script. Listen for it once, then read the transcript. Whic
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -27,17 +27,17 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 7 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Announcement brief | Supply text | — |
-| 2. Write the announcement | Write a response | 1 |
-| 3. Read it aloud | Read aloud | 2 |
-| 4. Transcribe the speech | Transcribe audio | 3 |
-| 5. Script and transcript | Join text | 2, 4 |
-| 6. Compare the facts | Write a response | 5 |
-| 7. Rate the reading | Choose a label | 5 |
+| 2. Write the announcement | Write a response | Announcement brief |
+| 3. Read it aloud | Read aloud | Write the announcement |
+| 4. Transcribe the speech | Transcribe audio | Read it aloud |
+| 5. Script and transcript | Join text | Write the announcement<br>Transcribe the speech |
+| 6. Compare the facts | Write a response | Script and transcript |
+| 7. Rate the reading | Choose a label | Script and transcript |
 
 </details>
 

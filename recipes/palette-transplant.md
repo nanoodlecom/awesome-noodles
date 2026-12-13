@@ -6,7 +6,7 @@ Paint two scenes and carry the first scene’s colors into the second.
 
 ## Try it in the editor
 
-1. Start with **Source scene brief**. Replace the forest with a scene that has two dominant colors. Keep the harbor the same for comparison.
+1. Find **Source scene brief** on the canvas or use the magnifier beside its name in **Outline**. Replace the forest with a scene that has two dominant colors. Keep the harbor the same for comparison.
 2. This workflow has 7 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the dominant colors and their proportions. The color readings are approximate.
 
@@ -18,7 +18,7 @@ Pick one large patch of color in each picture. Compare how much space it takes u
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -28,21 +28,21 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 11 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Source scene brief | Supply text | — |
 | 2. Target scene brief | Supply text | — |
-| 3. Draw the first scene | Make a picture | 1 |
-| 4. Read its colors | Read a picture | 3 |
-| 5. Colors and new scene | Join text | 4, 2 |
-| 6. Write the new prompt | Write a response | 5 |
-| 7. Paint the second scene | Make a picture | 6 |
-| 8. Read the new colors | Read a picture | 7 |
-| 9. Both palettes | Join text | 4, 8 |
-| 10. Compare the colors | Write a response | 9 |
-| 11. Rate the match | Choose a label | 9, 7 |
+| 3. Draw the first scene | Make a picture | Source scene brief |
+| 4. Read its colors | Read a picture | Draw the first scene |
+| 5. Colors and new scene | Join text | Read its colors<br>Target scene brief |
+| 6. Write the new prompt | Write a response | Colors and new scene |
+| 7. Paint the second scene | Make a picture | Write the new prompt |
+| 8. Read the new colors | Read a picture | Paint the second scene |
+| 9. Both palettes | Join text | Read its colors<br>Read the new colors |
+| 10. Compare the colors | Write a response | Both palettes |
+| 11. Rate the match | Choose a label | Both palettes<br>Paint the second scene |
 
 </details>
 

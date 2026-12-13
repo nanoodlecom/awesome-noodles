@@ -12,7 +12,7 @@ Replace a video’s sound with an audio track that repeats if it ends early.
 
 **With the sample** The rain should last until the window scene ends. The sound repeats just before the end, around 5 seconds. [Hear the two endings](https://nanoodle.com/guide/local-edits#loop-a-soundtrack).
 
-**With your own files** Start with **Video**. Choose a clip and a sound file. Try a sound shorter than the picture to hear the loop.
+**With your own files** Find **Video** on the canvas or use the magnifier beside its name in **Outline**. Choose a clip and a sound file. Try a sound shorter than the picture to hear the loop.
 
 ## Inputs
 
@@ -26,13 +26,13 @@ Use your own files or save the examples in the table. They come from the [origin
 <details>
 <summary>How the 3 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Video | Supply a video | — |
 | 2. New sound | Supply audio | — |
-| 3. Video with sound | Add a soundtrack | 1, 2 |
+| 3. Video with sound | Add a soundtrack | Video<br>New sound |
 
 </details>
 

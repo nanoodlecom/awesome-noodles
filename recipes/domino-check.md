@@ -8,7 +8,7 @@ Draw a set of dominoes and check the chain against the puzzle rules.
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **First reading instructions**. Add “Look for the divider on each tile before counting dots on either side.” Make the same change in Second reading instructions.
+1. Find **First reading instructions** on the canvas or use the magnifier beside its name in **Outline**. Add “Look for the divider on each tile before counting dots on either side.” Make the same change in Second reading instructions.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Read both halves of each tile. Check the touching ends and count the pieces.
 
@@ -20,7 +20,7 @@ Sketch five dominoes in a line. At the four joins, look for matching pairs of mo
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -31,27 +31,27 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 17 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. First reading instructions | Supply text | — |
 | 2. Second reading instructions | Supply text | — |
 | 3. Poster setting | Supply text | — |
-| 4. Plan the domino chain | Write a response | 3 |
-| 5. Setting and plan | Join text | 3, 4 |
-| 6. Write the image prompt | Write a response | 5 |
-| 7. Draw the dominoes | Make a picture | 6 |
-| 8. Count the dots | Write a response | 7, 1 |
-| 9. Plan and observations | Join text | 4, 8 |
-| 10. Compare with the plan | Write a response | 9 |
-| 11. Findings and review | Join text | 9, 10 |
-| 12. Rate the first attempt | Choose a label | 11, 7 |
-| 13. Suggest corrections | Write a response | 11 |
-| 14. Revise the image | Edit a picture | 13, 7 |
-| 15. Read the revision | Write a response | 14, 2 |
-| 16. Plan and new reading | Join text | 4, 15 |
-| 17. Check the revision | Write a response | 16 |
+| 4. Plan the domino chain | Write a response | Poster setting |
+| 5. Setting and plan | Join text | Poster setting<br>Plan the domino chain |
+| 6. Write the image prompt | Write a response | Setting and plan |
+| 7. Draw the dominoes | Make a picture | Write the image prompt |
+| 8. Count the dots | Write a response | Draw the dominoes<br>First reading instructions |
+| 9. Plan and observations | Join text | Plan the domino chain<br>Count the dots |
+| 10. Compare with the plan | Write a response | Plan and observations |
+| 11. Findings and review | Join text | Plan and observations<br>Compare with the plan |
+| 12. Rate the first attempt | Choose a label | Findings and review<br>Draw the dominoes |
+| 13. Suggest corrections | Write a response | Findings and review |
+| 14. Revise the image | Edit a picture | Suggest corrections<br>Draw the dominoes |
+| 15. Read the revision | Write a response | Revise the image<br>Second reading instructions |
+| 16. Plan and new reading | Join text | Plan the domino chain<br>Read the revision |
+| 17. Check the revision | Write a response | Plan and new reading |
 
 </details>
 

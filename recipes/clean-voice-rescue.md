@@ -6,7 +6,7 @@ Make a noisy market scene and compare transcripts before and after isolating the
 
 ## Try it in the editor
 
-1. Start with **Filming brief**. Change the offer in Filming brief and copy those exact words into The line. The transcripts are compared against it.
+1. Find **Filming brief** on the canvas or use the magnifier beside its name in **Outline**. Change the offer in Filming brief and copy those exact words into The line. The transcripts are compared against it.
 2. This workflow has 6 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Listen for lost syllables. Check the spoken line against both transcripts.
 
@@ -18,7 +18,7 @@ Listen to the original before reading either transcript. Write down any syllable
 
 ## Inputs
 
-An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.
+An ellipsis marks a shortened sample. In **Outline**, expand the input and choose **Read text** for the full prompt.
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
@@ -28,21 +28,21 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 <details>
 <summary>How the 11 steps connect</summary>
 
-Numbers match the editor’s step menu. Use **Connections** to trace the inputs of a step. For **Join text**, read the step numbers in the order shown. The separator between the texts can include instructions.
+In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Filming brief | Supply text | — |
 | 2. The line | Supply text | — |
-| 3. Film the noisy take | Make a video | 1 |
-| 4. Extract the audio | Extract audio | 3 |
-| 5. Isolate the voice | Isolate a voice | 3 |
-| 6. Transcribe the original | Transcribe audio | 4 |
-| 7. Transcribe the clean take | Transcribe audio | 5 |
-| 8. Line and first transcript | Join text | 2, 6 |
-| 9. Add second transcript | Join text | 8, 7 |
-| 10. Compare the words | Write a response | 9 |
-| 11. Rate the change | Choose a label | 9 |
+| 3. Film the noisy take | Make a video | Filming brief |
+| 4. Extract the audio | Extract audio | Film the noisy take |
+| 5. Isolate the voice | Isolate a voice | Film the noisy take |
+| 6. Transcribe the original | Transcribe audio | Extract the audio |
+| 7. Transcribe the clean take | Transcribe audio | Isolate the voice |
+| 8. Line and first transcript | Join text | The line<br>Transcribe the original |
+| 9. Add second transcript | Join text | Line and first transcript<br>Transcribe the clean take |
+| 10. Compare the words | Write a response | Add second transcript |
+| 11. Rate the change | Choose a label | Add second transcript |
 
 </details>
 
