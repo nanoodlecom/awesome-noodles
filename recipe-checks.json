@@ -776,7 +776,7 @@
   },
   "foley-the-clip": {
     "source": "The audit certifies which sounds are present and in what order, not frame-exact synchrony",
-    "observation": "The first live attempt failed at the first track node: the designer's sound prompt exceeded the provider's 450-character limit, so no track was made. The prompt writers now carry a 400-character cap.",
+    "observation": "On the recorded run the blind listener heard the first track's domino cascade as keys, so the audit returned SOUNDS MISSING; the repair prompt named dry wooden clicks and excluded keys, and the re-audit returned SOUND MATCHES, 2 of 2 heard.",
     "try": "Read the seen card, then listen to the foley clip with the picture covered. Write down the sounds in order. Do they match the card, and is the last carded sound there?"
   }
 }

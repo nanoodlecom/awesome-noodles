@@ -12,11 +12,11 @@ Upload a silent clip. Card the sounds its picture calls for, generate the foley 
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Compare the heard card with the seen card event by event. Watch the LAST line: a missing final sound means the track ended early.
 
-Sound-effects prompts are capped at 450 characters by the provider; the designer and editor steps are instructed to stay under 400. First live attempt failed on that limit; verification of the repaired graph is owed.
+Sound-effects prompts are capped at 450 characters by the provider; the designer and editor steps stay under 400. On the recorded run the first track's dominoes were heard as keys (SOUNDS MISSING); the repair prompt excluded them and the re-audit returned SOUND MATCHES.
 
 ## Check the result
 
-The first live attempt failed at the first track node: the designer's sound prompt exceeded the provider's 450-character limit, so no track was made. The prompt writers now carry a 400-character cap. [Run notes](../graphs/foley-the-clip.NOTE.txt#L6)
+On the recorded run the blind listener heard the first track's domino cascade as keys, so the audit returned SOUNDS MISSING; the repair prompt named dry wooden clicks and excluded keys, and the re-audit returned SOUND MATCHES, 2 of 2 heard. [Run notes](../graphs/foley-the-clip.NOTE.txt#L6)
 
 Read the seen card, then listen to the foley clip with the picture covered. Write down the sounds in order. Do they match the card, and is the last carded sound there?
 

@@ -417,7 +417,7 @@
       "edit": "Choose a short clip with clear, separate sound-making actions, and set the sound-effects steps' duration to your clip's length.",
       "check": "Compare the heard card with the seen card event by event. Watch the LAST line: a missing final sound means the track ended early.",
       "revision": "music",
-      "caution": "Sound-effects prompts are capped at 450 characters by the provider; the designer and editor steps are instructed to stay under 400. First live attempt failed on that limit; verification of the repaired graph is owed."
+      "caution": "Sound-effects prompts are capped at 450 characters by the provider; the designer and editor steps stay under 400. On the recorded run the first track's dominoes were heard as keys (SOUNDS MISSING); the repair prompt excluded them and the re-audit returned SOUND MATCHES."
     },
     "cover-version": {
       "title": "Change a song’s style",
