@@ -763,5 +763,10 @@
     "source": "Neither picture draws the line from D to E.",
     "observation": "Both COPPER LINE maps marked the route that costs 6. The price 3 for the missing line from D to E appeared beside the direct line from A to F, which already had a 9.",
     "try": "On COPPER LINE, compare three trips. A to F costs 9. Taking the cheapest next line each time costs 1 + 2 + 1 + 2 + 1. Going through C and E costs 3 + 2 + 1. Which trip costs least?"
+  },
+  "repaint-the-clip": {
+    "source": "a clay gardener is the same gardener",
+    "observation": "Both repaints kept every subject on the pixels, but the blind reader left the sunflowers off its subject list, so both audits returned SUBJECTS LOST.",
+    "try": "Compare a restyled frame with the source frame. Are the sunflowers and all three pots in both? Then check whether the reader listed them as subjects."
   }
 }

@@ -93,6 +93,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Rebuild a scene from a photo](photo-to-scene-mesh.md) | Scene photo | Your photo |
 | [Simplify a 3D mesh](mesh-diet.md) | Object photo | Your photo |
 | [Make a photo speak](talking-photo.md) | Subject photo | Your photo |
+| [Repaint the clip, keep the action](repaint-the-clip.md) | Restyle brief | Your clip |
 
 ## Sound, speech and music
 
