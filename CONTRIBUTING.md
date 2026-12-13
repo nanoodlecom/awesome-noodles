@@ -15,7 +15,9 @@ particular person or project.
 
 Add the slug under the most relevant heading in [catalog.json](catalog.json). Use the ID of an editable, unwired input for `first`. Give the reader a specific change to try in `edit` and an observable test in `check`. Add `caution` for any extra constraint. Only add `"guide": true` if there’s a saved result under the same slug on the site. Keep the title, task, instructions and check in sync with the matching editor card.
 
-For a damaged scan, show what to look for even if the model says the repair succeeded.
+Follow the suggested edit through the graph. If a planner must choose one of four scenes, pick one it can actually use. Give readers a check they can perform even when the model says everything worked.
+
+For a damaged scan, show which features to compare with the original.
 
 ```json
 {
@@ -30,6 +32,8 @@ For a damaged scan, show what to look for even if the model says the repair succ
 }
 ```
 
+When one edit needs several inputs, put their remaining IDs in `also`, in the order someone should visit them. Each must be editable without a wire. Name the text inputs in `edit` so readers can find them. For example, the [tile recipe](recipes/rewrite-check.md) uses `"first": "ask"` and `"also": ["ask2"]` to give both pictures the same reading instructions. Keep the answer out of both prompts. The [poster recipe](recipes/one-photo-whole-campaign.md) starts with a photo and follows it with three different prompts.
+
 If a rating ends a branch and another branch revises the same work, add
 `revision` with the type of the extra step (`edit`, `tts`, `music` or
 `ivideo`). The recipe tells readers what a full run will request. The
@@ -37,6 +41,18 @@ generator checks both paths. [Trace a real revision](docs/check-a-revision.md)
 before describing a decision as a gate.
 
 For an edit that runs entirely on the device, see [Join two shots](recipes/join-two-shots.md). In `practice.files`, pair each upload ID with a public example file. In `practice.result`, describe something you can see or hear in the actual output. Try the saved files before writing this check. Keep `edit` and `check` useful to someone bringing their own files. Use the slug of the [field note](https://nanoodle.com/guide/field-notes/) in `story`. Add the corresponding files and their source hashes to the site so **Use sample** works there too.
+
+### Give readers a result they can check
+
+For a model workflow, record what happened in `graphs/<slug>.NOTE.txt`. State which inputs you tried, what you verified by hand and where the result fell short. Keep the original record when a later change improves a prompt. Distinguish measured prices from estimates and simulated replies from runs with a provider.
+
+Add an entry under the same slug in [recipe-checks.json](recipe-checks.json).
+
+- `source` is an exact phrase that appears once in the note, on a single line. It locates the relevant passage even if the line number changes.
+- `observation` describes the earlier result. Include a concrete detail. A high score alone can hide a missing line or a change in wording.
+- `try` gives the reader a short task they can do without a key. For example, [trace the path from 52 to 35](recipes/bst-check.md#check-the-result).
+
+Use one line of plain text for each field. Use at most 270 characters each for the observation and the task. Both appear in the editor and library as well as the recipe. A local practice edit uses its saved sample and `practice.result` instead.
 
 ## 3. Generate and verify the links
 
@@ -97,8 +113,10 @@ node ../nanoodle/scripts/smoke-workflow-runs.mjs --recipes rewrite-check
 The test uses local copies of the graphs and temporary folders. It checks
 the inputs and outputs printed by `inspect`, the models requested by `run`
 and the files listed under **Find your results**. If the recipe suggests
-editing `input.txt`, both runners try that edit and save the new files
-under `./second`. Model replies are simulated. You can run these checks
+changing text, both runners try all the listed inputs together. They
+keep any required uploads, send distinct markers for the different text
+files to a simulated provider and save the new files under `./second`.
+The first results must stay intact. You can run these checks
 without a key or credit.
 
 ## Rules

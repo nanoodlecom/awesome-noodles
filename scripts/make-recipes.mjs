@@ -30,9 +30,27 @@ function practiceFiles(practice, graph, inputs, slug) {
   }
 }
 
+// Anchor the summary to a passage, so a moved line is harmless and a
+// replaced or ambiguous source makes the author review the example.
+export function workedCheck(slug, note, record) {
+  const { source, observation, try: exercise } = record ?? {};
+  if (![source, observation, exercise].every(text =>
+    typeof text === "string" && text.trim() && !/[\r\n]/.test(text))) {
+    throw new Error(slug + " needs a source, an observation and a check");
+  }
+  if ([observation, exercise].some(text => text.length > 270 || /[<>]/.test(text)))
+    throw new Error(slug + " needs a brief, plain-text observation and check");
+  const start = note.indexOf(source);
+  if (start < 0 || start !== note.lastIndexOf(source))
+    throw new Error(slug + " needs a unique source passage in its notes");
+  return { line: note.slice(0, start).split("\n").length, observation, exercise };
+}
+
 export function collectRecipes(root = ROOT) {
   const entries = [];
   const groups = readJson(join(root, "catalog.json"));
+  const path = join(root, "recipe-checks.json");
+  const checks = new Map(Object.entries(readJson(path)));
   const remaining = new Set(readdirSync(join(root, "graphs")).filter(f => f.endsWith(".json")));
   for (const [group, items] of Object.entries(groups)) {
     for (const [slug, copy] of Object.entries(items)) {
@@ -51,15 +69,33 @@ export function collectRecipes(root = ROOT) {
       if (copy.practice) practiceFiles(copy.practice, graph, inputs, slug);
       const first = inputs.find(i => i.nodeId === copy.first);
       if (!first) throw new Error(slug + " needs an editable first input");
+      const otherIds = copy.also ?? [];
+      if (!Array.isArray(otherIds) || new Set([copy.first, ...otherIds]).size !== 1 + otherIds.length)
+        throw new Error(slug + " needs distinct inputs in first and also");
+      const also = otherIds.map(id => inputs.find(i => i.nodeId === id));
+      // An edit can start with an upload, then visit the other photos and
+      // their instructions in order. Use the short label before a subtitle.
+      for (const input of also) {
+        if (first.required && input?.required) continue;
+        if (input?.kind !== "text" || !copy.edit.includes(input.key.split(/ · | — /)[0]))
+          throw new Error(slug + " needs editable inputs named in its instructions");
+      }
       const missing = inputs.find(i => !i.required && !i.hasDefault);
       if (missing) throw new Error(slug + " needs a default for " + missing.cli);
       const noteRel = "graphs/" + slug + ".NOTE.txt";
       const note = existsSync(join(root, noteRel)) ? noteRel : null;
+      let worked = null;
+      if (!copy.practice) {
+        if (!note) throw new Error(slug + " needs run notes at " + noteRel);
+        worked = workedCheck(slug, readFileSync(join(root, note), "utf8"), checks.get(slug));
+        checks.delete(slug);
+      }
       const testFile = "test/validate_" + slug.replace(/-check$/, "").replaceAll("-", "_") + ".py";
       const simulation = existsSync(join(root, testFile)) ? testFile : null;
-      entries.push({ ...copy, group, slug, graphRel, graph, inputs, first, note, simulation, shareUrl: makeLink(graph) });
+      entries.push({ ...copy, group, slug, graphRel, graph, inputs, first, also, note, worked, simulation, shareUrl: makeLink(graph) });
     }
   }
+  if (checks.size) throw new Error("Unknown recipes in recipe-checks.json: " + [...checks].join(", "));
   if (remaining.size) throw new Error("Missing from catalog.json: " + [...remaining].join(", "));
   return entries;
 }
@@ -67,7 +103,7 @@ export function collectRecipes(root = ROOT) {
 // Match the editor's step menu. Independent inputs start in file order.
 // When a step finishes, its outgoing wires decide which steps are ready
 // next. A single source can supply several ports, such as four stills.
-export function orderedSteps(graph, firstId) {
+export function orderedSteps(graph, firstId, also = []) {
   const nodes = new Map(graph.nodes.map(n => [n.id, n]));
   if (nodes.size !== graph.nodes.length) throw new Error("Duplicate node ID");
   const needs = new Map(graph.nodes.map(n => [n.id, 0]));
@@ -79,8 +115,11 @@ export function orderedSteps(graph, firstId) {
     needs.set(to.node, needs.get(to.node) + 1);
   }
   const queue = graph.nodes.filter(n => !needs.get(n.id));
-  if (firstId && !queue.some(n => n.id === firstId && n.type !== "comment"))
-    throw new Error("First step must be an independent input");
+  const start = new Set(firstId ? [firstId, ...also] : []);
+  for (const id of start) {
+    if (!queue.some(n => n.id === id && n.type !== "comment"))
+      throw new Error("Each suggested edit must begin at an independent input");
+  }
   for (const node of queue) {
     for (const id of sends.get(node.id)) {
       needs.set(id, needs.get(id) - 1);
@@ -88,8 +127,8 @@ export function orderedSteps(graph, firstId) {
     }
   }
   if (queue.length !== nodes.size) throw new Error("Cycle in workflow");
-  const rest = queue.filter(n => n.type !== "comment" && n.id !== firstId);
-  return firstId ? [nodes.get(firstId), ...rest] : rest;
+  const rest = queue.filter(n => n.type !== "comment" && !start.has(n.id));
+  return [...Array.from(start, id => nodes.get(id)), ...rest];
 }
 
 function sampleText(value) {
@@ -176,7 +215,8 @@ export function renderReadme(entries) {
 Pick one of ${entries.length} editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. Follow the wires to see where its result goes.
 
 - **First visit?** [Join two train shots](recipes/join-two-shots.md) or [animate a pixel fox](https://nanoodle.com/guide/examples/slice-3d) in your browser without a key. You can also [compare saved storyboard frames](evidence/README.md#storyboard-relay) or [try rewriting a short reply](recipes/humanize-comment.md).
-- **Try a workflow.** Open a title and select the first step. Use **Connections** to follow one branch and **Read text** to see a long prompt. Each recipe shows the inputs, numbered steps and a result check. “Sample text” means you can keep the supplied inputs.
+- **Try a workflow.** Open a title and choose **Details** to see when a run can cost money and what to check. Start with the suggested input. Use **Next** for related edits, **Connections** to follow one branch and **Read text** to read or copy a full prompt. “Sample text” means you can keep the supplied inputs.
+- **Read a result before spending.** A recipe pairs an observation from a contributor’s notes with a check you can do yourself. In the [tree example](recipes/bst-check.md#check-the-result), all seven numbers are present but one missing line cuts off a branch.
 - **Run with care.** Opening a workflow doesn’t run it. Generating new results sends the relevant inputs to the provider and can spend NanoGPT balance. Review the models and estimate first. A model’s own review can miss mistakes.
 
 [Five free edits with previews](https://nanoodle.com/guide/local-edits) · [Search all workflows](https://nanoodle.com/examples/library/) · [Run from a terminal](recipes/) · [Contribute](CONTRIBUTING.md) · [Curation notes](CURATION.md)
@@ -201,11 +241,22 @@ export function renderIndex(entries) {
 
 Each [workflow](../README.md) has a recipe with its inputs, a result check and two ways to run it. Choose **one** command per step. The examples assume your terminal is at the root of a local copy of this repository.
 
+For examples with model steps, read **Check the result** first. The observations come from earlier runs. The linked notes give the context. Prompts, prices and results can change.
+
 1. [Set up one runner](#current-runners). Skip this if your runner already offers the options in your recipe.
 2. Open a recipe and try ${code("inspect")}. Once installed, the runner reads the file offline without a key. Review the prompts, models and file inputs.
 3. The [local video edits](#local-video-editing) run without a key. Install FFmpeg, including ffprobe. For model steps, set ${code("NANOGPT_API_KEY")} in your environment. Each model run can spend balance. Use media you have permission to send to the provider. Keep keys out of graphs, shell history and version control.
 
 [Compare the five sample edits](https://nanoodle.com/guide/local-edits). Try one change in each recipe and save the second version in a new folder.
+
+### Change a prompt
+
+Open **Try the edit from step 1 in the terminal** in a recipe that uses text. Copy each full prompt into the file named above it and edit the file. Add the listed options together before ${code("--out")}. Keep any photo, audio or video inputs in the command.
+
+- In the [tile example](rewrite-check.md#use-the-terminal), the same reading instructions go to both pictures. Edit ${code("input.txt")} once and pass it to both readers.
+- In the [sale poster](one-photo-whole-campaign.md#use-the-terminal), the three edits have different jobs. Update the product and label in all three files.
+
+To keep the first results, change ${code("--out ./out")} to ${code("--out ./second")}. Running a model again can incur another charge.
 
 ### Current runners
 
@@ -296,12 +347,47 @@ function planResults(e, steps) {
   return { keep, rows, printed };
 }
 
+// When a recipe compares two readings, changing just one prompt can
+// change the test itself. Use the same file for matching prompts.
+function textEdit({ first, also, graph, edit }) {
+  const value = input => graph.nodes.find(n => n.id === input.nodeId).fields.text;
+  const prompts = [first, ...also].filter(input => input.kind === "text");
+  if (!prompts.length) return "";
+  const flags = [], sections = [];
+  let files = 0;
+  for (const [index, input] of prompts.entries()) {
+    const text = value(input);
+    const shared = index && value(prompts[0]) === text;
+    const file = index && !shared ? "input" + (index + 1) + ".txt" : "input.txt";
+    flags.push("--input " + input.cli + "=@" + file);
+    const label = "**" + input.key + "**";
+    if (shared) {
+      sections.push("Use the same file for " + label + ".");
+    } else {
+      files++;
+      // Prompts may contain Markdown. Keep even an example fence inside
+      // the copyable text, and never replace a long input with its preview.
+      const fence = "~".repeat(Math.max(3, ...(text.match(/~+/g) || []).map(s => s.length + 1)));
+      sections.push(label + " → " + code(file) + "\n\n" + fence + "text\n" + text + "\n" + fence);
+    }
+  }
+  return [
+    "<details>\n<summary>Try the edit from step 1 in the terminal</summary>",
+    "Copy the full text below into the named " + (files > 1 ? "files." : "file.") + " " + edit,
+    ...sections,
+    "Add " + (flags.length === 1 ? "this option" : "these options together") +
+      " before " + code("--out") + " in one command below." + (first.required ? " Keep the file inputs." : ""),
+    code(flags.join(" ")),
+    "</details>",
+  ].join("\n\n");
+}
+
 export function renderRecipe(e) {
   const exercise = exercises[e.slug];
   if (!!exercise !== !!e.practice) throw new Error("Missing practice edit or exercise for " + e.slug);
   const files = e.inputs.filter(i => i.required);
   const hasVideo = e.graph.nodes.some(node => ["tvideo", "ivideo", "vedit", "lipsync"].includes(node.type));
-  const steps = orderedSteps(e.graph, e.first.nodeId);
+  const steps = orderedSteps(e.graph, e.first.nodeId, e.also.map(i => i.nodeId));
   const { keep, rows, printed } = planResults(e, steps);
   const separator = keep.length || files.length > 1 || (hasVideo && files.length) ? " \\\n  " : " ";
   const flags = files.map(i => separator + "--input " + i.cli + "=@" + filename(i)).join("") +
@@ -314,7 +400,8 @@ export function renderRecipe(e) {
   const samples = new Map(e.graph.nodes.filter(n => n.type === "text" && n.fields?.text)
     .map(n => [n.id, sampleText(n.fields.text)]));
   const previews = e.inputs.some(i => samples.get(i.nodeId)?.endsWith("…"));
-  const inputRows = e.inputs.map(i => {
+  const order = new Map(steps.map((node, i) => [node.id, i]));
+  const inputRows = [...e.inputs].sort((a, b) => order.get(a.nodeId) - order.get(b.nodeId)).map(i => {
     const how = i.sample ? "[" + filename(i) + "](" + i.sample + ")" : i.required ? "Your " + i.kind + ", e.g. " + code(filename(i)) : i.kind === "choice"
       ? "Pick " + i.options.map(code).join(" or ") : samples.get(i.nodeId);
     return `| ${cell(i.key)} | ${cell(how)} | ${code(i.cli)} |`;
@@ -383,12 +470,19 @@ ${block("python3 " + e.simulation)}
     "Open " + code("./out") + " and match the start of each filename to the step below. " +
     "The terminal shows the file paths" + (printed ? " and final text" : "") +
     ". To keep these files next time, change " + code("--out ./out") + " to " + code("--out ./second") + ".\n\n| Step | Where to look |\n| --- | --- |\n" + rows.join("\n") + "\n\n";
-  const example = files.length
-    ? "Use the paths to your files after " + code("@") + "."
-    : "To change just the first input, put your text in " + code("input.txt") +
-      " and add " + code("--input " + e.first.cli + "=@input.txt") + " to one run command.";
+  const example = [
+    files.length ? "Use the paths to your files after " + code("@") + "." : "",
+    textEdit(e),
+  ].filter(Boolean).join("\n\n");
   const more = (e.guide ? " · [Saved result](https://nanoodle.com/guide/examples/" + e.slug + ")" : "") +
-    (e.note ? " · [Original notes and limitations](../" + e.note + ")" : "");
+    (e.worked ? " · [Worked check](#check-the-result)" :
+      e.note ? " · [Original notes and limitations](../" + e.note + ")" : "");
+  const worked = e.worked ? [
+    "## Check the result",
+    e.worked.observation + " [Run notes](../" + e.note + "#L" + e.worked.line + ")",
+    e.worked.exercise,
+    "",
+  ].join("\n\n") : "";
   return `# ${e.title}
 
 ${e.task}
@@ -401,7 +495,7 @@ ${costNote}1. ${first}
 2. ${run}
 3. ${e.check}
 ${e.practice ? "\n**With the sample** " + e.practice.result + comparison + "\n\n**With your own files** " + own + "\n" : ""}${e.caution ? "\n" + e.caution + "\n" : ""}
-## Inputs
+${worked}## Inputs
 ${practice}
 ${previews ? "An ellipsis marks a shortened sample. In the editor, choose **Read text** for the full input.\n\n" : ""}| Input | ${e.practice ? "Saved file" : "Sample or file"} | Command-line key |
 | --- | --- | --- |
@@ -415,7 +509,9 @@ ${block("npx nanoodle inspect " + e.graphRel)}
 
 ${block("nanoodle-py inspect " + e.graphRel)}
 
-${runner}${settings}${save}${cost} ${example}
+${runner}${settings}${save}${cost}
+
+${example}
 
 Run **one** command${e.practice ? " and look in " + code("./out") + " for the results" : ""}.
 

@@ -2,15 +2,21 @@
 
 Paint a before-and-after pair for a transformation in one setting.
 
-[Open in Nanoodle](https://nanoodle.com/#library=metamorphosis-check) · [Graph JSON](../graphs/metamorphosis-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1cW3PbuJL-K118SVxFKbLsXI6cTZUTKyfedaSUpEwmuz4PEAlJGJMADwBZ0Uzlv291A-BFomJnbrsz5ZfElkBcur--fQ36l-g2GhzHkVQpN9Hgf36JRBoNouQ4iiO7LTj-rPKcSxvF0ZdocNqLo200OH3ei6OF4FlqosEvkeVfbDSIpiu1AQbJisklB3XLNViR82t5LT8wIS0wmPOF0rzDZNphC8s1FExoWCgNDKxm0iyUzpkVSoKQoCQHw60VctnFWaaWaQsbYVdwIQq7TVbl1zDlBdPMcr-8gYStDU9hvgW74ruTL7TKgSWJSLm0LCsfsopGz1lys9RqLdNu9DWONtHgpN-LI8lylIjbxoprHn2NvcT8PiqxkUzqMnvxrE1mYzxiwvHfldpIsBuR8BiMSDlunf4XEhgYIZcZhw1-UIjErjUf0F4NyzmY9fwnnlgcWn5WZAynoqOWH94KvikUKUOmjeGZWK4sdOiDjC8sFEzyjLZlQFjgTGeC65gGaBq8MyJjFr93ii1xsGIGViwlKKB8N0rfAOrXduEc7EpI3KmQsGQFGK9F45S2UW4N04WRAhRZDFJBxuY8M_Qj0xpXZ3K7QYWU6upV6tqBSqWzVGieWKUrpWVZ7nX2zAP9tKG0XKU8iwbRzx0mniyzvPO0e9JZZMysojgyW2N5Hg2iz2oNTHNgkHPLcqWLlTLCQFivC7MVh-lwNrsc_RO2ag2aJ1zccki5SbSYc4PmsFEdJ-B9o3H6RwGgUTn8WAU5s8lqgKrAoxuUTwCGklCsdaEMj2HOyTZIxAUaJtewEVnmfqGPk5UyXO5aDa2-YTo1XbhQMBrPwOptuTIdWK6BS_8pYctJPYbUPaD5Yo2bQPhJjj6CmRvvAVKxWHDNJeK4WNsufBDJDfAvLLHZlrwBzb9ny5xnW-ggCEAtHHJWmnMQKMdEaRQ7HkkknIalkKhii3JSawvMgS1hOo3RIsJ64UNwS8GcZ2pDfmj2bghX55_g8UJ84fQ94Em2teMfDdrcjjBwOZkMfxhOppevr4a0FSV5xyFDKMkyB46gtkwZbvA3Y5lMak71DHefMOlluNRqE8OKswyUBs3na5GlIKzh2QLm3G44l17fzpw-rRg9jwiaE_CsVlueegcwGU4vLz4OoQP52lgwFuExJ8hoHtxG8OCSZzGkwpDDSWG-tlBobri07jDeEWSc3RKyZ5PzN0NEJOFjrRcs4V2YDN-fX47QIoQBjCT5OlkFfXp5PDKgtFgKybKaUIQhhzWA414v7M3ZjPdQ8y2kfCGkQBE76AXl8hQs00tuWw5Fun4_HH0cXMvjLrwfXpHBTkfjT-_PR4gksCzLHNg6c_zRSLXJmXQxisE8Y8kNWFXAitkYwYj-yoIkO0wUy4BvUSa4o41C778EpnMTA54tFXKJcmI07xYytqG4uNBKWhQNgwWXKLzzt7PhZFCT4fFTr0l8knxwzjOLp1XAIFMb2HALOYY459H9JsEIa4JucMhSM2Ngzl0ksnGQHB4jE7wc68JlDHNlV3QOg1_vfosHZWBWLMMtFOs0zTiYQnOWGmA0iMbTxroBhoNdQbr146bMug5Yg53pu9ey34XXHycklzfno4urYaU7cav0FgqRZUyjPaQZjyHDc1LUndPpVypLuXaa2CiVoi2xOY5ksBEyVRuY85XAHe8p4iQowk1OqpivteQppBTwFbA5uSGMhTpFtaIKVhxDbOxNLxM2YMrkuO9FxnIe5OmSAqUyfNjrecO-0FpOuMASrYxzdP40hDk8RZA7rjpnhtfFXjt-XF-5lPWBpbvX8qQLn86n74YXMD0fXbw5n87qcjdMpgkzllIaRAw5bKs2XJsY11iWyAofurOm6yXkCkFA6lhk5JlZsgrzYMhhh_XR73l9WNw5SmjDzIoHj0A7KhVDhmJyhZiu2Qquj15nIbIMz4sLG842Lv_BEe4AmAQslSz1pMk7Jjfcm44VRcFTlwwZn_M5Q2uzgerpCul-UdoJOouwO3Jdb84nF_B2PHl_PoOOC3m12O6iNCIvBDzygMKg_RSYOPo5XWjLhHQJx4o-ywwfXMvpm-FoOICXu65R6V2DU3ofDa-u5fTj6_8cvpkN4GXNy8cU6nHBV9fy9fDteDL0A7xXNxYTfV8g0Dh4Uvd9vd619Ip_Wfn0O556efwUd3lC__Z7r65lKXmaRKNm1ugDOfpnLItYma9i3BSSoug6sYJ8A0VOVhScaVz19Xj2zoffV9fSK_ClTxIS7lVTj5T7EQnlcf7mvy4m4w9BZCtGuGDJTapVEQNVNCJhGT5OztivGcVRzr7M1A2XJhr8AxNkzZlRUsjlcLFQGsuRTG18Bt1_UWXQb1ZKGb5XomHOK37mlBmH5Pf4ae9rmWD_1KtS65-UkC63fuFz62fNItLwIhpELuTOzt-PJx_ejaeXUyAUP25JpjrQwAy5rzo-mG1iwg1JuRa3PG1gwrlCzAJ8dVNXNVgMiy4NWutbTNOF9MltIwMKacUBdZ7R8mRrWANRbKdZNXkvHC9ytuSQsxuujwbXMmiiVstMXTZNaxUZk7UC1G4zYWxLLXNME_z2Yib1ddRcC76AjRaW6y58rpUvrCxqnL_bV2QXZmtNsM6dFMejIRRa5YV1NYAMQsDNOdFTVVIWhL4m8iVQFybrjJvBtezABc9xWZyxXiWDKTB6Op1tFPB_rzF7FCnvzLcd8rbOQjBNZPWC9JZrZ0lLVgzgavh25vPJ_yjTx0cGnINySIphcvnPd63DyB-5UV2Y1mr22JXflQU363T_-0KzPCi-Vq43bRw6oKSvXKqMuYbxWtJLIHUFVxelN6VRe042PLbjQhfrLINEyURzi9WDZSKrmIZQSiXZmmB-IJsHzXMmZOno6qTCYxd7Nc8lQyG4HKl2gIVmVDGFOUNdcERbdjErVDFox6EkaVmsXryoYNouY8VY4CuUMkzW6kUwbGtIfG-VngtMf7dUew-oGHWERWArElbghjGTIdIihiRTyQ2WNPDICf0JifkR-Qdz1pAVVnhUR2ORR3WBhkypG_xR8g3XLQc7o114L1SjthBnZVXooHMG_IvVDAquigylCUyKnGV4uvHaFmsL49HV5wZn4OyWaBhMMvN5xru_Icp8Qo9S84Nu-juDDO2mcnv0rHd8z7zjo1X2HR-yM0_yteEdeugJqqtjVSdMgetGg-h4gGzoLdOC4o7Bj1q2f6HZpmStjGVLbmreea1v-baVaur3gntu3eRSqWXGnyx5LqTonHRffMtFzzOBgYEsCNP-4KAN5w1GKbjGkJb-e80xVyEbwyhV83XoUIKXL5S2zsNs0DG3MYWDZlBGy09UXmToJtALGxeFM0ooFI1y5S9lwN7SyDm5RR29gUDHeK40LNfc1zENC3bjhLzlRG36qYlc8yyH4U3WKU3BU9tMb3dwe_o9uJ1gfdWUxZ2gzURbpC6h8KL__wcL9Yh2Bxj2WOE_EQ2V8H9vMDz7VWCoyeLuPPmYtSXK_dPeHZky2elkeH6B8dIp3Kna64cCmk8IajbdqVQS1CG5MXFTEbGTPDGNTkzGe7gmrY2B8EC6-iFjksRcM43aqVsP_fz0jkM7QN7z1HX0_mnHPk9TT0Qkym-u0XhIVjy54W3B4KT34g9oPLB1Kqjv0EzWD9VZjZKqnt4eKKlqqW0gqTynWg6OG6zygbqqKqGoOj6KSy9W4dx5KfdpHQhYQw3A0wkxvBm__3A1nA1Hw-kUeh3a6tV4PB3CmEZMY79GF6YJZrshuXPtQsNrhDFWF5jiBSai9Dao10emsVZJOFUuoHWUq-C9bHMh116KlEteXE6Gb2aX49EALsafRrBZcUlPIOfUJ34iV5qfwccPze867suMG3MGb6_OZ6CQsN8Iw2lip6jX56OLAby7nLmH3YfCkOqERILMp9SNyqXSu9PtGby_nE53FigZk0StpXV5f60r4ydswgABi3aTxrh3yZnu0K9o3EmG5InZSiW3OX5dditV2e90tRplzEdxSIIdNLzoG4rHWUj1XZi4GPYjbu8z7f-H4eTiEvHDiiLbOkJNGMxuE55y6jVIUDrlegCXF8PR7HL2Ga7GU-TXvDKFgbVEX3Tai8OOG0DwGPUtOub2n21rza-Q8pf1VA1tNGcpQAO9M3D9pOEF1JCDX3380DBnWGq-waexgAisJbaSjs7g7WT838PR7gSEoMfUty2YwWY6RUxPAbqyIj06gzGu_248232ewIuPlBBD2KLdE8peD6_Gn6pSyruMx1YpVyxumKn6Ukdn8HF0MZxcYHn_feucvx7_MGxZpyJoDDb0fecqFXTEGisTGCNycEdniJ7RFGlVEjmT24oShcdlJ49I5NAMxzKdIXscmCXn8YRcHhFT6yus4Y_nb2auyDKOojRxycoS7PYY2JIelet8zvWrivgsP_BsYfV75V5ekuiU9s5Cw8cPYQbvJl6in1CajL1BiTqreXUtvc0M4GVdMDinAxXh1SMUVyi1qHSFHKWb9oQMKTqnQNUO4GI4O7-8GsBL5e5KaEzipCWjlI4boTw05Xipw4WRW65Tkdgd6tPxYffmPlVeoIsquwtEu92Z0fXbcpuT0xffRX2ef7y4nKEf_OfV-xDEwWC8SstKczfNN8CWSKpUZAl0AqVDwZMA2cx_COXICYTUu0RxXCN_HIJxSOnXm0SpD-Npjfs8kCC9FdTbdLm-5kh2VdkRHbQSn1OoFyAVRlvSYVt6VHBdZPyLsNsnRZF96bhndef2uIsKwWGUfmG-F8URlTpIZA8i7FOXhOFKrbMU292INU973ueyzcG7NjgSWYEW0nHvwk2hhbFCcn9Pwelp_9bN3m78tRsJQmtMWw12IYKHe-xac3Gj9ah06H2xDdseUTNM83SNPJiwrgHmen4lDVdaQbPZsQOExyz0u0PrkPnO1ZHvZx4m43yG5_jJx66FG1M3E7uMcdnyOqralu6WAcEmTIhUjrMUc08rcfqt28VBk9isOGY9e7xoxmRKZGa9z3Bvq-mCb7MQm4l-D3lDlyXPsSRfCM-C07k7xyUHHsWRKgI1VTZJeFomK9dyodXPnO4OuBt5O60UBxieXsvaxRN7Ld39Im8BbdVu4IwXQiNpYC3foewqEzs-qflHTr6srQAKFv78-e_SrNCcbhjy-xZAbY0L54Z9Drsr_LKhUQLQdzVKdpy2QFj3BoN3luq9Drc5p2n82Wl5s1LZHR2Py0W18CMTsldMgGqhOMYeb1G1eQfwaMILrdDOfXrr_Z4fEMNa-uQOS2b0MdVFvPiwC_S8p-WmvaWx00DFy3spRuqc6RvTfdRILjG7oYz8UnounwoNbNDzGFLX6dlhNeYcbnhh6zy955jW0qp1suLeED0m2jgCSreCPCzXuRN0lcqU6cvAu8pd__XIlMLxjPt-A6i8EdLsZLh2CJH8zECjAbLb5fDX2FzUaWl2tPnVWtuivGdY8-h-m22Xs2qu1lV5Lp1DERjrUu0d8k81ehf-1phx9Vy2hfdYKaUCaUx_94LJsOc6kRcuYrSLsbb5gC2CBYUOZrx8uzAiFicstxtvrYIFuyGfoVVBBwxp6aC8SXdYyR8_fFPPoYbd0aNXPbrJcMUn1IGZYzTZrjSgAzecF-GWx96JnbnUk-gBtZK_BdC9HGKXS31kypK6Tf7OmhwG_A1IYfCm8i4avYhq26DtjhBJpTnXumXUgKIu2Vkg4Tas8N0n169yH4fmVq2z1dKxanHBv4Xxn66XS4zI_mopRd67KoKF-FKFO-4yXLxo3O9_V4_KP-lbU2xtVSsJfStMrZW234fqt9557j80ov7yjShNuk-_sxn1TTw8dKP-0t2ogIjv6kidtnaknvb6f0xHKoRF51B5WuLgz29VSb5pb1edtkrk5K7bbL-6XfV_LxPsY6E47uhjtTmPp89_n0tnD42sh0bWQyProZH10Mh6aGQ9NLJ-UyMLg7Wvhm-Fuc_9fWZu2l5oLu9VPj9te6X5yifEbSmeMC25PmU_HRBL2cYlhRQHc33v6EKMW6i1DujafTOl8WIJ8mq7nGU9Ra9UUaw0M_jeST3MeWU5RtbBz8Vi6HzjTcXQyIlL1i6me9PbDnJKNlymNqEZ4t5fzDmTpqpL0BvU6MvwPb7jofGtV3y96NW1bESGAbykt1M61dsp-GoA7rBZ2yAMsHuzJxH_GpJpsHjubVLy26PxaFh7iYXwuv8yYP3ydO3dvoN6ILosdHyY7_f4l6pSPtfCXXBvqqraT8D8aYX5q2ruGvVTu5fLzM3VNyF-3Ht6F8b3cvZ7grx28D8K4w1m4gHku67lT0R5fdnfHeaT2uQHcd5v_dsUgX487rX-eYoHX_4Xhfnfz5dP9ojN8IZIw5t_G-bPH7z53wrmf0tvvs_Xlkj_VxxlQt7U_lRThrfoscBGPEt3wan6Y0SFqwgI51_jyKraqNqfv_HDwipVZ6C_P_n-Y62z07u_fsC8PuVxy5z323B9StaY8mR_yvrg1tmqF2YPnr5l2r2nWucO76QdnPl0f-adZ0LjbmfT1Xtk5bjlcX3mp79yZvdG0oFJT_6xP6srDr8p4b3NtgiiBb4-Kf_W1I3d7s_6_NfDll7FaQPZixYw7B3w7jkbttAi1sbgA9MdMoPe_nQNQd05XdNQW1RTH9w6W_Vqy0HlHLeA_8556UJt66FbAL-3iTunbB78WcsG-3fMFm6tNsbU5myB5L3scmfeXcs8boHlnXstb98d1lELMnefap3aXXM4HE9aIHovMTTm9UNq07ZAte2JAw6qf1i-_RZ43WNm31I_MOlpixR8hXYff9r_pkNtCa8hL77Do35z3v5vSAVOD_nUfluE3T_l3bM27LffZr-nd7rV00ObbDHdprTunK-5vTb_d3o_v9qmon_FkcSZsTcYZeVPdKl-8EtUMPkjtnVj_Omz-8kkLOPRoNftH3_9-r-nXsOkBFQAAA) · [Original notes and limitations](../graphs/metamorphosis-check.NOTE.txt)
+[Open in Nanoodle](https://nanoodle.com/#library=metamorphosis-check) · [Graph JSON](../graphs/metamorphosis-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1cW3PbuJL-K118SVxFKbLsXI6cTZUTKyfedaSUpEwmuz4PEAlJGJMADwBZ0Uzlv291A-BFomJnbrsz5ZfElkBcur--fQ36l-g2GhzHkVQpN9Hgf36JRBoNouQ4iiO7LTj-rPKcSxvF0ZdocNqLo200OH3ei6OF4FlqosEvkeVfbDSIpiu1AQbJisklB3XLNViR82t5LT8wIS0wmPOF0rzDZNphC8s1FExoWCgNDKxm0iyUzpkVSoKQoCQHw60VctnFWaaWaQsbYVdwxRcWCiZ5BkIaq9cJPmS6MOUF08xyvw0DCVsbnsJ8C3bFdxdZaJUDSxKRcmlZVj5kFY2es-RmqdVapt3oaxxtosFJvxdHkuUoGbedFdc8-hp7yfntVuIj2dRl9-JZm-zGeNSE478rtZFgNyLhMRiRctw6_S8kMDBCLjMOG_ygEIldaz6gvRqWczDr-U88sTi0_KzIGE5FRy0_vBV8UyhSikwbwzOxXFno0AdZJWXclgFhgTOdCa5jGqBp8M6IjFn83im4xMOKGVixlCCB8t0ofQOoZ9uFc7ArIXGnQsKSFWC8Fo1T2ka5NUwXRgpQZDFIBRmb88zQj0xrXJ3J7QYVUqqrV6nrQhR2m6wCoiqdpULzxCpdKS3Lcq-zZx7wpw2l5SrlWTSIfu4w8WSZ5Z2n3ZPOImNmFcWR2RrL82gQfVZrYJoDg5xblitdrJQRBsJ6XZitOEyHs9nl6J-wVWvQPOHilkPKTaLFnBs0i43qOAHvG4_TPwoAjcvhxyrImU1WA1QFHt2gfAIwlIRirQtleAxzTrZBIi7QQLmGjcgy9wt9nKyU4XLXamj1DdOp6cKFgtF4BlZvy5XpwHINXPpPCVtO6jGk7gHNF2vcBMJPcvQVzNx4T5CKxYJrLhHHxdp24YNIboB_YYnNtuQVaP49W-Y820IHQQBq4ZCz0pyDQDkmSqPY8Ugi4TQshUQVW5STWltgDmwJ02mMFhHWCx-CWwrmPFMb8kezd0O4Ov8EjxfiC6fvAU-yrR3_aNDmdoSBy8lk-MNwMr18fTWkrSjJOw4ZQkmWOXAEtWXKcIO_GctkUnOuZ7j7hEkvw6VWmxhWnGWgNGg-X4ssBWENzxYw53bDufT6dub0acXoeUTQnIBntdry1DuAyXB6efFxCB3I18aCsQiPOUFG8-A2gieXPIshFYYcTgrztYVCc8OldYfxjiDj7JaQPZucvxkiIgkfa71gCe_CZPj-_HKEFiEMYETJ18kq6NPL45EBpcVSSJbVhCIMOawBHPd6YW_OZryHmm8h5QshBYrYQS8ol6dgmV5y23Io0vX74ejj4Foed-H98IoMdjoaf3p_PkIkgWVZ5sDWmeOPRqpNzqSLVQzmGUtuwKoCVszGCEb0VxYk2WGiWAZ8izLBHW0Uev8lMJ2bGPBsqZBLlBOjebeQsQ3Fx4VW0qJoGCy4ROGdv50NJ4OaDI-fek3ik-SDc55ZPK0CBpnawIZbyDHEOY_uNwlGWBN0g0OWmhkDc-4ikY2D5PAYmeDlWBcuY5gru6JzGPx691s8KAOzYhluoVinacbBFJqz1ACjQTSeNtYNMBzsCtKtHzdl1nXAGuxM372W_S68_jghubw5H11cDSvdiVult1CILGMa7SHNeAwZnpOi7pxOv1JZyrXTxEapFG2JzXEkg42QqdrAnK8E7nhPESdBEW5yUsV8rSVPIaWAr4DNyQ1hLNQpqhVVsOIYYmNvepmwAVMmx30vMpbzIE-XFCiV4cNezxv2hdZywgWWaGWco_OnIczhKYLccdU5M7wu9trx4_rKpawPLN29lidd-HQ-fTe8gOn56OLN-XRWl7thMk2YsZTSIGLIYVu14drEuMayRFb40J01XS8hVwgCUsciI8_MklWYB0MOO6yPfs_rw-LOUUIbZlY8eATaUakYMhSTK8R0zVZwffQ6C5FleF5c2HC2cfkPjnAHwCRgqWSpJ03eMbnh3nSsKAqeumTI-JzPGVqbDVRPV0j3i9JO0FmE3ZHrenM-uYC348n78xl0XMirxXYXpRF5IeCRBxQG7afAxNHP6UJbJqRLOFb0WWb44FpO3wxHwwG83HWNSu8anNL7aHh1LacfX__n8M1sAC9rXj6mUI8LvrqWr4dvx5OhH-C9urGY6PtCgcbBk7rv6_WupVf8y8qn3_HUy-OnuMsT-rffe3UtS8nTJBo1s0YfyNE_Y3nEynwV46aQFEWxIiHfQJGTFQVnGld9PZ698-H31bX0Cnzpk4SEe9XUI-V-REJ5nL_5r4vJ-EMQ2YoRLlhyk2pVxEAVjUgY1kfOGfs1ozjK2ZeZuuHSRIN_YIKsOTNKCrkcLhZKYzmSqY3PoPsvqgz6zUopw_dKNcx5xc-cMuOQ_B4_7X0tE-yfelVq_ZMS0uXWL3xu_axZTBpeRIPIhdzZ-fvx5MO78fRyCoTixy3JVAcamCH3VccHs01MuCEp1-KWpw1MOFeIWYCvbuqqBoth0aVBa32LabqQPrltZEAhrTigzjNanmwNayCK7TSrJu-F40XOlhxydsP10eBaBk3Uapmpy6ZprSJjslaA2m0mjG2pZY5pgt9ezKS-jpprwRew0cJy3YXPtfKFlUWN83f7iuzCbK0J1rmT4ng0hEKrvLCuBpBBCLg5J3qqSsqC0NdEvgTqwmSdcTO4lh244DkuizPWq2QwBUZPp7ONAv7vNWaPIuWd-bZD3tZZCKaJrF6Q3nLtLGnJigFcDd_OfD75H2X6-MiAc1AOSTFMLv_5rnUY-SM3qgvTWs0eu_K7suBmne5_X2iWB8XXyvWmjUMHlPSVS5Ux1zBeS3oJpK7g6qL0pjRqz8mGx3Zc6GKdZZAomWhusXqwTGQV0xBKqSRbE8wPZPOgec6ELB1dnVR47GKv5rlkKASXI9UOsNCMKqYwZ6gLjmjLLmaFKgbtOJQkLYvVixcVTNtlrBgLfIVShslavQiGbQ2J763Sc4Hp75Zq7wEVo46wCGxFwgriqmJPWsSQZCq5wZIGHjmhPyExPyL_YM4assIKj-poLPKoLtCQKXWDP0q-4brlYGe0C--FatQW4qysCh10zoB_sZpBwVWRoTSBSZGzDE83XttibWE8uvrc4Ayc3RINg0lmPs949zdEmU_oUWp-0E1_Z5Ch3VRuj571ju-Zd3y0yr7jQ3bmSb42vEMPPUF1dazqhClw3WgQHQ-QFb1lWlDcMfhRy_YvNNuUrJWxbMlNzTuv9S3ftlJN_V5wz62bXCq1zPiTJc-FFJ2T7otvueh5JjAwkAVh2h8ctOG8wSgF1xjS0n-vOeYqZGMYpWq-Dh1K8PKF0tZ5mA065jamcNAMymj5icqLDN0EemHjonBGCYWiUa78pQzYWxo5J7eoozcQ6BjPlYblmvs6pmHBbpyQt5yoTT81kWue5TC8yTqlKXiKm-ntDm5Pvwe3E6yvmrK4E7SZaIvUJRRe9P__YKEe0e4Awx4r_CeioRL-7w2GZ78KDDVZ3J0nH7O2RLl_2rsjUyY7nQzPLzBeOoU7VXv9UEDzCUHNpjuVSoI6JDcmbioidpInptGJyXgP16S1MRAeSFc_ZEySmGumUTt166Gfn95xaAfIe566jt4_7djnaeqJiET5zTUaD8mKJze8LRic9F78AY0Htk4F9R2ayfqhOqtRUtXT2wMlVS21DSSV51TLwXGDVT5QV1UlFFXHR3HpxSqcOy_lPq0DAWuoAXg6IYY34_cfroaz4Wg4nUKvQ1u9Go-nQxjTiGns1-jCNMFsNyR3rl1oeI0wxuoCU7zARJTeBvX6yDTWKgmnygW0jnIVvJdtLuTaS5FyyYvLyfDN7HI8GsDF-NMINisu6QnknPrET-RK8zP4-KH5Xcd9mXFjzuDt1fkMFBL2G2E4TewU9fp8dDGAd5cz97D7UBhSnZBIkPmUulG5VHp3uj2D95fT6c4CJWOSqLW0Lu-vdWX8hE0YIGDRbtIY9y450x36FY07yZA8MVup5DbHr8tupSr7na5Wo4z5KA5JsIOGF31D8TgLqb4LExfDfsTtfab9_zCcXFwiflhRZFtHqAmD2W3CU069BglKp1wP4PJiOJpdzj7D1XiK_JpXpjCwluiLTntx2HEDCB6jvkXH3P6zba35FVL-sp6qoY3mLAVooHcGrp80vIAacvCrjx8a5gxLzTf4NBYQgbXEVtLRGbydjP97ONqdgBD0mPq2BTPYTKeI6SlAV1akR2cwxvXfjWe7zxN48ZESYghbtHtC2evh1fhTVUp5l_HYKuWKxQ0zVV_q6Aw-ji6Gkwss779vnfPX4x-GLetUBI3Bhr7vXKWCjlhjZQJjRA7u6AzRM5oirUoiZ3JbUaLwuOzkEYkcmuFYpjNkjwOz5DyekMsjYmp9hTX88fzNzBVZxlGUJi5ZWYLdHgNb0qNync-5flURn-UHni2sfq_cy0sSndLeWWj4-CHM4N3ES_QTSpOxNyhRZzWvrqW3mQG8rAsG53SgIrx6hOIKpRaVrpCjdNOekCFF5xSo2gFcDGfnl1cDeKncXQmNSZy0ZJTScSOUh6YcL3W4MHLLdSoSu0N9Oj7s3tynygt0UWV3gWi3OzO6fltuc3L64ruoz_OPF5cz9IP_vHofgjgYjFdpWWnupvkG2BJJlYosgU6gdCh4EiCb-Q-hHDmBkHqXKI5r5I9DMA4p_XqTKPVhPK1xnwcSpLeCepsu19ccya4qO6KDVuJzCvUCpMJoSzpsS48KrouMfxF2-6Qosi8d96zu3B53USE4jNIvzPeiOKJSB4nsQYR96pIwXKl1lmK7G7Hmac_7XLY5eNcGRyIr0EI67l24KbQwVkju7yk4Pe3futnbjb92I0FojWmrwS5E8HCPXWsubrQelQ69L7Zh2yNqhmmerpEHE9Y1wFzPr6ThSitoNjt2gPCYhX53aB0y37k68v3Mw2Scz_AcP_nYtXBj6mZilzEuW15HVdvS3TIg2IQJkcpxlmLuaSVOv3W7OGgSmxXHrGePF82YTInMrPcZ7m01XfBtFmIz0e8hb-iy5DmW5AvhWXA6d-e45MCjOFJFoKbKJglPy2TlWi60-pnT3QF3M2-nleIAw9NrWbt4Yq-lu1_kLaCt2g2c8UJoJA2s5TuUXWVixyc1_8jJl7UVQMHCnz__XZoVmtNNQ37fAqitceHcsM9hd4VfNjRKAPquRsmO0xYI6-V9xWavw23OaRp_dlrerFR2R8fjclEt_MiE7BUToFoojrHHW1Rt3gE8mvBCK7Rzn956v-cHxLCWPrnDkhl9THURLz7sAj3vablpb2nsNFDx8l6KkTpn-sZ0HzWSS8xuKCO_lJ7Lp0IDG_Q8htR1enZYjTmHG17YOk_vOaa1tGqdrLg3RI-JNo6A0q0gD8t17gRdpTJl-jLwrnLXfz0ypXA8477fACpvhDQ7Ga4dQiQ_M9BogOx2Ofw1Nhd1WpodbX611rYo7xnWPLrfZtvlrJqrdVWeS-dQBMa6VHuH_FON3oW_NWZcPZdt4T1WSqlAGtPfvWAy7LlO5IWLGO1irG0-YItgQaGDGS_fLoyIxQnL7cZbq2DBbshnaFXQAUNaOihv0h1W8scP39RzqGF39OhVj24yXPEJdWDmGE22Kw3owA3nRbjlsXdiZy71JHpAreRvAXQvh9jlUh-ZsqRuk7-zJocBfwNSGLypvItGL6LaNmi7I0RSac61bhk1oKhLdhZIuA0rfPfJ9avcx6G5VetstXSsWlzwb2H8p-vlEiOyv1pKkfeuimAhvlThjrsMFy8a9_vf1aPyT_rWFFtb1UpC3wpTa6Xt96H6rXee-w-NqL98I0qT7tPvbEZ9Ew8P3ai_dDcqIOK7OlKnrR2pp73-H9ORCmHROVSeljj481tVkm_a21WnrRI5ues2269uV_3fywT7WCiOO_pYbc7j6fPf59LZQyProZH10Mh6aGQ9NLIeGlkPjazf1MjCYO2r4Vth7nN_n5mbtheay3uVz0_bXmm-8glxW4onTEuuT9lPB8RStnFJIcXBXN87uhDjFmqtA7p230xpvFiCvNouZ1lP0StVFCvNDL53Ug9zXlmOkXXwc7EYOt94UzE0cuKStYvp3vS2g5ySDZepTWiGuPcXc86kqeoS9AY1-jJ8j-94aHzrFV8venUtG5FhAC_p7ZRO9XYKvhqAO2zWNggD7N7sScS_hmQaLJ57m5T89mg8GtZeYiG87r8MWL88XXu376AeiC4LHR_m-z3-paqUz7VwF9ybqqr2EzB_WmH-wF8LiOoIv_omxI97T-_C-F7Ofk-Q1w7-R2G8wUw8gHzXtfyJKK8v-7vDfFKb_CDO-61_myLQj8e91j9P8eDL_6Iw__v58skesRneEGl482_D_PmDN_9bwfxv6c33-doS6f-Ko0zIm9qfbMrwFj0W2Ihn6S44VX-MqHAVAeH8axxZVRtV-_M3flhYpeoM9Pcn33-sdXZ699cPmNenPG6Z834brk_JGlOe7E9ZH9w6W_XC7MHTt0y791Tr3OGdtIMzn-7PvPNMaNztbLp6j6wctzyuz_z0V87s3kg6MOnJP_ZndcXhNyW8t9kWQbTA1yfl35q6sdv9WZ__etjSqzhtIHvRAoa9A949Z8MWWsTaGHxgukNm0NufriGoO6drGmqLauqDW2erXm05qJzjFvDfOS9dqG09dAvg9zZx55TNgz9r2WD_jtnCrdXGmNqcLZC8l13uzLtrmcctsLxzr-Xtu8M6akHm7lOtU7trDofjSQtE7yWGxrx-SG3aFqi2PXHAQfUPy7ffAq97zOxb6gcmPW2Rgq_Q7uNP-990qC3hNeTFd3jUb87b_w2pwOkhn9pvi7D7p7x71ob99tvs9_ROt3p6aJMtptuU1p3zNbfX5v9O7-dX21T0rziSODP2BqOs_Iku1Q9-iQomf8S2bow_fXY_mYRlPBr0uv3jr1__FxQpkI0MVAAA) · [Worked check](#check-the-result)
 
 ## Try it in the editor
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Diptych setting**. Use the same light in both panels and change the frame around them. Keep the viewpoint fixed across the gap.
+1. Start with **Left panel instructions**. Add “Record what belongs to the subject in the left panel before judging how much remains.” Make the same change in Revised left panel prompt.
 2. This workflow has 12 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
 3. Separate changes caused by the transformation from accidental changes to the background.
+
+## Check the result
+
+The snowman melted into a puddle and a low mound. Its hat, carrot and two twigs were still there, and the fence and trees stayed in place. [Run notes](../graphs/metamorphosis-check.NOTE.txt#L8)
+
+List the small things you can pick out in the first panel. Find each one in the second, then compare a fixed point in the background.
 
 ## Inputs
 
@@ -18,10 +24,10 @@ An ellipsis marks a shortened sample. In the editor, choose **Read text** for th
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Diptych setting | One scene shown twice, side by side in a single wide picture: the same subject in the same place, from the… | `setting.text` |
 | Left panel instructions | Look at the LEFT panel of this two-panel picture only - ignore the right panel completely. Report exactly… | `ask.text` |
-| Right panel instructions | Look at the RIGHT panel of this two-panel picture only - ignore the left panel completely. Report exactly… | `askL.text` |
 | Revised left panel prompt | Look at the LEFT panel of this two-panel picture only - ignore the right panel completely. Report exactly… | `ask2.text` |
+| Diptych setting | One scene shown twice, side by side in a single wide picture: the same subject in the same place, from the… | `setting.text` |
+| Right panel instructions | Look at the RIGHT panel of this two-panel picture only - ignore the left panel completely. Report exactly… | `askL.text` |
 | Revised right panel prompt | Look at the RIGHT panel of this two-panel picture only - ignore the left panel completely. Report exactly… | `askL2.text` |
 
 <details>
@@ -31,17 +37,17 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 
 | Step | Action | Receives from |
 | --- | --- | --- |
-| 1. Diptych setting | Supply text | — |
-| 2. Left panel instructions | Supply text | — |
-| 3. Right panel instructions | Supply text | — |
-| 4. Revised left panel prompt | Supply text | — |
+| 1. Left panel instructions | Supply text | — |
+| 2. Revised left panel prompt | Supply text | — |
+| 3. Diptych setting | Supply text | — |
+| 4. Right panel instructions | Supply text | — |
 | 5. Revised right panel prompt | Supply text | — |
-| 6. Choose a transformation | Write a response | 1 |
-| 7. Setting and plan | Join text | 1, 6 |
+| 6. Choose a transformation | Write a response | 3 |
+| 7. Setting and plan | Join text | 3, 6 |
 | 8. Write the image prompt | Write a response | 7 |
 | 9. Draw the two stages | Make a picture | 8 |
-| 10. Read the left panel | Write a response | 9, 2 |
-| 11. Read the right panel | Write a response | 9, 3 |
+| 10. Read the left panel | Write a response | 9, 1 |
+| 11. Read the right panel | Write a response | 9, 4 |
 | 12. Plan and left panel | Join text | 6, 10 |
 | 13. Add the second reading | Join text | 12, 11 |
 | 14. Compare with the plan | Write a response | 13 |
@@ -49,7 +55,7 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 | 16. Rate the first attempt | Choose a label | 15, 9 |
 | 17. Suggest corrections | Write a response | 15 |
 | 18. Revise the image | Edit a picture | 17, 9 |
-| 19. Read revised left panel | Write a response | 18, 4 |
+| 19. Read revised left panel | Write a response | 18, 2 |
 | 20. Read revised right panel | Write a response | 18, 5 |
 | 21. Plan and new left panel | Join text | 6, 19 |
 | 22. Add new second reading | Join text | 21, 20 |
@@ -93,7 +99,30 @@ nanoodle-py inspect graphs/metamorphosis-check.noodle-graph.json
 
 Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input setting.text=@input.txt` to one run command.
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment.
+
+<details>
+<summary>Try the edit from step 1 in the terminal</summary>
+
+Copy the full text below into the named file. Add “Record what belongs to the subject in the left panel before judging how much remains.” Make the same change in Revised left panel prompt.
+
+**Left panel instructions** → `input.txt`
+
+~~~text
+Look at the LEFT panel of this two-panel picture only - ignore the right panel completely. Report exactly four lines, nothing else:
+SUBJECT: <the main subject in the left panel, one short phrase>
+COMPLETENESS: <one whole number 0-100 - how much of the subject's pristine, original, fully-built state is present: 100 means complete and untouched, 0 means entirely gone>
+LOOSE OBJECTS: <comma-separated list of loose objects visible in the left panel besides the subject itself, or NONE>
+TRACE: <what lies on the ground or surface around the subject in the left panel - a puddle, a pool, water, debris - one short phrase, or NONE>
+~~~
+
+Use the same file for **Revised left panel prompt**.
+
+Add these options together before `--out` in one command below.
+
+`--input ask.text=@input.txt --input ask2.text=@input.txt`
+
+</details>
 
 Run **one** command.
 

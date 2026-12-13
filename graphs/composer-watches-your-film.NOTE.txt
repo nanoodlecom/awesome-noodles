@@ -1,0 +1,19 @@
+# recipe-note
+What if the film changes the timing?
+
+The default shot is a lantern on a lake. Open the domino variation
+to hear two versions of a different scene made with the same workflow.
+
+https://nanoodle.com/guide/examples/composer-watches-your-film#composer-watches-your-film--domino-chain-bell
+
+The prompt asks for the last domino to knock over a silver bell.
+In the saved clip the bell falls about four seconds in. Some dominoes
+are still upright. The score based on frames has an accent near the
+fall. The score based on the written brief builds toward the end.
+
+Play the clip with the sound off and mark the first impact. Replay
+each version with the sound on. Which part of the music changes
+closest to the impact? Either track might suit a different cut.
+
+The two music prompts and performances differ. This one comparison
+cannot tell you how often providing frames would improve the timing.

@@ -1,16 +1,22 @@
-# Repeat a scene inside itself
+# Check the picture inside the frame
 
-Draw a picture containing a smaller copy of the same scene, then count the repeats.
+Hang a painting in a plain room. Check that its five objects stay inside the frame and appear in the requested order.
 
-[Open in Nanoodle](https://nanoodle.com/#library=droste-check) · [Graph JSON](../graphs/droste-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1b23IbOZL9lYx6oRRRpCVKst20wxNam-7VrlvqkOSZdqzmAaxKkmihgGoAFM3u9b9PZAJ1I4uW-zIR86AnUSIqAeTlZJ7M0m_JQzI5ThNtcnTJ5P9-S2SeTJLsOEkTvymRPpuiQO2TNPmcTE6P0mRDP47SZC5R5S6Z_JZ4_OyTSXKNJQoPAlyGGkFqJ3ME6R2q-Z2-0--sWIOAUmZ-ZREyo72QWuoFPVIIpdBCZsoNmDn4JYITBQZZKf2uITMr7fkry1u5EYm98cJ6WEu_hBv0XurFCD4Ycw9GIyh8QAU5YokW-HBeFjiCtyzKaLWhLSU68EvhwXmpFLilWcdtflmh85hDjl5I5UbJlzRZJ5OT8VGaaFGQgsL-S7SYfEmjAl04SKNFVlFbhS--61PhOZRKSJ3CzMrF0oPUHq00FqwxBZRL483CinKJOThvBa0ZGj0JVxV2gYBF6Te1jueWdLgUeuEgQ-0t5mA0360QUsNaKJXGqzpfKZ43kw6cLEqFIHQOK52plfdIAoYgYK6MsSkZ7l5auirMjLB5yidhYwJb34uZQhiCNn5Jq1jLHpVy9Kw3dpOCNlCiKRXyR9JEreajlpqjSmsd59Ji5o1tlKxUEXX8PCj55EVHyYXJUSWT5NehkM8WqhiejU6GcyXcMkkTt3Eei2SSfDIrEBZBwDtrnEeoNhrB9_IBNQi4md7eXlx-Dwci2CtojF1w2xLBAlHnpO7DFHJ0ckFy3l1f3dxO4e359btJcHmOnKCkZTRfXluTpQjPYqBYOQ850ncjeLs0xiFcXU6jiLk1BfildFCgXsHV5YdPkzu9FHZmVjacVJH3LM3KBQvPpVtGO3r3CgoKELqaEvcYHhBgzbpaws-Ukqy9NBZf0aXQejDCSRfWl0IVjtcJWKNSr8CoHLxZa3C_rEjFUey82ovWFsLeI0WiUMq9AqfNegNzw_6ZKRSWThAfzMQsPiVgbUxeSoWjO31LYKGk84CfRebVBs5gZlSewoN0K6HUBnLpvNSZB1RI8OaC7xMERPCCD9P3t8Pbq-H1xff_fQvG5mhhyGYJn_0SN8EKoixRWBCZNc51DCekDoA0fUC7qTYLT83IxWZykcJKF9J5cc-xEuJEhGcJEYWGnJDTYmYWWjoxUxuCshhlmVBIjtiYk8KS4pTMdMixB17qTYVhHGXVSQKQYh5Cb20afRRoF5gTApng1FJjiABAkZH2yfAeZI7ay_mGTh12gIPMKLOyKRSC4EsoMBbcUpR4OIL3UrMF1lZ6ZGW9vz7_YcryJ43yKg9GiFjKYZNZOcMchAPpO7ofhqBLK5RL2_iYwkIqT4cI0UquAgelzDhHHI7gauXLVeMtHDd8XvatCrtQOZzc6Zu308vpBF6zo7y509MP0x-ml7dwPIHXUXtv4P_hdVBGa8H4sQUnjy04fWzB2b4FrOMJvK71m0aUogtuZYaQFByibivxTZImhfh8a-5Ru2SSnB0dJWliUThDOXw6nxtLKUyZdUTv8csGvSNAkXgdMiqrj3BX_oqMzhUAH58dfalB_uejBt5_NlIHfH8Z8f15tw5xWCaThEuNBljhoA2sO5jagtGUahWYs4dXUUAAiHM_9GYYMjLHfspqa3x1aZx_xU-zC8Ha2Jw8hoVbDhdaHEP6cHKnKxXtJrgArEroVjXhN4RmPYnumAX8mUznV3YrE4WQp1RSWlOUnsAXhIbzC5CFWCAsUKMVnBBvlwSVFDsL-YCulRrn0jof67ZBS_qgwm4OoxTOvk3XooUSI_hHjR3xiM7wb_XJgqpDjdGCAS6gLArSpsxa9VRdcgYbDBxn9ABHIU62QKk5zaPV1Uwu6Gp82uB0MbhKtHNkwOkckq57cXlz8W7a8jDpuOgSPjpRqyiYt3ALIRM2xzxolyu1Kgdx8pOcO-q_wcHMrtxybex92pXO2eQw5VKYnVIpOKuE1xZjU_olSlsll-qmtHLg-u05l0qFWrC6HeYLBG_4Z3AqLqjMyocisl7ovNi4iOKkJza4zGoNiJB-KyesMoabwCU5dGVlAoOBa_teITZVKok3CEUwk5eQQwOEmNnPmFG5EFbFOpg-hlKXY2WzJjqwe_5XrSIPP0vHctSmoko1RnDJcLH7R_rFsjNowwfktM3lYEhU4DAzVMyxtobwMwFQs2e4zgimOmfbTWDw49dCQvQWtlvFTdo9IrsRnabj1LGw5w8KiUi4VuE_GlQpuBXTpJnRVtJ58buSTgMTAbiC4EdzDl-lAVt-NsLt8wi3Z-NeuC3Qi2fFyuGQH3pGVyb3r0TQvskkOX4--S5JkwdhpfDS8M2Oe87PhLlFd1sZYWUfcNPmPhTcJqbH8VF1zNPeYy6MWSh8tsBCajk8Gb2sU8MvLf7DbhP3oaCo-dBBhJ6h1EMxjL8cQilLDPBMEhwGOrLfocSWO0U8IzglPzKaEyo59wiusaRaMyCLfhARZywi_Go0uhSW9MOrTQrKmPsgINTJa6rqCT8zH2p_DiIqRKsMBbE6ki4GmOhlXqEy-huca7dGC4P41I_X05vp5e2AQr_62_l_8Z9SKNXK8T3I9HUaIJ3AQbj-Mygwl6sCnoWK_pCDZ71EOgqVuVSLbtVijDIUZSD0QuEIbjjsUxhcX139MBmEbasKnZlQhD5tIkxFGNtEU7VB7-rj7Vb2OZivrJYhdfUBIJ2H5bpA9Wtl8RdNEmP4OUxZU9poHBDYS2obkNF2sl6jf1IJXSNlVga3V8CsLAVkXrXN5kLMa422lkCJzMHBqqQ885IztztMA5WJ7riPz7wCOe8gb_dwaaQyg4vLy-k10YB4tch00uqb4BvROJ-mN1Hs1kFjyondMeLPhj1h2yNjTyj2x4yFyysSGBym6kvwt1_hN5OGGUQ3JknBe5lARFYVXZRoHPkof7Xtj-SJ-Zs7zS4Ir2s_2U6CKVBLUYDDUtjAPY1lnb2507UO-2lM-HovkTogrUm9Qq5ZscO5Wzm2IkA49-QNXJwcVsIrfZCBWKtv-uhM3YkM3cN2Tvllm8Ic91GY8enRIxzm5uP136efiNrPlKR82mDxA2pvrMQ8Zgedc2OuFxphGCuFeOuKuXS8buCaUqijFmI1oEmT4GIyykMWoApvD5P5UYlQnpmZQ_sQc1ytkGyJ2T329e3GL07_ysadWOVyD03pEMQ_Q0YOK44TzFXTm67NBq5tkklHArVrKGYCTh_sjZvDFIKHMnYFWts6bndxC526bh4uoKHl7BWpMvY--I50scXFNtzGDnShGeQmd_p4tJsGI6qFqw9cmyo5qt7jwhQY19bS4XbaHN3p8Sii5gR-otx1NoAhl6ClkdoTdWIHbAF-bJnW27Z1FTSrqbqvHiBXdbHh6LNlg_YujBkO2Ws0DH64uLm5uPx-AgOYG6XMmjprm5A4OkegvEedzLwHajoJj6ROf7q9Pu-VGc7duRefEDn1tHdsi73TJyMYXF2_qzV2ShrLDB_F1pys8ZjQSaak1j50WlUCW3pkf3i1ZQGR_yyI91LxH3kT9SVpaKIzhPWSWj68a3Qn5QwsA0crmvVUGlhUwlPnJaw84PbBMJxshtT-jdQm_O1wBBdzmOOaryY0jLdu11wsBdYKZcUj1svoTp-OYPBhev6_E_hpEHu6YbZk5n1aOv9wc7XFDmv1tCK3xe1cJkpyKW4okQtMuFvdZs9R7Yr7Yu3yazfwK6ehI0_f9XqNW2XLPr-AaxJZl29f9adQ3dCMTKG4H93psxEMblZFIexme1Me86D2bGjqzYtA_oK7c25JWyASBe7UITWW7DRa2cCd_kcAhwoEK3Oe7dg3YLQTG-oK1ebiW2zTSWqf_Z4mpinKemzBhTy16R5tYY778v_J8em39TDPP767uO3Ps--lpjZjUJ7FB4nrJsty8mt2zjGTeaSxJ6cvqzluX5Yt0ZYKP0u_eVaW6vMwPGqHD8cjugot4yxOnkuckUakxD0nyW3T46JqeqXyMOVol4rbhHD_AG0_Bwsm3obZToeMGeC8tpKuOs6T2Mqq_lhFetrTzKrBsFq8tyKgYAvbUTQ3pdTjwR2KE2oUxNqEvulUJ7HC79YmVSstFgZVvRFrxq0K8KBTAHYKv1gPQNvZwGXGdhp0aatibBQWdNUEOTdLKdDhH0uZLeEBbS4zD3Pp3d9gYDFbWWpSgBI6x3wABQpd1QeyVRjUEX62HeHC0w7OwwmHOm9LqMjRPyLQCweuZNOROBB66pCAJwH-a2pXs7BOw5bJNvUhBkEHuZVz39ygA1OlRQLG2MaNFzkhSD6NtzG2udA43MNYUOgcf1fd55h-KQy1KgZra_Qi9i2_tuls5ZtNWfZZJTvmuTo4AiEWkMv5HC09HMni_6y4G8vEIlosrUl9wxdmKFaeEdWUVRNr28R3uqOvO13Z5063btSDtNciNu64DgDhPW517hrUOT5pgS1yxd9DLWrMe_7dn6AWbZ8IW3U6Y00L7K9kHF228cdDPf33xDo3P6jVRwohUPZ2lZFpqsERdz-H9C3PxEjhsfqkl20sZkiFXzMgy7d6ISO4XimmG0M4z3OLccgeDRBez6BeH_XN-DSSNi1pFETKn8BgSkdjYtOknwmMRqMBCb1tMki8GmM1Gfzq4y1cvYebt1c_TgE_ZxjnYXT3VvaYgClRU2GUYyE4K9dy0nYjrWoFplAaJz3HVj0l3-qaAyX0wC_DPKYzdeQY9mLTmf5QLT2iK934KoLef_zwATwlVA_IG9A389iYiy03M287AAV7PTnIUXnhWpP5rdnpbG_e7YyivnmQxBVp_zQpDFf_wEwpJvdvGpr0zWKik2hmjZ2k4krM5FxmMBdSrSxFOp3TWxE9wU1avajIJZtCXYe2aNXyZZeHGSpDVV28fKRech6zxhzDK2rWp7HyjlC5UgoyYykatpRUUbJXrbMwA_1KdywcnxmMxcI8CNV-OlCR5iJxdU3D-T2-3fJnhkEYvcPBNWupRIZ5fF-IK8Hw2hSvPojTtXYnOb6TtsVoKpVxKj-Mqa5-24aDhJvgW8O2UIGRdVsTsbc0gcCajOwOISMM8EVoRcSCSP2iS49g72StjbB1gdENoccHZjWZCkqh5usuAPN9eXhZWhTFLL5iFzrp9BbQZ6psuT-3TY1Ozn4PM7pZLRb8glZwPy4HHuNFc_m5ydMYyAol6pcxUZ8df9OMLT4ZR2ti5U1fPYEP0rVGgbuTtHH_KO10_PJplPY0SnsapT2N0p5Gaf-WUdo1imqMVQPv_lnaaV8v7fT5y79qlhYTWJuD_MdM0zTSS8Ai77wFH4dp4x7Ke3Y0fpqmPU3TnqZpT9O0p2na0zTtP26aRplrb-bvUMZ_pomS-r71H4qKXqqht7FprQ4Tqeaf7sqwL_9T3Zc08aa1qvVvY3FZfC20qTLUeFf47mO90vn_FeKCWVvkcY_MbztwW6ToiDzZFdle3Cut-V-CvbfvEbvzVK_s6sXZvZJPdyVvPVOx861DN6-7dtc1ol_8cZMd79Hvyx497BzkUZFdL-hx2_biXmnN-1J7FXvco9lH5fJgutexznal7RziUZHdiz_vOeD4EWnVCLuzpiWzx-bf5E5bcmWxOO7I7TH8o2etB0_7bfTdrtjtp3pFh0bZfrA6-oNq6MjdCahxj6v2PbEnVMdfE_0n8PV0j8-O-1Br9yyPCu147bgvrE6_LVzHPTb7Z5poknxyRAmNPrxME35tY_JbUgr9EzG_lD59Cp_4vzuTydFofPL8y5d_Aed4GqyuPwAA) · [Original notes and limitations](../graphs/droste-check.NOTE.txt)
+[Open in Nanoodle](https://nanoodle.com/#library=droste-check) · [Graph JSON](../graphs/droste-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA-1bW3MbN7L-K13zQqlqSEuUZDu0yykdm85qjyOlJGU3rqN9AGeaJKIZYAJgRDM5_u9b3cBcObScy1btg55EcTCNRl--voG_RQ_R7DiOlE7RRrP_-y2SaTSLkuMojty2QPqs8xyVi-LoUzQ7PYqjLf05iqOlxCy10ey3yOEnF82it2tM7sGtEQqZuNIgSGVlivzV0ogc79Sd-ptQKxBQCKmcVCuQiv7LhFRgtM4nUJERDqSzsJQPCHrxMybOgnViu0MVhEpBFAUKQ9Toe4O_lGgdpqBNimZCG984YRxspFvDDTraewLXKFLPcSZUTJ8UZNI6T7y989LoHDJcOnAajFyt3QQ-aH0PunQ9dpzWE3gnUxBqC3rJTyoyPTa1zr-NPsfRJpqdTI_iSImcZO5ZXaPB6HMcdGI9z41iWOptrbz4Zkgr5164MSyYa5DKoZHa8OZQrLXTKyOKNaZgnRG0ZqzVDLRCyIRZIWBeuG2tU3_GtVArCwkqZ0jI_jg5KXEjsiwOSrCuOj9vJi1YmReZ11ipkqx0DonAGAQsM61NDALsvTRsGgstTBozJzYXWQZe0GKRIYxBabemVWwpDrPM0rtOm20MSkOBusiQP5IkJpWYj1piDiKtZZxKg4nTphFyluVBxs-9kE9edISc6xSzaBb9Ohby2SrLx2eTk_EyE3YdxZHdWod5NIs-6hKEQRDwzmjrEKqNJvCdfEDygJv57e3F5Xdw0HYGb619TXgNBJmTuA9jSNHKFdF5d311czuHt-fX72a8wCaoMAipMtG01iZTEY7JQF5aBynSM3JDrS3C1eU8kGAPcGtpIUdVwtXlh4-zO7UWZqFL4znNyHrWurRew0tp10GPzr6CXJfK0dEycY_-BQFGb6ol_E4hSdtrbfAVHQqNAy2stH59IbLcen-HDWbZK9BZCk5vFNhfShJxILus9qK1uTD36Ag8ssy-Aqv0ZgtLzfaZZCgMcRBeTMQivCVgo3VayAwnd-q2Rgb8JBKXbeEMFjpLY3iQthRZtoVUWidV4gAzJMS03vaFC_KTCj7M39-Ob6_G1xff_e3WQxOMPT7wZ7fGrddCwAmRGG1tR3EBNycwf0CzrTbzby3IxBZyFUOpcmmduGdf8X4SMBcNJEJBasQGDCZ6paQVi2wLxKj3skRkSIbYqJPckvyU1HTIvgdOqi2k6ITMLHtZxYnBAoXD1LveRjfyyNGsMCUE0t6opULvAYAiIemT4h3IFJWTyy1x7XeAg0RnujQx5ILgS2SgDdi1KPBwAu-lYg1sjHQeiN9fn38_Z_qzFjAHC0YIWMpukxi5wBSEBek6sh97p4srlIvb-BjDSmaOmPDeSqYCB4VM7ulkhxO4Kl1RNtbCfsP8sm1V2IWZxdmdunk7v5zP4DUbyps7Nf8w_35-eQvHM3gdpPcG_h9ee2G0FkwfW3Dy2ILTxxac7VvAMp7B61q-cUApOmAvMvigYBFVW4hvojjKxadbfY_KRrPo7OgoiiODwmol1Wq-XGpDISzTm4De05cNev-QCTUAaYS78ldkdK4A-Pjs6HMN8j8fNfD-s5bK4_vLgO_Pu6mNxSKaRZQ-tIAVDtrAuoOpLRiNmxSm9gICQFy6sdNjH5HZ92MWW2Ora23dK36bTQg22qRkMUzcsLtw3uJd-nB2pyoR7QY4D6yZUK1swm0JzQYC3TET-DORzpWmF4m8y1MoKYzOC0fgC0LB-QXIXKwQVqjQCA6It2uCSvKdlXxA2wqNS2msC0naqEV9VGE3u1EMZ18na9FCiQn8s8aOwKLV_F_NmRe1zzFaMMAJlEFB0pRJK5-qMp-ANSPLEd3DkfeTHig13DyaXS3kqkohg9EF5yrQLJEBp8MkHffi8ubi3bxlYdJy0iVcMKJWUrBs4RZCIkyKqZcuZ2pVDOLgJzl2NPn8wcKUdr3R5j7uUudochgTxnPIp1BzVhGvNcaqdGuUpgou1Ulp5cgO63Mps8zngtXpMF1RJs5_vVFxQrWbrVNJYQOKk5xY4TKpJSB8-K2MsIoYdgaXZNCVlgkMRrZte7nYDqT75NKYLX0M9RBS1QZBzyEPpo8-1WVf2W6oHNjl_1UrycNP0jKdrFMkNSnDxe6X9I9hY1CaGeSwzemgD1RgMdGUzLG0xvBzGcqjkNXwcSYwVynrbgajH77kEmIwse0lN3GXRTYj4qZj1CGx5w8ZUiFhW4n_ZFSF4JZPk2QmvaDz4ncFnQYmPHB5wo_GHD5KA7b8boDb5wFuz6aDcJujE8_y0uKYX3pGRybzr0jQvtEsOn4--yaKowdhpHBS88mOB_h_R2lfbYscF4KUW7GhNA-4bVdB5OY6BMrpUcXw6SDDK61XGT5bYS6VHJ9MXtZB4pdWJcQGFPbxLYBQGR0EEBpLNRbj8M8hFLJAD9REwaIvTPablugZVkA2AlayKK04tJKZUxOgoKzTY4x6EAFxDCL8qhXaGNb0x2XbGDKt7z0BnzFvuE1hQSTOVwHsTpSSVrEKQp4kbXA1MViD-RzpWzhXdoMGRuGtH67nN_PL2xGBQPXd-f_wVzEUWWn5HGQEdUAgmcCBP_4zyDGVZQ7PfG5_yCrfrJFYoYSXstJeVsZ4Q_4GQq0ynMANA0AMo-urq-9nI79tlatzTRRAUOkAWAHQtkFVbfi7-vG2F4cOlqVR0gexISgkfpiu9UV_LSx-0IQzBqLDmCWltMIRwb6kBgIpbSf-NfInkdAxYq7P4PYKuD6LAbnC6td13vuVQlNToJBm4aAsKOK85BhuD2Nf1ARz3FfZvAK57GBwl7k4FDWji8vL-TUVBOFooeaJqyfeNoJyPs5vAtkeoyH4JJqLY6qkNVtC3yJDd4ghniV6eUUEvcFUHQp--oVKZ9bUCMGMiZK3Xi4lQn0VTJQKOrJRftS3R7LE9M2dYhOE17Wd9MNhDNSvFGCxEMZXodqwzN7cqVqGwwWNf7y3pDogqUlVImev2Km--y3JuNsqPKyIV_IgBbFU3wxg9Ad2qXDCQJlsNBy2HWx-6dc2x0O1zfT06JHi5ubH63_MP1LNv8gkBdoGmh9QOW0kpqGnp1Lu2A0iJYxDChGEUJU0HSMc2SZH6kiJyh1QJFiwIUqlPihQ6renxOEqkKWzsGgeQvCrBZJQMxmHGnrTF6d_ZUdPlKncU790Ksc_U6UcVsWPV1dd93R1NrJtlcw6FKiPQy7kYftgrxsdxuANlqHM17stdruLW2DVtXp_AAUt26-qLW3uve1IG3pfwcK7UILWd4ns7E4dT3ajYgA5f_SRbddQltL6sDAGhrmNtNiPopM7NZ0EEJ3BTxTKzkYw5ty00FI5qqnYAFv4H3qp9bZtWXnJKkr7qxfIVG3oRLpk3YC_hYT6lIdsNQpG31_c3FxcfjeDESx1lukNtdy2Po50WKAwSC3OdAB5OvGPqM5_ur0-H6Tp-e6cizlEjkTtHdtk79TJBEZX1-9qiZ2SxBLNrJi6WGssxreYKca1mY6rxKAnR7aHVz0NiPRnQQUx5auhoKKGJc15VIKwWVOzmncN5pRZDWtfvOXNesoUDGbC8WyHVx5wX2HsOVsg9YVDzeO_O5zAxRKWuOGjCQXT3umag8XAUqEgecRymdyp0wmMPszP_3cGP41Cs5eVTs8HpHT-4eaqVzbW4ml5bqvos4koeJDGUyqR44zb2O2yOog9445-OxvbdfzKaIjl-btBq7Flsh6yC7gmknU290V78smOozwdxf3kTp1NYHRT5rkw2_6mPP9B5VjR1LQXvir05s6xJW6BSCC4k5bUWLLTgWUFdxojHhwqEKzUebajX4_RVmypXVSri0_RrzOpr_Y7Cs23Oi_qeUY1oXy8tzkdiv8nx6df19w8__Hdxe1wnH0vFfUfvfAMPkjcNFGWg1-zc4qJz1No79OX1cx4KMoWaIoMP0m3fVYU2aexf9WMH44ndBRaxlGcLJdKSJrqUik6i25bc2a71mWW-vFHO3Ps14f7J2v7SzKv4t2Zc6u5xQXhstaSolEq-eYs9LiqLytPjwe6XDUYVov3ZgTkbH478uYmlXrcuX1yQh2EkJvQk052EhL-bm5S9dhCYlDlGyFn7GWAB50EsJP4hXwA2sYGNtGm07mLWxljIzAvq8bJuYtKjg7_XMtkDQ9oUpk4WEpnv4WRwaQ01LOATKgU0xHkKFSVH8hWYlB7-Fnfw4WjHayDE3Z13pZQkb1_QqDnGa5oE0vsCAN5iMcTD_91pdfckuhcmqDam9oSIy-D1Mila07QganCIAFj6O-Gg5wQJJ-G02jTHGjqz6ENZGgtP6vOc0z_5Jo6F6ON0WoVGppf2nRRumZTpn1W0Q5xrnYOXx8LSOVyiYZeDrXj30tu03JhETQW1zV-Uy8sUJSOEVUXVXerr-I71ZHXnar0c6daJxpA2msROnqcB4BwDnstvQZ1jk9aYIuc8Q-UFjXmPf_mT5QWbZvwW3UaZU1H7K-sOLrVxh939fg_4-vcC6HOHwmEQNmZMiHVVBMlbouO6SkPy0jgIfuUWUZGhpT4NZOztNcamcB1mXG5MYbzNDUYpu9BAf7eBrX-qI3G3EjatKAZEQl_BqM5scaFTRN-ZjCZTEZE9LZza6npxBqk1hhcvYebt1c_zAE_JRgGZXT2VvSYgS5QUWKUYi44Ktd04nZfreoMxlBoKx37Vj0-77XTgQK6ry_9oKYzjmQfpqtX7bEQ5dITOtKNqzzo_Y8fPoCjgOoAeQN6sgx9utCB08u2AZCz1yOFFDMnbGtk3xuqLvbG3c6M6qsnTJyRDo-Z_NT1DwybQnD_qmnK0JAmGIniqrETVGyBiVzKBJZCZqUhTyc-nRHBEuys1ZoKtWSTqCvfJa06wGzysMBMU1YXDh9KL7kMUWOJdB-EWpdxyLwDVJZZBok25A09IVUl2asWL1yBfqFZ5tnnCsZgrh9E1n7blyLNQcLqugxPdLEdSH8W6InR5Q7OWYtMJJiGi0ScCfr7VLz6IIzd2o3lcFmtV9FUIuNQfhhCXX0Nh52EG3i9KZzPwEi7rVHZWxpIYF2M7E4nAwzwQWhFwIJQ-gWTnsDekVsbYesEo-tCj0_S6mLKC4V6sbsAzOflqWZhUOSLcPfON9bpetAnymy5P9cvjU7Ofk9ldFOuVnxzy5sfpwOP1UVL-amJ0-iLFQrUL0OgPjv-quFbeDPM3ETp9FA-gQ_UZ6pnhLuDtenwZO10-vJpsvY0WXuarD1N1p4ma_-RyVp93Z8aWAF498_STod6aafPX_5Vs7QQwNo1yH_NNE0h3Q4WaediSBimTQdK3rOj6dM07Wma9jRNe5qmPU3TnqZp_3XTtPqniUORv1My_iuOMqnuW7-GzOhSDV3TprXKT6SaX-MVfl_-td3nOHK6tar1e7KwLNwXbbKMbLpLfPe1Qer8Q4awYNEmeTxA8-sYbpMUHZInuyTbiwepNT8y2Hv6AbI7bw3Srm7U7qV8uku5905VnfeYbm6_dtc1pF_8cZUd75HvywE57DDyKMmuFQyYbXvxILXmvtRewR4PSPZRujyYHjSss11qO0w8SrJ78OcDDE4foVaNsDtrWjQHdP5V5tSjK_PVcYfugOIf5bUePO3X0Te7ZPtvDZL2jbL9YHX0B8XQobvjUNMBUx16Y4-rTr9E-k_g6-kem50OodYuL48S7VjtdMitTr_OXacDOvtXHCmifHJEAY0-vIwjvrYx-y0qhPqJKr-YPn30n_hnn9HsaDI9ef75878BXYoqHBpAAAA) · [Worked check](#check-the-result)
 
 ## Try it in the editor
 
 **Before running** A full run requests an image edit even if the first attempt passes. [The rating is a separate result](../docs/check-a-revision.md).
 
-1. Start with **Setting**. Change the wall color inside the room. Choose an easy-to-recognize detail to follow into each smaller picture.
+1. Start with **Setting**. Change the wall color. Keep the frame large, facing you, with a clear view of the wall and floor around it.
 2. This workflow has 10 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
-3. Look one level deeper at a time. Count only copies that still show the requested details.
+3. Read the plan, then list the five objects from left to right. Look outside the frame too. Did any of the objects appear in the room?
+
+## Check the result
+
+The harbor painting contained all five requested objects. The pier extended to the left of the lighthouse, which the card listed first. The review credited only two of four neighboring pairs. [Run notes](../graphs/droste-check.NOTE.txt#L8)
+
+Cover the room with paper, leaving the painting visible. Write down the five objects in the order you see them. Which come before the lighthouse? Uncover the room and check it for stray objects.
 
 ## Inputs
 
@@ -28,11 +34,11 @@ Numbers match the editor’s step menu. Use **Connections** to trace the inputs 
 | Step | Action | Receives from |
 | --- | --- | --- |
 | 1. Setting | Supply text | — |
-| 2. Choose the nested scene | Write a response | 1 |
+| 2. Plan the framed picture | Write a response | 1 |
 | 3. Setting and plan | Join text | 1, 2 |
 | 4. Write the image prompt | Write a response | 3 |
-| 5. Draw the repeats | Make a picture | 4 |
-| 6. Count the copies | Read a picture | 5 |
+| 5. Draw the room and painting | Make a picture | 4 |
+| 6. List objects inside and outside | Read a picture | 5 |
 | 7. Plan and observations | Join text | 2, 6 |
 | 8. Compare with the plan | Write a response | 7 |
 | 9. Findings and review | Join text | 7, 8 |
@@ -52,10 +58,10 @@ Independent branches can run together. A model’s review can miss mistakes.
 
 | Step | Model |
 | --- | --- |
-| 2. Choose the nested scene | `z-ai/glm-5.3-flash` |
+| 2. Plan the framed picture | `z-ai/glm-5.3-flash` |
 | 4. Write the image prompt | `z-ai/glm-5.3-flash` |
-| 5. Draw the repeats | `meta/muse-image/text-to-image` |
-| 6. Count the copies | `google/gemini-3.8-flash` |
+| 5. Draw the room and painting | `meta/muse-image/text-to-image` |
+| 6. List objects inside and outside | `google/gemini-3.8-flash` |
 | 8. Compare with the plan | `z-ai/glm-5.3-flash` |
 | 10. Rate the first attempt | `perplexity/pplx-decider-v1.2` |
 | 11. Suggest corrections | `z-ai/glm-5.3-flash` |
@@ -79,7 +85,24 @@ nanoodle-py inspect graphs/droste-check.noodle-graph.json
 
 Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment. To change just the first input, put your text in `input.txt` and add `--input setting.text=@input.txt` to one run command.
+Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment.
+
+<details>
+<summary>Try the edit from step 1 in the terminal</summary>
+
+Copy the full text below into the named file. Change the wall color. Keep the frame large, facing you, with a clear view of the wall and floor around it.
+
+**Setting** → `input.txt`
+
+~~~text
+A plain, bright interior room photographed straight-on: one large empty picture frame hangs centred on the main wall, the rest of the room is simple and uncluttered - a floor, a skirting board, one small side table - nothing that tells a story, no people, no text.
+~~~
+
+Add this option before `--out` in one command below.
+
+`--input setting.text=@input.txt`
+
+</details>
 
 Run **one** command.
 
@@ -107,8 +130,8 @@ Open `./out` and match the start of each filename to the step below. The termina
 
 | Step | Where to look |
 | --- | --- |
-| 2. Choose the nested scene | Text · `step-director.txt` |
-| 5. Draw the repeats | Picture · `step-paint` |
+| 2. Plan the framed picture | Text · `step-director.txt` |
+| 5. Draw the room and painting | Picture · `step-paint` |
 | 8. Compare with the plan | Text · `step-checker.txt` |
 | 10. Rate the first attempt | Read in the terminal |
 | 12. Revise the image | Picture · `step-fix` |
