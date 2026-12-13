@@ -47,3 +47,40 @@ jobs:
         env:
           NANOODLE_PY: nanoodle-py
         run: python scripts/check-simulations.py
+
+      # Keep the current Python simulation above. Use the exact commits
+      # linked from recipes/README.md for the copyable shell commands.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.3"
+      - uses: actions/checkout@v4
+        with:
+          repository: nanoodlecom/nanoodle-js
+          ref: 107843f7fc602d416bb07bdec993fb623b7eb4e1
+          path: runner-js
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: nanoodlecom/nanoodle-py
+          ref: 14b21d1c2124b00f1004442dc03ba31160ed1737
+          path: runner-py
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: nanoodlecom/nanoodle
+          ref: ee3b8bf13261f6b6c2b69521a9a9377305281a6e
+          path: nanoodle
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/
+            /examples/**/*.json
+            /examples/practice/
+            /examples/gallery/slice-3d/
+            /guide/lighthouse-0.jpg
+      - name: Try the JavaScript and Python commands in every recipe
+        env:
+          NANOODLE_JS: runner-js
+          NANOODLE_PY: runner-py
+          NANOODLE_RECIPES: .
+        run: node nanoodle/scripts/smoke-workflow-runs.mjs --recipes

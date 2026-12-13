@@ -99,3 +99,15 @@ test('each offline test appears in one recipe and loads that recipe’s graph', 
   }
   assert.deepEqual([...simulations], []);
 });
+
+test('the command check uses the runner versions in the terminal guide', () => {
+  const guide = readFileSync(new URL('../recipes/README.md', import.meta.url), 'utf8');
+  const ci = readFileSync(new URL('../.github/workflows/test.yml', import.meta.url), 'utf8');
+  const pins = [...guide.matchAll(/github\.com\/nanoodlecom\/(nanoodle-js|nanoodle-py)\/archive\/([0-9a-f]{40})\.tar\.gz/g)];
+  assert.deepEqual(pins.map(([, repo]) => repo).sort(), ['nanoodle-js', 'nanoodle-py']);
+  for (const [, repo, ref] of pins) {
+    const steps = ci.split(/^\s*-\s+uses:/m);
+    assert(steps.some(step => step.includes('repository: nanoodlecom/' + repo) && step.includes('ref: ' + ref)),
+      'Update the ' + repo + ' checkout in test.yml to ' + ref);
+  }
+});
