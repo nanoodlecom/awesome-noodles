@@ -1,6 +1,6 @@
 # Awesome Noodles
 
-Pick one of 158 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. Follow the wires to see where its result goes.
+Pick one of 159 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. Follow the wires to see where its result goes.
 
 - **First visit?** [Join two train shots](recipes/join-two-shots.md) or [animate a pixel fox](https://nanoodle.com/guide/examples/slice-3d) in your browser without a key. You can also [compare saved storyboard frames](evidence/README.md#storyboard-relay) or [try rewriting a short reply](recipes/humanize-comment.md).
 - **Try a workflow.** Open a title and choose **Details** to see when a run can cost money and what to check. Start with the suggested input. Use **Next** for related edits, **Connections** to follow one branch and **Read text** to read or copy a full prompt. “Sample text” means you can keep the supplied inputs.
@@ -65,6 +65,7 @@ Pick one of 158 editable [Nanoodle](https://nanoodle.com/) workflows. Each box d
 | [Rebuild a scene from a photo](https://nanoodle.com/#library=photo-to-scene-mesh) | Estimate depth in a scene photo and turn the visible surfaces into a 3D mesh. | Your photo | [Recipe](recipes/photo-to-scene-mesh.md) · [JSON](graphs/photo-to-scene-mesh.noodle-graph.json) |
 | [Simplify a 3D mesh](https://nanoodle.com/#library=mesh-diet) | Build a textured 3D model from a photo and reduce its face count. | Your photo | [Recipe](recipes/mesh-diet.md) · [JSON](graphs/mesh-diet.noodle-graph.json) |
 | [Make a photo speak](https://nanoodle.com/#library=talking-photo) | Pair a portrait with a short script and generate a talking clip. | Your photo | [Recipe](recipes/talking-photo.md) · [JSON](graphs/talking-photo.noodle-graph.json) |
+| [Repaint the clip, keep the action](https://nanoodle.com/#library=repaint-the-clip) | Upload a short clip. Restyle every frame in one new look, then check that the same subjects do the same action in the same order. | Your clip | [Recipe](recipes/repaint-the-clip.md) · [JSON](graphs/repaint-the-clip.noodle-graph.json) |
 
 ## Sound, speech and music
 

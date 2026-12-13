@@ -359,6 +359,14 @@
       "also": [
         "script"
       ]
+    },
+    "repaint-the-clip": {
+      "title": "Repaint the clip, keep the action",
+      "task": "Upload a short clip. Restyle every frame in one new look, then check that the same subjects do the same action in the same order.",
+      "first": "setting",
+      "edit": "Change the brief to ask for a quieter look. Keep the promise that the subjects, the action and the camera stay the same.",
+      "check": "Compare the two action cards subject by subject, then step by step. On CLAY STORY, every source subject must appear in the restyled card and the steps must keep their order.",
+      "caution": "On the recorded run the repaint kept every subject, but the blind reader left the sunflowers off its list, so the audit returned SUBJECTS LOST twice."
     }
   },
   "Sound, speech and music": {
