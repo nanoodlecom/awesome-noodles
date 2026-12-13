@@ -5,7 +5,6 @@ Two different image fixtures check the wiring. They stand in for pictures,
 so the assertions cover requests, replies and routing rather than vision.
 """
 import base64
-import heapq
 import re
 from io import BytesIO
 from pathlib import Path
@@ -25,7 +24,12 @@ for first, second in (("checker", "checker2"), ("surveyor", "surveyor2")):
 reader = NODES["surveyor"]["fields"]["system"]
 for frag in ("COPPER", "HARBOR", "ORCHARD", "MIDNIGHT", "CHEAPEST", "GREEDY", "FEWEST"):
     assert frag not in reader, ("reader should see no card answers", frag)
+# The old report template gave the reader all ten expected connections.
+pair_hint = re.compile(r"\b[A-F]\s*[-–→]\s*[A-F]\b")
+for step, field in (("surveyor", "system"), ("surveyor2", "system"), ("ask", "text"), ("ask2", "text")):
+    assert not pair_hint.search(NODES[step]["fields"][field]), f"{step} reveals a connection before reading the map"
 DIRECTOR_SYS = NODES["director"]["fields"]["system"]
+assert "costs the most" not in DIRECTOR_SYS
 STATIONS = ["A", "B", "C", "D", "E", "F"]
 PAIRS = [("A", "B"), ("A", "C"), ("A", "F"), ("B", "D"), ("B", "E"),
          ("C", "D"), ("C", "E"), ("D", "E"), ("D", "F"), ("E", "F")]
@@ -100,8 +104,11 @@ assert len(blocks) == 4, len(blocks)
 CARDS = {}
 for block in blocks:
     name = re.search(r"CARD: (.+)", block).group(1).strip()
+    assert name not in CARDS and len(block.strip().splitlines()) == 6, name
+    raw = re.search(r"^EDGES: (.+)$", block, re.M).group(1)
     edges = {}
-    for u, v, w in re.findall(r"([A-F])-([A-F]) (\d)", re.search(r"EDGES: (.+?) \(", block).group(1)):
+    for line in raw.split(", "):
+        u, v, w = re.fullmatch(r"([A-F])-([A-F]) ([1-9])", line).groups()
         assert (u, v) in PAIRS and (u, v) not in edges, name
         edges[(u, v)] = int(w)
     assert len(edges) == 10, name
@@ -122,27 +129,30 @@ print("card menu OK: 4 cards verified in code -", ", ".join(CARDS),
 
 
 def audit(card, read_edges, red, route, scene="COMPLETE"):
-    edges, croute, ccost, groute, gcost, froute, fcost = card
-    if scene != "COMPLETE" or read_edges is None or route is None:
-        return "UNREADABLE", None, None, 0
-    stations = len({s for pair in read_edges for s in pair})
-    matched = sum(1 for p in PAIRS if read_edges.get(p) == edges[p])
-    if stations < 6 or matched < 10:
-        return "LINES WRONG", stations, matched, 0
-    steps = list(zip(route, route[1:]))
-    valid = (route[0] == "A" and route[-1] == "F" and len(set(route)) == len(route)
-             and all(tuple(sorted(s)) in edges for s in steps)
-             and {tuple(sorted(s)) for s in steps} == red)
-    total = sum(edges[tuple(sorted(s))] for s in steps) if valid else 0
+    """Independent check for the structured cases below. No vision model runs here."""
+    edges, croute, _, groute, _, froute, _ = card
+    stations = {s for pair in read_edges for s in pair}
+    seen = len(stations.intersection(STATIONS))
+    matched = sum(read_edges.get(p) == edges[p] for p in PAIRS)
+    if (scene != "COMPLETE" or len(stations) != 6 or len(read_edges) != 10
+            or "?" in stations or "?" in read_edges.values() or route is None):
+        return "UNREADABLE", seen, matched, 0
+    steps = [tuple(sorted(s)) for s in zip(route, route[1:])]
+    valid = (bool(route) and route[0] == "A" and route[-1] == "F"
+             and len(set(route)) == len(route) and set(steps) == red
+             and all(step in edges for step in steps))
+    total = sum(edges[step] for step in steps) if valid else 0
+    if seen != 6 or matched != 10:
+        return "LINES WRONG", seen, matched, total
     if not valid:
-        return "BROKEN ROUTE", stations, matched, total
+        return "BROKEN ROUTE", seen, matched, 0
     if route == croute:
-        return "CHEAPEST ROUTE", stations, matched, total
+        return "CHEAPEST ROUTE", seen, matched, total
     if route == groute:
-        return "GREEDY ROUTE", stations, matched, total
+        return "GREEDY ROUTE", seen, matched, total
     if route == froute:
-        return "FEWEST HOPS", stations, matched, total
-    return "COSTLY DETOUR", stations, matched, total
+        return "FEWEST HOPS", seen, matched, total
+    return "COSTLY DETOUR", seen, matched, total
 
 
 def red_of(route):
@@ -150,29 +160,43 @@ def red_of(route):
 
 
 notes = Path(GRAPH_PATH).with_name("dijkstra-check.NOTE.txt").read_text(encoding="utf-8")
+assert "most expensive" not in notes
+assert {name for name, card in CARDS.items() if card[6] < card[4]} == {"HARBOR LINE", "ORCHARD LINE"}
 for name, card in CARDS.items():
     edges, croute, ccost, groute, gcost, froute, fcost = card
-    assert audit(card, edges, red_of(croute), croute) == ("CHEAPEST ROUTE", 6, 10, ccost)
-    assert audit(card, edges, red_of(groute), groute) == ("GREEDY ROUTE", 6, 10, gcost)
-    assert audit(card, edges, red_of(froute), froute) == ("FEWEST HOPS", 6, 10, fcost)
-    detour = next(p for c, p in all_routes(edges)
-                  if list(p) not in (croute, groute, froute))
-    assert audit(card, edges, red_of(list(detour)), list(detour))[0] == "COSTLY DETOUR"
-    # One wrong digit on any line is a lines-wrong map, route or not.
-    wrong = dict(edges)
-    wrong[("A", "B")] = edges[("A", "B")] % 9 + 1
-    assert audit(card, wrong, red_of(croute), croute)[0] == "LINES WRONG"
-    # A crimson path that stops early, repeats a station or leaves a
-    # stray crimson line is broken even when its stations are lawful.
-    assert audit(card, edges, red_of(croute[:-1]), croute[:-1])[0] == "BROKEN ROUTE"
-    assert audit(card, edges, red_of(croute) | {("D", "F")}, croute)[0] == "BROKEN ROUTE"
-    assert audit(card, edges, red_of(croute), croute, "INCOMPLETE")[0] == "UNREADABLE"
-    row = (name + "  " + ", ".join(f"{u}-{v} {edges[(u, v)]}" for u, v in PAIRS)
-           + f"  CHEAPEST {'-'.join(croute)} {ccost}  GREEDY {'-'.join(groute)} {gcost}"
-           + f"  FEWEST {'-'.join(froute)} {fcost}")
-    assert row in notes.splitlines(), row
-print("auditor classification OK: cheapest CHEAPEST ROUTE; greedy read GREEDY ROUTE; direct line FEWEST HOPS; "
-      "other complete route COSTLY DETOUR; wrong digit LINES WRONG; stray or short crimson BROKEN ROUTE")
+    # Equal totals do not imply equal routes. Check every simple path.
+    labels = {tuple(croute): "CHEAPEST ROUTE", tuple(groute): "GREEDY ROUTE", tuple(froute): "FEWEST HOPS"}
+    paths = all_routes(edges)
+    assert len(paths) == len(set(paths)) == 13, name
+    for price, path in paths:
+        expected = labels.get(path, "COSTLY DETOUR")
+        assert audit(card, edges, red_of(path), list(path)) == (expected, 6, 10, price), (name, path)
+
+    red = red_of(croute)
+    for pair, price in edges.items():
+        # A clear wrong price and a missing line lead to different verdicts.
+        changed = {**edges, pair: price % 9 + 1}
+        assert audit(card, changed, red, croute) == ("LINES WRONG", 6, 9, ccost)
+        missing = edges.copy()
+        del missing[pair]
+        assert audit(card, missing, red, croute) == ("UNREADABLE", 6, 9, 0)
+        assert audit(card, {**edges, pair: "?"}, red, croute)[0] == "UNREADABLE"
+        assert audit(card, edges, red ^ {pair}, croute)[0] == "BROKEN ROUTE"
+
+    for broken in ([], croute[:-1], ["A", "B", "A", "F"], ["A", "E", "F"]):
+        assert audit(card, edges, red_of(broken), broken)[0] == "BROKEN ROUTE"
+    assert audit(card, edges, red, croute, "INCOMPLETE")[0] == "UNREADABLE"
+
+    # The table is deliberately short enough to read on a phone.
+    rows = notes.split("\n" + name + "\n")[1].split("\n\n")[0].splitlines()
+    assert len(rows) == 5, rows
+    prices = ", ".join(line.strip() for line in rows[:2])
+    assert prices == ", ".join(f"{u}-{v} {edges[(u, v)]}" for u, v in PAIRS)
+    for row, (label, route, cost) in zip(rows[2:], (
+        ("Cheapest", croute, ccost), ("Greedy", groute, gcost), ("Direct", froute, fcost),
+    )):
+        assert row.split() == [label, "-".join(route), str(cost)], row
+print("All 52 trips and 4 tables checked, including a changed price, missing line and wrong color for every pair.")
 
 EDGES, CROUTE, CCOST, GROUTE, GCOST, FROUTE, FCOST = CARDS["COPPER LINE"]
 assert CROUTE == ["A", "C", "E", "F"] and CCOST == 6
@@ -183,37 +207,38 @@ BRIEF = ("One finished route map in a framed chart on a pale cream wall, seen st
          "stations, A at the far left in the middle, B upper middle left, C lower middle left, D upper middle right, E lower "
          "middle right and F at the far right in the middle, each bearing one bold dark letter, joined by exactly ten straight thin "
          "lines with these costs: A-B 1, A-C 3, A-F 9, B-D 2, B-E 6, C-D 1, C-E 2, D-E 3, D-F 8, E-F 1, each digit printed once "
-         "beside the middle of its line. Find the route from A to F with the smallest total cost, where the total is the sum of the "
+         "away from crossings. Find the route from A to F with the smallest total cost, where the total is the sum of the "
          "digits on the lines used and a station may be used at most once, and draw exactly that route's lines thick crimson; draw "
          "every other line thin grey. No extra stations, lines, words, titles or numbers.")
 
 
-def read_of(route):
+def read_of(route, *, missing=(), scene="COMPLETE"):
     red = red_of(route)
-    lines = []
-    for u, v in PAIRS:
-        lines.append(f"{u}-{v} {EDGES[(u, v)]} {'RED' if (u, v) in red else 'GREY'}")
-    return "\n".join(["SCENE: COMPLETE", "STATIONS: A B C D E F", "LINES:", *lines,
-                      "ROUTE: " + "-".join(route), "COUNT: 10",
-                      "DETAIL: six stations, ten lines, one crimson path."])
+    lines = [f"{u}-{v} {EDGES[(u, v)]} {'RED' if (u, v) in red else 'GREY'}"
+             for u, v in PAIRS if (u, v) not in missing]
+    detail = "No line from D to E." if missing else "Six stations, ten lines, one crimson path."
+    return "\n".join([f"SCENE: {scene}", "STATIONS: A B C D E F", "LINES:", *lines,
+                      "ROUTE: " + "-".join(route), f"COUNT: {len(lines)}", f"DETAIL: {detail}"])
 
 
-def check_of(route, verdict, total):
+def check_of(route, verdict, total, *, matched=10):
+    incomplete = verdict == "UNREADABLE"
+    detail = "Check the missing line." if incomplete else "The red route matches the card's " + verdict.lower() + "."
     return "\n".join([
-        "STATIONS: 6 of 6", "EDGES: 10 of 10", "ROUTE: " + "-".join(route),
+        "STATIONS: 6 of 6", f"EDGES: {matched} of 10", "ROUTE: " + "-".join(route),
         f"TOTAL: {total}",
         "GREEDY: " + ("MATCH" if route == GROUTE else "NO"),
         "FEWEST: " + ("MATCH" if route == FROUTE else "NO"),
-        "SCENE: COMPLETE", f"VERDICT: {verdict}",
-        "DETAIL: the crimson route was scored against the card's three routes."])
+        "SCENE: " + ("INCOMPLETE" if incomplete else "COMPLETE"),
+        f"VERDICT: {verdict}", f"DETAIL: {detail}"])
 
 
 READ1 = read_of(GROUTE)
 CHECK1 = check_of(GROUTE, "GREEDY ROUTE", GCOST)
 NOTES = ("Redraw the route map to the card exactly: stations A at the far left in the middle, B upper middle left, C lower middle "
          "left, D upper middle right, E lower middle right and F at the far right in the middle; draw the ten lines A-B 1, A-C 3, "
-         "A-F 9, B-D 2, B-E 6, C-D 1, C-E 2, D-E 3, D-F 8, E-F 1 with each digit beside its line's middle; draw the route "
-         "A-C-E-F, total 6, thick crimson and every other line thin grey. Keep the same six stations in the same framed map and "
+         "A-F 9, B-D 2, B-E 6, C-D 1, C-E 2, D-E 3, D-F 8, E-F 1 with each digit away from crossings, draw the route "
+         "A-C-E-F in thick crimson and every other line thin grey. Keep the same six stations in the same framed map and "
          "scene, with no words, title, extra stations, extra lines or extra numbers.")
 READ2 = read_of(CROUTE)
 CHECK2 = check_of(CROUTE, "CHEAPEST ROUTE", CCOST)
@@ -221,16 +246,21 @@ FIRST = "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGN4t8EBAARuAd9
 REVISED = "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNgSE8FAAE3AM25/ytHAAAAAElFTkSuQmCC"
 COPY = next(line for line in NODES["editor"]["fields"]["system"].splitlines()
             if line.startswith("Reproduce this route map exactly"))
-for first_read, first_check, instructions, verdict in (
-    (READ1, CHECK1, NOTES, "greedy route"),
-    (READ2, CHECK2, COPY, "cheapest route"),
+# A correct red path can coexist with an unreadable map. Approximate the
+# contributor's two reports, including a rating that disagreed with the check.
+for first_read, first_check, instructions, verdict, second_read, second_check in (
+    (READ1, CHECK1, NOTES, "greedy route", READ2, CHECK2),
+    (READ2, CHECK2, COPY, "cheapest route", READ2, CHECK2),
+    (read_of(CROUTE, missing={("A", "F"), ("D", "E")}), check_of(CROUTE, "UNREADABLE", 0, matched=8),
+     NOTES, "cheapest route", read_of(CROUTE, missing={("D", "E")}, scene="INCOMPLETE"),
+     check_of(CROUTE, "UNREADABLE", 0, matched=9)),
 ):
     mock = MockNanoGPT().start()
     try:
         mock.script("POST", "/api/v1/chat/completions", [
             chat_response(CARD), chat_response(BRIEF), chat_response(first_read),
             chat_response(first_check), chat_response(instructions),
-            chat_response(READ2), chat_response(CHECK2)])
+            chat_response(second_read), chat_response(second_check)])
         mock.script("POST", "/v1/images/generations", [
             image_response(b64_list=[FIRST]), image_response(b64_list=[REVISED])])
 
@@ -272,12 +302,15 @@ for first_read, first_check, instructions, verdict in (
             return chats[index].json["messages"][-1]["content"]
 
         assert CARD in prompt(1) and "ROUTE CARD" in prompt(1)
-        for index, reading in ((3, first_read), (4, first_read), (6, READ2)):
+        for index, reading in ((3, first_read), (4, first_read), (6, second_read)):
             assert CARD in prompt(index) and "ROUTE READ" in prompt(index) and reading in prompt(index)
         assert "ROUTE AUDIT" in prompt(4) and first_check in prompt(4)
+        assert prompt(4) == result.nodes["j2"].out["text"]
         for index, expected, other in ((2, FIRST, REVISED), (5, REVISED, FIRST)):
             payload = str(chats[index].json)
             assert expected in payload and other not in payload
+            assert not pair_hint.search(payload)
+            assert NODES["ask" if index == 2 else "ask2"]["fields"]["text"] in payload
             assert all(key not in payload for key in ("COPPER LINE", "ROUTE CARD", "EDGES", "A-C-E-F"))
         assert result.nodes["editor"].out["text"] == instructions
         dec = mock.requests_to("/api/v1/decisions")
@@ -291,7 +324,7 @@ for first_read, first_check, instructions, verdict in (
         assert q["type"] == "choice" and list(q["criteria"]) == choices
         assert result.nodes["audit"].out["text"] == verdict
         assert result.nodes["checker"].out["text"] == first_check
-        assert result.nodes["checker2"].out["text"] == CHECK2
-        print("Simulated", verdict, "and verified both pictures, the edit and the second reading")
+        assert result.nodes["checker2"].out["text"] == second_check
+        print("Simulated", verdict, "and verified both pictures, the edit and", second_check.splitlines()[7])
     finally:
         mock.stop()

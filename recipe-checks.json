@@ -760,8 +760,8 @@
     "try": "List each object and its position in the photo, the description and the repaint. Did the first change happen in the words or when the picture was redrawn?"
   },
   "dijkstra-check": {
-    "source": "Cover the crimson route from A to F",
-    "observation": "Both COPPER LINE maps drew the cheapest route in crimson, A to C to E to F. Neither drew the D to E line, and its digit 3 sat on the A to F line instead.",
-    "try": "Cover the crimson route from A to F in the map at the start of the run notes. Add up A-B-D-C-E-F and A-C-E-F from the digits alone. Uncover the route and see which total the painter picked."
+    "source": "Neither picture draws the line from D to E.",
+    "observation": "Both COPPER LINE maps marked the route that costs 6. The price 3 for the missing line from D to E appeared beside the direct line from A to F, which already had a 9.",
+    "try": "On COPPER LINE, compare three trips. A to F costs 9. Taking the cheapest next line each time costs 1 + 2 + 1 + 2 + 1. Going through C and E costs 3 + 2 + 1. Which trip costs least?"
   }
 }

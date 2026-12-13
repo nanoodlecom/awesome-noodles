@@ -1,68 +1,108 @@
 # recipe-note
-Can a map show every line and still send you the wrong way?
+How can the route be right when the map is wrong?
 
 Try COPPER LINE on paper
 
-Write the six stations in their places. Put A at the far left in
-the middle, B above and to its right, C below and to its right,
-D upper right, E lower right and F at the far right in the
-middle. Join the ten pairs below and write each digit beside
-its line.
+Put a circle around each letter. Draw one line for each pair
+in the list. Write the price beside it. You can travel either
+way. Change lines only at a circle. A crossing is not a stop.
 
-A-B 1, A-C 3, A-F 9, B-D 2, B-E 6, C-D 1, C-E 2, D-E 3,
-D-F 8, E-F 1.
+           B             D
+     A                         F
+           C             E
 
-The hasty way is to always take the cheapest line out of the
-station you are standing on. From A that is B for 1. From B
-the cheapest unused line is D for 2, from D it is C for 1,
-from C it is E for 2 and from E it is F for 1. That route,
-A-B-D-C-E-F, totals 7 and visits every station on the map.
+    From A     A-B 1     A-C 3     A-F 9
+    From B     B-D 2     B-E 6
+    From C     C-D 1     C-E 2
+    From D     D-E 3     D-F 8
+    From E     E-F 1
 
-The direct way is one line, A-F, and totals 9.
+Start at A. Finish at F without visiting a station twice.
+Which would you choose?
 
-The cheapest way is A-C-E-F. It starts by refusing the
-cheapest line on the map: 3 to C, 2 to E, 1 to F, total 6.
-No other route totals 6.
+1. Take the direct line.
+2. At each stop, take the cheapest line to a new station.
+3. Pay 3 to reach C first. Continue through E to F.
 
-        B           D
+Cover the next three lines until you have added the prices.
 
-     A                 F
+    Direct       A-F            9                 = 9
+    Greedy       A-B-D-C-E-F    1 + 2 + 1 + 2 + 1 = 7
+    Cheapest     A-C-E-F        3 + 2 + 1         = 6
 
-        C           E
+Why does paying 3 at the start beat paying 1? Look at the
+last line. Ending through A costs 9 and ending through D
+costs 8 for that line alone. So any trip that can win has
+to reach E first.
 
-Count six stations and ten lines. Cover the crimson route from A to F.
-The stations and digits are still there, but nothing on the map
-says which route the painter chose, or whether it is the
-cheapest. That choice is the whole picture.
+If you start through B, it costs at least 6 just to reach E.
+Going through B and D costs 1 + 2, then you pay 3 to E or
+1 + 2 via C. Going straight from B to E costs even more.
+The final step to F brings the best of those trips to 7.
+
+If you start through C, you have paid 3. The line from C
+to E costs 2. Taking the cheaper line from C to D would
+leave you at D with another 3 to pay to reach E. Go straight
+from C to E, then spend the last 1 to reach F.
+
+Now erase the line from D to E. Place its 3 beside the 9
+on the direct line. Can you still trace the trip costing 6?
+Yes. Is the map correct? Count the lines and check where
+each price belongs. This is the error in both reported maps.
 
 Check the card you got
 
-Read “Choose a route card” to find your ten lines. Each row
-below gives the lines, then the three routes the card carries.
-Trace the crimson route with your finger on both pictures
-and add its digits yourself.
+Find the card name in the output of “Choose a route card”.
+Compare its ten pairs and prices with each picture. Trace
+the thick red lines from A to F and add their prices. A
+short trip can cost more than a longer one. In HARBOR LINE
+and ORCHARD LINE, the direct trip beats the greedy one.
 
-COPPER LINE  A-B 1, A-C 3, A-F 9, B-D 2, B-E 6, C-D 1, C-E 2, D-E 3, D-F 8, E-F 1  CHEAPEST A-C-E-F 6  GREEDY A-B-D-C-E-F 7  FEWEST A-F 9
-HARBOR LINE  A-B 2, A-C 4, A-F 8, B-D 1, B-E 5, C-D 2, C-E 3, D-E 3, D-F 7, E-F 1  CHEAPEST A-B-D-E-F 7  GREEDY A-B-D-C-E-F 9  FEWEST A-F 8
-ORCHARD LINE  A-B 1, A-C 4, A-F 9, B-D 3, B-E 5, C-D 2, C-E 1, D-E 4, D-F 6, E-F 3  CHEAPEST A-C-E-F 8  GREEDY A-B-D-C-E-F 10  FEWEST A-F 9
-MIDNIGHT LINE  A-B 3, A-C 2, A-F 9, B-D 4, B-E 2, C-D 3, C-E 4, D-E 1, D-F 5, E-F 1  CHEAPEST A-B-E-F 6  GREEDY A-C-D-E-F 7  FEWEST A-F 9
+COPPER LINE
+    A-B 1, A-C 3, A-F 9, B-D 2, B-E 6
+    C-D 1, C-E 2, D-E 3, D-F 8, E-F 1
+    Cheapest     A-C-E-F        6
+    Greedy       A-B-D-C-E-F    7
+    Direct       A-F            9
 
-How to read the results
+HARBOR LINE
+    A-B 2, A-C 4, A-F 8, B-D 1, B-E 5
+    C-D 2, C-E 3, D-E 3, D-F 7, E-F 1
+    Cheapest     A-B-D-E-F      7
+    Greedy       A-B-D-C-E-F    9
+    Direct       A-F            8
 
-EDGES counts a line only when both its stations and its digit
-match the card. That gives ten lines. TOTAL adds the card's
-digits along the reported crimson route.
+ORCHARD LINE
+    A-B 1, A-C 4, A-F 9, B-D 3, B-E 5
+    C-D 2, C-E 1, D-E 4, D-F 6, E-F 3
+    Cheapest     A-C-E-F        8
+    Greedy       A-B-D-C-E-F    10
+    Direct       A-F            9
 
-CHEAPEST ROUTE means the crimson route is the card's cheapest
-route. GREEDY ROUTE means the painter always took the cheapest
-line out of the station it was on. That route is a real route
-and it still pays more on all four cards. FEWEST HOPS is the
-single direct line from A to F, the most expensive route on
-every card. COSTLY DETOUR is any other complete route.
-BROKEN ROUTE means the crimson lines do not form one path
-from A to F. Check LINES WRONG for a missing line or a wrong
-digit. With UNREADABLE, inspect the picture before trusting
-any count.
+MIDNIGHT LINE
+    A-B 3, A-C 2, A-F 9, B-D 4, B-E 2
+    C-D 3, C-E 4, D-E 1, D-F 5, E-F 1
+    Cheapest     A-B-E-F        6
+    Greedy       A-C-D-E-F      7
+    Direct       A-F            9
+
+How to read a check
+
+Look at SCENE first. Both checks need a clear report of six
+stations and ten lines, with one price and color per line.
+If a line is missing or a price is unclear, expect UNREADABLE.
+If ten lines are clear but a price or connection differs
+from the card, expect LINES WRONG. EDGES gives the number
+of matching pairs with the correct price, out of ten.
+
+BROKEN ROUTE means the red lines fail to form a single path
+from A to F. With a complete report and a valid path, TOTAL
+adds the prices printed on the card for that path.
+
+For the three trips above, the labels are CHEAPEST ROUTE,
+GREEDY ROUTE and FEWEST HOPS (the direct line). COSTLY DETOUR
+means some other valid path. Two trips can have the same
+price and follow different lines. Compare the letters too.
 
 “Rate the first attempt” is a separate opinion. The written
 check goes to “Write repair instructions”. A full run requests
@@ -104,10 +144,18 @@ DETOUR, BROKEN ROUTE and LINES WRONG as returned verdicts
 written checker, and the HARBOR LINE, ORCHARD LINE and
 MIDNIGHT LINE cards, which have not been dealt yet.
 
+What changed after that run
+
+The old reader instructions listed the ten expected connections.
+Now each reader traces the lines in its own picture without that
+list. The checkers still receive the card. The drawing instructions
+ask for prices away from crossings. The card step now uses shorter
+plain text. The direct line is never the cheapest, but it can
+cost less than the greedy trip. No new pictures were generated
+to evaluate these prompt changes.
+
 Run python3 test/validate_dijkstra.py after the offline setup
-described in CONTRIBUTING.md. The test rebuilds each card's
-three routes from its ten lines, checks the table above and
-classifies greedy, fewest-hops, detour and broken readings.
-Two simulated runs check which picture and instructions each
-step receives after a greedy first drawing or a correct one.
-They use no model credit.
+in CONTRIBUTING.md. It checks all 13 routes per card, removes
+each line and changes each price in turn. Simulated replies test
+which instructions and pictures reach each step. These checks
+cannot tell us whether a new drawing will have all ten lines.
