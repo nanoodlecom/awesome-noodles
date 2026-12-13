@@ -773,5 +773,10 @@
     "source": "fewer words, longer audio",
     "observation": "The German script fit its word budget, but the voice needed 7.37 seconds for a 6.04-second clip, so the dub's transcript stops before the stall number. The compressed repair script was spoken even more slowly.",
     "try": "Read the fact card, then the back-translation. Which facts are missing? Is the last fact there? Then listen to the dubbed clip's final seconds - does the voice finish before the picture ends?"
+  },
+  "foley-the-clip": {
+    "source": "The audit certifies which sounds are present and in what order, not frame-exact synchrony",
+    "observation": "The first live attempt failed at the first track node: the designer's sound prompt exceeded the provider's 450-character limit, so no track was made. The prompt writers now carry a 400-character cap.",
+    "try": "Read the seen card, then listen to the foley clip with the picture covered. Write down the sounds in order. Do they match the card, and is the last carded sound there?"
   }
 }

@@ -410,6 +410,15 @@
       ],
       "caution": "On the recorded run both German dubs ran longer than the clip, so both audits returned END CUT OFF - the word budget is a proxy, not a stopwatch."
     },
+    "foley-the-clip": {
+      "title": "Foley a silent clip",
+      "task": "Upload a silent clip. Card the sounds its picture calls for, generate the foley track, and check a blind listener hears every one.",
+      "first": "clip",
+      "edit": "Choose a short clip with clear, separate sound-making actions, and set the sound-effects steps' duration to your clip's length.",
+      "check": "Compare the heard card with the seen card event by event. Watch the LAST line: a missing final sound means the track ended early.",
+      "revision": "music",
+      "caution": "Sound-effects prompts are capped at 450 characters by the provider; the designer and editor steps are instructed to stay under 400. First live attempt failed on that limit; verification of the repaired graph is owed."
+    },
     "cover-version": {
       "title": "Change a song’s style",
       "task": "Write and sing an original song, make a cover and compare the words in both recordings.",
