@@ -1,6 +1,6 @@
 # Awesome Noodles
 
-Pick one of 156 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. Follow the wires to see where its result goes.
+Pick one of 157 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. Follow the wires to see where its result goes.
 
 - **First visit?** [Join two train shots](recipes/join-two-shots.md) or [animate a pixel fox](https://nanoodle.com/guide/examples/slice-3d) in your browser without a key. You can also [compare saved storyboard frames](evidence/README.md#storyboard-relay) or [try rewriting a short reply](recipes/humanize-comment.md).
 - **Try a workflow.** Open a title and select the first step. Use **Connections** to follow one branch and **Read text** to see a long prompt. Each recipe shows the inputs, numbered steps and a result check. “Sample text” means you can keep the supplied inputs.
@@ -107,6 +107,7 @@ Pick one of 156 editable [Nanoodle](https://nanoodle.com/) workflows. Each box d
 | [Fold a paper cube](https://nanoodle.com/#library=cube-net-check) | Illustrate a flat cube pattern and compare the markings with the folded cube. | Sample text | [Recipe](recipes/cube-net-check.md) · [JSON](graphs/cube-net-check.noodle-graph.json) |
 | [Fold a sheet twice and check the dots](https://nanoodle.com/#library=fold-check) | Predict which dots stay visible on a folded sheet. Compare your answer with two drawings. | Sample text | [Recipe](recipes/fold-check.md) · [JSON](graphs/fold-check.noodle-graph.json) |
 | [Check a mosaic one tile at a time](https://nanoodle.com/#library=rewrite-check) | Turn a letter pattern into a row of tiles. A means a gold circle and B means a teal square. | Sample text | [Recipe](recipes/rewrite-check.md) · [JSON](graphs/rewrite-check.noodle-graph.json) |
+| [Build a search tree and check its shape](https://nanoodle.com/#library=bst-check) | Insert seven keys into a binary search tree and compare the drawn tree with the tree the insertions build. | Sample text | [Recipe](recipes/bst-check.md) · [JSON](graphs/bst-check.noodle-graph.json) |
 
 ## Words, symbols and codes
 

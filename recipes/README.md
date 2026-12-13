@@ -125,6 +125,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Fold a paper cube](cube-net-check.md) | Backdrop setting | Sample text |
 | [Fold a sheet twice and check the dots](fold-check.md) | Paper setting | Sample text |
 | [Check a mosaic one tile at a time](rewrite-check.md) | Wall setting | Sample text |
+| [Build a search tree and check its shape](bst-check.md) | Tree setting | Sample text |
 
 ## Words, symbols and codes
 

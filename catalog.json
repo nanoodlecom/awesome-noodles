@@ -565,6 +565,14 @@
       "edit": "Change the wall or the flowers. Keep a single row and the same two shapes and colors.",
       "check": "Replace all letters at once in each round. On SUN TERRACE, A becomes BBA, then AAAABBA. Read both drawings from the left.",
       "caution": "In the recorded run, both rows showed four circles, two squares and one circle. Check which card your run chose. Each has its own pattern."
+    },
+    "bst-check": {
+      "title": "Build a search tree and check its shape",
+      "task": "Insert seven keys into a binary search tree and compare the drawn tree with the tree the insertions build.",
+      "revision": "edit",
+      "first": "setting",
+      "edit": "Change the frame or the backdrop. Keep seven discs, one number on each, and every connecting line plainly visible.",
+      "check": "Start at the root. Every key in a left subtree is smaller and every key in a right subtree is larger. Then compare each disc's two children with the insertion order."
     }
   },
   "Words, symbols and codes": {
