@@ -23,6 +23,15 @@ Ask someone to name the middle object before seeing the other four. Write the in
 | Target word | DREAM | `word.text` |
 
 <details>
+<summary>Wiring diagram</summary>
+
+Read down the page. **From** lists the steps that supply each box. The arrow names its output.
+
+![Diagram of 9 steps. The next table lists the same connections.](maps/hidden-word.svg)
+
+</details>
+
+<details>
 <summary>How the 9 steps connect</summary>
 
 In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.

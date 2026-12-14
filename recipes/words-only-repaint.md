@@ -25,6 +25,15 @@ List each object and its position in the photo, the description and the repaint.
 | Scene photo | Your image, e.g. `scene-photo.jpg` | `src.image` |
 
 <details>
+<summary>Wiring diagram</summary>
+
+Read down the page. **From** lists the steps that supply each box. The arrow names its output.
+
+![Diagram of 8 steps. The next table lists the same connections.](maps/words-only-repaint.svg)
+
+</details>
+
+<details>
 <summary>How the 8 steps connect</summary>
 
 In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.

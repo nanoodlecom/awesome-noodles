@@ -25,6 +25,15 @@ An ellipsis marks a shortened sample. In **Outline**, expand the input and choos
 | Setting | A display shelf in a toy shop window: a long pale wooden shelf against a soft cream wall, bright even… | `setting.text` |
 
 <details>
+<summary>Wiring diagram</summary>
+
+Read down the page. **From** lists the steps that supply each box. The arrow names its output.
+
+![Diagram of 14 steps. The next table lists the same connections.](maps/turnaround-check.svg)
+
+</details>
+
+<details>
 <summary>How the 14 steps connect</summary>
 
 In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.

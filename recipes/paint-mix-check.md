@@ -29,6 +29,15 @@ An ellipsis marks a shortened sample. In **Outline**, expand the input and choos
 | Chart setting | A flat painter's colour-mixing chart poster on a plain off-white background: four horizontal rows separated… | `setting.text` |
 
 <details>
+<summary>Wiring diagram</summary>
+
+Read down the page. **From** lists the steps that supply each box. The arrow names its output.
+
+![Diagram of 17 steps. The next table lists the same connections.](maps/paint-mix-check.svg)
+
+</details>
+
+<details>
 <summary>How the 17 steps connect</summary>
 
 In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.

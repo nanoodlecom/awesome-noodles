@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="969" viewBox="0 0 428 969" role="img" aria-labelledby="title desc">
+<title id="title">Score a scene two ways</title>
+<desc id="desc">1. Shot. 2. Music brief without pictures. 3. Task for the composer. 4. Make a silent clip receives from 1 (Text). 5. Compose from text only receives from 2 (Text). 6. 10 frames, one per second receives from 4 (Video). 7. Film with the text-only score receives from 4 (Video), 5 (Audio). 8. Describe music for the clip receives from 3 (Text), 6 (Image). 9. Compose from the pictures receives from 8 (Text). 10. Film with the fitted score receives from 4 (Video), 9 (Audio).</desc>
+<rect width="428" height="969" fill="#0b0d12" rx="16"/>
+<g font-family="Manrope, Arial, sans-serif" font-weight="600">
+<g transform="translate(16 16.5)"><defs><linearGradient id="tile" x2=".6" y2="1"><stop stop-color="#242d4a"/><stop offset="1" stop-color="#0a0b16"/></linearGradient><linearGradient id="cable" x1="8" y1="22.5" x2="24" y2="9.5" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9"/><stop offset=".58" stop-color="#7c8cff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x=".4" y=".4" width="31.2" height="31.2" rx="8" stroke="#404869" stroke-width=".8" fill="url(#tile)"/><g stroke="url(#cable)" fill="none"><path d="M11.2 22.5 C20 22.5 12 9.5 20.8 9.5" stroke-width="3.2"/><circle cx="8" cy="22.5" r="3.1" stroke-width="2.2"/><circle cx="24" cy="9.5" r="3.1" stroke-width="2.2"/></g></g>
+<text x="60" y="40" font-size="21" fill="#eef1f7" text-anchor="start">Score a scene two ways</text>
+<g><rect x="87" y="65" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="103" font-size="17" fill="#c3c9d6" text-anchor="middle">1</text>
+<path transform="translate(130 85)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="92" font-size="18" fill="#eef1f7" text-anchor="start">Shot</text>
+<g font-weight="400">
+<text x="166" y="114" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="114" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="139" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="188" font-size="17" fill="#c3c9d6" text-anchor="middle">2</text>
+<path transform="translate(130 170)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="166" font-size="18" fill="#eef1f7" text-anchor="start">Music brief without</text>
+<text x="166" y="188" font-size="18" fill="#eef1f7" text-anchor="start">pictures</text>
+<g font-weight="400">
+<text x="166" y="210" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="210" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="235" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="273" font-size="17" fill="#c3c9d6" text-anchor="middle">3</text>
+<path transform="translate(130 255)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="262" font-size="18" fill="#eef1f7" text-anchor="start">Task for the composer</text>
+<g font-weight="400">
+<text x="166" y="284" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="284" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="309" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="347" font-size="17" fill="#c3c9d6" text-anchor="middle">4</text>
+<path transform="translate(130 329)" d="M3 7V4H13V7M8 4V20M5 20H11M15 11L22 15.5L15 20Z" fill="none" stroke="#5ad1e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="336" font-size="18" fill="#eef1f7" text-anchor="start">Make a silent clip</text>
+<g font-weight="400">
+<text x="166" y="358" font-size="16" fill="#c3c9d6" text-anchor="start">From 1</text>
+<text x="398" y="358" font-size="16" fill="#5ad1e6" text-anchor="end">→ Video</text>
+</g></g>
+<g><rect x="87" y="383" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="432" font-size="17" fill="#c3c9d6" text-anchor="middle">5</text>
+<path transform="translate(130 414)" d="M9 17V5L21 3V15M9 9L21 7M9 17A3.5 2.8 0 1 1 2 17A3.5 2.8 0 1 1 9 17ZM21 15A3.5 2.8 0 1 1 14 15A3.5 2.8 0 1 1 21 15Z" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="410" font-size="18" fill="#eef1f7" text-anchor="start">Compose from text</text>
+<text x="166" y="432" font-size="18" fill="#eef1f7" text-anchor="start">only</text>
+<g font-weight="400">
+<text x="166" y="454" font-size="16" fill="#c3c9d6" text-anchor="start">From 2</text>
+<text x="398" y="454" font-size="16" fill="#3ddc97" text-anchor="end">→ Audio</text>
+</g></g>
+<g><rect x="87" y="479" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="528" font-size="17" fill="#c3c9d6" text-anchor="middle">6</text>
+<path transform="translate(130 510)" d="M3 7H17V20H3ZM7 3H21V16M3 17L8 12L13 17M13 11H13.1" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="506" font-size="18" fill="#eef1f7" text-anchor="start">10 frames, one per</text>
+<text x="166" y="528" font-size="18" fill="#eef1f7" text-anchor="start">second</text>
+<g font-weight="400">
+<text x="166" y="550" font-size="16" fill="#c3c9d6" text-anchor="start">From 4</text>
+<text x="398" y="550" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="87" y="575" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="624" font-size="17" fill="#c3c9d6" text-anchor="middle">7</text>
+<path transform="translate(130 606)" d="M3 5H21V19H3ZM7 10V14M12 8V16M17 11V13" fill="none" stroke="#5ad1e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="602" font-size="18" fill="#eef1f7" text-anchor="start">Film with the</text>
+<text x="166" y="624" font-size="18" fill="#eef1f7" text-anchor="start">text-only score</text>
+<g font-weight="400">
+<text x="166" y="646" font-size="16" fill="#c3c9d6" text-anchor="start">From 4, 5</text>
+<text x="398" y="646" font-size="16" fill="#5ad1e6" text-anchor="end">→ Video</text>
+</g></g>
+<g><rect x="87" y="671" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="720" font-size="17" fill="#c3c9d6" text-anchor="middle">8</text>
+<path transform="translate(130 702)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="698" font-size="18" fill="#eef1f7" text-anchor="start">Describe music for the</text>
+<text x="166" y="720" font-size="18" fill="#eef1f7" text-anchor="start">clip</text>
+<g font-weight="400">
+<text x="166" y="742" font-size="16" fill="#c3c9d6" text-anchor="start">From 3, 6</text>
+<text x="398" y="742" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="767" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="816" font-size="17" fill="#c3c9d6" text-anchor="middle">9</text>
+<path transform="translate(130 798)" d="M9 17V5L21 3V15M9 9L21 7M9 17A3.5 2.8 0 1 1 2 17A3.5 2.8 0 1 1 9 17ZM21 15A3.5 2.8 0 1 1 14 15A3.5 2.8 0 1 1 21 15Z" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="794" font-size="18" fill="#eef1f7" text-anchor="start">Compose from the</text>
+<text x="166" y="816" font-size="18" fill="#eef1f7" text-anchor="start">pictures</text>
+<g font-weight="400">
+<text x="166" y="838" font-size="16" fill="#c3c9d6" text-anchor="start">From 8</text>
+<text x="398" y="838" font-size="16" fill="#3ddc97" text-anchor="end">→ Audio</text>
+</g></g>
+<g><rect x="87" y="863" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="912" font-size="17" fill="#c3c9d6" text-anchor="middle">10</text>
+<path transform="translate(130 894)" d="M3 5H21V19H3ZM7 10V14M12 8V16M17 11V13" fill="none" stroke="#5ad1e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="890" font-size="18" fill="#eef1f7" text-anchor="start">Film with the fitted</text>
+<text x="166" y="912" font-size="18" fill="#eef1f7" text-anchor="start">score</text>
+<g font-weight="400">
+<text x="166" y="934" font-size="16" fill="#c3c9d6" text-anchor="start">From 4, 9</text>
+<text x="398" y="934" font-size="16" fill="#5ad1e6" text-anchor="end">→ Video</text>
+</g></g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 97H29Q19 97 19 107V323M19 323Q19 333 29 333H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 97H29Q19 97 19 107V323M19 323Q19 333 29 333H87"/>
+<circle cx="87" cy="97" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="333" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#5ad1e6" stroke-width="2.6">
+<path d="M87 349H29Q19 349 19 359V888M19 504Q19 514 29 514H87M19 600Q19 610 29 610H87M19 888Q19 898 29 898H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 349H29Q19 349 19 359V888M19 504Q19 514 29 514H87M19 600Q19 610 29 610H87M19 888Q19 898 29 898H87"/>
+<circle cx="87" cy="349" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="514" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="610" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="898" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 182H43Q33 182 33 192V408M33 408Q33 418 43 418H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 182H43Q33 182 33 192V408M33 408Q33 418 43 418H87"/>
+<circle cx="87" cy="182" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="418" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#3ddc97" stroke-width="2.6">
+<path d="M87 434H43Q33 434 33 444V616M33 616Q33 626 43 626H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 434H43Q33 434 33 444V616M33 616Q33 626 43 626H87"/>
+<circle cx="87" cy="434" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="626" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 730H43Q33 730 33 740V792M33 792Q33 802 43 802H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 730H43Q33 730 33 740V792M33 792Q33 802 43 802H87"/>
+<circle cx="87" cy="730" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="802" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#3ddc97" stroke-width="2.6">
+<path d="M87 818H43Q33 818 33 828V904M33 904Q33 914 43 914H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 818H43Q33 818 33 828V904M33 904Q33 914 43 914H87"/>
+<circle cx="87" cy="818" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="914" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 267H57Q47 267 47 277V688M47 688Q47 698 57 698H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 267H57Q47 267 47 277V688M47 688Q47 698 57 698H87"/>
+<circle cx="87" cy="267" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="698" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M87 530H71Q61 530 61 540V704M61 704Q61 714 71 714H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 530H71Q61 530 61 540V704M61 704Q61 714 71 714H87"/>
+<circle cx="87" cy="530" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="714" r="4.6" fill="#171b25"/>
+</g>
+</g>
+</svg>

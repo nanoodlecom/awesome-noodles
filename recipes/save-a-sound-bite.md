@@ -23,6 +23,15 @@ Use your own files or save the examples in the table. They come from the [origin
 | Video with sound | [video.mp4](https://media.nanoodle.com/subnano/2026-10-28-new-angle-same-take/video.mp4) | `source.video` |
 
 <details>
+<summary>Wiring diagram</summary>
+
+Read down the page. **From** lists the steps that supply each box. The arrow names its output.
+
+![Diagram of 3 steps. The next table lists the same connections.](maps/save-a-sound-bite.svg)
+
+</details>
+
+<details>
 <summary>How the 3 steps connect</summary>
 
 In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.

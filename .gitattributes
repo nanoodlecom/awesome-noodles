@@ -2,3 +2,6 @@
 evidence/** -text
 # Model output may contain Markdown hard-break spaces; retain it verbatim.
 evidence/*/*/*.txt -whitespace
+# The graph and scripts/wiring.mjs determine the vector previews.
+recipes/maps/*.svg linguist-generated=true
+brand/soundtrack.svg linguist-generated=true

@@ -25,6 +25,15 @@ An ellipsis marks a shortened sample. In **Outline**, expand the input and choos
 | Metro brief | One clean flat schematic metro map poster for a fictional city's metro, with exactly two lines and no… | `brief.text` |
 
 <details>
+<summary>Wiring diagram</summary>
+
+Read down the page. **From** lists the steps that supply each box. The arrow names its output.
+
+![Diagram of 8 steps. The next table lists the same connections.](maps/metro-map-audit.svg)
+
+</details>
+
+<details>
 <summary>How the 8 steps connect</summary>
 
 In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.

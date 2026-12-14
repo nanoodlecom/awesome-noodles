@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="985" viewBox="0 0 428 985" role="img" aria-labelledby="title desc">
+<title id="title">Pick a book from your shelf</title>
+<desc id="desc">1. Shelf photo. 2. Reading brief. 3. Read the spines receives from 1 (Image). 4. Books and preferences receives from 2 (Text), 3 (Text). 5. Recommend one book receives from 4 (Text). 6. Describe a reading scene receives from 5 (Text). 7. Shelf and suggestion receives from 3 (Text), 5 (Text). 8. Draw the scene receives from 6 (Text). 9. Rate the illustration receives from 7 (Text), 8 (Image). 10. Read the drawn cover receives from 8 (Image). 11. Suggested and drawn books receives from 7 (Text), 10 (Text). 12. Compare the titles receives from 11 (Text).</desc>
+<rect width="428" height="985" fill="#0b0d12" rx="16"/>
+<g font-family="Manrope, Arial, sans-serif" font-weight="600">
+<g transform="translate(16 16.5)"><defs><linearGradient id="tile" x2=".6" y2="1"><stop stop-color="#242d4a"/><stop offset="1" stop-color="#0a0b16"/></linearGradient><linearGradient id="cable" x1="8" y1="22.5" x2="24" y2="9.5" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9"/><stop offset=".58" stop-color="#7c8cff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x=".4" y=".4" width="31.2" height="31.2" rx="8" stroke="#404869" stroke-width=".8" fill="url(#tile)"/><g stroke="url(#cable)" fill="none"><path d="M11.2 22.5 C20 22.5 12 9.5 20.8 9.5" stroke-width="3.2"/><circle cx="8" cy="22.5" r="3.1" stroke-width="2.2"/><circle cx="24" cy="9.5" r="3.1" stroke-width="2.2"/></g></g>
+<text x="60" y="40" font-size="21" fill="#eef1f7" text-anchor="start">Pick a book from your shelf</text>
+<g><rect x="73" y="65" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="103" font-size="17" fill="#c3c9d6" text-anchor="middle">1</text>
+<path transform="translate(116 85)" d="M6 4H18Q21 4 21 7V17Q21 20 18 20H6Q3 20 3 17V7Q3 4 6 4ZM3 16L9 10L16 17M14 15L17 12L21 16M16 8H16.1" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="92" font-size="18" fill="#eef1f7" text-anchor="start">Shelf photo</text>
+<g font-weight="400">
+<text x="152" y="114" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="114" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="73" y="139" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="177" font-size="17" fill="#c3c9d6" text-anchor="middle">2</text>
+<path transform="translate(116 159)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="166" font-size="18" fill="#eef1f7" text-anchor="start">Reading brief</text>
+<g font-weight="400">
+<text x="152" y="188" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="188" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="73" y="213" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="251" font-size="17" fill="#c3c9d6" text-anchor="middle">3</text>
+<path transform="translate(116 233)" d="M2 12Q6 5 12 5Q18 5 22 12Q18 19 12 19Q6 19 2 12ZM15 12A3 3 0 1 1 9 12A3 3 0 1 1 15 12Z" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="240" font-size="18" fill="#eef1f7" text-anchor="start">Read the spines</text>
+<g font-weight="400">
+<text x="152" y="262" font-size="16" fill="#c3c9d6" text-anchor="start">From 1</text>
+<text x="398" y="262" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="73" y="287" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="325" font-size="17" fill="#c3c9d6" text-anchor="middle">4</text>
+<path transform="translate(116 307)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="314" font-size="18" fill="#eef1f7" text-anchor="start">Books and preferences</text>
+<g font-weight="400">
+<text x="152" y="336" font-size="16" fill="#c3c9d6" text-anchor="start">From 2, 3</text>
+<text x="398" y="336" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="73" y="361" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="399" font-size="17" fill="#c3c9d6" text-anchor="middle">5</text>
+<path transform="translate(116 381)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="388" font-size="18" fill="#eef1f7" text-anchor="start">Recommend one book</text>
+<g font-weight="400">
+<text x="152" y="410" font-size="16" fill="#c3c9d6" text-anchor="start">From 4</text>
+<text x="398" y="410" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="73" y="435" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="473" font-size="17" fill="#c3c9d6" text-anchor="middle">6</text>
+<path transform="translate(116 455)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="462" font-size="18" fill="#eef1f7" text-anchor="start">Describe a reading scene</text>
+<g font-weight="400">
+<text x="152" y="484" font-size="16" fill="#c3c9d6" text-anchor="start">From 5</text>
+<text x="398" y="484" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="73" y="509" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="547" font-size="17" fill="#c3c9d6" text-anchor="middle">7</text>
+<path transform="translate(116 529)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="536" font-size="18" fill="#eef1f7" text-anchor="start">Shelf and suggestion</text>
+<g font-weight="400">
+<text x="152" y="558" font-size="16" fill="#c3c9d6" text-anchor="start">From 3, 5</text>
+<text x="398" y="558" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="73" y="583" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="621" font-size="17" fill="#c3c9d6" text-anchor="middle">8</text>
+<path transform="translate(116 603)" d="M10 4H6Q3 4 3 7V17Q3 20 6 20H18Q21 20 21 17V13M3 16L9 10L16 17M17 2Q17 7 12 7Q17 7 17 12Q17 7 22 7Q17 7 17 2Z" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="610" font-size="18" fill="#eef1f7" text-anchor="start">Draw the scene</text>
+<g font-weight="400">
+<text x="152" y="632" font-size="16" fill="#c3c9d6" text-anchor="start">From 6</text>
+<text x="398" y="632" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="73" y="657" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="695" font-size="17" fill="#c3c9d6" text-anchor="middle">9</text>
+<path transform="translate(116 677)" d="M12 2L22 12L12 22L2 12ZM8.5 12L11 14.5L15.5 10" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="684" font-size="18" fill="#eef1f7" text-anchor="start">Rate the illustration</text>
+<g font-weight="400">
+<text x="152" y="706" font-size="16" fill="#c3c9d6" text-anchor="start">From 7, 8</text>
+<text x="398" y="706" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="73" y="731" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="769" font-size="17" fill="#c3c9d6" text-anchor="middle">10</text>
+<path transform="translate(116 751)" d="M2 12Q6 5 12 5Q18 5 22 12Q18 19 12 19Q6 19 2 12ZM15 12A3 3 0 1 1 9 12A3 3 0 1 1 15 12Z" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="758" font-size="18" fill="#eef1f7" text-anchor="start">Read the drawn cover</text>
+<g font-weight="400">
+<text x="152" y="780" font-size="16" fill="#c3c9d6" text-anchor="start">From 8</text>
+<text x="398" y="780" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="73" y="805" width="341" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="854" font-size="17" fill="#c3c9d6" text-anchor="middle">11</text>
+<path transform="translate(116 836)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="832" font-size="18" fill="#eef1f7" text-anchor="start">Suggested and drawn</text>
+<text x="152" y="854" font-size="18" fill="#eef1f7" text-anchor="start">books</text>
+<g font-weight="400">
+<text x="152" y="876" font-size="16" fill="#c3c9d6" text-anchor="start">From 7, 10</text>
+<text x="398" y="876" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="73" y="901" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="939" font-size="17" fill="#c3c9d6" text-anchor="middle">12</text>
+<path transform="translate(116 921)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="928" font-size="18" fill="#eef1f7" text-anchor="start">Compare the titles</text>
+<g font-weight="400">
+<text x="152" y="950" font-size="16" fill="#c3c9d6" text-anchor="start">From 11</text>
+<text x="398" y="950" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M73 97H29Q19 97 19 107V227M19 227Q19 237 29 237H73" stroke="#0b0d12" stroke-width="7"/><path d="M73 97H29Q19 97 19 107V227M19 227Q19 237 29 237H73"/>
+<circle cx="73" cy="97" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="237" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M73 253H29Q19 253 19 263V515M19 309Q19 319 29 319H73M19 515Q19 525 29 525H73" stroke="#0b0d12" stroke-width="7"/><path d="M73 253H29Q19 253 19 263V515M19 309Q19 319 29 319H73M19 515Q19 525 29 525H73"/>
+<circle cx="73" cy="253" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="319" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="525" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M73 557H29Q19 557 19 567V822M19 671Q19 681 29 681H73M19 822Q19 832 29 832H73" stroke="#0b0d12" stroke-width="7"/><path d="M73 557H29Q19 557 19 567V822M19 671Q19 681 29 681H73M19 822Q19 832 29 832H73"/>
+<circle cx="73" cy="557" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="681" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="832" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M73 864H29Q19 864 19 874V923M19 923Q19 933 29 933H73" stroke="#0b0d12" stroke-width="7"/><path d="M73 864H29Q19 864 19 874V923M19 923Q19 933 29 933H73"/>
+<circle cx="73" cy="864" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="933" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M73 171H43Q33 171 33 181V293M33 293Q33 303 43 303H73" stroke="#0b0d12" stroke-width="7"/><path d="M73 171H43Q33 171 33 181V293M33 293Q33 303 43 303H73"/>
+<circle cx="73" cy="171" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="303" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M73 335H43Q33 335 33 345V375M33 375Q33 385 43 385H73" stroke="#0b0d12" stroke-width="7"/><path d="M73 335H43Q33 335 33 345V375M33 375Q33 385 43 385H73"/>
+<circle cx="73" cy="335" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="385" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M73 401H43Q33 401 33 411V531M33 449Q33 459 43 459H73M33 531Q33 541 43 541H73" stroke="#0b0d12" stroke-width="7"/><path d="M73 401H43Q33 401 33 411V531M33 449Q33 459 43 459H73M33 531Q33 541 43 541H73"/>
+<circle cx="73" cy="401" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="459" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="541" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M73 623H43Q33 623 33 633V745M33 687Q33 697 43 697H73M33 745Q33 755 43 755H73" stroke="#0b0d12" stroke-width="7"/><path d="M73 623H43Q33 623 33 633V745M33 687Q33 697 43 697H73M33 745Q33 755 43 755H73"/>
+<circle cx="73" cy="623" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="697" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="755" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M73 771H43Q33 771 33 781V838M33 838Q33 848 43 848H73" stroke="#0b0d12" stroke-width="7"/><path d="M73 771H43Q33 771 33 781V838M33 838Q33 848 43 848H73"/>
+<circle cx="73" cy="771" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="848" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M73 475H57Q47 475 47 485V597M47 597Q47 607 57 607H73" stroke="#0b0d12" stroke-width="7"/><path d="M73 475H57Q47 475 47 485V597M47 597Q47 607 57 607H73"/>
+<circle cx="73" cy="475" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="607" r="4.6" fill="#171b25"/>
+</g>
+</g>
+</svg>

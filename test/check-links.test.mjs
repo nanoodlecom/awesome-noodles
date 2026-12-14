@@ -16,7 +16,7 @@ test("every catalog graph has a generated run-headless recipe that matches its c
   const { entries, files, problems } = checkRecipes();
   assert.deepEqual(problems, []);
   assert.equal(entries, 161, "the curated catalog has 161 workflow recipes");
-  assert.ok(files === entries + 1, `expected ${entries} recipes + index, found ${files} files`);
+  assert.equal(files, 2 * entries + 2, "one recipe and diagram per graph, an index and the README illustration");
 });
 
 test("author-facing inputs prefer node names the CLI accepts", () => {

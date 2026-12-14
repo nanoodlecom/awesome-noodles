@@ -61,11 +61,17 @@ npm run recipes
 npm test
 ```
 
-Compare **How the steps connect** with the names in **Outline**.
-Expand a name and follow **Receives from** to check each source.
-The numbers tie the recipe tables together. In a Join, input a comes before b.
-The preview shows the beginning of each text input on one line. The graph
-keeps the full text.
+Open the **Wiring diagram** in the generated recipe. Follow one wire down
+to the next box. Check its number against **Receives from** in the table
+and the names in **Outline**. The arrow on each card names its output.
+For a Join, input a comes before b, even when b has a lower step number.
+Several stills going to the same box share a wire. A shortened input preview
+still has its full text in the graph.
+
+The generator draws the diagrams in `recipes/maps/` from names and connections.
+Keep names short enough to recognize on a phone. Check that a new name makes
+sense to someone reading the diagram without the prompt. See the
+[artwork sources](brand/README.md) to update the symbols and colors.
 
 Read **Find your results** as someone trying to check the work. Can you find
 the assignment, the pictures or recordings being compared and the verdict?

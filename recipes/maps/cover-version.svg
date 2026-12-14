@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="1217" viewBox="0 0 428 1217" role="img" aria-labelledby="title desc">
+<title id="title">Change a song’s style</title>
+<desc id="desc">1. Song brief. 2. Cover style. 3. Write original lyrics receives from 1 (Text). 4. Brief and lyrics receives from 1 (Text), 3 (Text). 5. Plan the sound receives from 4 (Text). 6. Generate the song receives from 5 (Text), 3 (Text). 7. Trim the original receives from 6 (Audio). 8. Make the cover receives from 6 (Audio), 2 (Text), 3 (Text). 9. Transcribe the song receives from 7 (Audio). 10. Trim the cover receives from 8 (Audio). 11. Lyrics and original receives from 3 (Text), 9 (Text). 12. Transcribe the cover receives from 10 (Audio). 13. Add the cover transcript receives from 11 (Text), 12 (Text). 14. Compare the lyrics receives from 13 (Text). 15. Rate the match receives from 13 (Text).</desc>
+<rect width="428" height="1217" fill="#0b0d12" rx="16"/>
+<g font-family="Manrope, Arial, sans-serif" font-weight="600">
+<g transform="translate(16 16.5)"><defs><linearGradient id="tile" x2=".6" y2="1"><stop stop-color="#242d4a"/><stop offset="1" stop-color="#0a0b16"/></linearGradient><linearGradient id="cable" x1="8" y1="22.5" x2="24" y2="9.5" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9"/><stop offset=".58" stop-color="#7c8cff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x=".4" y=".4" width="31.2" height="31.2" rx="8" stroke="#404869" stroke-width=".8" fill="url(#tile)"/><g stroke="url(#cable)" fill="none"><path d="M11.2 22.5 C20 22.5 12 9.5 20.8 9.5" stroke-width="3.2"/><circle cx="8" cy="22.5" r="3.1" stroke-width="2.2"/><circle cx="24" cy="9.5" r="3.1" stroke-width="2.2"/></g></g>
+<text x="60" y="40" font-size="21" fill="#eef1f7" text-anchor="start">Change a song’s style</text>
+<g><rect x="87" y="65" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="103" font-size="17" fill="#c3c9d6" text-anchor="middle">1</text>
+<path transform="translate(130 85)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="92" font-size="18" fill="#eef1f7" text-anchor="start">Song brief</text>
+<g font-weight="400">
+<text x="166" y="114" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="114" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="139" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="177" font-size="17" fill="#c3c9d6" text-anchor="middle">2</text>
+<path transform="translate(130 159)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="166" font-size="18" fill="#eef1f7" text-anchor="start">Cover style</text>
+<g font-weight="400">
+<text x="166" y="188" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="188" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="213" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="251" font-size="17" fill="#c3c9d6" text-anchor="middle">3</text>
+<path transform="translate(130 233)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="240" font-size="18" fill="#eef1f7" text-anchor="start">Write original lyrics</text>
+<g font-weight="400">
+<text x="166" y="262" font-size="16" fill="#c3c9d6" text-anchor="start">From 1</text>
+<text x="398" y="262" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="287" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="325" font-size="17" fill="#c3c9d6" text-anchor="middle">4</text>
+<path transform="translate(130 307)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="314" font-size="18" fill="#eef1f7" text-anchor="start">Brief and lyrics</text>
+<g font-weight="400">
+<text x="166" y="336" font-size="16" fill="#c3c9d6" text-anchor="start">From 1, 3</text>
+<text x="398" y="336" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="361" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="399" font-size="17" fill="#c3c9d6" text-anchor="middle">5</text>
+<path transform="translate(130 381)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="388" font-size="18" fill="#eef1f7" text-anchor="start">Plan the sound</text>
+<g font-weight="400">
+<text x="166" y="410" font-size="16" fill="#c3c9d6" text-anchor="start">From 4</text>
+<text x="398" y="410" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="435" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="473" font-size="17" fill="#c3c9d6" text-anchor="middle">6</text>
+<path transform="translate(130 455)" d="M9 17V5L21 3V15M9 9L21 7M9 17A3.5 2.8 0 1 1 2 17A3.5 2.8 0 1 1 9 17ZM21 15A3.5 2.8 0 1 1 14 15A3.5 2.8 0 1 1 21 15Z" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="462" font-size="18" fill="#eef1f7" text-anchor="start">Generate the song</text>
+<g font-weight="400">
+<text x="166" y="484" font-size="16" fill="#c3c9d6" text-anchor="start">From 5, 3</text>
+<text x="398" y="484" font-size="16" fill="#3ddc97" text-anchor="end">→ Audio</text>
+</g></g>
+<g><rect x="87" y="509" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="547" font-size="17" fill="#c3c9d6" text-anchor="middle">7</text>
+<path transform="translate(130 529)" d="M9 6A3 3 0 1 1 3 6A3 3 0 1 1 9 6ZM9 18A3 3 0 1 1 3 18A3 3 0 1 1 9 18ZM8 8L21 20M8 16L21 4" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="536" font-size="18" fill="#eef1f7" text-anchor="start">Trim the original</text>
+<g font-weight="400">
+<text x="166" y="558" font-size="16" fill="#c3c9d6" text-anchor="start">From 6</text>
+<text x="398" y="558" font-size="16" fill="#3ddc97" text-anchor="end">→ Audio</text>
+</g></g>
+<g><rect x="87" y="583" width="327" height="74" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="626" font-size="17" fill="#c3c9d6" text-anchor="middle">8</text>
+<path transform="translate(130 608)" d="M3 6H7M11 6H21M3 12H13M17 12H21M3 18H7M11 18H21M8 4V8M16 10V14M8 16V20" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="615" font-size="18" fill="#eef1f7" text-anchor="start">Make the cover</text>
+<g font-weight="400">
+<text x="166" y="637" font-size="16" fill="#c3c9d6" text-anchor="start">From 6, 2, 3</text>
+<text x="398" y="637" font-size="16" fill="#3ddc97" text-anchor="end">→ Audio</text>
+</g></g>
+<g><rect x="87" y="667" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="705" font-size="17" fill="#c3c9d6" text-anchor="middle">9</text>
+<path transform="translate(130 687)" d="M3 6V10M7 3V13M11 6V10M15 8H21M3 16H21M3 20H15" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="694" font-size="18" fill="#eef1f7" text-anchor="start">Transcribe the song</text>
+<g font-weight="400">
+<text x="166" y="716" font-size="16" fill="#c3c9d6" text-anchor="start">From 7</text>
+<text x="398" y="716" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="741" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="779" font-size="17" fill="#c3c9d6" text-anchor="middle">10</text>
+<path transform="translate(130 761)" d="M9 6A3 3 0 1 1 3 6A3 3 0 1 1 9 6ZM9 18A3 3 0 1 1 3 18A3 3 0 1 1 9 18ZM8 8L21 20M8 16L21 4" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="768" font-size="18" fill="#eef1f7" text-anchor="start">Trim the cover</text>
+<g font-weight="400">
+<text x="166" y="790" font-size="16" fill="#c3c9d6" text-anchor="start">From 8</text>
+<text x="398" y="790" font-size="16" fill="#3ddc97" text-anchor="end">→ Audio</text>
+</g></g>
+<g><rect x="87" y="815" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="853" font-size="17" fill="#c3c9d6" text-anchor="middle">11</text>
+<path transform="translate(130 835)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="842" font-size="18" fill="#eef1f7" text-anchor="start">Lyrics and original</text>
+<g font-weight="400">
+<text x="166" y="864" font-size="16" fill="#c3c9d6" text-anchor="start">From 3, 9</text>
+<text x="398" y="864" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="889" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="927" font-size="17" fill="#c3c9d6" text-anchor="middle">12</text>
+<path transform="translate(130 909)" d="M3 6V10M7 3V13M11 6V10M15 8H21M3 16H21M3 20H15" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="916" font-size="18" fill="#eef1f7" text-anchor="start">Transcribe the cover</text>
+<g font-weight="400">
+<text x="166" y="938" font-size="16" fill="#c3c9d6" text-anchor="start">From 10</text>
+<text x="398" y="938" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="963" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1012" font-size="17" fill="#c3c9d6" text-anchor="middle">13</text>
+<path transform="translate(130 994)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="990" font-size="18" fill="#eef1f7" text-anchor="start">Add the cover</text>
+<text x="166" y="1012" font-size="18" fill="#eef1f7" text-anchor="start">transcript</text>
+<g font-weight="400">
+<text x="166" y="1034" font-size="16" fill="#c3c9d6" text-anchor="start">From 11, 12</text>
+<text x="398" y="1034" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="1059" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1097" font-size="17" fill="#c3c9d6" text-anchor="middle">14</text>
+<path transform="translate(130 1079)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="1086" font-size="18" fill="#eef1f7" text-anchor="start">Compare the lyrics</text>
+<g font-weight="400">
+<text x="166" y="1108" font-size="16" fill="#c3c9d6" text-anchor="start">From 13</text>
+<text x="398" y="1108" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="1133" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1171" font-size="17" fill="#c3c9d6" text-anchor="middle">15</text>
+<path transform="translate(130 1153)" d="M12 2L22 12L12 22L2 12ZM8.5 12L11 14.5L15.5 10" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="1160" font-size="18" fill="#eef1f7" text-anchor="start">Rate the match</text>
+<g font-weight="400">
+<text x="166" y="1182" font-size="16" fill="#c3c9d6" text-anchor="start">From 13</text>
+<text x="398" y="1182" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 97H29Q19 97 19 107V293M19 227Q19 237 29 237H87M19 293Q19 303 29 303H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 97H29Q19 97 19 107V293M19 227Q19 237 29 237H87M19 293Q19 303 29 303H87"/>
+<circle cx="87" cy="97" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="237" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="303" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 335H29Q19 335 19 345V375M19 375Q19 385 29 385H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 335H29Q19 335 19 345V375M19 375Q19 385 29 385H87"/>
+<circle cx="87" cy="335" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="385" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 401H29Q19 401 19 411V441M19 441Q19 451 29 451H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 401H29Q19 401 19 411V441M19 441Q19 451 29 451H87"/>
+<circle cx="87" cy="401" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="451" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#3ddc97" stroke-width="2.6">
+<path d="M87 483H29Q19 483 19 493V586M19 523Q19 533 29 533H87M19 586Q19 596 29 596H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 483H29Q19 483 19 493V586M19 523Q19 533 29 533H87M19 586Q19 596 29 596H87"/>
+<circle cx="87" cy="483" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="533" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="596" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#3ddc97" stroke-width="2.6">
+<path d="M87 644H29Q19 644 19 654V755M19 755Q19 765 29 765H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 644H29Q19 644 19 654V755M19 755Q19 765 29 765H87"/>
+<circle cx="87" cy="644" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="765" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#3ddc97" stroke-width="2.6">
+<path d="M87 781H29Q19 781 19 791V903M19 903Q19 913 29 913H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 781H29Q19 781 19 791V903M19 903Q19 913 29 913H87"/>
+<circle cx="87" cy="781" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="913" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 929H29Q19 929 19 939V996M19 996Q19 1006 29 1006H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 929H29Q19 929 19 939V996M19 996Q19 1006 29 1006H87"/>
+<circle cx="87" cy="929" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1006" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 1022H29Q19 1022 19 1032V1155M19 1081Q19 1091 29 1091H87M19 1155Q19 1165 29 1165H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 1022H29Q19 1022 19 1032V1155M19 1081Q19 1091 29 1091H87M19 1155Q19 1165 29 1165H87"/>
+<circle cx="87" cy="1022" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1091" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1165" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 171H43Q33 171 33 181V602M33 602Q33 612 43 612H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 171H43Q33 171 33 181V602M33 602Q33 612 43 612H87"/>
+<circle cx="87" cy="171" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="612" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 707H43Q33 707 33 717V837M33 837Q33 847 43 847H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 707H43Q33 707 33 717V837M33 837Q33 847 43 847H87"/>
+<circle cx="87" cy="707" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="847" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 863H43Q33 863 33 873V980M33 980Q33 990 43 990H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 863H43Q33 863 33 873V980M33 980Q33 990 43 990H87"/>
+<circle cx="87" cy="863" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="990" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 253H57Q47 253 47 263V821M47 309Q47 319 57 319H87M47 457Q47 467 57 467H87M47 618Q47 628 57 628H87M47 821Q47 831 57 831H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 253H57Q47 253 47 263V821M47 309Q47 319 57 319H87M47 457Q47 467 57 467H87M47 618Q47 628 57 628H87M47 821Q47 831 57 831H87"/>
+<circle cx="87" cy="253" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="319" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="467" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="628" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="831" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#3ddc97" stroke-width="2.6">
+<path d="M87 549H71Q61 549 61 559V681M61 681Q61 691 71 691H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 549H71Q61 549 61 559V681M61 681Q61 691 71 691H87"/>
+<circle cx="87" cy="549" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="691" r="4.6" fill="#171b25"/>
+</g>
+</g>
+</svg>

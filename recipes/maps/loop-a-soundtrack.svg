@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="297" viewBox="0 0 428 297" role="img" aria-labelledby="title desc">
+<title id="title">Repeat a sound under a video</title>
+<desc id="desc">1. Video. 2. New sound. 3. Video with sound receives from 1 (Video), 2 (Audio).</desc>
+<rect width="428" height="297" fill="#0b0d12" rx="16"/>
+<g font-family="Manrope, Arial, sans-serif" font-weight="600">
+<g transform="translate(16 16.5)"><defs><linearGradient id="tile" x2=".6" y2="1"><stop stop-color="#242d4a"/><stop offset="1" stop-color="#0a0b16"/></linearGradient><linearGradient id="cable" x1="8" y1="22.5" x2="24" y2="9.5" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9"/><stop offset=".58" stop-color="#7c8cff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x=".4" y=".4" width="31.2" height="31.2" rx="8" stroke="#404869" stroke-width=".8" fill="url(#tile)"/><g stroke="url(#cable)" fill="none"><path d="M11.2 22.5 C20 22.5 12 9.5 20.8 9.5" stroke-width="3.2"/><circle cx="8" cy="22.5" r="3.1" stroke-width="2.2"/><circle cx="24" cy="9.5" r="3.1" stroke-width="2.2"/></g></g>
+<text x="60" y="40" font-size="21" fill="#eef1f7" text-anchor="start">Repeat a sound under a video</text>
+<g><rect x="59" y="65" width="355" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="84" y="103" font-size="17" fill="#c3c9d6" text-anchor="middle">1</text>
+<path transform="translate(102 85)" d="M6 4H18Q21 4 21 7V17Q21 20 18 20H6Q3 20 3 17V7Q3 4 6 4ZM10 8.5L15.5 12L10 15.5Z" fill="none" stroke="#5ad1e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="138" y="92" font-size="18" fill="#eef1f7" text-anchor="start">Video</text>
+<g font-weight="400">
+<text x="138" y="114" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="114" font-size="16" fill="#5ad1e6" text-anchor="end">→ Video</text>
+</g></g>
+<g><rect x="59" y="139" width="355" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="84" y="177" font-size="17" fill="#c3c9d6" text-anchor="middle">2</text>
+<path transform="translate(102 159)" d="M3 10V14M7.5 6V18M12 3V21M16.5 8V16M21 10V14" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="138" y="166" font-size="18" fill="#eef1f7" text-anchor="start">New sound</text>
+<g font-weight="400">
+<text x="138" y="188" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="188" font-size="16" fill="#3ddc97" text-anchor="end">→ Audio</text>
+</g></g>
+<g><rect x="59" y="213" width="355" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="84" y="251" font-size="17" fill="#c3c9d6" text-anchor="middle">3</text>
+<path transform="translate(102 233)" d="M3 5H21V19H3ZM7 10V14M12 8V16M17 11V13" fill="none" stroke="#5ad1e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="138" y="240" font-size="18" fill="#eef1f7" text-anchor="start">Video with sound</text>
+<g font-weight="400">
+<text x="138" y="262" font-size="16" fill="#c3c9d6" text-anchor="start">From 1, 2</text>
+<text x="398" y="262" font-size="16" fill="#5ad1e6" text-anchor="end">→ Video</text>
+</g></g>
+<g fill="none" stroke="#5ad1e6" stroke-width="2.6">
+<path d="M59 97H29Q19 97 19 107V227M19 227Q19 237 29 237H59" stroke="#0b0d12" stroke-width="7"/><path d="M59 97H29Q19 97 19 107V227M19 227Q19 237 29 237H59"/>
+<circle cx="59" cy="97" r="4.6" fill="#171b25"/>
+<circle cx="59" cy="237" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#3ddc97" stroke-width="2.6">
+<path d="M59 171H43Q33 171 33 181V243M33 243Q33 253 43 253H59" stroke="#0b0d12" stroke-width="7"/><path d="M59 171H43Q33 171 33 181V243M33 243Q33 253 43 253H59"/>
+<circle cx="59" cy="171" r="4.6" fill="#171b25"/>
+<circle cx="59" cy="253" r="4.6" fill="#171b25"/>
+</g>
+</g>
+</svg>

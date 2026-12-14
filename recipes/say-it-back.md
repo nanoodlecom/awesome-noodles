@@ -25,6 +25,15 @@ An ellipsis marks a shortened sample. In **Outline**, expand the input and choos
 | Announcement brief | A spoken announcement for the Willow Lane Repair Cafe's winter opening, warm and clear, like a community… | `brief.text` |
 
 <details>
+<summary>Wiring diagram</summary>
+
+Read down the page. **From** lists the steps that supply each box. The arrow names its output.
+
+![Diagram of 7 steps. The next table lists the same connections.](maps/say-it-back.svg)
+
+</details>
+
+<details>
 <summary>How the 7 steps connect</summary>
 
 In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.

@@ -42,23 +42,25 @@ export function checkRecipes(root = ROOT) {
     }
   }
 
-  const indexRel = "recipes/README.md";
-  try {
-    if (readFileSync(join(root, indexRel), "utf8") !== files[indexRel]) {
-      problems.push(`${indexRel}: stale content — run node scripts/make-recipes.mjs`);
+  for (const [rel, expected] of Object.entries(files)) {
+    if (!rel.endsWith(".svg") && rel !== "recipes/README.md") continue;
+    try {
+      if (readFileSync(join(root, rel), "utf8") !== expected)
+        problems.push(`${rel}: stale content — run node scripts/make-recipes.mjs`);
+    } catch {
+      problems.push(`${rel}: missing — run node scripts/make-recipes.mjs`);
     }
-  } catch {
-    problems.push(`${indexRel}: missing — run node scripts/make-recipes.mjs`);
   }
 
-  const expectedNames = new Set(["README.md", ...entries.map((e) => `${e.slug}.md`)]);
-  // A missing recipes directory is already reported by the reads above.
-  let names = [];
-  try { names = readdirSync(join(root, "recipes")); }
-  catch (error) { if (error.code !== "ENOENT") throw error; }
-  for (const f of names.filter((n) => n.endsWith(".md")).sort()) {
-    if (!expectedNames.has(f)) {
-      problems.push(`recipes/${f}: leftover file with no catalog graph — delete it or regenerate`);
+  // Missing directories are already reported by the reads above.
+  for (const [dir, suffix] of [["recipes", ".md"], ["recipes/maps", ".svg"]]) {
+    let names = [];
+    try { names = readdirSync(join(root, dir)); }
+    catch (error) { if (error.code !== "ENOENT") throw error; }
+    for (const f of names.filter(n => n.endsWith(suffix)).sort()) {
+      const rel = dir + "/" + f;
+      if (!Object.hasOwn(files, rel))
+        problems.push(`${rel}: leftover file with no catalog graph — delete it or regenerate`);
     }
   }
 
@@ -69,7 +71,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.ar
   const { entries, files, problems } = checkRecipes();
   for (const p of problems) console.error(`✗ ${p}`);
   if (problems.length === 0) {
-    console.log(`✓ ${entries} graph recipe(s) + index (${files} files) match committed graphs`);
+    console.log(`✓ ${entries} recipes, diagrams, index and README illustration (${files} files) match committed graphs`);
   }
   process.exit(problems.length ? 1 : 0);
 }

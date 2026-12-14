@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="933" viewBox="0 0 428 933" role="img" aria-labelledby="title desc">
+<title id="title">Clean speech in a noisy clip</title>
+<desc id="desc">1. Filming brief. 2. The line. 3. Film the noisy take receives from 1 (Text). 4. Extract the audio receives from 3 (Video). 5. Isolate the voice receives from 3 (Video). 6. Transcribe the original receives from 4 (Audio). 7. Transcribe the clean take receives from 5 (Audio). 8. Line and first transcript receives from 2 (Text), 6 (Text). 9. Add second transcript receives from 8 (Text), 7 (Text). 10. Compare the words receives from 9 (Text). 11. Rate the change receives from 9 (Text).</desc>
+<rect width="428" height="933" fill="#0b0d12" rx="16"/>
+<g font-family="Manrope, Arial, sans-serif" font-weight="600">
+<g transform="translate(16 16.5)"><defs><linearGradient id="tile" x2=".6" y2="1"><stop stop-color="#242d4a"/><stop offset="1" stop-color="#0a0b16"/></linearGradient><linearGradient id="cable" x1="8" y1="22.5" x2="24" y2="9.5" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9"/><stop offset=".58" stop-color="#7c8cff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x=".4" y=".4" width="31.2" height="31.2" rx="8" stroke="#404869" stroke-width=".8" fill="url(#tile)"/><g stroke="url(#cable)" fill="none"><path d="M11.2 22.5 C20 22.5 12 9.5 20.8 9.5" stroke-width="3.2"/><circle cx="8" cy="22.5" r="3.1" stroke-width="2.2"/><circle cx="24" cy="9.5" r="3.1" stroke-width="2.2"/></g></g>
+<text x="60" y="40" font-size="21" fill="#eef1f7" text-anchor="start">Clean speech in a noisy clip</text>
+<g><rect x="73" y="65" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="103" font-size="17" fill="#c3c9d6" text-anchor="middle">1</text>
+<path transform="translate(116 85)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="92" font-size="18" fill="#eef1f7" text-anchor="start">Filming brief</text>
+<g font-weight="400">
+<text x="152" y="114" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="114" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="73" y="139" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="177" font-size="17" fill="#c3c9d6" text-anchor="middle">2</text>
+<path transform="translate(116 159)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="166" font-size="18" fill="#eef1f7" text-anchor="start">The line</text>
+<g font-weight="400">
+<text x="152" y="188" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="188" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="73" y="213" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="251" font-size="17" fill="#c3c9d6" text-anchor="middle">3</text>
+<path transform="translate(116 233)" d="M3 7V4H13V7M8 4V20M5 20H11M15 11L22 15.5L15 20Z" fill="none" stroke="#5ad1e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="240" font-size="18" fill="#eef1f7" text-anchor="start">Film the noisy take</text>
+<g font-weight="400">
+<text x="152" y="262" font-size="16" fill="#c3c9d6" text-anchor="start">From 1</text>
+<text x="398" y="262" font-size="16" fill="#5ad1e6" text-anchor="end">→ Video</text>
+</g></g>
+<g><rect x="73" y="287" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="325" font-size="17" fill="#c3c9d6" text-anchor="middle">4</text>
+<path transform="translate(116 307)" d="M3 4H21V14H17M7 14H3V4M12 9V21M8 17L12 21L16 17" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="314" font-size="18" fill="#eef1f7" text-anchor="start">Extract the audio</text>
+<g font-weight="400">
+<text x="152" y="336" font-size="16" fill="#c3c9d6" text-anchor="start">From 3</text>
+<text x="398" y="336" font-size="16" fill="#3ddc97" text-anchor="end">→ Audio</text>
+</g></g>
+<g><rect x="73" y="361" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="399" font-size="17" fill="#c3c9d6" text-anchor="middle">5</text>
+<path transform="translate(116 381)" d="M4 13V10A8 8 0 0 1 20 10V13M4 12H7V20H5Q3 20 3 18V14Q3 12 4 12ZM20 12H17V20H19Q21 20 21 18V14Q21 12 20 12Z" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="388" font-size="18" fill="#eef1f7" text-anchor="start">Isolate the voice</text>
+<g font-weight="400">
+<text x="152" y="410" font-size="16" fill="#c3c9d6" text-anchor="start">From 3</text>
+<text x="398" y="410" font-size="16" fill="#3ddc97" text-anchor="end">→ Audio</text>
+</g></g>
+<g><rect x="73" y="435" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="473" font-size="17" fill="#c3c9d6" text-anchor="middle">6</text>
+<path transform="translate(116 455)" d="M3 6V10M7 3V13M11 6V10M15 8H21M3 16H21M3 20H15" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="462" font-size="18" fill="#eef1f7" text-anchor="start">Transcribe the original</text>
+<g font-weight="400">
+<text x="152" y="484" font-size="16" fill="#c3c9d6" text-anchor="start">From 4</text>
+<text x="398" y="484" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="73" y="509" width="341" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="558" font-size="17" fill="#c3c9d6" text-anchor="middle">7</text>
+<path transform="translate(116 540)" d="M3 6V10M7 3V13M11 6V10M15 8H21M3 16H21M3 20H15" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="536" font-size="18" fill="#eef1f7" text-anchor="start">Transcribe the clean</text>
+<text x="152" y="558" font-size="18" fill="#eef1f7" text-anchor="start">take</text>
+<g font-weight="400">
+<text x="152" y="580" font-size="16" fill="#c3c9d6" text-anchor="start">From 5</text>
+<text x="398" y="580" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="73" y="605" width="341" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="654" font-size="17" fill="#c3c9d6" text-anchor="middle">8</text>
+<path transform="translate(116 636)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="632" font-size="18" fill="#eef1f7" text-anchor="start">Line and first</text>
+<text x="152" y="654" font-size="18" fill="#eef1f7" text-anchor="start">transcript</text>
+<g font-weight="400">
+<text x="152" y="676" font-size="16" fill="#c3c9d6" text-anchor="start">From 2, 6</text>
+<text x="398" y="676" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="73" y="701" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="739" font-size="17" fill="#c3c9d6" text-anchor="middle">9</text>
+<path transform="translate(116 721)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="728" font-size="18" fill="#eef1f7" text-anchor="start">Add second transcript</text>
+<g font-weight="400">
+<text x="152" y="750" font-size="16" fill="#c3c9d6" text-anchor="start">From 8, 7</text>
+<text x="398" y="750" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="73" y="775" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="813" font-size="17" fill="#c3c9d6" text-anchor="middle">10</text>
+<path transform="translate(116 795)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="802" font-size="18" fill="#eef1f7" text-anchor="start">Compare the words</text>
+<g font-weight="400">
+<text x="152" y="824" font-size="16" fill="#c3c9d6" text-anchor="start">From 9</text>
+<text x="398" y="824" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="73" y="849" width="341" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="98" y="887" font-size="17" fill="#c3c9d6" text-anchor="middle">11</text>
+<path transform="translate(116 869)" d="M12 2L22 12L12 22L2 12ZM8.5 12L11 14.5L15.5 10" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="876" font-size="18" fill="#eef1f7" text-anchor="start">Rate the change</text>
+<g font-weight="400">
+<text x="152" y="898" font-size="16" fill="#c3c9d6" text-anchor="start">From 9</text>
+<text x="398" y="898" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M73 97H29Q19 97 19 107V227M19 227Q19 237 29 237H73" stroke="#0b0d12" stroke-width="7"/><path d="M73 97H29Q19 97 19 107V227M19 227Q19 237 29 237H73"/>
+<circle cx="73" cy="97" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="237" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#5ad1e6" stroke-width="2.6">
+<path d="M73 253H29Q19 253 19 263V375M19 301Q19 311 29 311H73M19 375Q19 385 29 385H73" stroke="#0b0d12" stroke-width="7"/><path d="M73 253H29Q19 253 19 263V375M19 301Q19 311 29 311H73M19 375Q19 385 29 385H73"/>
+<circle cx="73" cy="253" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="311" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="385" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#3ddc97" stroke-width="2.6">
+<path d="M73 401H29Q19 401 19 411V534M19 534Q19 544 29 544H73" stroke="#0b0d12" stroke-width="7"/><path d="M73 401H29Q19 401 19 411V534M19 534Q19 544 29 544H73"/>
+<circle cx="73" cy="401" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="544" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M73 560H29Q19 560 19 570V723M19 723Q19 733 29 733H73" stroke="#0b0d12" stroke-width="7"/><path d="M73 560H29Q19 560 19 570V723M19 723Q19 733 29 733H73"/>
+<circle cx="73" cy="560" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="733" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M73 749H29Q19 749 19 759V871M19 797Q19 807 29 807H73M19 871Q19 881 29 881H73" stroke="#0b0d12" stroke-width="7"/><path d="M73 749H29Q19 749 19 759V871M19 797Q19 807 29 807H73M19 871Q19 881 29 881H73"/>
+<circle cx="73" cy="749" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="807" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="881" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M73 171H43Q33 171 33 181V622M33 622Q33 632 43 632H73" stroke="#0b0d12" stroke-width="7"/><path d="M73 171H43Q33 171 33 181V622M33 622Q33 632 43 632H73"/>
+<circle cx="73" cy="171" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="632" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M73 664H43Q33 664 33 674V707M33 707Q33 717 43 717H73" stroke="#0b0d12" stroke-width="7"/><path d="M73 664H43Q33 664 33 674V707M33 707Q33 717 43 717H73"/>
+<circle cx="73" cy="664" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="717" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#3ddc97" stroke-width="2.6">
+<path d="M73 327H57Q47 327 47 337V449M47 449Q47 459 57 459H73" stroke="#0b0d12" stroke-width="7"/><path d="M73 327H57Q47 327 47 337V449M47 449Q47 459 57 459H73"/>
+<circle cx="73" cy="327" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="459" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M73 475H57Q47 475 47 485V638M47 638Q47 648 57 648H73" stroke="#0b0d12" stroke-width="7"/><path d="M73 475H57Q47 475 47 485V638M47 638Q47 648 57 648H73"/>
+<circle cx="73" cy="475" r="4.6" fill="#171b25"/>
+<circle cx="73" cy="648" r="4.6" fill="#171b25"/>
+</g>
+</g>
+</svg>

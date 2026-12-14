@@ -26,6 +26,15 @@ An ellipsis marks a shortened sample. In **Outline**, expand the input and choos
 | Script — what the photo says | Direction: an ancient marble emperor, woken after two thousand years. An old man's voice — low, gravelly,… | `script.text` |
 
 <details>
+<summary>Wiring diagram</summary>
+
+Read down the page. **From** lists the steps that supply each box. The arrow names its output.
+
+![Diagram of 6 steps. The next table lists the same connections.](maps/talking-photo.svg)
+
+</details>
+
+<details>
 <summary>How the 6 steps connect</summary>
 
 In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.

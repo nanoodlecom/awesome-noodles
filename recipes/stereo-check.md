@@ -25,6 +25,15 @@ An ellipsis marks a shortened sample. In **Outline**, expand the input and choos
 | Setting | A paper-theatre diorama of a harbour lane on a tabletop: a flat painted backdrop at the very back showing a… | `setting.text` |
 
 <details>
+<summary>Wiring diagram</summary>
+
+Read down the page. **From** lists the steps that supply each box. The arrow names its output.
+
+![Diagram of 10 steps. The next table lists the same connections.](maps/stereo-check.svg)
+
+</details>
+
+<details>
 <summary>How the 10 steps connect</summary>
 
 In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
