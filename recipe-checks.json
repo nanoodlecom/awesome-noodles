@@ -793,5 +793,10 @@
     "source": "The auditor compares cards, not pixels",
     "observation": "On the recorded run the try-on was convicted on a stripe count the pixels acquit: the blind reader counted two chest stripes in both rounds while three are visible under the hair; the repair restored the face's freckles and the re-audit's anchors went 6 of 6.",
     "try": "Read the garment card, then look at the try-on picture and count the stripes or pattern repeats yourself. Does the count match the card, and is it the same person?"
+  },
+  "extend-the-clip": {
+    "source": "the returned clip is 10.125 seconds",
+    "observation": "On the isolated probe the 5.2-second gardener clip came back 10.1 seconds long: the can was set down, the cat sat up awake on its bench and the same garden held - with the framing slightly wider and one sunflower gone.",
+    "try": "Watch the extended clip across the five-second mark. Can you spot where the source ends - and did the next action reach its end state?"
   }
 }

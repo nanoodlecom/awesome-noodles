@@ -1,6 +1,6 @@
 # Awesome Noodles
 
-Explore 164 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
+Explore 165 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
 
 [![Video and New sound both feed Video with sound.](brand/soundtrack.svg)](recipes/loop-a-soundtrack.md)
 
@@ -25,6 +25,7 @@ In [Repeat a sound under a video](recipes/loop-a-soundtrack.md), the cyan wire c
 | [Inspect four moments in a video](https://nanoodle.com/#library=inspect-four-frames) | Save pictures at 0, 2.5, 5 and 7.5 seconds to see how a video changes. | Your clip | [Recipe](recipes/inspect-four-frames.md) · [JSON](graphs/inspect-four-frames.noodle-graph.json) |
 | [Save a short sound bite](https://nanoodle.com/#library=save-a-sound-bite) | Extract a video’s audio, then save a three-second section as a WAV file. | Your clip | [Recipe](recipes/save-a-sound-bite.md) · [JSON](graphs/save-a-sound-bite.noodle-graph.json) |
 | [Reframe a clip for vertical](https://nanoodle.com/#library=reframe-the-clip) | Describe a wide scene. A landscape clip is generated from it, reframed to vertical 9:16 following the action, then checked for which subjects and steps survived the narrower frame. | Sample text | [Recipe](recipes/reframe-the-clip.md) · [JSON](graphs/reframe-the-clip.noodle-graph.json) |
+| [Extend a clip past its ending](https://nanoodle.com/#library=extend-the-clip) | Describe a scene, a first action and one next action. A first clip is generated, a specialist extend model continues it from its real final frame, then the seam is checked subject by subject. | Sample text | [Recipe](recipes/extend-the-clip.md) · [JSON](graphs/extend-the-clip.noodle-graph.json) |
 
 ## Photos and design
 
