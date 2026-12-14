@@ -74,6 +74,14 @@
         },
         "result": "The cut stops mid-sentence. In the last step, set start to 1.6 and length to 4.4 seconds to hear the full line about the train."
       }
+    },
+    "reframe-the-clip": {
+      "title": "Reframe a clip for vertical",
+      "task": "Describe a wide scene. A landscape clip is generated from it, reframed to vertical 9:16 following the action, then checked for which subjects and steps survived the narrower frame.",
+      "first": "scene",
+      "edit": "Write a scene whose action spreads across the frame - subjects at the left and right edges are the ones a vertical crop loses - and a motion brief with one simple action.",
+      "check": "Compare the source card with the vertical card subject by subject. A subject carded in the left or right third is the one a centre crop would lose; the audit names anything cropped.",
+      "caution": "The reframer answers to nobody: it has no steering input, so a subject it crops can only be recovered by the repair round's generative re-stage, which restores subjects approximately - on the recorded run the sunflowers came back whole, but the cat returned in a corner, off its bench."
     }
   },
   "Photos and design": {

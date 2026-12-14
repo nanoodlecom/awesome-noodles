@@ -50,6 +50,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Repeat a sound under a video](loop-a-soundtrack.md) | Video | 1 video + audio |
 | [Inspect four moments in a video](inspect-four-frames.md) | Video | Your clip |
 | [Save a short sound bite](save-a-sound-bite.md) | Video with sound | Your clip |
+| [Reframe a clip for vertical](reframe-the-clip.md) | Scene brief | Sample text |
 
 ## Photos and design
 

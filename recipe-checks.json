@@ -783,5 +783,10 @@
     "source": "The audit certifies which sounds are present and in what order, not frame-exact synchrony",
     "observation": "On the recorded run the blind listener heard the first track's domino cascade as keys, so the audit returned SOUNDS MISSING; the repair prompt named dry wooden clicks and excluded keys, and the re-audit returned SOUND MATCHES, 2 of 2 heard.",
     "try": "Read the seen card, then listen to the foley clip with the picture covered. Write down the sounds in order. Do they match the card, and is the last carded sound there?"
+  },
+  "reframe-the-clip": {
+    "source": "The audit certifies which subjects and steps are present in the vertical card, not where the reframer's crop window sat at any given second",
+    "observation": "On the recorded run the reframer kept the centre and cropped both edge subjects (1 of 3, SUBJECTS CROPPED); the repair restored the sunflowers whole and the cat only as a partial corner figure the re-reader never carded, so the re-audit stayed SUBJECTS CROPPED, 2 of 3.",
+    "try": "Read the source card, then watch the vertical clip and write down its subjects in order. Does every carded subject appear, including the ones carded in the left and right thirds?"
   }
 }

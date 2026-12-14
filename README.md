@@ -1,6 +1,6 @@
 # Awesome Noodles
 
-Explore 162 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
+Explore 163 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
 
 [![Video and New sound both feed Video with sound.](brand/soundtrack.svg)](recipes/loop-a-soundtrack.md)
 
@@ -24,6 +24,7 @@ In [Repeat a sound under a video](recipes/loop-a-soundtrack.md), the cyan wire c
 | [Repeat a sound under a video](https://nanoodle.com/#library=loop-a-soundtrack) | Replace a video’s sound with an audio track that repeats if it ends early. | 1 video + audio | [Recipe](recipes/loop-a-soundtrack.md) · [JSON](graphs/loop-a-soundtrack.noodle-graph.json) |
 | [Inspect four moments in a video](https://nanoodle.com/#library=inspect-four-frames) | Save pictures at 0, 2.5, 5 and 7.5 seconds to see how a video changes. | Your clip | [Recipe](recipes/inspect-four-frames.md) · [JSON](graphs/inspect-four-frames.noodle-graph.json) |
 | [Save a short sound bite](https://nanoodle.com/#library=save-a-sound-bite) | Extract a video’s audio, then save a three-second section as a WAV file. | Your clip | [Recipe](recipes/save-a-sound-bite.md) · [JSON](graphs/save-a-sound-bite.noodle-graph.json) |
+| [Reframe a clip for vertical](https://nanoodle.com/#library=reframe-the-clip) | Describe a wide scene. A landscape clip is generated from it, reframed to vertical 9:16 following the action, then checked for which subjects and steps survived the narrower frame. | Sample text | [Recipe](recipes/reframe-the-clip.md) · [JSON](graphs/reframe-the-clip.noodle-graph.json) |
 
 ## Photos and design
 
