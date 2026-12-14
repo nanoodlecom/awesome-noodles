@@ -199,6 +199,11 @@
     "observation": "The plan divided BACON into three tiles, Ba Co N. The picture used four, Ba C O N. The checker accepted both ways to spell the word.",
     "try": "Read each tile as a symbol and then join the letters. Which two tiles can you replace with one by changing a capital O to a lowercase o?"
   },
+  "expand-the-frame": {
+    "source": "The auditor compares cards, not pixels",
+    "observation": "On the recorded run the widening was faithful - subjects 4 of 4 kept, horizon and light matched, no intruder - but the audit returned LINES BROKEN: five carded lines end at the lighthouse by design, and the wide card could only call them BREAKS.",
+    "try": "Place the original beside the wide picture. Trace each line that crosses the original from edge to edge of the wide frame. Does it stay unbroken and at the same height, and is the subject still single and centred?"
+  },
   "exploded-check": {
     "source": "plunger rod topped with its black knob",
     "observation": "The plan listed six parts for a French press. The picture showed five separate pieces because the knob was still attached to the plunger rod.",
