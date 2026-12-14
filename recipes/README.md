@@ -61,6 +61,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Separate a photo into layers](photo-to-editable-layers.md) | Photo | Your photo |
 | [Dress a portrait from references](edit-with-references.md) | Main photo | 4 images |
 | [Try on a garment](try-it-on.md) | Person brief | Sample text |
+| [Restyle a photo by its depth](depth-restyle.md) | Scene brief | Sample text |
 | [Make a sale poster](one-photo-whole-campaign.md) | Product photo | Your photo |
 | [Move a product to a new scene](subject-anywhere.md) | Product photo | Your photo |
 | [Retouch a portrait](adetailer-finisher.md) | Portrait | Your photo |

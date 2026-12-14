@@ -134,6 +134,15 @@
       "check": "Compare the result card with the person and garment cards. A changed anchor means the person drifted; a changed or lost feature means the pattern did.",
       "caution": "The try-on model decides the fit and drape on its own: the cards record the garment flat, so a feature that only shows when worn - how the fabric falls - is the compositor's call, not the audit's."
     },
+    "depth-restyle": {
+      "title": "Restyle a photo by its depth",
+      "task": "Describe a scene and a new look for it. A specialist depth model measures the scene's depth map, the repaint follows that map, and a second measurement checks every subject stayed in its depth band.",
+      "first": "scene",
+      "revision": "edit",
+      "edit": "Describe a scene with subjects at clearly different depths - something near, something at mid distance, something far - and a restyle that changes the season, light or colours, never the layout.",
+      "check": "Compare the two depth cards band by band. A subject in a different band, or a changed near-to-far order, means the repaint moved the scene's geometry.",
+      "caution": "The depth map guides the editor as a reference picture; it is not forced conditioning. The second measurement is the proof, and a subject straddling a band boundary can be carded either side of it."
+    },
     "one-photo-whole-campaign": {
       "title": "Make a sale poster",
       "task": "Change a product photo’s background, add props and set the offer text.",
