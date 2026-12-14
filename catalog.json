@@ -77,6 +77,13 @@
     }
   },
   "Photos and design": {
+    "expand-the-frame": {
+      "title": "Widen a photo beyond its frame",
+      "task": "Expand a photo to a wide 16:9 frame, then check its subjects, lines and light survived the widening.",
+      "first": "photo",
+      "edit": "Choose a square or portrait photo with a clear subject and a line that crosses the frame, like a horizon, a wall or a path.",
+      "check": "Trace each line in the wide picture from edge to edge. A break, a stepped horizon or a second copy of the subject means the widening cheated."
+    },
     "restore-the-photo": {
       "title": "Restore a damaged photo",
       "task": "Repair a scan, then compare the repaired face with the original.",

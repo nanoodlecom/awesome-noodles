@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="1416" viewBox="0 0 428 1416" role="img" aria-labelledby="title desc">
+<title id="title">Widen a photo beyond its frame</title>
+<desc id="desc">1. Your photo. 2. Expansion brief. 3. Card the original receives from 1 (Image). 4. Card and brief receives from 3 (Text), 2 (Text). 5. Write the expansion guidance receives from 4 (Text). 6. Expand the frame receives from 5 (Text), 1 (Image). 7. Card the expansion, blind receives from 6 (Image). 8. Source card and expanded card receives from 3 (Text), 7 (Text). 9. Audit the expansion receives from 8 (Text). 10. Cards and first audit receives from 8 (Text), 9 (Text). 11. Rate the expansion receives from 10 (Text), 6 (Image). 12. Write the repair instruction receives from 10 (Text). 13. Repair the expansion receives from 12 (Text), 6 (Image). 14. Card the repaired picture, blind receives from 13 (Image). 15. Source card and repaired card receives from 3 (Text), 14 (Text). 16. Re-audit the repair receives from 15 (Text).</desc>
+<rect width="428" height="1416" fill="#0b0d12" rx="16"/>
+<g font-family="Manrope, Arial, sans-serif" font-weight="600">
+<g transform="translate(16 29)"><defs><linearGradient id="tile" x2=".6" y2="1"><stop stop-color="#242d4a"/><stop offset="1" stop-color="#0a0b16"/></linearGradient><linearGradient id="cable" x1="8" y1="22.5" x2="24" y2="9.5" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9"/><stop offset=".58" stop-color="#7c8cff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x=".4" y=".4" width="31.2" height="31.2" rx="8" stroke="#404869" stroke-width=".8" fill="url(#tile)"/><g stroke="url(#cable)" fill="none"><path d="M11.2 22.5 C20 22.5 12 9.5 20.8 9.5" stroke-width="3.2"/><circle cx="8" cy="22.5" r="3.1" stroke-width="2.2"/><circle cx="24" cy="9.5" r="3.1" stroke-width="2.2"/></g></g>
+<text x="60" y="40" font-size="21" fill="#eef1f7" text-anchor="start">Widen a photo beyond its</text>
+<text x="60" y="65" font-size="21" fill="#eef1f7" text-anchor="start">frame</text>
+<g><rect x="87" y="90" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="128" font-size="17" fill="#c3c9d6" text-anchor="middle">1</text>
+<path transform="translate(130 110)" d="M6 4H18Q21 4 21 7V17Q21 20 18 20H6Q3 20 3 17V7Q3 4 6 4ZM3 16L9 10L16 17M14 15L17 12L21 16M16 8H16.1" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="117" font-size="18" fill="#eef1f7" text-anchor="start">Your photo</text>
+<g font-weight="400">
+<text x="166" y="139" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="139" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="87" y="164" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="202" font-size="17" fill="#c3c9d6" text-anchor="middle">2</text>
+<path transform="translate(130 184)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="191" font-size="18" fill="#eef1f7" text-anchor="start">Expansion brief</text>
+<g font-weight="400">
+<text x="166" y="213" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="213" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="238" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="276" font-size="17" fill="#c3c9d6" text-anchor="middle">3</text>
+<path transform="translate(130 258)" d="M2 12Q6 5 12 5Q18 5 22 12Q18 19 12 19Q6 19 2 12ZM15 12A3 3 0 1 1 9 12A3 3 0 1 1 15 12Z" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="265" font-size="18" fill="#eef1f7" text-anchor="start">Card the original</text>
+<g font-weight="400">
+<text x="166" y="287" font-size="16" fill="#c3c9d6" text-anchor="start">From 1</text>
+<text x="398" y="287" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="312" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="350" font-size="17" fill="#c3c9d6" text-anchor="middle">4</text>
+<path transform="translate(130 332)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="339" font-size="18" fill="#eef1f7" text-anchor="start">Card and brief</text>
+<g font-weight="400">
+<text x="166" y="361" font-size="16" fill="#c3c9d6" text-anchor="start">From 3, 2</text>
+<text x="398" y="361" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="386" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="435" font-size="17" fill="#c3c9d6" text-anchor="middle">5</text>
+<path transform="translate(130 417)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="413" font-size="18" fill="#eef1f7" text-anchor="start">Write the expansion</text>
+<text x="166" y="435" font-size="18" fill="#eef1f7" text-anchor="start">guidance</text>
+<g font-weight="400">
+<text x="166" y="457" font-size="16" fill="#c3c9d6" text-anchor="start">From 4</text>
+<text x="398" y="457" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="482" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="520" font-size="17" fill="#c3c9d6" text-anchor="middle">6</text>
+<path transform="translate(130 502)" d="M4 15L16 3Q17 2 18 3L21 6Q22 7 21 8L9 20L3 21ZM13 6L18 11M14 20H21" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="509" font-size="18" fill="#eef1f7" text-anchor="start">Expand the frame</text>
+<g font-weight="400">
+<text x="166" y="531" font-size="16" fill="#c3c9d6" text-anchor="start">From 5, 1</text>
+<text x="398" y="531" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="87" y="556" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="605" font-size="17" fill="#c3c9d6" text-anchor="middle">7</text>
+<path transform="translate(130 587)" d="M2 12Q6 5 12 5Q18 5 22 12Q18 19 12 19Q6 19 2 12ZM15 12A3 3 0 1 1 9 12A3 3 0 1 1 15 12Z" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="583" font-size="18" fill="#eef1f7" text-anchor="start">Card the expansion,</text>
+<text x="166" y="605" font-size="18" fill="#eef1f7" text-anchor="start">blind</text>
+<g font-weight="400">
+<text x="166" y="627" font-size="16" fill="#c3c9d6" text-anchor="start">From 6</text>
+<text x="398" y="627" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="652" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="701" font-size="17" fill="#c3c9d6" text-anchor="middle">8</text>
+<path transform="translate(130 683)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="679" font-size="18" fill="#eef1f7" text-anchor="start">Source card and</text>
+<text x="166" y="701" font-size="18" fill="#eef1f7" text-anchor="start">expanded card</text>
+<g font-weight="400">
+<text x="166" y="723" font-size="16" fill="#c3c9d6" text-anchor="start">From 3, 7</text>
+<text x="398" y="723" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="748" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="786" font-size="17" fill="#c3c9d6" text-anchor="middle">9</text>
+<path transform="translate(130 768)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="775" font-size="18" fill="#eef1f7" text-anchor="start">Audit the expansion</text>
+<g font-weight="400">
+<text x="166" y="797" font-size="16" fill="#c3c9d6" text-anchor="start">From 8</text>
+<text x="398" y="797" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="822" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="860" font-size="17" fill="#c3c9d6" text-anchor="middle">10</text>
+<path transform="translate(130 842)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="849" font-size="18" fill="#eef1f7" text-anchor="start">Cards and first audit</text>
+<g font-weight="400">
+<text x="166" y="871" font-size="16" fill="#c3c9d6" text-anchor="start">From 8, 9</text>
+<text x="398" y="871" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="896" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="934" font-size="17" fill="#c3c9d6" text-anchor="middle">11</text>
+<path transform="translate(130 916)" d="M12 2L22 12L12 22L2 12ZM8.5 12L11 14.5L15.5 10" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="923" font-size="18" fill="#eef1f7" text-anchor="start">Rate the expansion</text>
+<g font-weight="400">
+<text x="166" y="945" font-size="16" fill="#c3c9d6" text-anchor="start">From 10, 6</text>
+<text x="398" y="945" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="970" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1019" font-size="17" fill="#c3c9d6" text-anchor="middle">12</text>
+<path transform="translate(130 1001)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="997" font-size="18" fill="#eef1f7" text-anchor="start">Write the repair</text>
+<text x="166" y="1019" font-size="18" fill="#eef1f7" text-anchor="start">instruction</text>
+<g font-weight="400">
+<text x="166" y="1041" font-size="16" fill="#c3c9d6" text-anchor="start">From 10</text>
+<text x="398" y="1041" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="1066" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1104" font-size="17" fill="#c3c9d6" text-anchor="middle">13</text>
+<path transform="translate(130 1086)" d="M4 15L16 3Q17 2 18 3L21 6Q22 7 21 8L9 20L3 21ZM13 6L18 11M14 20H21" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="1093" font-size="18" fill="#eef1f7" text-anchor="start">Repair the expansion</text>
+<g font-weight="400">
+<text x="166" y="1115" font-size="16" fill="#c3c9d6" text-anchor="start">From 12, 6</text>
+<text x="398" y="1115" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="87" y="1140" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1189" font-size="17" fill="#c3c9d6" text-anchor="middle">14</text>
+<path transform="translate(130 1171)" d="M2 12Q6 5 12 5Q18 5 22 12Q18 19 12 19Q6 19 2 12ZM15 12A3 3 0 1 1 9 12A3 3 0 1 1 15 12Z" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="1167" font-size="18" fill="#eef1f7" text-anchor="start">Card the repaired</text>
+<text x="166" y="1189" font-size="18" fill="#eef1f7" text-anchor="start">picture, blind</text>
+<g font-weight="400">
+<text x="166" y="1211" font-size="16" fill="#c3c9d6" text-anchor="start">From 13</text>
+<text x="398" y="1211" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="1236" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1285" font-size="17" fill="#c3c9d6" text-anchor="middle">15</text>
+<path transform="translate(130 1267)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="1263" font-size="18" fill="#eef1f7" text-anchor="start">Source card and</text>
+<text x="166" y="1285" font-size="18" fill="#eef1f7" text-anchor="start">repaired card</text>
+<g font-weight="400">
+<text x="166" y="1307" font-size="16" fill="#c3c9d6" text-anchor="start">From 3, 14</text>
+<text x="398" y="1307" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="1332" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1370" font-size="17" fill="#c3c9d6" text-anchor="middle">16</text>
+<path transform="translate(130 1352)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="1359" font-size="18" fill="#eef1f7" text-anchor="start">Re-audit the repair</text>
+<g font-weight="400">
+<text x="166" y="1381" font-size="16" fill="#c3c9d6" text-anchor="start">From 15</text>
+<text x="398" y="1381" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M87 122H29Q19 122 19 132V504M19 252Q19 262 29 262H87M19 504Q19 514 29 514H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 122H29Q19 122 19 132V504M19 252Q19 262 29 262H87M19 504Q19 514 29 514H87"/>
+<circle cx="87" cy="122" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="262" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="514" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M87 530H29Q19 530 19 540V1088M19 581Q19 591 29 591H87M19 926Q19 936 29 936H87M19 1088Q19 1098 29 1098H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 530H29Q19 530 19 540V1088M19 581Q19 591 29 591H87M19 926Q19 936 29 936H87M19 1088Q19 1098 29 1098H87"/>
+<circle cx="87" cy="530" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="591" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="936" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1098" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M87 1114H29Q19 1114 19 1124V1165M19 1165Q19 1175 29 1175H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 1114H29Q19 1114 19 1124V1165M19 1165Q19 1175 29 1175H87"/>
+<circle cx="87" cy="1114" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1175" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 1191H29Q19 1191 19 1201V1269M19 1269Q19 1279 29 1279H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 1191H29Q19 1191 19 1201V1269M19 1269Q19 1279 29 1279H87"/>
+<circle cx="87" cy="1191" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1279" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 1295H29Q19 1295 19 1305V1354M19 1354Q19 1364 29 1364H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 1295H29Q19 1295 19 1305V1354M19 1354Q19 1364 29 1364H87"/>
+<circle cx="87" cy="1295" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1364" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 196H43Q33 196 33 206V334M33 334Q33 344 43 344H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 196H43Q33 196 33 206V334M33 334Q33 344 43 344H87"/>
+<circle cx="87" cy="196" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="344" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 360H43Q33 360 33 370V411M33 411Q33 421 43 421H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 360H43Q33 360 33 370V411M33 411Q33 421 43 421H87"/>
+<circle cx="87" cy="360" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="421" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 437H43Q33 437 33 447V488M33 488Q33 498 43 498H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 437H43Q33 437 33 447V488M33 488Q33 498 43 498H87"/>
+<circle cx="87" cy="437" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="498" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 607H43Q33 607 33 617V685M33 685Q33 695 43 695H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 607H43Q33 607 33 617V685M33 685Q33 695 43 695H87"/>
+<circle cx="87" cy="607" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="695" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 711H43Q33 711 33 721V828M33 762Q33 772 43 772H87M33 828Q33 838 43 838H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 711H43Q33 711 33 721V828M33 762Q33 772 43 772H87M33 828Q33 838 43 838H87"/>
+<circle cx="87" cy="711" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="772" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="838" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 870H43Q33 870 33 880V995M33 910Q33 920 43 920H87M33 995Q33 1005 43 1005H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 870H43Q33 870 33 880V995M33 910Q33 920 43 920H87M33 995Q33 1005 43 1005H87"/>
+<circle cx="87" cy="870" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="920" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1005" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 1021H43Q33 1021 33 1031V1072M33 1072Q33 1082 43 1082H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 1021H43Q33 1021 33 1031V1072M33 1072Q33 1082 43 1082H87"/>
+<circle cx="87" cy="1021" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1082" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 278H57Q47 278 47 288V1253M47 318Q47 328 57 328H87M47 669Q47 679 57 679H87M47 1253Q47 1263 57 1263H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 278H57Q47 278 47 288V1253M47 318Q47 328 57 328H87M47 669Q47 679 57 679H87M47 1253Q47 1263 57 1263H87"/>
+<circle cx="87" cy="278" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="328" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="679" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1263" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 788H71Q61 788 61 798V844M61 844Q61 854 71 854H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 788H71Q61 788 61 798V844M61 844Q61 854 71 854H87"/>
+<circle cx="87" cy="788" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="854" r="4.6" fill="#171b25"/>
+</g>
+</g>
+</svg>

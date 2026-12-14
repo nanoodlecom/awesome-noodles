@@ -1,6 +1,6 @@
 # Awesome Noodles
 
-Explore 161 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
+Explore 162 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
 
 [![Video and New sound both feed Video with sound.](brand/soundtrack.svg)](recipes/loop-a-soundtrack.md)
 
@@ -29,6 +29,7 @@ In [Repeat a sound under a video](recipes/loop-a-soundtrack.md), the cyan wire c
 
 | Open in Nanoodle | What you’ll do | Start with | Files |
 | --- | --- | --- | --- |
+| [Widen a photo beyond its frame](https://nanoodle.com/#library=expand-the-frame) | Expand a photo to a wide 16:9 frame, then check its subjects, lines and light survived the widening. | Your photo | [Recipe](recipes/expand-the-frame.md) · [JSON](graphs/expand-the-frame.noodle-graph.json) |
 | [Restore a damaged photo](https://nanoodle.com/#library=restore-the-photo) | Repair a scan, then compare the repaired face with the original. | Your photo | [Recipe](recipes/restore-the-photo.md) · [JSON](graphs/restore-the-photo.noodle-graph.json) |
 | [Separate a photo into layers](https://nanoodle.com/#library=photo-to-editable-layers) | Turn one picture into PNG layers you can move independently. | Your photo | [Recipe](recipes/photo-to-editable-layers.md) · [JSON](graphs/photo-to-editable-layers.noodle-graph.json) |
 | [Dress a portrait from references](https://nanoodle.com/#library=edit-with-references) | Combine a portrait, outfit, accessory and companion in one picture. | 4 images | [Recipe](recipes/edit-with-references.md) · [JSON](graphs/edit-with-references.noodle-graph.json) |

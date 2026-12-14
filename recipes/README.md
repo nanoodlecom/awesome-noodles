@@ -55,6 +55,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 
 | Recipe | First input to edit | What you need |
 | --- | --- | --- |
+| [Widen a photo beyond its frame](expand-the-frame.md) | Your photo | Your photo |
 | [Restore a damaged photo](restore-the-photo.md) | Damaged photo | Your photo |
 | [Separate a photo into layers](photo-to-editable-layers.md) | Photo | Your photo |
 | [Dress a portrait from references](edit-with-references.md) | Main photo | 4 images |
