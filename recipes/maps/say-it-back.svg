@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="618" viewBox="0 0 428 618" role="img" aria-labelledby="title desc">
+<title id="title">Check a spoken announcement</title>
+<desc id="desc">1. Announcement brief. 2. Write the announcement receives from 1 (Text). 3. Read it aloud receives from 2 (Text). 4. Transcribe the speech receives from 3 (Audio). 5. Script and transcript receives from 2 (Text), 4 (Text). 6. Compare the facts receives from 5 (Text). 7. Rate the reading receives from 5 (Text).</desc>
+<rect width="428" height="618" fill="#0b0d12" rx="16"/>
+<g font-family="Manrope, Arial, sans-serif" font-weight="600">
+<g transform="translate(16 29)"><defs><linearGradient id="tile" x2=".6" y2="1"><stop stop-color="#242d4a"/><stop offset="1" stop-color="#0a0b16"/></linearGradient><linearGradient id="cable" x1="8" y1="22.5" x2="24" y2="9.5" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9"/><stop offset=".58" stop-color="#7c8cff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x=".4" y=".4" width="31.2" height="31.2" rx="8" stroke="#404869" stroke-width=".8" fill="url(#tile)"/><g stroke="url(#cable)" fill="none"><path d="M11.2 22.5 C20 22.5 12 9.5 20.8 9.5" stroke-width="3.2"/><circle cx="8" cy="22.5" r="3.1" stroke-width="2.2"/><circle cx="24" cy="9.5" r="3.1" stroke-width="2.2"/></g></g>
+<text x="60" y="40" font-size="21" fill="#eef1f7" text-anchor="start">Check a spoken</text>
+<text x="60" y="65" font-size="21" fill="#eef1f7" text-anchor="start">announcement</text>
+<g><rect x="59" y="90" width="355" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="84" y="128" font-size="17" fill="#c3c9d6" text-anchor="middle">1</text>
+<path transform="translate(102 110)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="138" y="117" font-size="18" fill="#eef1f7" text-anchor="start">Announcement brief</text>
+<g font-weight="400">
+<text x="138" y="139" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="139" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="59" y="164" width="355" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="84" y="202" font-size="17" fill="#c3c9d6" text-anchor="middle">2</text>
+<path transform="translate(102 184)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="138" y="191" font-size="18" fill="#eef1f7" text-anchor="start">Write the announcement</text>
+<g font-weight="400">
+<text x="138" y="213" font-size="16" fill="#c3c9d6" text-anchor="start">From 1</text>
+<text x="398" y="213" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="59" y="238" width="355" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="84" y="276" font-size="17" fill="#c3c9d6" text-anchor="middle">3</text>
+<path transform="translate(102 258)" d="M3 9H7L12 5V19L7 15H3ZM16 9Q19 12 16 15M19 6Q25 12 19 18" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="138" y="265" font-size="18" fill="#eef1f7" text-anchor="start">Read it aloud</text>
+<g font-weight="400">
+<text x="138" y="287" font-size="16" fill="#c3c9d6" text-anchor="start">From 2</text>
+<text x="398" y="287" font-size="16" fill="#3ddc97" text-anchor="end">→ Audio</text>
+</g></g>
+<g><rect x="59" y="312" width="355" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="84" y="350" font-size="17" fill="#c3c9d6" text-anchor="middle">4</text>
+<path transform="translate(102 332)" d="M3 6V10M7 3V13M11 6V10M15 8H21M3 16H21M3 20H15" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="138" y="339" font-size="18" fill="#eef1f7" text-anchor="start">Transcribe the speech</text>
+<g font-weight="400">
+<text x="138" y="361" font-size="16" fill="#c3c9d6" text-anchor="start">From 3</text>
+<text x="398" y="361" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="59" y="386" width="355" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="84" y="424" font-size="17" fill="#c3c9d6" text-anchor="middle">5</text>
+<path transform="translate(102 406)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="138" y="413" font-size="18" fill="#eef1f7" text-anchor="start">Script and transcript</text>
+<g font-weight="400">
+<text x="138" y="435" font-size="16" fill="#c3c9d6" text-anchor="start">From 2, 4</text>
+<text x="398" y="435" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="59" y="460" width="355" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="84" y="498" font-size="17" fill="#c3c9d6" text-anchor="middle">6</text>
+<path transform="translate(102 480)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="138" y="487" font-size="18" fill="#eef1f7" text-anchor="start">Compare the facts</text>
+<g font-weight="400">
+<text x="138" y="509" font-size="16" fill="#c3c9d6" text-anchor="start">From 5</text>
+<text x="398" y="509" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="59" y="534" width="355" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="84" y="572" font-size="17" fill="#c3c9d6" text-anchor="middle">7</text>
+<path transform="translate(102 554)" d="M12 2L22 12L12 22L2 12ZM8.5 12L11 14.5L15.5 10" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="138" y="561" font-size="18" fill="#eef1f7" text-anchor="start">Rate the reading</text>
+<g font-weight="400">
+<text x="138" y="583" font-size="16" fill="#c3c9d6" text-anchor="start">From 5</text>
+<text x="398" y="583" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M59 122H29Q19 122 19 132V178M19 178Q19 188 29 188H59" stroke="#0b0d12" stroke-width="7"/><path d="M59 122H29Q19 122 19 132V178M19 178Q19 188 29 188H59"/>
+<circle cx="59" cy="122" r="4.6" fill="#171b25"/>
+<circle cx="59" cy="188" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M59 204H29Q19 204 19 214V392M19 252Q19 262 29 262H59M19 392Q19 402 29 402H59" stroke="#0b0d12" stroke-width="7"/><path d="M59 204H29Q19 204 19 214V392M19 252Q19 262 29 262H59M19 392Q19 402 29 402H59"/>
+<circle cx="59" cy="204" r="4.6" fill="#171b25"/>
+<circle cx="59" cy="262" r="4.6" fill="#171b25"/>
+<circle cx="59" cy="402" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M59 434H29Q19 434 19 444V556M19 482Q19 492 29 492H59M19 556Q19 566 29 566H59" stroke="#0b0d12" stroke-width="7"/><path d="M59 434H29Q19 434 19 444V556M19 482Q19 492 29 492H59M19 556Q19 566 29 566H59"/>
+<circle cx="59" cy="434" r="4.6" fill="#171b25"/>
+<circle cx="59" cy="492" r="4.6" fill="#171b25"/>
+<circle cx="59" cy="566" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#3ddc97" stroke-width="2.6">
+<path d="M59 278H43Q33 278 33 288V326M33 326Q33 336 43 336H59" stroke="#0b0d12" stroke-width="7"/><path d="M59 278H43Q33 278 33 288V326M33 326Q33 336 43 336H59"/>
+<circle cx="59" cy="278" r="4.6" fill="#171b25"/>
+<circle cx="59" cy="336" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M59 352H43Q33 352 33 362V408M33 408Q33 418 43 418H59" stroke="#0b0d12" stroke-width="7"/><path d="M59 352H43Q33 352 33 362V408M33 408Q33 418 43 418H59"/>
+<circle cx="59" cy="352" r="4.6" fill="#171b25"/>
+<circle cx="59" cy="418" r="4.6" fill="#171b25"/>
+</g>
+</g>
+</svg>

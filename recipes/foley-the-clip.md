@@ -31,6 +31,15 @@ An ellipsis marks a shortened sample. In **Outline**, expand the input and choos
 | Ask for the heard card | Listen to this soundtrack and write a HEARD CARD in exactly this shape, nothing else: EVENTS: 1. &#60;the thing… | `ask2.text` |
 
 <details>
+<summary>Wiring diagram</summary>
+
+Read down the page. **From** lists the steps that supply each box. The arrow names its output. Stills from one step to another share a wire.
+
+![Diagram of 22 steps. The next table lists the same connections.](maps/foley-the-clip.svg)
+
+</details>
+
+<details>
 <summary>How the 22 steps connect</summary>
 
 In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="529" viewBox="0 0 428 529" role="img" aria-labelledby="title desc">
+<title id="title">Score three linked scenes</title>
+<desc id="desc">1. Opening scene. 2. Middle scene. 3. Last scene. 4. Music. 5. Three scenes receives from 1 (Video), 2 (Video), 3 (Video). 6. Scored video receives from 5 (Video), 4 (Audio).</desc>
+<rect width="428" height="529" fill="#0b0d12" rx="16"/>
+<g font-family="Manrope, Arial, sans-serif" font-weight="600">
+<g transform="translate(16 16.5)"><defs><linearGradient id="tile" x2=".6" y2="1"><stop stop-color="#242d4a"/><stop offset="1" stop-color="#0a0b16"/></linearGradient><linearGradient id="cable" x1="8" y1="22.5" x2="24" y2="9.5" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9"/><stop offset=".58" stop-color="#7c8cff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x=".4" y=".4" width="31.2" height="31.2" rx="8" stroke="#404869" stroke-width=".8" fill="url(#tile)"/><g stroke="url(#cable)" fill="none"><path d="M11.2 22.5 C20 22.5 12 9.5 20.8 9.5" stroke-width="3.2"/><circle cx="8" cy="22.5" r="3.1" stroke-width="2.2"/><circle cx="24" cy="9.5" r="3.1" stroke-width="2.2"/></g></g>
+<text x="60" y="40" font-size="21" fill="#eef1f7" text-anchor="start">Score three linked scenes</text>
+<g><rect x="87" y="65" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="103" font-size="17" fill="#c3c9d6" text-anchor="middle">1</text>
+<path transform="translate(130 85)" d="M6 4H18Q21 4 21 7V17Q21 20 18 20H6Q3 20 3 17V7Q3 4 6 4ZM10 8.5L15.5 12L10 15.5Z" fill="none" stroke="#5ad1e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="92" font-size="18" fill="#eef1f7" text-anchor="start">Opening scene</text>
+<g font-weight="400">
+<text x="166" y="114" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="114" font-size="16" fill="#5ad1e6" text-anchor="end">→ Video</text>
+</g></g>
+<g><rect x="87" y="139" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="177" font-size="17" fill="#c3c9d6" text-anchor="middle">2</text>
+<path transform="translate(130 159)" d="M6 4H18Q21 4 21 7V17Q21 20 18 20H6Q3 20 3 17V7Q3 4 6 4ZM10 8.5L15.5 12L10 15.5Z" fill="none" stroke="#5ad1e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="166" font-size="18" fill="#eef1f7" text-anchor="start">Middle scene</text>
+<g font-weight="400">
+<text x="166" y="188" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="188" font-size="16" fill="#5ad1e6" text-anchor="end">→ Video</text>
+</g></g>
+<g><rect x="87" y="213" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="251" font-size="17" fill="#c3c9d6" text-anchor="middle">3</text>
+<path transform="translate(130 233)" d="M6 4H18Q21 4 21 7V17Q21 20 18 20H6Q3 20 3 17V7Q3 4 6 4ZM10 8.5L15.5 12L10 15.5Z" fill="none" stroke="#5ad1e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="240" font-size="18" fill="#eef1f7" text-anchor="start">Last scene</text>
+<g font-weight="400">
+<text x="166" y="262" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="262" font-size="16" fill="#5ad1e6" text-anchor="end">→ Video</text>
+</g></g>
+<g><rect x="87" y="287" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="325" font-size="17" fill="#c3c9d6" text-anchor="middle">4</text>
+<path transform="translate(130 307)" d="M3 10V14M7.5 6V18M12 3V21M16.5 8V16M21 10V14" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="314" font-size="18" fill="#eef1f7" text-anchor="start">Music</text>
+<g font-weight="400">
+<text x="166" y="336" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="336" font-size="16" fill="#3ddc97" text-anchor="end">→ Audio</text>
+</g></g>
+<g><rect x="87" y="361" width="327" height="74" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="404" font-size="17" fill="#c3c9d6" text-anchor="middle">5</text>
+<path transform="translate(130 386)" d="M3 5H9V19H3ZM15 5H21V19H15ZM9 12H15" fill="none" stroke="#5ad1e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="393" font-size="18" fill="#eef1f7" text-anchor="start">Three scenes</text>
+<g font-weight="400">
+<text x="166" y="415" font-size="16" fill="#c3c9d6" text-anchor="start">From 1, 2, 3</text>
+<text x="398" y="415" font-size="16" fill="#5ad1e6" text-anchor="end">→ Video</text>
+</g></g>
+<g><rect x="87" y="445" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="483" font-size="17" fill="#c3c9d6" text-anchor="middle">6</text>
+<path transform="translate(130 465)" d="M3 5H21V19H3ZM7 10V14M12 8V16M17 11V13" fill="none" stroke="#5ad1e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="472" font-size="18" fill="#eef1f7" text-anchor="start">Scored video</text>
+<g font-weight="400">
+<text x="166" y="494" font-size="16" fill="#c3c9d6" text-anchor="start">From 5, 4</text>
+<text x="398" y="494" font-size="16" fill="#5ad1e6" text-anchor="end">→ Video</text>
+</g></g>
+<g fill="none" stroke="#5ad1e6" stroke-width="2.6">
+<path d="M87 97H29Q19 97 19 107V364M19 364Q19 374 29 374H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 97H29Q19 97 19 107V364M19 364Q19 374 29 374H87"/>
+<circle cx="87" cy="97" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="374" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#5ad1e6" stroke-width="2.6">
+<path d="M87 422H29Q19 422 19 432V459M19 459Q19 469 29 469H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 422H29Q19 422 19 432V459M19 459Q19 469 29 469H87"/>
+<circle cx="87" cy="422" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="469" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#5ad1e6" stroke-width="2.6">
+<path d="M87 171H43Q33 171 33 181V380M33 380Q33 390 43 390H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 171H43Q33 171 33 181V380M33 380Q33 390 43 390H87"/>
+<circle cx="87" cy="171" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="390" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#5ad1e6" stroke-width="2.6">
+<path d="M87 245H57Q47 245 47 255V396M47 396Q47 406 57 406H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 245H57Q47 245 47 255V396M47 396Q47 406 57 406H87"/>
+<circle cx="87" cy="245" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="406" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#3ddc97" stroke-width="2.6">
+<path d="M87 319H71Q61 319 61 329V475M61 475Q61 485 71 485H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 319H71Q61 319 61 329V475M61 475Q61 485 71 485H87"/>
+<circle cx="87" cy="319" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="485" r="4.6" fill="#171b25"/>
+</g>
+</g>
+</svg>

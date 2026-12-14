@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="564" height="172" viewBox="0 0 564 172" role="img" aria-labelledby="title desc">
+<title id="title">Repeat a sound under a video</title>
+<desc id="desc">The cyan video wire and green audio wire meet at Video with sound.</desc>
+<defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#262c3a"/></pattern></defs>
+<rect width="564" height="172" rx="16" fill="#0b0d12"/>
+<rect width="564" height="172" rx="16" fill="url(#dots)"/>
+<g font-family="Manrope, Arial, sans-serif" font-weight="600">
+<rect x="20" y="20" width="166" height="54" rx="12" fill="#171b25" stroke="#262c3a"/>
+<path transform="translate(36 35)" d="M6 4H18Q21 4 21 7V17Q21 20 18 20H6Q3 20 3 17V7Q3 4 6 4ZM10 8.5L15.5 12L10 15.5Z" fill="none" stroke="#5ad1e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="54" font-size="19" fill="#eef1f7" text-anchor="start">Video</text>
+<rect x="20" y="98" width="166" height="54" rx="12" fill="#171b25" stroke="#262c3a"/>
+<path transform="translate(36 113)" d="M3 10V14M7.5 6V18M12 3V21M16.5 8V16M21 10V14" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="132" font-size="19" fill="#eef1f7" text-anchor="start">New sound</text>
+<rect x="313" y="45" width="231" height="82" rx="12" fill="#171b25" stroke="#262c3a"/>
+<path transform="translate(329 74)" d="M3 5H21V19H3ZM7 10V14M12 8V16M17 11V13" fill="none" stroke="#5ad1e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="364" y="93" font-size="19" fill="#eef1f7" text-anchor="start">Video with sound</text>
+<g stroke="#5ad1e6" stroke-width="3" fill="#171b25">
+<path d="M186 47C250 47 249 70 313 70" fill="none"/>
+<circle cx="186" cy="47" r="6"/><circle cx="313" cy="70" r="6"/></g>
+<g stroke="#3ddc97" stroke-width="3" fill="#171b25">
+<path d="M186 125C250 125 249 102 313 102" fill="none"/>
+<circle cx="186" cy="125" r="6"/><circle cx="313" cy="102" r="6"/></g>
+</g>
+</svg>

@@ -6,6 +6,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { authorInputs, independentRevision } from "./graph-io.mjs";
 import { makeLink } from "./make-link.mjs";
+import { diagram, soundtrack, sourceIds } from "./wiring.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const cell = text => text.replaceAll("|", "\\|");
@@ -168,16 +169,7 @@ function action(n) {
 function connections(graph, steps) {
   const names = new Map(steps.map(n => [n.id, n.name]));
   return steps.map((n, i) => {
-    const incoming = graph.links.filter(l => l.to.node === n.id);
-    if (n.type === "join") {
-      if (!["a", "b"].every(port => incoming.some(l => l.to.port === port)))
-        throw new Error("Join needs both texts: " + n.id);
-      incoming.sort((x, y) => x.to.port.localeCompare(y.to.port, "en"));
-    }
-    if (n.type === "combine") incoming.sort((x, y) =>
-      x.to.port.localeCompare(y.to.port, "en", { numeric: true }));
-    const sources = incoming.map(l => l.from.node);
-    const from = ["join", "combine"].includes(n.type) ? sources : [...new Set(sources)];
+    const from = sourceIds(n, graph.links);
     const labels = from.map(id => {
       if (!names.get(id)) throw new Error("Missing step for input of " + n.id);
       return cell(names.get(id));
@@ -216,10 +208,14 @@ export function renderReadme(entries) {
     `[${g}](#${g.toLowerCase().replace(/[^\w -]/g, "").replaceAll(" ", "-")})`).join(" · ");
   return `# Awesome Noodles
 
-Pick one of ${entries.length} editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. Follow the wires to see where its result goes.
+Explore ${entries.length} editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
+
+[![Video and New sound both feed Video with sound.](brand/soundtrack.svg)](recipes/loop-a-soundtrack.md)
+
+In [Repeat a sound under a video](recipes/loop-a-soundtrack.md), the cyan wire carries the video and the green wire carries the new audio. [See all five wire types](https://branding.nanoodle.com/noodles/).
 
 - **First visit?** [Join two train shots](recipes/join-two-shots.md) or [animate a pixel fox](https://nanoodle.com/guide/examples/slice-3d) in your browser without a key. You can also [compare saved storyboard frames](evidence/README.md#storyboard-relay) or [try rewriting a short reply](recipes/humanize-comment.md).
-- **Explore a workflow.** Open a title to see the full canvas. In **Outline**, expand any name to trace its wires or choose **Read text** to copy a prompt. Use the magnifier beside a name to zoom to that box. “Sample text” means you can keep the supplied inputs.
+- **Explore a workflow.** Open a title to see the canvas or a recipe to see its **Wiring diagram**. In **Outline**, expand a name to trace its wires or choose **Read text** to copy a prompt. “Sample text” means you can keep the supplied inputs.
 - **Read a result before spending.** A recipe pairs an observation from a contributor’s notes with a check you can do yourself. In the [tree example](recipes/bst-check.md#check-the-result), all seven numbers are present but one missing line cuts off a branch.
 - **Run with care.** Check **Details** for what a run involves and how to judge the result. Generating new results sends the relevant inputs to the provider and can spend NanoGPT balance. Review the models and estimate first. A model’s own review can miss mistakes.
 
@@ -244,6 +240,8 @@ export function renderIndex(entries) {
   return `# Run a workflow from a terminal
 
 Each [workflow](../README.md) has a recipe with its inputs, a result check and two ways to run it. Choose **one** command per step. The examples assume your terminal is at the root of a local copy of this repository.
+
+The **Wiring diagram** in each recipe uses the same numbers as the step and result tables. The arrows name the output types. See [the soundtrack recipe](loop-a-soundtrack.md) for a three-step example.
 
 For examples with model steps, read **Check the result** first. The observations come from earlier runs. The linked notes give the context. Prompts, prices and results can change.
 
@@ -386,12 +384,15 @@ function textEdit({ first, also, graph, edit }) {
   ].join("\n\n");
 }
 
-export function renderRecipe(e) {
+function recipeSteps(e) {
+  return orderedSteps(e.graph, e.first.nodeId, e.also.map(i => i.nodeId));
+}
+
+export function renderRecipe(e, steps = recipeSteps(e)) {
   const exercise = exercises[e.slug];
   if (!!exercise !== !!e.practice) throw new Error("Missing practice edit or exercise for " + e.slug);
   const files = e.inputs.filter(i => i.required);
   const hasVideo = e.graph.nodes.some(node => ["tvideo", "ivideo", "vedit", "lipsync"].includes(node.type));
-  const steps = orderedSteps(e.graph, e.first.nodeId, e.also.map(i => i.nodeId));
   const { keep, rows, printed } = planResults(e, steps);
   const separator = keep.length || files.length > 1 || (hasVideo && files.length) ? " \\\n  " : " ";
   const flags = files.map(i => separator + "--input " + i.cli + "=@" + filename(i)).join("") +
@@ -427,7 +428,18 @@ export function renderRecipe(e) {
   const practice = e.practice ? "\nUse your own files or save the examples in the table. They come from the [original run](https://nanoodle.com/guide/field-notes/#" + e.practice.story + "). Save each file under its linked name in the repository root for the commands below.\n" : "";
   const joinTip = steps.some(n => n.type === "join")
     ? " **Join text** takes the inputs in the order shown. Its separator can include instructions." : "";
+  const diagramHint = steps.some(n => n.type === "vframes")
+    ? " Stills from one step to another share a wire." : "";
   const details = `<details>
+<summary>Wiring diagram</summary>
+
+Read down the page. **From** lists the steps that supply each box. The arrow names its output.${diagramHint}
+
+![Diagram of ${steps.length} ${steps.length === 1 ? "step" : "steps"}. The next table lists the same connections.](maps/${e.slug}.svg)
+
+</details>
+
+<details>
 <summary>${steps.length === 1 ? "The only step" : "How the " + steps.length + " steps connect"}</summary>
 
 In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.${joinTip}
@@ -534,7 +546,12 @@ ${results}${again}[All workflows](../README.md) · [All recipes](README.md) · [
 export function generatedFiles(root = ROOT) {
   const entries = collectRecipes(root);
   const files = { "recipes/README.md": renderIndex(entries) };
-  for (const e of entries) files["recipes/" + e.slug + ".md"] = renderRecipe(e);
+  for (const e of entries) {
+    const steps = recipeSteps(e);
+    files["recipes/" + e.slug + ".md"] = renderRecipe(e, steps);
+    files["recipes/maps/" + e.slug + ".svg"] = diagram(e.title, steps, e.graph.links);
+    if (e.slug === "loop-a-soundtrack") files["brand/soundtrack.svg"] = soundtrack();
+  }
   return { entries, files };
 }
 
@@ -556,7 +573,8 @@ function refreshNotes(root) {
 export function writeRecipes(root = ROOT) {
   refreshNotes(root);
   const { entries, files } = generatedFiles(root);
-  mkdirSync(join(root, "recipes"), { recursive: true });
+  mkdirSync(join(root, "recipes", "maps"), { recursive: true });
+  mkdirSync(join(root, "brand"), { recursive: true });
   writeFileSync(join(root, "README.md"), renderReadme(entries));
   for (const [rel, body] of Object.entries(files)) writeFileSync(join(root, rel), body);
   return { entries, files };
@@ -564,5 +582,5 @@ export function writeRecipes(root = ROOT) {
 
 if (process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href) {
   const { entries } = writeRecipes();
-  console.log(`Generated README and ${entries.length} recipes with their index`);
+  console.log(`Generated README and ${entries.length} recipes with wiring diagrams and index`);
 }

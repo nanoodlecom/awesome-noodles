@@ -23,6 +23,15 @@ Use your own files or save the examples in the table. They come from the [origin
 | Video | [1-pixverse-multi-clip.mp4](https://media.nanoodle.com/subnano/2026-11-06-multi-clip-shot-list/1-pixverse-multi-clip.mp4) | `take.video` |
 
 <details>
+<summary>Wiring diagram</summary>
+
+Read down the page. **From** lists the steps that supply each box. The arrow names its output. Stills from one step to another share a wire.
+
+![Diagram of 2 steps. The next table lists the same connections.](maps/inspect-four-frames.svg)
+
+</details>
+
+<details>
 <summary>How the 2 steps connect</summary>
 
 In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.

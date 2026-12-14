@@ -23,6 +23,15 @@ Place the original beside the repair. Cover the damaged areas on both. Check the
 | Damaged photo | Your image, e.g. `damaged-photo.jpg` | `photo.image` |
 
 <details>
+<summary>Wiring diagram</summary>
+
+Read down the page. **From** lists the steps that supply each box. The arrow names its output.
+
+![Diagram of 6 steps. The next table lists the same connections.](maps/restore-the-photo.svg)
+
+</details>
+
+<details>
 <summary>How the 6 steps connect</summary>
 
 In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.

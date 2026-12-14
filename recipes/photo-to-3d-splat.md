@@ -23,6 +23,15 @@ Start at the camera angle of the photo. Orbit past the tip of a wing and watch w
 | Object photo | Your image, e.g. `object-photo.jpg` | `src.image` |
 
 <details>
+<summary>Wiring diagram</summary>
+
+Read down the page. **From** lists the steps that supply each box. The arrow names its output.
+
+![Diagram of 4 steps. The next table lists the same connections.](maps/photo-to-3d-splat.svg)
+
+</details>
+
+<details>
 <summary>How the 4 steps connect</summary>
 
 In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.

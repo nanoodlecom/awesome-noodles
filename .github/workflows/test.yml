@@ -68,7 +68,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: nanoodlecom/nanoodle
-          ref: 3d85e98218b3e6ce8e9c5ac9e93e5c2330eafb7d
+          ref: eabd53406b822c9788f9fc97abf84b52e6a6dabf
           path: nanoodle
           persist-credentials: false
           sparse-checkout-cone-mode: false

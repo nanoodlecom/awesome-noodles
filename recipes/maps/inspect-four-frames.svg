@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="248" viewBox="0 0 428 248" role="img" aria-labelledby="title desc">
+<title id="title">Inspect four moments in a video</title>
+<desc id="desc">1. Video. 2. Four stills receives from 1 (Video).</desc>
+<rect width="428" height="248" fill="#0b0d12" rx="16"/>
+<g font-family="Manrope, Arial, sans-serif" font-weight="600">
+<g transform="translate(16 29)"><defs><linearGradient id="tile" x2=".6" y2="1"><stop stop-color="#242d4a"/><stop offset="1" stop-color="#0a0b16"/></linearGradient><linearGradient id="cable" x1="8" y1="22.5" x2="24" y2="9.5" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9"/><stop offset=".58" stop-color="#7c8cff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x=".4" y=".4" width="31.2" height="31.2" rx="8" stroke="#404869" stroke-width=".8" fill="url(#tile)"/><g stroke="url(#cable)" fill="none"><path d="M11.2 22.5 C20 22.5 12 9.5 20.8 9.5" stroke-width="3.2"/><circle cx="8" cy="22.5" r="3.1" stroke-width="2.2"/><circle cx="24" cy="9.5" r="3.1" stroke-width="2.2"/></g></g>
+<text x="60" y="40" font-size="21" fill="#eef1f7" text-anchor="start">Inspect four moments in a</text>
+<text x="60" y="65" font-size="21" fill="#eef1f7" text-anchor="start">video</text>
+<g><rect x="45" y="90" width="369" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="70" y="128" font-size="17" fill="#c3c9d6" text-anchor="middle">1</text>
+<path transform="translate(88 110)" d="M6 4H18Q21 4 21 7V17Q21 20 18 20H6Q3 20 3 17V7Q3 4 6 4ZM10 8.5L15.5 12L10 15.5Z" fill="none" stroke="#5ad1e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="124" y="117" font-size="18" fill="#eef1f7" text-anchor="start">Video</text>
+<g font-weight="400">
+<text x="124" y="139" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="139" font-size="16" fill="#5ad1e6" text-anchor="end">→ Video</text>
+</g></g>
+<g><rect x="45" y="164" width="369" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="70" y="202" font-size="17" fill="#c3c9d6" text-anchor="middle">2</text>
+<path transform="translate(88 184)" d="M3 7H17V20H3ZM7 3H21V16M3 17L8 12L13 17M13 11H13.1" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="124" y="191" font-size="18" fill="#eef1f7" text-anchor="start">Four stills</text>
+<g font-weight="400">
+<text x="124" y="213" font-size="16" fill="#c3c9d6" text-anchor="start">From 1</text>
+<text x="398" y="213" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g fill="none" stroke="#5ad1e6" stroke-width="2.6">
+<path d="M45 122H29Q19 122 19 132V186M19 186Q19 196 29 196H45" stroke="#0b0d12" stroke-width="7"/><path d="M45 122H29Q19 122 19 132V186M19 186Q19 196 29 196H45"/>
+<circle cx="45" cy="122" r="4.6" fill="#171b25"/>
+<circle cx="45" cy="196" r="4.6" fill="#171b25"/>
+</g>
+</g>
+</svg>

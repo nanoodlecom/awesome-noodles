@@ -25,6 +25,15 @@ An ellipsis marks a shortened sample. In **Outline**, expand the input and choos
 | Shore brief | Five landmarks in a row along the shore of a still lake, left to right: 1) a red-and-white striped… | `scene.text` |
 
 <details>
+<summary>Wiring diagram</summary>
+
+Read down the page. **From** lists the steps that supply each box. The arrow names its output.
+
+![Diagram of 9 steps. The next table lists the same connections.](maps/mirror-check.svg)
+
+</details>
+
+<details>
 <summary>How the 9 steps connect</summary>
 
 In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.

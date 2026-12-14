@@ -24,6 +24,15 @@ Use your own files or save the examples in the table. They come from the [origin
 | New sound | [3-rain-sfx-loop.mp3](https://media.nanoodle.com/subnano/2026-11-07-rain-window-loop/3-rain-sfx-loop.mp3) | `ambience.audio` |
 
 <details>
+<summary>Wiring diagram</summary>
+
+Read down the page. **From** lists the steps that supply each box. The arrow names its output.
+
+![Diagram of 3 steps. The next table lists the same connections.](maps/loop-a-soundtrack.svg)
+
+</details>
+
+<details>
 <summary>How the 3 steps connect</summary>
 
 In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.

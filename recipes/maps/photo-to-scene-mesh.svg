@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="371" viewBox="0 0 428 371" role="img" aria-labelledby="title desc">
+<title id="title">Rebuild a scene from a photo</title>
+<desc id="desc">1. Scene photo. 2. Describe the scene receives from 1 (Image). 3. Build the scene model receives from 1 (Image). 4. Write a viewing guide receives from 2 (Text).</desc>
+<rect width="428" height="371" fill="#0b0d12" rx="16"/>
+<g font-family="Manrope, Arial, sans-serif" font-weight="600">
+<g transform="translate(16 16.5)"><defs><linearGradient id="tile" x2=".6" y2="1"><stop stop-color="#242d4a"/><stop offset="1" stop-color="#0a0b16"/></linearGradient><linearGradient id="cable" x1="8" y1="22.5" x2="24" y2="9.5" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9"/><stop offset=".58" stop-color="#7c8cff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x=".4" y=".4" width="31.2" height="31.2" rx="8" stroke="#404869" stroke-width=".8" fill="url(#tile)"/><g stroke="url(#cable)" fill="none"><path d="M11.2 22.5 C20 22.5 12 9.5 20.8 9.5" stroke-width="3.2"/><circle cx="8" cy="22.5" r="3.1" stroke-width="2.2"/><circle cx="24" cy="9.5" r="3.1" stroke-width="2.2"/></g></g>
+<text x="60" y="40" font-size="21" fill="#eef1f7" text-anchor="start">Rebuild a scene from a photo</text>
+<g><rect x="59" y="65" width="355" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="84" y="103" font-size="17" fill="#c3c9d6" text-anchor="middle">1</text>
+<path transform="translate(102 85)" d="M6 4H18Q21 4 21 7V17Q21 20 18 20H6Q3 20 3 17V7Q3 4 6 4ZM3 16L9 10L16 17M14 15L17 12L21 16M16 8H16.1" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="138" y="92" font-size="18" fill="#eef1f7" text-anchor="start">Scene photo</text>
+<g font-weight="400">
+<text x="138" y="114" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="114" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="59" y="139" width="355" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="84" y="177" font-size="17" fill="#c3c9d6" text-anchor="middle">2</text>
+<path transform="translate(102 159)" d="M2 12Q6 5 12 5Q18 5 22 12Q18 19 12 19Q6 19 2 12ZM15 12A3 3 0 1 1 9 12A3 3 0 1 1 15 12Z" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="138" y="166" font-size="18" fill="#eef1f7" text-anchor="start">Describe the scene</text>
+<g font-weight="400">
+<text x="138" y="188" font-size="16" fill="#c3c9d6" text-anchor="start">From 1</text>
+<text x="398" y="188" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="59" y="213" width="355" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="84" y="251" font-size="17" fill="#c3c9d6" text-anchor="middle">3</text>
+<path transform="translate(102 233)" d="M12 2L21 7V17L12 22L3 17V7ZM3 7L12 12L21 7M12 12V22M7.5 4.5L16.5 9.5V14" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="138" y="240" font-size="18" fill="#eef1f7" text-anchor="start">Build the scene model</text>
+<g font-weight="400">
+<text x="138" y="262" font-size="16" fill="#c3c9d6" text-anchor="start">From 1</text>
+<text x="398" y="262" font-size="16" fill="#a78bfa" text-anchor="end">→ 3D</text>
+</g></g>
+<g><rect x="59" y="287" width="355" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="84" y="325" font-size="17" fill="#c3c9d6" text-anchor="middle">4</text>
+<path transform="translate(102 307)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="138" y="314" font-size="18" fill="#eef1f7" text-anchor="start">Write a viewing guide</text>
+<g font-weight="400">
+<text x="138" y="336" font-size="16" fill="#c3c9d6" text-anchor="start">From 2</text>
+<text x="398" y="336" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M59 97H29Q19 97 19 107V235M19 153Q19 163 29 163H59M19 235Q19 245 29 245H59" stroke="#0b0d12" stroke-width="7"/><path d="M59 97H29Q19 97 19 107V235M19 153Q19 163 29 163H59M19 235Q19 245 29 245H59"/>
+<circle cx="59" cy="97" r="4.6" fill="#171b25"/>
+<circle cx="59" cy="163" r="4.6" fill="#171b25"/>
+<circle cx="59" cy="245" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M59 179H43Q33 179 33 189V309M33 309Q33 319 43 319H59" stroke="#0b0d12" stroke-width="7"/><path d="M59 179H43Q33 179 33 189V309M33 309Q33 319 43 319H59"/>
+<circle cx="59" cy="179" r="4.6" fill="#171b25"/>
+<circle cx="59" cy="319" r="4.6" fill="#171b25"/>
+</g>
+</g>
+</svg>

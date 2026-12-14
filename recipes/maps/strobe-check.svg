@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="1465" viewBox="0 0 428 1465" role="img" aria-labelledby="title desc">
+<title id="title">Freeze a moving ball</title>
+<desc id="desc">1. First reading instructions. 2. Second reading instructions. 3. Studio setting. 4. Plan the ball’s path receives from 3 (Text). 5. Setting and plan receives from 3 (Text), 4 (Text). 6. Write the image prompt receives from 5 (Text). 7. Draw successive positions receives from 6 (Text). 8. Measure the gaps receives from 7 (Image), 1 (Text). 9. Plan and observations receives from 4 (Text), 8 (Text). 10. Compare with the plan receives from 9 (Text). 11. Findings and review receives from 9 (Text), 10 (Text). 12. Rate the first attempt receives from 11 (Text), 7 (Image). 13. Suggest corrections receives from 11 (Text). 14. Revise the image receives from 13 (Text), 7 (Image). 15. Read the revision receives from 14 (Image), 2 (Text). 16. Plan and new reading receives from 4 (Text), 15 (Text). 17. Check the revision receives from 16 (Text).</desc>
+<rect width="428" height="1465" fill="#0b0d12" rx="16"/>
+<g font-family="Manrope, Arial, sans-serif" font-weight="600">
+<g transform="translate(16 16.5)"><defs><linearGradient id="tile" x2=".6" y2="1"><stop stop-color="#242d4a"/><stop offset="1" stop-color="#0a0b16"/></linearGradient><linearGradient id="cable" x1="8" y1="22.5" x2="24" y2="9.5" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9"/><stop offset=".58" stop-color="#7c8cff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x=".4" y=".4" width="31.2" height="31.2" rx="8" stroke="#404869" stroke-width=".8" fill="url(#tile)"/><g stroke="url(#cable)" fill="none"><path d="M11.2 22.5 C20 22.5 12 9.5 20.8 9.5" stroke-width="3.2"/><circle cx="8" cy="22.5" r="3.1" stroke-width="2.2"/><circle cx="24" cy="9.5" r="3.1" stroke-width="2.2"/></g></g>
+<text x="60" y="40" font-size="21" fill="#eef1f7" text-anchor="start">Freeze a moving ball</text>
+<g><rect x="101" y="65" width="313" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="114" font-size="17" fill="#c3c9d6" text-anchor="middle">1</text>
+<path transform="translate(144 96)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="92" font-size="18" fill="#eef1f7" text-anchor="start">First reading</text>
+<text x="180" y="114" font-size="18" fill="#eef1f7" text-anchor="start">instructions</text>
+<g font-weight="400">
+<text x="180" y="136" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="136" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="161" width="313" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="210" font-size="17" fill="#c3c9d6" text-anchor="middle">2</text>
+<path transform="translate(144 192)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="188" font-size="18" fill="#eef1f7" text-anchor="start">Second reading</text>
+<text x="180" y="210" font-size="18" fill="#eef1f7" text-anchor="start">instructions</text>
+<g font-weight="400">
+<text x="180" y="232" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="232" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="257" width="313" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="295" font-size="17" fill="#c3c9d6" text-anchor="middle">3</text>
+<path transform="translate(144 277)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="284" font-size="18" fill="#eef1f7" text-anchor="start">Studio setting</text>
+<g font-weight="400">
+<text x="180" y="306" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="306" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="331" width="313" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="369" font-size="17" fill="#c3c9d6" text-anchor="middle">4</text>
+<path transform="translate(144 351)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="358" font-size="18" fill="#eef1f7" text-anchor="start">Plan the ball’s path</text>
+<g font-weight="400">
+<text x="180" y="380" font-size="16" fill="#c3c9d6" text-anchor="start">From 3</text>
+<text x="398" y="380" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="405" width="313" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="443" font-size="17" fill="#c3c9d6" text-anchor="middle">5</text>
+<path transform="translate(144 425)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="432" font-size="18" fill="#eef1f7" text-anchor="start">Setting and plan</text>
+<g font-weight="400">
+<text x="180" y="454" font-size="16" fill="#c3c9d6" text-anchor="start">From 3, 4</text>
+<text x="398" y="454" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="479" width="313" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="528" font-size="17" fill="#c3c9d6" text-anchor="middle">6</text>
+<path transform="translate(144 510)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="506" font-size="18" fill="#eef1f7" text-anchor="start">Write the image</text>
+<text x="180" y="528" font-size="18" fill="#eef1f7" text-anchor="start">prompt</text>
+<g font-weight="400">
+<text x="180" y="550" font-size="16" fill="#c3c9d6" text-anchor="start">From 5</text>
+<text x="398" y="550" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="575" width="313" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="624" font-size="17" fill="#c3c9d6" text-anchor="middle">7</text>
+<path transform="translate(144 606)" d="M10 4H6Q3 4 3 7V17Q3 20 6 20H18Q21 20 21 17V13M3 16L9 10L16 17M17 2Q17 7 12 7Q17 7 17 12Q17 7 22 7Q17 7 17 2Z" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="602" font-size="18" fill="#eef1f7" text-anchor="start">Draw successive</text>
+<text x="180" y="624" font-size="18" fill="#eef1f7" text-anchor="start">positions</text>
+<g font-weight="400">
+<text x="180" y="646" font-size="16" fill="#c3c9d6" text-anchor="start">From 6</text>
+<text x="398" y="646" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="101" y="671" width="313" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="709" font-size="17" fill="#c3c9d6" text-anchor="middle">8</text>
+<path transform="translate(144 691)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="698" font-size="18" fill="#eef1f7" text-anchor="start">Measure the gaps</text>
+<g font-weight="400">
+<text x="180" y="720" font-size="16" fill="#c3c9d6" text-anchor="start">From 7, 1</text>
+<text x="398" y="720" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="745" width="313" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="783" font-size="17" fill="#c3c9d6" text-anchor="middle">9</text>
+<path transform="translate(144 765)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="772" font-size="18" fill="#eef1f7" text-anchor="start">Plan and observations</text>
+<g font-weight="400">
+<text x="180" y="794" font-size="16" fill="#c3c9d6" text-anchor="start">From 4, 8</text>
+<text x="398" y="794" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="819" width="313" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="868" font-size="17" fill="#c3c9d6" text-anchor="middle">10</text>
+<path transform="translate(144 850)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="846" font-size="18" fill="#eef1f7" text-anchor="start">Compare with the</text>
+<text x="180" y="868" font-size="18" fill="#eef1f7" text-anchor="start">plan</text>
+<g font-weight="400">
+<text x="180" y="890" font-size="16" fill="#c3c9d6" text-anchor="start">From 9</text>
+<text x="398" y="890" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="915" width="313" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="953" font-size="17" fill="#c3c9d6" text-anchor="middle">11</text>
+<path transform="translate(144 935)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="942" font-size="18" fill="#eef1f7" text-anchor="start">Findings and review</text>
+<g font-weight="400">
+<text x="180" y="964" font-size="16" fill="#c3c9d6" text-anchor="start">From 9, 10</text>
+<text x="398" y="964" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="989" width="313" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="1038" font-size="17" fill="#c3c9d6" text-anchor="middle">12</text>
+<path transform="translate(144 1020)" d="M12 2L22 12L12 22L2 12ZM8.5 12L11 14.5L15.5 10" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="1016" font-size="18" fill="#eef1f7" text-anchor="start">Rate the first</text>
+<text x="180" y="1038" font-size="18" fill="#eef1f7" text-anchor="start">attempt</text>
+<g font-weight="400">
+<text x="180" y="1060" font-size="16" fill="#c3c9d6" text-anchor="start">From 11, 7</text>
+<text x="398" y="1060" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="1085" width="313" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="1123" font-size="17" fill="#c3c9d6" text-anchor="middle">13</text>
+<path transform="translate(144 1105)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="1112" font-size="18" fill="#eef1f7" text-anchor="start">Suggest corrections</text>
+<g font-weight="400">
+<text x="180" y="1134" font-size="16" fill="#c3c9d6" text-anchor="start">From 11</text>
+<text x="398" y="1134" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="1159" width="313" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="1197" font-size="17" fill="#c3c9d6" text-anchor="middle">14</text>
+<path transform="translate(144 1179)" d="M4 15L16 3Q17 2 18 3L21 6Q22 7 21 8L9 20L3 21ZM13 6L18 11M14 20H21" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="1186" font-size="18" fill="#eef1f7" text-anchor="start">Revise the image</text>
+<g font-weight="400">
+<text x="180" y="1208" font-size="16" fill="#c3c9d6" text-anchor="start">From 13, 7</text>
+<text x="398" y="1208" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="101" y="1233" width="313" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="1271" font-size="17" fill="#c3c9d6" text-anchor="middle">15</text>
+<path transform="translate(144 1253)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="1260" font-size="18" fill="#eef1f7" text-anchor="start">Read the revision</text>
+<g font-weight="400">
+<text x="180" y="1282" font-size="16" fill="#c3c9d6" text-anchor="start">From 14, 2</text>
+<text x="398" y="1282" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="1307" width="313" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="1345" font-size="17" fill="#c3c9d6" text-anchor="middle">16</text>
+<path transform="translate(144 1327)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="1334" font-size="18" fill="#eef1f7" text-anchor="start">Plan and new reading</text>
+<g font-weight="400">
+<text x="180" y="1356" font-size="16" fill="#c3c9d6" text-anchor="start">From 4, 15</text>
+<text x="398" y="1356" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="1381" width="313" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="1419" font-size="17" fill="#c3c9d6" text-anchor="middle">17</text>
+<path transform="translate(144 1401)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="1408" font-size="18" fill="#eef1f7" text-anchor="start">Check the revision</text>
+<g font-weight="400">
+<text x="180" y="1430" font-size="16" fill="#c3c9d6" text-anchor="start">From 16</text>
+<text x="398" y="1430" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 108H29Q19 108 19 118V693M19 693Q19 703 29 703H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 108H29Q19 108 19 118V693M19 693Q19 703 29 703H101"/>
+<circle cx="101" cy="108" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="703" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 719H29Q19 719 19 729V767M19 767Q19 777 29 777H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 719H29Q19 719 19 729V767M19 767Q19 777 29 777H101"/>
+<circle cx="101" cy="719" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="777" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 793H29Q19 793 19 803V921M19 844Q19 854 29 854H101M19 921Q19 931 29 931H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 793H29Q19 793 19 803V921M19 844Q19 854 29 854H101M19 921Q19 931 29 931H101"/>
+<circle cx="101" cy="793" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="854" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="931" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 963H29Q19 963 19 973V1099M19 1014Q19 1024 29 1024H101M19 1099Q19 1109 29 1109H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 963H29Q19 963 19 973V1099M19 1014Q19 1024 29 1024H101M19 1099Q19 1109 29 1109H101"/>
+<circle cx="101" cy="963" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1024" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1109" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 1125H29Q19 1125 19 1135V1165M19 1165Q19 1175 29 1175H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 1125H29Q19 1125 19 1135V1165M19 1165Q19 1175 29 1175H101"/>
+<circle cx="101" cy="1125" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1175" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M101 1207H29Q19 1207 19 1217V1239M19 1239Q19 1249 29 1249H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 1207H29Q19 1207 19 1217V1239M19 1239Q19 1249 29 1249H101"/>
+<circle cx="101" cy="1207" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1249" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 1281H29Q19 1281 19 1291V1329M19 1329Q19 1339 29 1339H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 1281H29Q19 1281 19 1291V1329M19 1329Q19 1339 29 1339H101"/>
+<circle cx="101" cy="1281" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1339" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 1355H29Q19 1355 19 1365V1403M19 1403Q19 1413 29 1413H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 1355H29Q19 1355 19 1365V1403M19 1403Q19 1413 29 1413H101"/>
+<circle cx="101" cy="1355" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1413" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 204H43Q33 204 33 214V1255M33 1255Q33 1265 43 1265H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 204H43Q33 204 33 214V1255M33 1255Q33 1265 43 1265H101"/>
+<circle cx="101" cy="204" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1265" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 289H57Q47 289 47 299V411M47 345Q47 355 57 355H101M47 411Q47 421 57 421H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 289H57Q47 289 47 299V411M47 345Q47 355 57 355H101M47 411Q47 421 57 421H101"/>
+<circle cx="101" cy="289" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="355" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="421" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 453H57Q47 453 47 463V504M47 504Q47 514 57 514H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 453H57Q47 453 47 463V504M47 504Q47 514 57 514H101"/>
+<circle cx="101" cy="453" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="514" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 530H57Q47 530 47 540V600M47 600Q47 610 57 610H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 530H57Q47 530 47 540V600M47 600Q47 610 57 610H101"/>
+<circle cx="101" cy="530" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="610" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M101 626H57Q47 626 47 636V1181M47 677Q47 687 57 687H101M47 1030Q47 1040 57 1040H101M47 1181Q47 1191 57 1191H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 626H57Q47 626 47 636V1181M47 677Q47 687 57 687H101M47 1030Q47 1040 57 1040H101M47 1181Q47 1191 57 1191H101"/>
+<circle cx="101" cy="626" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="687" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1040" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1191" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 371H71Q61 371 61 381V1313M61 427Q61 437 71 437H101M61 751Q61 761 71 761H101M61 1313Q61 1323 71 1323H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 371H71Q61 371 61 381V1313M61 427Q61 437 71 437H101M61 751Q61 761 71 761H101M61 1313Q61 1323 71 1323H101"/>
+<circle cx="101" cy="371" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="437" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="761" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1323" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 870H85Q75 870 75 880V937M75 937Q75 947 85 947H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 870H85Q75 870 75 880V937M75 937Q75 947 85 947H101"/>
+<circle cx="101" cy="870" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="947" r="4.6" fill="#171b25"/>
+</g>
+</g>
+</svg>

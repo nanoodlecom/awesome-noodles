@@ -2,6 +2,8 @@
 
 Each [workflow](../README.md) has a recipe with its inputs, a result check and two ways to run it. Choose **one** command per step. The examples assume your terminal is at the root of a local copy of this repository.
 
+The **Wiring diagram** in each recipe uses the same numbers as the step and result tables. The arrows name the output types. See [the soundtrack recipe](loop-a-soundtrack.md) for a three-step example.
+
 For examples with model steps, read **Check the result** first. The observations come from earlier runs. The linked notes give the context. Prompts, prices and results can change.
 
 1. [Set up one runner](#current-runners). Skip this if your runner already offers the options in your recipe.

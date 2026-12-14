@@ -26,6 +26,15 @@ An ellipsis marks a shortened sample. In **Outline**, expand the input and choos
 | Layer instruction | Separate this image into editable layers: background, main subject, and any other distinct elements, each… | `how.text` |
 
 <details>
+<summary>Wiring diagram</summary>
+
+Read down the page. **From** lists the steps that supply each box. The arrow names its output.
+
+![Diagram of 5 steps. The next table lists the same connections.](maps/photo-to-editable-layers.svg)
+
+</details>
+
+<details>
 <summary>How the 5 steps connect</summary>
 
 In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source.

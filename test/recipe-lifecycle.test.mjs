@@ -49,7 +49,12 @@ test('recipe checks reject stale commands, notes, later links, indexes and missi
     assert.deepEqual(checkRecipes(root).problems, []);
     writeFileSync(join(root, 'recipes/README.md'), '');
     assert(checkRecipes(root).problems.some(p => p.startsWith('recipes/README.md:')));
+    writeFileSync(join(root, 'recipes/maps/demo.svg'), 'older graph');
+    writeFileSync(join(root, 'recipes/maps/retired.svg'), '');
+    const issues = checkRecipes(root).problems;
+    assert(issues.some(p => p.startsWith('recipes/maps/demo.svg: stale')));
+    assert(issues.some(p => p.startsWith('recipes/maps/retired.svg: leftover')));
     rmSync(join(root, 'recipes'), { recursive: true });
-    assert.equal(checkRecipes(root).problems.length, 2, 'missing directory is reported without crashing');
+    assert.equal(checkRecipes(root).problems.length, 3, 'missing recipe, index and diagram are reported without crashing');
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
