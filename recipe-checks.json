@@ -788,5 +788,10 @@
     "source": "The audit certifies which subjects and steps are present in the vertical card, not where the reframer's crop window sat at any given second",
     "observation": "On the recorded run the reframer kept the centre and cropped both edge subjects (1 of 3, SUBJECTS CROPPED); the repair restored the sunflowers whole and the cat only as a partial corner figure the re-reader never carded, so the re-audit stayed SUBJECTS CROPPED, 2 of 3.",
     "try": "Read the source card, then watch the vertical clip and write down its subjects in order. Does every carded subject appear, including the ones carded in the left and right thirds?"
+  },
+  "try-it-on": {
+    "source": "The auditor compares cards, not pixels",
+    "observation": "On the recorded run the try-on was convicted on a stripe count the pixels acquit: the blind reader counted two chest stripes in both rounds while three are visible under the hair; the repair restored the face's freckles and the re-audit's anchors went 6 of 6.",
+    "try": "Read the garment card, then look at the try-on picture and count the stripes or pattern repeats yourself. Does the count match the card, and is it the same person?"
   }
 }

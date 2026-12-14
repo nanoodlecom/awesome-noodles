@@ -125,6 +125,15 @@
         "instruction"
       ]
     },
+    "try-it-on": {
+      "title": "Try on a garment",
+      "task": "Describe a person and a garment. A specialist try-on model dresses the person, then the result is checked anchor by anchor and feature by feature.",
+      "first": "pbrief",
+      "revision": "edit",
+      "edit": "Describe a person standing whole and front-facing, and one top garment with a pattern worth checking - exact stripes, a print or a logo are what a repaint garbles.",
+      "check": "Compare the result card with the person and garment cards. A changed anchor means the person drifted; a changed or lost feature means the pattern did.",
+      "caution": "The try-on model decides the fit and drape on its own: the cards record the garment flat, so a feature that only shows when worn - how the fabric falls - is the compositor's call, not the audit's."
+    },
     "one-photo-whole-campaign": {
       "title": "Make a sale poster",
       "task": "Change a product photo’s background, add props and set the offer text.",

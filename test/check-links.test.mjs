@@ -9,13 +9,13 @@ import { authorInputs } from "../scripts/graph-io.mjs";
 test("every README entry links to its recipe, matching graph and portable share link", () => {
   const { entries, problems } = checkLinks();
   assert.deepEqual(problems, []);
-  assert.equal(entries, 163, "the curated catalog has 163 workflows");
+  assert.equal(entries, 164, "the curated catalog has 164 workflows");
 });
 
 test("every catalog graph has a generated run-headless recipe that matches its committed graph", () => {
   const { entries, files, problems } = checkRecipes();
   assert.deepEqual(problems, []);
-  assert.equal(entries, 163, "the curated catalog has 163 workflow recipes");
+  assert.equal(entries, 164, "the curated catalog has 164 workflow recipes");
   assert.equal(files, 2 * entries + 2, "one recipe and diagram per graph, an index and the README illustration");
 });
 

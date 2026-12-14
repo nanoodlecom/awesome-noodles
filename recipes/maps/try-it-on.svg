@@ -1,0 +1,291 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="2061" viewBox="0 0 428 2061" role="img" aria-labelledby="title desc">
+<title id="title">Try on a garment</title>
+<desc id="desc">1. Person brief. 2. Garment brief. 3. Ask for the card. 4. Try-on instruction. 5. Paint the person - Muse receives from 1 (Text). 6. Paint the garment - Muse receives from 2 (Text). 7. Person card - Gemini cards the anchors, blind receives from 3 (Text), 5 (Image). 8. Garment card - Gemini cards the features, blind receives from 3 (Text), 6 (Image). 9. Try it on - Bria dresses the person receives from 5 (Image), 6 (Image), 4 (Text). 10. Join Person card + garment card receives from 7 (Text), 8 (Text). 11. Result card - Gemini cards the try-on, blind receives from 3 (Text), 9 (Image). 12. Join Cards + result card receives from 10 (Text), 11 (Text). 13. Fitting audit - GLM scores anchors and features receives from 12 (Text). 14. Join Cards + fitting audit receives from 12 (Text), 13 (Text). 15. True fit - audited receives from 14 (Text). 16. Repair instruction - GLM names what drifted receives from 14 (Text). 17. Repair the fit - Muse Edit restores the drift receives from 16 (Text), 9 (Image). 18. Corrected card - Gemini cards the repair, blind receives from 3 (Text), 17 (Image). 19. Join Cards + corrected card receives from 10 (Text), 18 (Text). 20. Fitting re-audit - GLM re-scores the corrected fit receives from 19 (Text).</desc>
+<rect width="428" height="2061" fill="#0b0d12" rx="16"/>
+<g font-family="Manrope, Arial, sans-serif" font-weight="600">
+<g transform="translate(16 16.5)"><defs><linearGradient id="tile" x2=".6" y2="1"><stop stop-color="#242d4a"/><stop offset="1" stop-color="#0a0b16"/></linearGradient><linearGradient id="cable" x1="8" y1="22.5" x2="24" y2="9.5" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9"/><stop offset=".58" stop-color="#7c8cff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x=".4" y=".4" width="31.2" height="31.2" rx="8" stroke="#404869" stroke-width=".8" fill="url(#tile)"/><g stroke="url(#cable)" fill="none"><path d="M11.2 22.5 C20 22.5 12 9.5 20.8 9.5" stroke-width="3.2"/><circle cx="8" cy="22.5" r="3.1" stroke-width="2.2"/><circle cx="24" cy="9.5" r="3.1" stroke-width="2.2"/></g></g>
+<text x="60" y="40" font-size="21" fill="#eef1f7" text-anchor="start">Try on a garment</text>
+<g><rect x="115" y="65" width="299" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="103" font-size="17" fill="#c3c9d6" text-anchor="middle">1</text>
+<path transform="translate(158 85)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="92" font-size="18" fill="#eef1f7" text-anchor="start">Person brief</text>
+<g font-weight="400">
+<text x="194" y="114" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="114" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="115" y="139" width="299" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="177" font-size="17" fill="#c3c9d6" text-anchor="middle">2</text>
+<path transform="translate(158 159)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="166" font-size="18" fill="#eef1f7" text-anchor="start">Garment brief</text>
+<g font-weight="400">
+<text x="194" y="188" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="188" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="115" y="213" width="299" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="251" font-size="17" fill="#c3c9d6" text-anchor="middle">3</text>
+<path transform="translate(158 233)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="240" font-size="18" fill="#eef1f7" text-anchor="start">Ask for the card</text>
+<g font-weight="400">
+<text x="194" y="262" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="262" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="115" y="287" width="299" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="325" font-size="17" fill="#c3c9d6" text-anchor="middle">4</text>
+<path transform="translate(158 307)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="314" font-size="18" fill="#eef1f7" text-anchor="start">Try-on instruction</text>
+<g font-weight="400">
+<text x="194" y="336" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="336" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="115" y="361" width="299" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="410" font-size="17" fill="#c3c9d6" text-anchor="middle">5</text>
+<path transform="translate(158 392)" d="M10 4H6Q3 4 3 7V17Q3 20 6 20H18Q21 20 21 17V13M3 16L9 10L16 17M17 2Q17 7 12 7Q17 7 17 12Q17 7 22 7Q17 7 17 2Z" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="388" font-size="18" fill="#eef1f7" text-anchor="start">Paint the person -</text>
+<text x="194" y="410" font-size="18" fill="#eef1f7" text-anchor="start">Muse</text>
+<g font-weight="400">
+<text x="194" y="432" font-size="16" fill="#c3c9d6" text-anchor="start">From 1</text>
+<text x="398" y="432" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="115" y="457" width="299" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="506" font-size="17" fill="#c3c9d6" text-anchor="middle">6</text>
+<path transform="translate(158 488)" d="M10 4H6Q3 4 3 7V17Q3 20 6 20H18Q21 20 21 17V13M3 16L9 10L16 17M17 2Q17 7 12 7Q17 7 17 12Q17 7 22 7Q17 7 17 2Z" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="484" font-size="18" fill="#eef1f7" text-anchor="start">Paint the garment -</text>
+<text x="194" y="506" font-size="18" fill="#eef1f7" text-anchor="start">Muse</text>
+<g font-weight="400">
+<text x="194" y="528" font-size="16" fill="#c3c9d6" text-anchor="start">From 2</text>
+<text x="398" y="528" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="115" y="553" width="299" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="613" font-size="17" fill="#c3c9d6" text-anchor="middle">7</text>
+<path transform="translate(158 595)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="580" font-size="18" fill="#eef1f7" text-anchor="start">Person card -</text>
+<text x="194" y="602" font-size="18" fill="#eef1f7" text-anchor="start">Gemini cards the</text>
+<text x="194" y="624" font-size="18" fill="#eef1f7" text-anchor="start">anchors, blind</text>
+<g font-weight="400">
+<text x="194" y="646" font-size="16" fill="#c3c9d6" text-anchor="start">From 3, 5</text>
+<text x="398" y="646" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="115" y="671" width="299" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="731" font-size="17" fill="#c3c9d6" text-anchor="middle">8</text>
+<path transform="translate(158 713)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="698" font-size="18" fill="#eef1f7" text-anchor="start">Garment card -</text>
+<text x="194" y="720" font-size="18" fill="#eef1f7" text-anchor="start">Gemini cards the</text>
+<text x="194" y="742" font-size="18" fill="#eef1f7" text-anchor="start">features, blind</text>
+<g font-weight="400">
+<text x="194" y="764" font-size="16" fill="#c3c9d6" text-anchor="start">From 3, 6</text>
+<text x="398" y="764" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="115" y="789" width="299" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="838" font-size="17" fill="#c3c9d6" text-anchor="middle">9</text>
+<path transform="translate(158 820)" d="M4 15L16 3Q17 2 18 3L21 6Q22 7 21 8L9 20L3 21ZM13 6L18 11M14 20H21" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="816" font-size="18" fill="#eef1f7" text-anchor="start">Try it on - Bria</text>
+<text x="194" y="838" font-size="18" fill="#eef1f7" text-anchor="start">dresses the person</text>
+<g font-weight="400">
+<text x="194" y="860" font-size="16" fill="#c3c9d6" text-anchor="start">From 5, 6, 4</text>
+<text x="398" y="860" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="115" y="885" width="299" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="934" font-size="17" fill="#c3c9d6" text-anchor="middle">10</text>
+<path transform="translate(158 916)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="912" font-size="18" fill="#eef1f7" text-anchor="start">Join Person card +</text>
+<text x="194" y="934" font-size="18" fill="#eef1f7" text-anchor="start">garment card</text>
+<g font-weight="400">
+<text x="194" y="956" font-size="16" fill="#c3c9d6" text-anchor="start">From 7, 8</text>
+<text x="398" y="956" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="115" y="981" width="299" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="1041" font-size="17" fill="#c3c9d6" text-anchor="middle">11</text>
+<path transform="translate(158 1023)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="1008" font-size="18" fill="#eef1f7" text-anchor="start">Result card -</text>
+<text x="194" y="1030" font-size="18" fill="#eef1f7" text-anchor="start">Gemini cards the</text>
+<text x="194" y="1052" font-size="18" fill="#eef1f7" text-anchor="start">try-on, blind</text>
+<g font-weight="400">
+<text x="194" y="1074" font-size="16" fill="#c3c9d6" text-anchor="start">From 3, 9</text>
+<text x="398" y="1074" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="115" y="1099" width="299" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="1148" font-size="17" fill="#c3c9d6" text-anchor="middle">12</text>
+<path transform="translate(158 1130)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="1126" font-size="18" fill="#eef1f7" text-anchor="start">Join Cards + result</text>
+<text x="194" y="1148" font-size="18" fill="#eef1f7" text-anchor="start">card</text>
+<g font-weight="400">
+<text x="194" y="1170" font-size="16" fill="#c3c9d6" text-anchor="start">From 10, 11</text>
+<text x="398" y="1170" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="115" y="1195" width="299" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="1255" font-size="17" fill="#c3c9d6" text-anchor="middle">13</text>
+<path transform="translate(158 1237)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="1222" font-size="18" fill="#eef1f7" text-anchor="start">Fitting audit - GLM</text>
+<text x="194" y="1244" font-size="18" fill="#eef1f7" text-anchor="start">scores anchors and</text>
+<text x="194" y="1266" font-size="18" fill="#eef1f7" text-anchor="start">features</text>
+<g font-weight="400">
+<text x="194" y="1288" font-size="16" fill="#c3c9d6" text-anchor="start">From 12</text>
+<text x="398" y="1288" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="115" y="1313" width="299" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="1362" font-size="17" fill="#c3c9d6" text-anchor="middle">14</text>
+<path transform="translate(158 1344)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="1340" font-size="18" fill="#eef1f7" text-anchor="start">Join Cards + fitting</text>
+<text x="194" y="1362" font-size="18" fill="#eef1f7" text-anchor="start">audit</text>
+<g font-weight="400">
+<text x="194" y="1384" font-size="16" fill="#c3c9d6" text-anchor="start">From 12, 13</text>
+<text x="398" y="1384" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="115" y="1409" width="299" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="1447" font-size="17" fill="#c3c9d6" text-anchor="middle">15</text>
+<path transform="translate(158 1429)" d="M12 2L22 12L12 22L2 12ZM8.5 12L11 14.5L15.5 10" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="1436" font-size="18" fill="#eef1f7" text-anchor="start">True fit - audited</text>
+<g font-weight="400">
+<text x="194" y="1458" font-size="16" fill="#c3c9d6" text-anchor="start">From 14</text>
+<text x="398" y="1458" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="115" y="1483" width="299" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="1543" font-size="17" fill="#c3c9d6" text-anchor="middle">16</text>
+<path transform="translate(158 1525)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="1510" font-size="18" fill="#eef1f7" text-anchor="start">Repair instruction -</text>
+<text x="194" y="1532" font-size="18" fill="#eef1f7" text-anchor="start">GLM names what</text>
+<text x="194" y="1554" font-size="18" fill="#eef1f7" text-anchor="start">drifted</text>
+<g font-weight="400">
+<text x="194" y="1576" font-size="16" fill="#c3c9d6" text-anchor="start">From 14</text>
+<text x="398" y="1576" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="115" y="1601" width="299" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="1661" font-size="17" fill="#c3c9d6" text-anchor="middle">17</text>
+<path transform="translate(158 1643)" d="M4 15L16 3Q17 2 18 3L21 6Q22 7 21 8L9 20L3 21ZM13 6L18 11M14 20H21" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="1628" font-size="18" fill="#eef1f7" text-anchor="start">Repair the fit -</text>
+<text x="194" y="1650" font-size="18" fill="#eef1f7" text-anchor="start">Muse Edit restores</text>
+<text x="194" y="1672" font-size="18" fill="#eef1f7" text-anchor="start">the drift</text>
+<g font-weight="400">
+<text x="194" y="1694" font-size="16" fill="#c3c9d6" text-anchor="start">From 16, 9</text>
+<text x="398" y="1694" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="115" y="1719" width="299" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="1779" font-size="17" fill="#c3c9d6" text-anchor="middle">18</text>
+<path transform="translate(158 1761)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="1746" font-size="18" fill="#eef1f7" text-anchor="start">Corrected card -</text>
+<text x="194" y="1768" font-size="18" fill="#eef1f7" text-anchor="start">Gemini cards the</text>
+<text x="194" y="1790" font-size="18" fill="#eef1f7" text-anchor="start">repair, blind</text>
+<g font-weight="400">
+<text x="194" y="1812" font-size="16" fill="#c3c9d6" text-anchor="start">From 3, 17</text>
+<text x="398" y="1812" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="115" y="1837" width="299" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="1886" font-size="17" fill="#c3c9d6" text-anchor="middle">19</text>
+<path transform="translate(158 1868)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="1864" font-size="18" fill="#eef1f7" text-anchor="start">Join Cards +</text>
+<text x="194" y="1886" font-size="18" fill="#eef1f7" text-anchor="start">corrected card</text>
+<g font-weight="400">
+<text x="194" y="1908" font-size="16" fill="#c3c9d6" text-anchor="start">From 10, 18</text>
+<text x="398" y="1908" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="115" y="1933" width="299" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="140" y="1993" font-size="17" fill="#c3c9d6" text-anchor="middle">20</text>
+<path transform="translate(158 1975)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="1960" font-size="18" fill="#eef1f7" text-anchor="start">Fitting re-audit -</text>
+<text x="194" y="1982" font-size="18" fill="#eef1f7" text-anchor="start">GLM re-scores the</text>
+<text x="194" y="2004" font-size="18" fill="#eef1f7" text-anchor="start">corrected fit</text>
+<g font-weight="400">
+<text x="194" y="2026" font-size="16" fill="#c3c9d6" text-anchor="start">From 19</text>
+<text x="398" y="2026" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M115 97H29Q19 97 19 107V386M19 386Q19 396 29 396H115" stroke="#0b0d12" stroke-width="7"/><path d="M115 97H29Q19 97 19 107V386M19 386Q19 396 29 396H115"/>
+<circle cx="115" cy="97" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="396" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M115 412H29Q19 412 19 422V798M19 597Q19 607 29 607H115M19 798Q19 808 29 808H115" stroke="#0b0d12" stroke-width="7"/><path d="M115 412H29Q19 412 19 422V798M19 597Q19 607 29 607H115M19 798Q19 808 29 808H115"/>
+<circle cx="115" cy="412" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="607" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="808" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M115 856H29Q19 856 19 866V1645M19 1025Q19 1035 29 1035H115M19 1645Q19 1655 29 1655H115" stroke="#0b0d12" stroke-width="7"/><path d="M115 856H29Q19 856 19 866V1645M19 1025Q19 1035 29 1035H115M19 1645Q19 1655 29 1655H115"/>
+<circle cx="115" cy="856" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="1035" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="1655" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M115 1671H29Q19 1671 19 1681V1763M19 1763Q19 1773 29 1773H115" stroke="#0b0d12" stroke-width="7"/><path d="M115 1671H29Q19 1671 19 1681V1763M19 1763Q19 1773 29 1773H115"/>
+<circle cx="115" cy="1671" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="1773" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M115 1789H29Q19 1789 19 1799V1870M19 1870Q19 1880 29 1880H115" stroke="#0b0d12" stroke-width="7"/><path d="M115 1789H29Q19 1789 19 1799V1870M19 1870Q19 1880 29 1880H115"/>
+<circle cx="115" cy="1789" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="1880" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M115 1896H29Q19 1896 19 1906V1977M19 1977Q19 1987 29 1987H115" stroke="#0b0d12" stroke-width="7"/><path d="M115 1896H29Q19 1896 19 1906V1977M19 1977Q19 1987 29 1987H115"/>
+<circle cx="115" cy="1896" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="1987" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M115 171H43Q33 171 33 181V482M33 482Q33 492 43 492H115" stroke="#0b0d12" stroke-width="7"/><path d="M115 171H43Q33 171 33 181V482M33 482Q33 492 43 492H115"/>
+<circle cx="115" cy="171" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="492" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M115 508H43Q33 508 33 518V814M33 715Q33 725 43 725H115M33 814Q33 824 43 824H115" stroke="#0b0d12" stroke-width="7"/><path d="M115 508H43Q33 508 33 518V814M33 715Q33 725 43 725H115M33 814Q33 824 43 824H115"/>
+<circle cx="115" cy="508" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="725" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="824" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M115 944H43Q33 944 33 954V1854M33 1116Q33 1126 43 1126H115M33 1854Q33 1864 43 1864H115" stroke="#0b0d12" stroke-width="7"/><path d="M115 944H43Q33 944 33 954V1854M33 1116Q33 1126 43 1126H115M33 1854Q33 1864 43 1864H115"/>
+<circle cx="115" cy="944" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="1126" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="1864" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M115 245H57Q47 245 47 255V1747M47 581Q47 591 57 591H115M47 699Q47 709 57 709H115M47 1009Q47 1019 57 1019H115M47 1747Q47 1757 57 1757H115" stroke="#0b0d12" stroke-width="7"/><path d="M115 245H57Q47 245 47 255V1747M47 581Q47 591 57 591H115M47 699Q47 709 57 709H115M47 1009Q47 1019 57 1019H115M47 1747Q47 1757 57 1757H115"/>
+<circle cx="115" cy="245" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="591" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="709" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="1019" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="1757" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M115 319H71Q61 319 61 329V830M61 830Q61 840 71 840H115" stroke="#0b0d12" stroke-width="7"/><path d="M115 319H71Q61 319 61 329V830M61 830Q61 840 71 840H115"/>
+<circle cx="115" cy="319" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="840" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M115 1051H71Q61 1051 61 1061V1132M61 1132Q61 1142 71 1142H115" stroke="#0b0d12" stroke-width="7"/><path d="M115 1051H71Q61 1051 61 1061V1132M61 1132Q61 1142 71 1142H115"/>
+<circle cx="115" cy="1051" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="1142" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M115 1158H71Q61 1158 61 1168V1330M61 1231Q61 1241 71 1241H115M61 1330Q61 1340 71 1340H115" stroke="#0b0d12" stroke-width="7"/><path d="M115 1158H71Q61 1158 61 1168V1330M61 1231Q61 1241 71 1241H115M61 1330Q61 1340 71 1340H115"/>
+<circle cx="115" cy="1158" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="1241" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="1340" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M115 1372H71Q61 1372 61 1382V1519M61 1431Q61 1441 71 1441H115M61 1519Q61 1529 71 1529H115" stroke="#0b0d12" stroke-width="7"/><path d="M115 1372H71Q61 1372 61 1382V1519M61 1431Q61 1441 71 1441H115M61 1519Q61 1529 71 1529H115"/>
+<circle cx="115" cy="1372" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="1441" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="1529" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M115 1545H71Q61 1545 61 1555V1629M61 1629Q61 1639 71 1639H115" stroke="#0b0d12" stroke-width="7"/><path d="M115 1545H71Q61 1545 61 1555V1629M61 1629Q61 1639 71 1639H115"/>
+<circle cx="115" cy="1545" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="1639" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M115 623H85Q75 623 75 633V902M75 902Q75 912 85 912H115" stroke="#0b0d12" stroke-width="7"/><path d="M115 623H85Q75 623 75 633V902M75 902Q75 912 85 912H115"/>
+<circle cx="115" cy="623" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="912" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M115 1257H85Q75 1257 75 1267V1346M75 1346Q75 1356 85 1356H115" stroke="#0b0d12" stroke-width="7"/><path d="M115 1257H85Q75 1257 75 1267V1346M75 1346Q75 1356 85 1356H115"/>
+<circle cx="115" cy="1257" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="1356" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M115 741H99Q89 741 89 751V918M89 918Q89 928 99 928H115" stroke="#0b0d12" stroke-width="7"/><path d="M115 741H99Q89 741 89 751V918M89 918Q89 928 99 928H115"/>
+<circle cx="115" cy="741" r="4.6" fill="#171b25"/>
+<circle cx="115" cy="928" r="4.6" fill="#171b25"/>
+</g>
+</g>
+</svg>
