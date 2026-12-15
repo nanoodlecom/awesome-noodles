@@ -798,5 +798,10 @@
     "source": "The auditor compares cards, not pixels",
     "observation": "On the recorded run the winter restyle kept the scene's geometry on the pixels, yet its depth card read the cottage a band nearer (4 of 5, DEPTH DRIFTED); the repair shrank the cottage to a speck the re-reader never carded - SUBJECT LOST.",
     "try": "Open the scene and its depth map side by side, then the restyle and its depth map. Name the subjects near to far in each map - does the order and brightness band of each subject match?"
+  },
+  "shrink-and-regrow": {
+    "source": "the auditor compares cards, not pixels",
+    "observation": "On the recorded run the regrowth held all 7 carded details (DETAIL HELD; sign and prices letter-perfect), yet its clock returned with invented pseudo-numerals no card caught, and the copy repair scored DETAIL LOST on a pattern its reader never listed.",
+    "try": "Open the original and the regrown picture side by side and read the smallest lettering in each, then count the smallest repeated objects. Which details match, and which did the regrowth invent?"
   }
 }

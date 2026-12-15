@@ -143,6 +143,15 @@
       "check": "Compare the two depth cards band by band. A subject in a different band, or a changed near-to-far order, means the repaint moved the scene's geometry.",
       "caution": "The depth map guides the editor as a reference picture; it is not forced conditioning. The second measurement is the proof, and a subject straddling a band boundary can be carded either side of it."
     },
+    "shrink-and-regrow": {
+      "title": "Shrink and regrow a photo",
+      "task": "Describe a scene full of fine detail. The picture is shrunk to a 192-pixel thumbnail and a specialist upscaler enlarges it back, then each fine detail is checked for what survived, what was lost and what the upscaler invented.",
+      "first": "scene",
+      "revision": "edit",
+      "edit": "Describe a scene rich in fine detail - legible lettering, small objects in exact counts, a countable pattern - and keep the detail bold enough to be read at full size.",
+      "check": "Compare the two detail cards detail by detail. Lettering that changed, counts that drifted and details that appear only in the regrown card are the upscaler's inventions.",
+      "caution": "The shrink is savage by design - full size to a 192-pixel thumbnail, then a roughly fifteen-fold regrowth - so the flow measures the extreme case. The repair round sees the original picture, which a real upscale never could; that advantage is the point, and the notes say so."
+    },
     "one-photo-whole-campaign": {
       "title": "Make a sale poster",
       "task": "Change a product photo’s background, add props and set the offer text.",
