@@ -1,6 +1,6 @@
 # Awesome Noodles
 
-Explore 166 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
+Explore 167 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
 
 [![Video and New sound both feed Video with sound.](brand/soundtrack.svg)](recipes/loop-a-soundtrack.md)
 
@@ -46,6 +46,7 @@ In [Repeat a sound under a video](recipes/loop-a-soundtrack.md), the cyan wire c
 | [Recreate a photo from words](https://nanoodle.com/#library=words-only-repaint) | Describe a photo, repaint it from the description alone and compare the results. | Your photo | [Recipe](recipes/words-only-repaint.md) · [JSON](graphs/words-only-repaint.noodle-graph.json) |
 | [Make a spot-the-difference puzzle](https://nanoodle.com/#library=spot-the-difference) | Edit five details in one scene and ask a fresh reader to find them. | Sample text | [Recipe](recipes/spot-the-difference.md) · [JSON](graphs/spot-the-difference.noodle-graph.json) |
 | [Hide a word in objects](https://nanoodle.com/#library=hidden-word) | Arrange objects so the first letters of their names spell a word. | Sample text | [Recipe](recipes/hidden-word.md) · [JSON](graphs/hidden-word.noodle-graph.json) |
+| [Recast a face in a new scene](https://nanoodle.com/#library=face-recast) | Paint a portrait, then regenerate the same person from scratch in a scene you describe - no pixel of the original survives - and check the face anchor by anchor. | Sample text | [Recipe](recipes/face-recast.md) · [JSON](graphs/face-recast.noodle-graph.json) |
 
 ## Everyday tasks
 

@@ -72,6 +72,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Recreate a photo from words](words-only-repaint.md) | Scene photo | Your photo |
 | [Make a spot-the-difference puzzle](spot-the-difference.md) | Scene brief | Sample text |
 | [Hide a word in objects](hidden-word.md) | Target word | Sample text |
+| [Recast a face in a new scene](face-recast.md) | Person brief | Sample text |
 
 ## Everyday tasks
 

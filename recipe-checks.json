@@ -27,11 +27,11 @@
   "balance-check": {
     "source": "sunk halfway into the beam",
     "observation": "The lighter watering can tilted the beam down because it sat farther from the pivot. The edit moved the stone closer to the pivot but left it halfway inside the beam.",
-    "try": "Use the card’s distance steps. The stone gives 9 × 1 and the can gives 4 × 3. Check which side should drop, then look under each object to see whether it rests on the beam."
+    "try": "Use the card\u2019s distance steps. The stone gives 9 \u00d7 1 and the can gives 4 \u00d7 3. Check which side should drop, then look under each object to see whether it rests on the beam."
   },
   "bar-chart-audit": {
     "source": "poster is titled",
-    "observation": "All five drink names and values matched. The poster said “Cafe Drinks” where the brief asked for “Saturday in Cups”.",
+    "observation": "All five drink names and values matched. The poster said \u201cCafe Drinks\u201d where the brief asked for \u201cSaturday in Cups\u201d.",
     "try": "Read the title from the brief first. Then cover the printed numbers. Cold Brew at 84 should stand about three times as high as Espresso at 27. Do the heights tell the same story as the labels?"
   },
   "barcode-check": {
@@ -52,11 +52,11 @@
   "blend-check": {
     "source": "the halo skirt gone",
     "observation": "The edit made the cuttlefish paler and softened its bright outline. The reader still spotted it immediately. The eye and folded arms stood out.",
-    "try": "Show only the revised picture to someone who hasn’t seen the answer. Ask what they notice first. Once you point out the cuttlefish, can they find the five marks in the brief?"
+    "try": "Show only the revised picture to someone who hasn\u2019t seen the answer. Ask what they notice first. Once you point out the cuttlefish, can they find the five marks in the brief?"
   },
   "bookshelf-next-read": {
     "source": "printed '60' inside the cover",
-    "observation": "The pictured book had the right title and author. A request to place a bookmark on page 60 also put “60” on the front cover.",
+    "observation": "The pictured book had the right title and author. A request to place a bookmark on page 60 also put \u201c60\u201d on the front cover.",
     "try": "Match the title and author to the same spine. Then look for every other word or number on the cover. Which of those also appeared in the input picture?"
   },
   "braille-check": {
@@ -81,7 +81,7 @@
   },
   "character-to-rigged": {
     "source": "one skin of 52 joints",
-    "observation": "The robot gardener’s first model had no skeleton. The rigged model contained a skin with 52 joints. That count alone says little about how the character moves.",
+    "observation": "The robot gardener\u2019s first model had no skeleton. The rigged model contained a skin with 52 joints. That count alone says little about how the character moves.",
     "try": "Open the rigged file and bend one elbow. Watch the wrist and sleeve. The forearm should follow the elbow without pulling the torso with it."
   },
   "checkers-check": {
@@ -111,7 +111,7 @@
   },
   "clip-to-comic": {
     "source": "the whole chain standing with the bell upright",
-    "observation": "The comic started with “Bell gets hit”. All four captions matched the written scene log, but the first video frame still showed every domino and the bell standing.",
+    "observation": "The comic started with \u201cBell gets hit\u201d. All four captions matched the written scene log, but the first video frame still showed every domino and the bell standing.",
     "try": "Pause on the opening frame and compare it with panel one. Find the first frame that actually matches the caption. If the mistake is already in the scene log, fix that before redrawing the page."
   },
   "clock-check": {
@@ -136,7 +136,7 @@
   },
   "cover-version": {
     "source": "Rosa hums a low tune",
-    "observation": "Both transcripts began with “Rose arms” where the written lyric began with “Rosa hums”. The review still counted all eight lines as preserved.",
+    "observation": "Both transcripts began with \u201cRose arms\u201d where the written lyric began with \u201cRosa hums\u201d. The review still counted all eight lines as preserved.",
     "try": "Play the opening of each recording before reading the transcripts. Write the first two words you hear in each. Compare your notes with the written lyric and then with both transcripts."
   },
   "cradle-check": {
@@ -211,7 +211,7 @@
   },
   "falloff-check": {
     "source": "the edit hid the control card entirely",
-    "observation": "After the edit, the three cards went from white to light gray to mid gray. The fourth card disappeared behind the screen, so the reader couldn’t check its shade.",
+    "observation": "After the edit, the three cards went from white to light gray to mid gray. The fourth card disappeared behind the screen, so the reader couldn\u2019t check its shade.",
     "try": "Find all four card outlines first. Put the three lit cards in order of distance from the bulb. Which pair shows the biggest change in shade?"
   },
   "feeling-check": {
@@ -222,7 +222,7 @@
   "field-check": {
     "source": "five of the seven needles",
     "observation": "The edit gave five needles a silver tail. Four of the six test compasses now pointed the right way. The one at bottom right still had red at both ends.",
-    "try": "Cover the answer. For each dial, mark the red tip with a dot. If you could mark either end, record the direction as unclear. Keep the reference compass separate from the six you’re scoring."
+    "try": "Cover the answer. For each dial, mark the red tip with a dot. If you could mark either end, record the direction as unclear. Keep the reference compass separate from the six you\u2019re scoring."
   },
   "fingerprint-check": {
     "source": "the painted core is a tight spiral",
@@ -262,11 +262,11 @@
   "fridge-to-feast": {
     "source": "One-Pan Cheddar Garden Fried Rice",
     "observation": "The example started with a generated fridge photo. One partially hidden vegetable could have been zucchini or cucumber. The suggested meal was cheddar fried rice.",
-    "try": "Cover the recipe and make your own inventory. Separate the items you recognize, the ones you’re unsure about and the extra staples allowed in Constraints. Where did each ingredient come from?"
+    "try": "Cover the recipe and make your own inventory. Separate the items you recognize, the ones you\u2019re unsure about and the extra staples allowed in Constraints. Where did each ingredient come from?"
   },
   "gear-check": {
     "source": "about 11 o'clock",
-    "observation": "The final positions earned three out of three. In both starting panels the left marker sat near eleven o’clock, one tooth away from the planned twelve.",
+    "observation": "The final positions earned three out of three. In both starting panels the left marker sat near eleven o\u2019clock, one tooth away from the planned twelve.",
     "try": "Draw a clock face over each gear. Mark the start and end separately. Check for a second faint mark on the large gear before deciding how far it turned."
   },
   "glow-check": {
@@ -276,7 +276,7 @@
   },
   "haircut-preview": {
     "source": "the anchor audit scored 5 of 7 kept",
-    "observation": "The review accepted the new bob, but the feature check gave five of seven. One description said “rounded chin” and the other said “soft square jawline.”",
+    "observation": "The review accepted the new bob, but the feature check gave five of seven. One description said \u201crounded chin\u201d and the other said \u201csoft square jawline.\u201d",
     "try": "Crop both versions to the same face size. Cover the hair and compare the outlines of the chin and lips. Decide whether the picture changed or the descriptions used different words."
   },
   "hamming-check": {
@@ -296,12 +296,12 @@
   },
   "hidden-word": {
     "source": "the reader chose the plan-side name",
-    "observation": "The reader spelled DREAM by calling the third object an egg timer. The notes point out that “hourglass” fits the same shape.",
+    "observation": "The reader spelled DREAM by calling the third object an egg timer. The notes point out that \u201chourglass\u201d fits the same shape.",
     "try": "Ask someone to name the middle object before seeing the other four. Write the initials both ways. Which letter changes, and what could you draw in its place?"
   },
   "humanize-comment": {
     "source": "D also failed transiently",
-    "observation": "In one trial, two writers failed. The result still listed five entries and selected B. The length of the ranking alone didn’t tell the reader how many replies arrived.",
+    "observation": "In one trial, two writers failed. The result still listed five entries and selected B. The length of the ranking alone didn\u2019t tell the reader how many replies arrived.",
     "try": "Read the selected text aloud. In the bookshop example, can you still name what will be installed, which door it will be beside and on what day? Check the run for skipped writers too."
   },
   "idea-to-3d-model": {
@@ -402,7 +402,7 @@
   "mesh-diet": {
     "source": "the saved diet GLB is 11.8 MB",
     "observation": "The saved model fell from 30,000 triangles to 3,929, yet its file grew from 10.0 to 11.8 MB. The textures still took up space.",
-    "try": "Record the triangle count and file size of both models. Compare the dragon’s whiskers and teeth up close. Which small details survived the reduction?"
+    "try": "Record the triangle count and file size of both models. Compare the dragon\u2019s whiskers and teeth up close. Which small details survived the reduction?"
   },
   "metamorphosis-check": {
     "source": "right panel a low wet mound",
@@ -461,7 +461,7 @@
   },
   "paint-through-music": {
     "source": "a misty dawn over a quiet stone bridge",
-    "observation": "A joyful harbor festival led to a solemn memorial at a bridge. The brass came through in the music. The last picture followed the listener’s description closely.",
+    "observation": "A joyful harbor festival led to a solemn memorial at a bridge. The brass came through in the music. The last picture followed the listener\u2019s description closely.",
     "try": "Listen before you read the report. Write down the mood and one instrument, then compare your notes with the plan and the scene the listener imagined."
   },
   "palette-transplant": {
@@ -496,7 +496,7 @@
   },
   "photo-to-game-ready-mesh": {
     "source": "whiskers, horns and wing membranes are approximate",
-    "observation": "The dragon’s wings, coiled body and base survived as textured surfaces. The whiskers and horns were approximate, and the original photo never showed the back of the wings.",
+    "observation": "The dragon\u2019s wings, coiled body and base survived as textured surfaces. The whiskers and horns were approximate, and the original photo never showed the back of the wings.",
     "try": "Turn the object until a fine detail crosses the outer edge. Does it change the silhouette, or does it disappear as the surface turns away?"
   },
   "photo-to-scene-mesh": {
@@ -586,7 +586,7 @@
   },
   "say-it-back": {
     "source": "the cafe's name as a ninth fact",
-    "observation": "All nine facts came through, including the café’s name. The transcript used a dollar sign for the price and periods between hours and minutes. The amounts and times stayed the same.",
+    "observation": "All nine facts came through, including the caf\u00e9\u2019s name. The transcript used a dollar sign for the price and periods between hours and minutes. The amounts and times stayed the same.",
     "try": "Mark each fact on the script. Listen for it once, then read the transcript. Which differences would actually send someone to the wrong time or place?"
   },
   "scale-check": {
@@ -676,8 +676,8 @@
   },
   "storyboard-relay": {
     "source": "removed the duplicate and improved the pose",
-    "observation": "The robot’s draft showed one seedling in the capsule and another being planted. The revision removed the extra plant and improved the pose, but the hatch stayed closed.",
-    "try": "Count the plants in all three frames. Then check the hatch, the robot’s pose and the satchel separately. Which parts of the draft criticism still apply?"
+    "observation": "The robot\u2019s draft showed one seedling in the capsule and another being planted. The revision removed the extra plant and improved the pose, but the hatch stayed closed.",
+    "try": "Count the plants in all three frames. Then check the hatch, the robot\u2019s pose and the satchel separately. Which parts of the draft criticism still apply?"
   },
   "strobe-check": {
     "source": "the launch segment's initial rise",
@@ -691,7 +691,7 @@
   },
   "subject-anywhere": {
     "source": "as warped, and the pixels agree",
-    "observation": "The coffee bag’s main label was readable on the new terrace. The smallest line at the bottom looked warped even though the report preserved the words.",
+    "observation": "The coffee bag\u2019s main label was readable on the new terrace. The smallest line at the bottom looked warped even though the report preserved the words.",
     "try": "Zoom to the same size in both images. Compare the smallest lettering one line at a time, then look for a shadow where the product meets the surface."
   },
   "sudoku-check": {
@@ -701,12 +701,12 @@
   },
   "superposition-check": {
     "source": "truncated after its SUM AMP line",
-    "observation": "The revised picture still lined up the middle wave’s peaks with the top ones. The second report ended early, so it missed a reference wave that was still visible in the inset.",
+    "observation": "The revised picture still lined up the middle wave\u2019s peaks with the top ones. The second report ended early, so it missed a reference wave that was still visible in the inset.",
     "try": "Draw a vertical line through one peak. Count squares up as positive and down as negative. Compare the total with the bottom wave at that same position."
   },
   "talking-photo": {
     "source": "mouth open mid-line, closed on the ellipsis pause",
-    "observation": "In the revised performance, the statue’s mouth moved during the line, closed at the pause and pursed on the final word, NOW.",
+    "observation": "In the revised performance, the statue\u2019s mouth moved during the line, closed at the pause and pursed on the final word, NOW.",
     "try": "Pick a pause and a word with a clear ending. Listen once without watching, then replay the clip and check whether the lips stop and start at those moments."
   },
   "thermal-check": {
@@ -722,7 +722,7 @@
   "trajectory-check": {
     "source": "the apex height measures about 0.39 of the range",
     "observation": "The arch peaked halfway across. A manual check put its height at about 39% of the horizontal distance. The closest choice the reader had was three sevenths, about 43%.",
-    "try": "Mark the highest dot. Compare its height above the starting level with the horizontal distance across the whole arch. How close is that ratio to the reader’s choice?"
+    "try": "Mark the highest dot. Compare its height above the starting level with the horizontal distance across the whole arch. How close is that ratio to the reader\u2019s choice?"
   },
   "tree-ring-check": {
     "source": "the reader counted those sub-lines as rings",
@@ -747,7 +747,7 @@
   "venn-check": {
     "source": "circle with tabs",
     "observation": "The buoy was in the correct overlap. The reader kept rejecting it as round because of a small fitting at the top, even after the edit.",
-    "try": "Name each object’s color and shape before you assign it to a region. Check whether a small attachment changes your answer or crosses a circle."
+    "try": "Name each object\u2019s color and shape before you assign it to a region. Check whether a small attachment changes your answer or crosses a circle."
   },
   "weave-check": {
     "source": "the alternation readable at all 20 crossings",
@@ -803,5 +803,10 @@
     "source": "the auditor compares cards, not pixels",
     "observation": "On the recorded run the regrowth held all 7 carded details (DETAIL HELD; sign and prices letter-perfect), yet its clock returned with invented pseudo-numerals no card caught, and the copy repair scored DETAIL LOST on a pattern its reader never listed.",
     "try": "Open the original and the regrown picture side by side and read the smallest lettering in each, then count the smallest repeated objects. Which details match, and which did the regrowth invent?"
+  },
+  "face-recast": {
+    "source": "the auditor compares cards, not pixels",
+    "observation": "On the recorded run both regenerations scored 6 of 8 anchors (IDENTITY DRIFTED): the eyes lightened from sage green to seafoam and the mole beside the mouth never crossed, though the repair restored the dense freckles.",
+    "try": "Open the original portrait and the recast side by side. Is it the same woman - and which anchor, eye colour or skin marks, moved first?"
   }
 }
