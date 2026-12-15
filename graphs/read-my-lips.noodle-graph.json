@@ -1,0 +1,492 @@
+{
+ "v": 1,
+ "nodes": [
+  {
+   "id": "c1",
+   "type": "comment",
+   "x": 40,
+   "y": 400,
+   "fields": {
+    "text": "Read my lips\n\nDesign a five-word line where every word has a different mouth shape, have a statue speak it, then throw the sound away and let a blind reader transcribe the mouth alone from eight silent frames.\n\nStart with Speaker brief. Read the transcript against the script word by word. A NEAR word wore the right mouth shape but was not the word - the shape arrived and the word did not. Watch the clip and judge the lost words yourself."
+   },
+   "w": 320,
+   "name": "Start here"
+  },
+  {
+   "id": "brief",
+   "type": "text",
+   "x": 40,
+   "y": 790,
+   "fields": {
+    "text": "A weathered marble bust of an elderly Roman harbour keeper on a plain dark museum background. He has one short warning for the ships, and he speaks it slowly, one word at a time."
+   },
+   "w": 300,
+   "name": "Speaker brief"
+  },
+  {
+   "id": "director",
+   "type": "llm",
+   "x": 460,
+   "y": 790,
+   "fields": {
+    "model": "z-ai/glm-5.3-flash",
+    "system": "You are a lip-reading stage director. You receive a SPEAKER BRIEF describing a figure who will speak one short line. Design the performance so a person watching the mouth alone, with no sound, has the best possible chance of reading it. Write a LIP CARD in exactly this shape:\n\n- SPEAKER: one line naming the speaker - an elderly male marble or bronze statue, or a painted portrait of an elderly man, front-facing (the voice in this flow is an old man's, so the speaker must match it). Name the figure, the material and the setting in one line.\n- SCRIPT: exactly five words forming one short grammatical line that fits the brief. Every word must carry a DIFFERENT dominant mouth shape, and the five words together must use all five of these shapes, in any order: (1) lips pressed shut (a word starting with B, M or P), (2) lips rounded into a small circle (a word starting with W, or with a strong OO or OH sound), (3) jaw dropped wide open (a word with a broad AH vowel), (4) lips stretched wide and flat (a word with a strong EE vowel), (5) top teeth resting on the lower lip (a word starting with F or V). Every word is one or two syllables. No word repeats. Plain words only - no names, no numbers, no punctuation inside the line except a final full stop.\n- VISEMES: five lines, one per script word in order: '<number>. <word> - <its dominant mouth shape in a few concrete words>'.\n- VOICE: one line describing the performing voice: an old man's voice, low and gravelly, matching the speaker.\n\nOutput exactly in this shape, nothing else:\nSPEAKER: <one line>\nSCRIPT: <five words>\nVISEMES:\n1. <word> - <mouth shape>\n2. <word> - <mouth shape>\n3. <word> - <mouth shape>\n4. <word> - <mouth shape>\n5. <word> - <mouth shape>\nVOICE: <one line>",
+    "maxTokens": 700,
+    "reasoningEffort": "low"
+   },
+   "w": 280,
+   "name": "Lip card - GLM designs a readable line",
+   "sizes": {
+    "system": 150
+   }
+  },
+  {
+   "id": "stylist",
+   "type": "llm",
+   "x": 840,
+   "y": 1080,
+   "fields": {
+    "model": "z-ai/glm-5.3-flash",
+    "system": "You write ONE prompt for an image model. You receive a LIP CARD (a speaker, a script, visemes, a voice). Write a prompt that paints the SPEAKER as a photorealistic head-and-shoulders portrait: front-facing, the face large in the frame and level with the camera, the mouth fully visible and unobstructed by beard, hand or shadow, lips closed in a calm neutral expression, plain dark background, soft museum light, head and shoulders only. The portrait is a still that a video model will later animate, so demand a locked, symmetrical, straight-on composition. Output ONLY the prompt, one paragraph, no preamble. Never mention the script, the card or lip-reading.",
+    "maxTokens": 400,
+    "reasoningEffort": "low"
+   },
+   "w": 280,
+   "name": "Portrait prompt - GLM writes the still",
+   "sizes": {
+    "system": 150
+   }
+  },
+  {
+   "id": "paint",
+   "type": "image",
+   "x": 1220,
+   "y": 1080,
+   "fields": {
+    "model": "meta/muse-image/text-to-image",
+    "prompt": ""
+   },
+   "w": 280,
+   "name": "Paint the speaker - Muse"
+  },
+  {
+   "id": "cue",
+   "type": "llm",
+   "x": 840,
+   "y": 560,
+   "fields": {
+    "model": "z-ai/glm-5.3-flash",
+    "system": "You prepare the performance text for a text-to-speech node. You receive a LIP CARD. Output exactly two parts in one line each and nothing else:\n\nDirection: <the card's VOICE line, followed by: speak very slowly and clearly, one word at a time, with a short pause between every word, exaggerating every mouth movement, and put hard emphasis on the final word>\nScript: <the card's SCRIPT line, copied verbatim, word for word>\n\nCopy the SCRIPT exactly - same five words, same order, same spelling. Do not add, drop or change a word.",
+    "maxTokens": 300,
+    "reasoningEffort": "low"
+   },
+   "w": 280,
+   "name": "Performance text - GLM prepares the line",
+   "sizes": {
+    "system": 150
+   }
+  },
+  {
+   "id": "voice",
+   "type": "tts",
+   "x": 1220,
+   "y": 560,
+   "fields": {
+    "model": "gemini-3.1-flash-tts-preview",
+    "voice": "Algenib",
+    "response_format": "wav"
+   },
+   "w": 280,
+   "name": "Record the line - Gemini TTS performs it"
+  },
+  {
+   "id": "trim",
+   "type": "trim",
+   "x": 1600,
+   "y": 560,
+   "fields": {
+    "start": "0",
+    "length": "5"
+   },
+   "w": 280,
+   "name": "Voice clip - first 5 seconds"
+  },
+  {
+   "id": "talk",
+   "type": "lipsync",
+   "x": 1980,
+   "y": 790,
+   "fields": {
+    "model": "lightricks/ltx-2.5/fast",
+    "prompt": "The subject in the photo speaks the supplied audio aloud, mouth moving in sync with the words. Locked camera, same framing. Only the mouth, jaw and a slight head movement move; everything else stays exactly as it is. No cuts, no new objects, no camera motion.",
+    "resolution": "720p",
+    "modelOpts": {
+     "generateAudio": false
+    }
+   },
+   "w": 280,
+   "name": "Speak it - LTX-2.5 moves the mouth to the voice"
+  },
+  {
+   "id": "frames",
+   "type": "vframes",
+   "x": 2360,
+   "y": 790,
+   "fields": {
+    "frames": "8",
+    "gap": "0.65",
+    "dir": "start"
+   },
+   "w": 280,
+   "name": "Eight stills - the sound is gone"
+  },
+  {
+   "id": "ask",
+   "type": "text",
+   "x": 2360,
+   "y": 400,
+   "fields": {
+    "text": "Lip-read the eight frames in order and write the five words the mouth forms."
+   },
+   "w": 300,
+   "name": "Ask for the lip read"
+  },
+  {
+   "id": "reader",
+   "type": "llm",
+   "x": 2740,
+   "y": 790,
+   "fields": {
+    "model": "google/gemini-3.8-flash",
+    "system": "You are a lip reader. You receive 8 still frames in order, sampled evenly from a short silent clip of a figure speaking one line of exactly five words, slowly, one word at a time. There is NO audio - the frames are all you get - and you must not invent a plausible line: read only the mouth shapes in sequence, frame by frame. The speaker was chosen and the line designed so each word carries a different mouth shape (lips pressed shut, lips rounded, jaw dropped open, lips stretched wide, teeth on lower lip, in some order).\n\nReply in exactly this shape, nothing else:\nTRANSCRIPT: <five slots separated by single spaces - for each of the five words in order, the word you read from the lips, or [?] if you cannot read that word>\nCONFIDENCE: <high, medium or low>\nMOUTH NOTES: <one short line naming the clearest mouth shapes you used, in order>"
+   },
+   "w": 280,
+   "name": "Lip reader - Gemini reads the mouth, blind",
+   "sizes": {
+    "system": 150
+   }
+  },
+  {
+   "id": "j1",
+   "type": "join",
+   "x": 3120,
+   "y": 790,
+   "fields": {
+    "sep": "\n\nLIP READ (a blind lip reader's transcript from eight silent frames of the performance - it never heard the clip and never saw the card):\n\n"
+   },
+   "w": 200,
+   "name": "Join Lip card + lip read"
+  },
+  {
+   "id": "checker",
+   "type": "llm",
+   "x": 3500,
+   "y": 790,
+   "fields": {
+    "model": "z-ai/glm-5.3-flash",
+    "system": "You are a lip-reading auditor. You receive a LIP CARD (the script of five words that was performed, with the dominant mouth shape - the viseme - written for each word) and a LIP READ (a blind lip reader's transcript of the performance, five slots, from silent frames alone; the reader never heard the clip and never saw the card). Score the read word by word, comparing slot i of the transcript with word i of the script:\n\n- KEPT: the transcript's word is the script's word (case and punctuation do not matter).\n- NEAR: a different word, but one whose dominant mouth shape is the same as the card's viseme for that word - the shape arrived, the word did not.\n- LOST: the slot is [?], empty, or a word whose mouth shape differs from the card's viseme.\n\nThen:\n- WORDS READ: the count of KEPT words, out of 5.\n- SHAPES: the count of KEPT plus NEAR words, out of 5.\n- VERDICT, applying this precedence in order: UNREADABLE - the transcript is missing, every slot is [?], or the card lists no script; SHAPES ONLY - no word is KEPT but at least one is NEAR; PARTLY READ - at least one word is KEPT but not all five; READ CLEARLY - all five words are KEPT.\n\nOutput exactly in this shape, nothing else:\nWORD 1 (<script word>): <KEPT, NEAR or LOST>\nWORD 2 (<script word>): <KEPT, NEAR or LOST>\nWORD 3 (<script word>): <KEPT, NEAR or LOST>\nWORD 4 (<script word>): <KEPT, NEAR or LOST>\nWORD 5 (<script word>): <KEPT, NEAR or LOST>\nWORDS READ: <a numeral> of 5\nSHAPES: <a numeral> of 5\nVERDICT: <READ CLEARLY, PARTLY READ, SHAPES ONLY or UNREADABLE>\nDETAIL: <one short sentence naming what the scores rest on>",
+    "maxTokens": 800,
+    "reasoningEffort": "low"
+   },
+   "w": 280,
+   "name": "Lip audit - GLM scores word by word",
+   "sizes": {
+    "system": 150
+   }
+  },
+  {
+   "id": "j2",
+   "type": "join",
+   "x": 3880,
+   "y": 560,
+   "fields": {
+    "sep": "\n\nLIP AUDIT (a GLM auditor scored the blind transcript against the card's script word by word):\n\n"
+   },
+   "w": 200,
+   "name": "Join Lip card + lip audit"
+  },
+  {
+   "id": "audit",
+   "type": "decide",
+   "x": 4260,
+   "y": 40,
+   "fields": {
+    "model": "perplexity/pplx-decider-v1.2",
+    "mode": "choose",
+    "question": "The text is a LIP CARD (the five-word script that was performed, with the mouth shape written for each word) and a LIP AUDIT of a blind lip reader's transcript taken from silent frames of the performance: each word scored KEPT (read exactly), NEAR (the right mouth shape, the wrong word) or LOST, with counts and a VERDICT. READ CLEARLY when all five words were kept; PARTLY READ when at least one word was kept but not all five; SHAPES ONLY when no word was kept but at least one mouth shape arrived; UNREADABLE when nothing arrived or the inputs were broken. Choose the one label that best fits the lip read.",
+    "options": "read clearly\npartly read\nshapes only\nunreadable"
+   },
+   "w": 280,
+   "name": "Read clearly - audited",
+   "sizes": {
+    "question": 130
+   }
+  }
+ ],
+ "links": [
+  {
+   "id": "l1",
+   "from": {
+    "node": "brief",
+    "port": "text"
+   },
+   "to": {
+    "node": "director",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l2",
+   "from": {
+    "node": "director",
+    "port": "text"
+   },
+   "to": {
+    "node": "stylist",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l3",
+   "from": {
+    "node": "stylist",
+    "port": "text"
+   },
+   "to": {
+    "node": "paint",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l4",
+   "from": {
+    "node": "director",
+    "port": "text"
+   },
+   "to": {
+    "node": "cue",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l5",
+   "from": {
+    "node": "cue",
+    "port": "text"
+   },
+   "to": {
+    "node": "voice",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l6",
+   "from": {
+    "node": "voice",
+    "port": "audio"
+   },
+   "to": {
+    "node": "trim",
+    "port": "audio"
+   }
+  },
+  {
+   "id": "l7",
+   "from": {
+    "node": "trim",
+    "port": "audio"
+   },
+   "to": {
+    "node": "talk",
+    "port": "audio"
+   }
+  },
+  {
+   "id": "l8",
+   "from": {
+    "node": "paint",
+    "port": "image"
+   },
+   "to": {
+    "node": "talk",
+    "port": "image"
+   }
+  },
+  {
+   "id": "l9",
+   "from": {
+    "node": "talk",
+    "port": "video"
+   },
+   "to": {
+    "node": "frames",
+    "port": "video"
+   }
+  },
+  {
+   "id": "l10",
+   "from": {
+    "node": "frames",
+    "port": "frame1"
+   },
+   "to": {
+    "node": "reader",
+    "port": "img1"
+   }
+  },
+  {
+   "id": "l11",
+   "from": {
+    "node": "frames",
+    "port": "frame2"
+   },
+   "to": {
+    "node": "reader",
+    "port": "img2"
+   }
+  },
+  {
+   "id": "l12",
+   "from": {
+    "node": "frames",
+    "port": "frame3"
+   },
+   "to": {
+    "node": "reader",
+    "port": "img3"
+   }
+  },
+  {
+   "id": "l13",
+   "from": {
+    "node": "frames",
+    "port": "frame4"
+   },
+   "to": {
+    "node": "reader",
+    "port": "img4"
+   }
+  },
+  {
+   "id": "l14",
+   "from": {
+    "node": "frames",
+    "port": "frame5"
+   },
+   "to": {
+    "node": "reader",
+    "port": "img5"
+   }
+  },
+  {
+   "id": "l15",
+   "from": {
+    "node": "frames",
+    "port": "frame6"
+   },
+   "to": {
+    "node": "reader",
+    "port": "img6"
+   }
+  },
+  {
+   "id": "l16",
+   "from": {
+    "node": "frames",
+    "port": "frame7"
+   },
+   "to": {
+    "node": "reader",
+    "port": "img7"
+   }
+  },
+  {
+   "id": "l17",
+   "from": {
+    "node": "frames",
+    "port": "frame8"
+   },
+   "to": {
+    "node": "reader",
+    "port": "img8"
+   }
+  },
+  {
+   "id": "l18",
+   "from": {
+    "node": "ask",
+    "port": "text"
+   },
+   "to": {
+    "node": "reader",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l19",
+   "from": {
+    "node": "director",
+    "port": "text"
+   },
+   "to": {
+    "node": "j1",
+    "port": "a"
+   }
+  },
+  {
+   "id": "l20",
+   "from": {
+    "node": "reader",
+    "port": "text"
+   },
+   "to": {
+    "node": "j1",
+    "port": "b"
+   }
+  },
+  {
+   "id": "l21",
+   "from": {
+    "node": "j1",
+    "port": "text"
+   },
+   "to": {
+    "node": "checker",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l22",
+   "from": {
+    "node": "director",
+    "port": "text"
+   },
+   "to": {
+    "node": "j2",
+    "port": "a"
+   }
+  },
+  {
+   "id": "l23",
+   "from": {
+    "node": "checker",
+    "port": "text"
+   },
+   "to": {
+    "node": "j2",
+    "port": "b"
+   }
+  },
+  {
+   "id": "l24",
+   "from": {
+    "node": "j2",
+    "port": "text"
+   },
+   "to": {
+    "node": "audit",
+    "port": "text"
+   }
+  }
+ ]
+}

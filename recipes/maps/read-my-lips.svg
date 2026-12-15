@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="1471" viewBox="0 0 428 1471" role="img" aria-labelledby="title desc">
+<title id="title">Read my lips</title>
+<desc id="desc">1. Speaker brief. 2. Ask for the lip read. 3. Lip card - GLM designs a readable line receives from 1 (Text). 4. Portrait prompt - GLM writes the still receives from 3 (Text). 5. Performance text - GLM prepares the line receives from 3 (Text). 6. Paint the speaker - Muse receives from 4 (Text). 7. Record the line - Gemini TTS performs it receives from 5 (Text). 8. Voice clip - first 5 seconds receives from 7 (Audio). 9. Speak it - LTX-2.5 moves the mouth to the voice receives from 8 (Audio), 6 (Image). 10. Eight stills - the sound is gone receives from 9 (Video). 11. Lip reader - Gemini reads the mouth, blind receives from 10 (Image), 2 (Text). 12. Join Lip card + lip read receives from 3 (Text), 11 (Text). 13. Lip audit - GLM scores word by word receives from 12 (Text). 14. Join Lip card + lip audit receives from 3 (Text), 13 (Text). 15. Read clearly - audited receives from 14 (Text).</desc>
+<rect width="428" height="1471" fill="#0b0d12" rx="16"/>
+<g font-family="Manrope, Arial, sans-serif" font-weight="600">
+<g transform="translate(16 16.5)"><defs><linearGradient id="tile" x2=".6" y2="1"><stop stop-color="#242d4a"/><stop offset="1" stop-color="#0a0b16"/></linearGradient><linearGradient id="cable" x1="8" y1="22.5" x2="24" y2="9.5" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9"/><stop offset=".58" stop-color="#7c8cff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x=".4" y=".4" width="31.2" height="31.2" rx="8" stroke="#404869" stroke-width=".8" fill="url(#tile)"/><g stroke="url(#cable)" fill="none"><path d="M11.2 22.5 C20 22.5 12 9.5 20.8 9.5" stroke-width="3.2"/><circle cx="8" cy="22.5" r="3.1" stroke-width="2.2"/><circle cx="24" cy="9.5" r="3.1" stroke-width="2.2"/></g></g>
+<text x="60" y="40" font-size="21" fill="#eef1f7" text-anchor="start">Read my lips</text>
+<g><rect x="87" y="65" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="103" font-size="17" fill="#c3c9d6" text-anchor="middle">1</text>
+<path transform="translate(130 85)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="92" font-size="18" fill="#eef1f7" text-anchor="start">Speaker brief</text>
+<g font-weight="400">
+<text x="166" y="114" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="114" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="139" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="177" font-size="17" fill="#c3c9d6" text-anchor="middle">2</text>
+<path transform="translate(130 159)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="166" font-size="18" fill="#eef1f7" text-anchor="start">Ask for the lip read</text>
+<g font-weight="400">
+<text x="166" y="188" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="188" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="213" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="262" font-size="17" fill="#c3c9d6" text-anchor="middle">3</text>
+<path transform="translate(130 244)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="240" font-size="18" fill="#eef1f7" text-anchor="start">Lip card - GLM designs</text>
+<text x="166" y="262" font-size="18" fill="#eef1f7" text-anchor="start">a readable line</text>
+<g font-weight="400">
+<text x="166" y="284" font-size="16" fill="#c3c9d6" text-anchor="start">From 1</text>
+<text x="398" y="284" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="309" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="358" font-size="17" fill="#c3c9d6" text-anchor="middle">4</text>
+<path transform="translate(130 340)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="336" font-size="18" fill="#eef1f7" text-anchor="start">Portrait prompt -</text>
+<text x="166" y="358" font-size="18" fill="#eef1f7" text-anchor="start">GLM writes the still</text>
+<g font-weight="400">
+<text x="166" y="380" font-size="16" fill="#c3c9d6" text-anchor="start">From 3</text>
+<text x="398" y="380" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="405" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="454" font-size="17" fill="#c3c9d6" text-anchor="middle">5</text>
+<path transform="translate(130 436)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="432" font-size="18" fill="#eef1f7" text-anchor="start">Performance text -</text>
+<text x="166" y="454" font-size="18" fill="#eef1f7" text-anchor="start">GLM prepares the line</text>
+<g font-weight="400">
+<text x="166" y="476" font-size="16" fill="#c3c9d6" text-anchor="start">From 3</text>
+<text x="398" y="476" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="501" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="550" font-size="17" fill="#c3c9d6" text-anchor="middle">6</text>
+<path transform="translate(130 532)" d="M10 4H6Q3 4 3 7V17Q3 20 6 20H18Q21 20 21 17V13M3 16L9 10L16 17M17 2Q17 7 12 7Q17 7 17 12Q17 7 22 7Q17 7 17 2Z" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="528" font-size="18" fill="#eef1f7" text-anchor="start">Paint the speaker -</text>
+<text x="166" y="550" font-size="18" fill="#eef1f7" text-anchor="start">Muse</text>
+<g font-weight="400">
+<text x="166" y="572" font-size="16" fill="#c3c9d6" text-anchor="start">From 4</text>
+<text x="398" y="572" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="87" y="597" width="327" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="657" font-size="17" fill="#c3c9d6" text-anchor="middle">7</text>
+<path transform="translate(130 639)" d="M3 9H7L12 5V19L7 15H3ZM16 9Q19 12 16 15M19 6Q25 12 19 18" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="624" font-size="18" fill="#eef1f7" text-anchor="start">Record the line -</text>
+<text x="166" y="646" font-size="18" fill="#eef1f7" text-anchor="start">Gemini TTS performs</text>
+<text x="166" y="668" font-size="18" fill="#eef1f7" text-anchor="start">it</text>
+<g font-weight="400">
+<text x="166" y="690" font-size="16" fill="#c3c9d6" text-anchor="start">From 5</text>
+<text x="398" y="690" font-size="16" fill="#3ddc97" text-anchor="end">→ Audio</text>
+</g></g>
+<g><rect x="87" y="715" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="764" font-size="17" fill="#c3c9d6" text-anchor="middle">8</text>
+<path transform="translate(130 746)" d="M9 6A3 3 0 1 1 3 6A3 3 0 1 1 9 6ZM9 18A3 3 0 1 1 3 18A3 3 0 1 1 9 18ZM8 8L21 20M8 16L21 4" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="742" font-size="18" fill="#eef1f7" text-anchor="start">Voice clip - first 5</text>
+<text x="166" y="764" font-size="18" fill="#eef1f7" text-anchor="start">seconds</text>
+<g font-weight="400">
+<text x="166" y="786" font-size="16" fill="#c3c9d6" text-anchor="start">From 7</text>
+<text x="398" y="786" font-size="16" fill="#3ddc97" text-anchor="end">→ Audio</text>
+</g></g>
+<g><rect x="87" y="811" width="327" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="871" font-size="17" fill="#c3c9d6" text-anchor="middle">9</text>
+<path transform="translate(130 853)" d="M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12ZM8 9H8.1M16 9H16.1M8 14Q12 19 16 14" fill="none" stroke="#5ad1e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="838" font-size="18" fill="#eef1f7" text-anchor="start">Speak it - LTX-2.5</text>
+<text x="166" y="860" font-size="18" fill="#eef1f7" text-anchor="start">moves the mouth to</text>
+<text x="166" y="882" font-size="18" fill="#eef1f7" text-anchor="start">the voice</text>
+<g font-weight="400">
+<text x="166" y="904" font-size="16" fill="#c3c9d6" text-anchor="start">From 8, 6</text>
+<text x="398" y="904" font-size="16" fill="#5ad1e6" text-anchor="end">→ Video</text>
+</g></g>
+<g><rect x="87" y="929" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="978" font-size="17" fill="#c3c9d6" text-anchor="middle">10</text>
+<path transform="translate(130 960)" d="M3 7H17V20H3ZM7 3H21V16M3 17L8 12L13 17M13 11H13.1" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="956" font-size="18" fill="#eef1f7" text-anchor="start">Eight stills - the sound</text>
+<text x="166" y="978" font-size="18" fill="#eef1f7" text-anchor="start">is gone</text>
+<g font-weight="400">
+<text x="166" y="1000" font-size="16" fill="#c3c9d6" text-anchor="start">From 9</text>
+<text x="398" y="1000" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="87" y="1025" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1074" font-size="17" fill="#c3c9d6" text-anchor="middle">11</text>
+<path transform="translate(130 1056)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="1052" font-size="18" fill="#eef1f7" text-anchor="start">Lip reader - Gemini</text>
+<text x="166" y="1074" font-size="18" fill="#eef1f7" text-anchor="start">reads the mouth, blind</text>
+<g font-weight="400">
+<text x="166" y="1096" font-size="16" fill="#c3c9d6" text-anchor="start">From 10, 2</text>
+<text x="398" y="1096" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="1121" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1159" font-size="17" fill="#c3c9d6" text-anchor="middle">12</text>
+<path transform="translate(130 1141)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="1148" font-size="18" fill="#eef1f7" text-anchor="start">Join Lip card + lip read</text>
+<g font-weight="400">
+<text x="166" y="1170" font-size="16" fill="#c3c9d6" text-anchor="start">From 3, 11</text>
+<text x="398" y="1170" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="1195" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1244" font-size="17" fill="#c3c9d6" text-anchor="middle">13</text>
+<path transform="translate(130 1226)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="1222" font-size="18" fill="#eef1f7" text-anchor="start">Lip audit - GLM scores</text>
+<text x="166" y="1244" font-size="18" fill="#eef1f7" text-anchor="start">word by word</text>
+<g font-weight="400">
+<text x="166" y="1266" font-size="16" fill="#c3c9d6" text-anchor="start">From 12</text>
+<text x="398" y="1266" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="1291" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1340" font-size="17" fill="#c3c9d6" text-anchor="middle">14</text>
+<path transform="translate(130 1322)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="1318" font-size="18" fill="#eef1f7" text-anchor="start">Join Lip card + lip</text>
+<text x="166" y="1340" font-size="18" fill="#eef1f7" text-anchor="start">audit</text>
+<g font-weight="400">
+<text x="166" y="1362" font-size="16" fill="#c3c9d6" text-anchor="start">From 3, 13</text>
+<text x="398" y="1362" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="1387" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1425" font-size="17" fill="#c3c9d6" text-anchor="middle">15</text>
+<path transform="translate(130 1407)" d="M12 2L22 12L12 22L2 12ZM8.5 12L11 14.5L15.5 10" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="1414" font-size="18" fill="#eef1f7" text-anchor="start">Read clearly - audited</text>
+<g font-weight="400">
+<text x="166" y="1436" font-size="16" fill="#c3c9d6" text-anchor="start">From 14</text>
+<text x="398" y="1436" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 97H29Q19 97 19 107V238M19 238Q19 248 29 248H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 97H29Q19 97 19 107V238M19 238Q19 248 29 248H87"/>
+<circle cx="87" cy="97" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="248" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 264H29Q19 264 19 274V1308M19 334Q19 344 29 344H87M19 430Q19 440 29 440H87M19 1127Q19 1137 29 1137H87M19 1308Q19 1318 29 1318H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 264H29Q19 264 19 274V1308M19 334Q19 344 29 344H87M19 430Q19 440 29 440H87M19 1127Q19 1137 29 1137H87M19 1308Q19 1318 29 1318H87"/>
+<circle cx="87" cy="264" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="344" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="440" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1137" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1318" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 1350H29Q19 1350 19 1360V1409M19 1409Q19 1419 29 1419H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 1350H29Q19 1350 19 1360V1409M19 1409Q19 1419 29 1419H87"/>
+<circle cx="87" cy="1350" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1419" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 171H43Q33 171 33 181V1058M33 1058Q33 1068 43 1068H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 171H43Q33 171 33 181V1058M33 1058Q33 1068 43 1068H87"/>
+<circle cx="87" cy="171" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1068" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 1084H43Q33 1084 33 1094V1143M33 1143Q33 1153 43 1153H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 1084H43Q33 1084 33 1094V1143M33 1143Q33 1153 43 1153H87"/>
+<circle cx="87" cy="1084" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1153" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 1169H43Q33 1169 33 1179V1220M33 1220Q33 1230 43 1230H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 1169H43Q33 1169 33 1179V1220M33 1220Q33 1230 43 1230H87"/>
+<circle cx="87" cy="1169" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1230" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 1246H43Q33 1246 33 1256V1324M33 1324Q33 1334 43 1334H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 1246H43Q33 1246 33 1256V1324M33 1324Q33 1334 43 1334H87"/>
+<circle cx="87" cy="1246" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1334" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 360H57Q47 360 47 370V526M47 526Q47 536 57 536H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 360H57Q47 360 47 370V526M47 526Q47 536 57 536H87"/>
+<circle cx="87" cy="360" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="536" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M87 552H57Q47 552 47 562V855M47 855Q47 865 57 865H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 552H57Q47 552 47 562V855M47 855Q47 865 57 865H87"/>
+<circle cx="87" cy="552" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="865" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#5ad1e6" stroke-width="2.6">
+<path d="M87 881H57Q47 881 47 891V954M47 954Q47 964 57 964H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 881H57Q47 881 47 891V954M47 954Q47 964 57 964H87"/>
+<circle cx="87" cy="881" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="964" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M87 980H57Q47 980 47 990V1042M47 1042Q47 1052 57 1052H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 980H57Q47 980 47 990V1042M47 1042Q47 1052 57 1052H87"/>
+<circle cx="87" cy="980" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1052" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 456H71Q61 456 61 466V633M61 633Q61 643 71 643H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 456H71Q61 456 61 466V633M61 633Q61 643 71 643H87"/>
+<circle cx="87" cy="456" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="643" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#3ddc97" stroke-width="2.6">
+<path d="M87 659H71Q61 659 61 669V740M61 740Q61 750 71 750H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 659H71Q61 659 61 669V740M61 740Q61 750 71 750H87"/>
+<circle cx="87" cy="659" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="750" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#3ddc97" stroke-width="2.6">
+<path d="M87 766H71Q61 766 61 776V839M61 839Q61 849 71 849H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 766H71Q61 766 61 776V839M61 839Q61 849 71 849H87"/>
+<circle cx="87" cy="766" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="849" r="4.6" fill="#171b25"/>
+</g>
+</g>
+</svg>

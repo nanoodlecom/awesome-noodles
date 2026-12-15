@@ -1,6 +1,6 @@
 # Awesome Noodles
 
-Explore 168 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
+Explore 169 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
 
 [![Video and New sound both feed Video with sound.](brand/soundtrack.svg)](recipes/loop-a-soundtrack.md)
 
@@ -84,6 +84,7 @@ In [Repeat a sound under a video](recipes/loop-a-soundtrack.md), the cyan wire c
 | --- | --- | --- | --- |
 | [Score a scene two ways](https://nanoodle.com/#library=composer-watches-your-film) | Compare music written from sampled frames with music written from text alone. | Sample text | [Recipe](recipes/composer-watches-your-film.md) · [JSON](graphs/composer-watches-your-film.noodle-graph.json) |
 | [Check a spoken announcement](https://nanoodle.com/#library=say-it-back) | Write an announcement, read it aloud and transcribe the recording. | Sample text | [Recipe](recipes/say-it-back.md) · [JSON](graphs/say-it-back.noodle-graph.json) |
+| [Read my lips](https://nanoodle.com/#library=read-my-lips) | Design a five-word line where every word has a different mouth shape, have a statue speak it, then throw the sound away and let a blind reader transcribe the mouth alone from eight silent frames. | Sample text | [Recipe](recipes/read-my-lips.md) · [JSON](graphs/read-my-lips.noodle-graph.json) |
 | [Clean speech in a noisy clip](https://nanoodle.com/#library=clean-voice-rescue) | Make a noisy market scene and compare transcripts before and after isolating the voice. | Sample text | [Recipe](recipes/clean-voice-rescue.md) · [JSON](graphs/clean-voice-rescue.noodle-graph.json) |
 | [Dub a clip into another language](https://nanoodle.com/#library=dub-the-clip) | Upload a clip with speech. Re-voice it in another language, then check every fact survived the round trip. | Your clip | [Recipe](recipes/dub-the-clip.md) · [JSON](graphs/dub-the-clip.noodle-graph.json) |
 | [Foley a silent clip](https://nanoodle.com/#library=foley-the-clip) | Upload a silent clip. Card the sounds its picture calls for, generate the foley track, and check a blind listener hears every one. | Your clip | [Recipe](recipes/foley-the-clip.md) · [JSON](graphs/foley-the-clip.noodle-graph.json) |
