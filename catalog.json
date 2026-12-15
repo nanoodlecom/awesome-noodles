@@ -251,6 +251,14 @@
       "edit": "Describe a close, front-facing portrait with anchors worth testing - freckles, a mole, a distinctive eye colour - and a new scene far from the studio.",
       "check": "Compare the result card with the identity card anchor by anchor. A changed eye colour or a faded skin mark means the identity drifted in the crossing.",
       "caution": "The regeneration keeps nothing but the reference face: pose, clothing and background are the new scene's, and only the carded anchors are scored - a face the reader cards loosely is a face the audit cannot convict."
+    },
+    "caption-compile": {
+      "title": "Compile a scene from JSON",
+      "task": "Describe a scene. A compiler turns it into a structured JSON caption, a renderer that eats JSON paints from the data alone, a blind decompiler reads the picture back into the same schema, and the two documents are diffed field by field and repaired.",
+      "first": "brief",
+      "edit": "Describe a still-life scene with four nameable objects, one of them counted (a pair, a trio), one strong colour, and a small sign or label whose words matter.",
+      "check": "Read the final field diff against the corrected picture. Every DRIFT names a field the data lost on its way through the render - count the kept fields out of 17 and look for the extras nobody compiled.",
+      "caution": "The differ compares two JSON documents, not pixels: an object the decompiler names loosely can score a drift the picture does not deserve, and an extra the renderer invented is only caught if the decompiler lists it."
     }
   },
   "Everyday tasks": {
