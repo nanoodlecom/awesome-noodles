@@ -62,6 +62,8 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Separate a photo into layers](photo-to-editable-layers.md) | Photo | Your photo |
 | [Dress a portrait from references](edit-with-references.md) | Main photo | 4 images |
 | [Try on a garment](try-it-on.md) | Person brief | Sample text |
+| [Restyle a photo by its depth](depth-restyle.md) | Scene brief | Sample text |
+| [Shrink and regrow a photo](shrink-and-regrow.md) | Scene brief | Sample text |
 | [Make a sale poster](one-photo-whole-campaign.md) | Product photo | Your photo |
 | [Move a product to a new scene](subject-anywhere.md) | Product photo | Your photo |
 | [Retouch a portrait](adetailer-finisher.md) | Portrait | Your photo |
@@ -71,6 +73,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Recreate a photo from words](words-only-repaint.md) | Scene photo | Your photo |
 | [Make a spot-the-difference puzzle](spot-the-difference.md) | Scene brief | Sample text |
 | [Hide a word in objects](hidden-word.md) | Target word | Sample text |
+| [Recast a face in a new scene](face-recast.md) | Person brief | Sample text |
 
 ## Everyday tasks
 
