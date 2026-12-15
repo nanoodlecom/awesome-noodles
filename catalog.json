@@ -82,6 +82,14 @@
       "edit": "Write a scene whose action spreads across the frame - subjects at the left and right edges are the ones a vertical crop loses - and a motion brief with one simple action.",
       "check": "Compare the source card with the vertical card subject by subject. A subject carded in the left or right third is the one a centre crop would lose; the audit names anything cropped.",
       "caution": "The reframer answers to nobody: it has no steering input, so a subject it crops can only be recovered by the repair round's generative re-stage, which restores subjects approximately - on the recorded run the sunflowers came back whole, but the cat returned in a corner, off its bench."
+    },
+    "extend-the-clip": {
+      "title": "Extend a clip past its ending",
+      "task": "Describe a scene, a first action and one next action. A first clip is generated, a specialist extend model continues it from its real final frame, then the seam is checked subject by subject.",
+      "first": "scene",
+      "edit": "Write a first action that ends mid-story and a next action with one visible end state - a can set down, a cat waking, a door closing. The clearer the end state, the sharper the audit.",
+      "check": "Compare the end card with the tail card subject by subject. A lost or replaced subject, or a changed setting, breaks the seam; a half-done next action is named separately.",
+      "caution": "The extend model returns the full lengthened clip and its new seconds are its own: on the isolated probe the gardener clip grew from 5.2 to 10.1 seconds and the briefed action completed, but the framing drifted slightly wider and one sunflower of five left the frame."
     }
   },
   "Photos and design": {
