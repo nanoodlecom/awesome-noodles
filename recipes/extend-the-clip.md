@@ -14,9 +14,9 @@ The extend model returns the full lengthened clip and its new seconds are its ow
 
 ## Check the result
 
-On the isolated probe the 5.2-second gardener clip came back 10.1 seconds long: the can was set down, the cat sat up awake on its bench and the same garden held - with the framing slightly wider and one sunflower gone. [Run notes](../graphs/extend-the-clip.NOTE.txt#L10)
+On the full live run the born-in-graph 5.2-second clip came back extended to 10.1 seconds and audited TRUE CONTINUATION: all three subjects kept, the can set down on the ground and the cat sitting up awake, exactly as briefed. [Run notes](../graphs/extend-the-clip.NOTE.txt#L10)
 
-Watch the extended clip across the five-second mark. Can you spot where the source ends - and did the next action reach its end state?
+Watch the corrected clip's final seconds. Did the cat reach its briefed end state - sitting up awake on the bench - and can you spot anything the seam moved?
 
 ## Inputs
 
