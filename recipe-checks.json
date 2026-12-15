@@ -813,5 +813,10 @@
     "source": "the auditor compares cards, not pixels",
     "observation": "On the recorded run both regenerations scored 6 of 8 anchors (IDENTITY DRIFTED): the eyes lightened from sage green to seafoam and the mole beside the mouth never crossed, though the repair restored the dense freckles.",
     "try": "Open the original portrait and the recast side by side. Is it the same woman - and which anchor, eye colour or skin marks, moved first?"
+  },
+  "caption-compile": {
+    "source": "the mechanism was first live-proven by an isolated probe",
+    "observation": "On the full live run the compiled caption rendered EXACT at 17 of 17 fields kept, and the corrected re-render scored CLOSE at 14 of 17: every object, count, colour, position and the FRESH TODAY sign kept, three DETAIL lines drifted on detail choice.",
+    "try": "Read the corrected caption, then look at the corrected picture field by field: count each object, name its colour and zone, and read the sign. Which fields match the data, and did anything appear that the JSON never ordered?"
   }
 }
