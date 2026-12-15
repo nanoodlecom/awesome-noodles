@@ -1,6 +1,6 @@
 # Awesome Noodles
 
-Explore 165 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
+Explore 166 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
 
 [![Video and New sound both feed Video with sound.](brand/soundtrack.svg)](recipes/loop-a-soundtrack.md)
 
@@ -36,6 +36,7 @@ In [Repeat a sound under a video](recipes/loop-a-soundtrack.md), the cyan wire c
 | [Dress a portrait from references](https://nanoodle.com/#library=edit-with-references) | Combine a portrait, outfit, accessory and companion in one picture. | 4 images | [Recipe](recipes/edit-with-references.md) · [JSON](graphs/edit-with-references.noodle-graph.json) |
 | [Try on a garment](https://nanoodle.com/#library=try-it-on) | Describe a person and a garment. A specialist try-on model dresses the person, then the result is checked anchor by anchor and feature by feature. | Sample text | [Recipe](recipes/try-it-on.md) · [JSON](graphs/try-it-on.noodle-graph.json) |
 | [Restyle a photo by its depth](https://nanoodle.com/#library=depth-restyle) | Describe a scene and a new look for it. A specialist depth model measures the scene's depth map, the repaint follows that map, and a second measurement checks every subject stayed in its depth band. | Sample text | [Recipe](recipes/depth-restyle.md) · [JSON](graphs/depth-restyle.noodle-graph.json) |
+| [Shrink and regrow a photo](https://nanoodle.com/#library=shrink-and-regrow) | Describe a scene full of fine detail. The picture is shrunk to a 192-pixel thumbnail and a specialist upscaler enlarges it back, then each fine detail is checked for what survived, what was lost and what the upscaler invented. | Sample text | [Recipe](recipes/shrink-and-regrow.md) · [JSON](graphs/shrink-and-regrow.noodle-graph.json) |
 | [Make a sale poster](https://nanoodle.com/#library=one-photo-whole-campaign) | Change a product photo’s background, add props and set the offer text. | Your photo | [Recipe](recipes/one-photo-whole-campaign.md) · [JSON](graphs/one-photo-whole-campaign.noodle-graph.json) |
 | [Move a product to a new scene](https://nanoodle.com/#library=subject-anywhere) | Cut out a product and put it into a scene you describe. | Your photo | [Recipe](recipes/subject-anywhere.md) · [JSON](graphs/subject-anywhere.noodle-graph.json) |
 | [Retouch a portrait](https://nanoodle.com/#library=adetailer-finisher) | Inspect a portrait, make two rounds of edits and enlarge the chosen version. | Your photo | [Recipe](recipes/adetailer-finisher.md) · [JSON](graphs/adetailer-finisher.noodle-graph.json) |
