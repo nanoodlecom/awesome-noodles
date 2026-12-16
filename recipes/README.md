@@ -52,6 +52,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Save a short sound bite](save-a-sound-bite.md) | Video with sound | Your clip |
 | [Reframe a clip for vertical](reframe-the-clip.md) | Scene brief | Sample text |
 | [Extend a clip past its ending](extend-the-clip.md) | Scene brief | Sample text |
+| [Cue the references](cue-the-references.md) | Reference 1 - the character | Sample text |
 
 ## Photos and design
 
