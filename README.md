@@ -1,6 +1,6 @@
 # Awesome Noodles
 
-Explore 169 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
+Explore 170 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
 
 [![Video and New sound both feed Video with sound.](brand/soundtrack.svg)](recipes/loop-a-soundtrack.md)
 
@@ -48,6 +48,7 @@ In [Repeat a sound under a video](recipes/loop-a-soundtrack.md), the cyan wire c
 | [Make a spot-the-difference puzzle](https://nanoodle.com/#library=spot-the-difference) | Edit five details in one scene and ask a fresh reader to find them. | Sample text | [Recipe](recipes/spot-the-difference.md) · [JSON](graphs/spot-the-difference.noodle-graph.json) |
 | [Hide a word in objects](https://nanoodle.com/#library=hidden-word) | Arrange objects so the first letters of their names spell a word. | Sample text | [Recipe](recipes/hidden-word.md) · [JSON](graphs/hidden-word.noodle-graph.json) |
 | [Recast a face in a new scene](https://nanoodle.com/#library=face-recast) | Paint a portrait, then regenerate the same person from scratch in a scene you describe - no pixel of the original survives - and check the face anchor by anchor. | Sample text | [Recipe](recipes/face-recast.md) · [JSON](graphs/face-recast.noodle-graph.json) |
+| [Compile a scene from JSON](https://nanoodle.com/#library=caption-compile) | Describe a scene. A compiler turns it into a structured JSON caption, a renderer that eats JSON paints from the data alone, a blind decompiler reads the picture back into the same schema, and the two documents are diffed field by field and repaired. | Sample text | [Recipe](recipes/caption-compile.md) · [JSON](graphs/caption-compile.noodle-graph.json) |
 
 ## Everyday tasks
 
@@ -84,7 +85,6 @@ In [Repeat a sound under a video](recipes/loop-a-soundtrack.md), the cyan wire c
 | --- | --- | --- | --- |
 | [Score a scene two ways](https://nanoodle.com/#library=composer-watches-your-film) | Compare music written from sampled frames with music written from text alone. | Sample text | [Recipe](recipes/composer-watches-your-film.md) · [JSON](graphs/composer-watches-your-film.noodle-graph.json) |
 | [Check a spoken announcement](https://nanoodle.com/#library=say-it-back) | Write an announcement, read it aloud and transcribe the recording. | Sample text | [Recipe](recipes/say-it-back.md) · [JSON](graphs/say-it-back.noodle-graph.json) |
-| [Read my lips](https://nanoodle.com/#library=read-my-lips) | Design a five-word line where every word has a different mouth shape, have a statue speak it, then throw the sound away and let a blind reader transcribe the mouth alone from eight silent frames. | Sample text | [Recipe](recipes/read-my-lips.md) · [JSON](graphs/read-my-lips.noodle-graph.json) |
 | [Clean speech in a noisy clip](https://nanoodle.com/#library=clean-voice-rescue) | Make a noisy market scene and compare transcripts before and after isolating the voice. | Sample text | [Recipe](recipes/clean-voice-rescue.md) · [JSON](graphs/clean-voice-rescue.noodle-graph.json) |
 | [Dub a clip into another language](https://nanoodle.com/#library=dub-the-clip) | Upload a clip with speech. Re-voice it in another language, then check every fact survived the round trip. | Your clip | [Recipe](recipes/dub-the-clip.md) · [JSON](graphs/dub-the-clip.noodle-graph.json) |
 | [Foley a silent clip](https://nanoodle.com/#library=foley-the-clip) | Upload a silent clip. Card the sounds its picture calls for, generate the foley track, and check a blind listener hears every one. | Your clip | [Recipe](recipes/foley-the-clip.md) · [JSON](graphs/foley-the-clip.noodle-graph.json) |
@@ -97,6 +97,7 @@ In [Repeat a sound under a video](recipes/loop-a-soundtrack.md), the cyan wire c
 | [Compare voice and emotion](https://nanoodle.com/#library=feeling-check) | Make two recordings of an announcement. Does the second delivery sound closer to the intended emotion? | Sample text | [Recipe](recipes/feeling-check.md) · [JSON](graphs/feeling-check.noodle-graph.json) |
 | [Check a spoken rhyme](https://nanoodle.com/#library=rhyme-check) | Write a four-line poem, perform it and compare the rhyme pattern with the plan. | Sample text | [Recipe](recipes/rhyme-check.md) · [JSON](graphs/rhyme-check.noodle-graph.json) |
 | [Read a melody from a score](https://nanoodle.com/#library=sheet-music-check) | Draw a short melody and compare the notes and timing with the original bars. | Sample text | [Recipe](recipes/sheet-music-check.md) · [JSON](graphs/sheet-music-check.noodle-graph.json) |
+| [Read my lips](https://nanoodle.com/#library=read-my-lips) | Design a five-word line where every word has a different mouth shape, have a statue speak it, then throw the sound away and let a blind reader transcribe the mouth alone from eight silent frames. | Sample text | [Recipe](recipes/read-my-lips.md) · [JSON](graphs/read-my-lips.noodle-graph.json) |
 
 ## Puzzles and games
 

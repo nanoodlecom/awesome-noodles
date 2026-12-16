@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="1743" viewBox="0 0 428 1743" role="img" aria-labelledby="title desc">
+<title id="title">Compile a scene from JSON</title>
+<desc id="desc">1. Scene brief. 2. Ask for the decompile. 3. Ask for the second decompile. 4. Compile the brief - GLM writes the JSON caption receives from 1 (Text). 5. Render the caption - Ideogram 4.6 paints from JSON alone receives from 4 (Text). 6. Decompile the picture - Gemini reads it into JSON, blind receives from 2 (Text), 5 (Image). 7. Join Caption A + decompiled caption receives from 4 (Text), 6 (Text). 8. Field diff - GLM scores the two JSONs field by field receives from 7 (Text). 9. Join Caption A + field diff receives from 4 (Text), 8 (Text). 10. Fix the caption - GLM edits the JSON, not a prompt receives from 9 (Text). 11. Render the corrected caption - Ideogram 4.6 paints again receives from 10 (Text). 12. Decompile the corrected picture - Gemini, blind again receives from 3 (Text), 11 (Image). 13. Join Corrected caption + decompiled caption receives from 10 (Text), 12 (Text). 14. Final field diff - GLM scores the corrected picture receives from 13 (Text). 15. Join Corrected caption + final diff receives from 10 (Text), 14 (Text). 16. Compiled exactly - audited receives from 15 (Text).</desc>
+<rect width="428" height="1743" fill="#0b0d12" rx="16"/>
+<g font-family="Manrope, Arial, sans-serif" font-weight="600">
+<g transform="translate(16 16.5)"><defs><linearGradient id="tile" x2=".6" y2="1"><stop stop-color="#242d4a"/><stop offset="1" stop-color="#0a0b16"/></linearGradient><linearGradient id="cable" x1="8" y1="22.5" x2="24" y2="9.5" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9"/><stop offset=".58" stop-color="#7c8cff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x=".4" y=".4" width="31.2" height="31.2" rx="8" stroke="#404869" stroke-width=".8" fill="url(#tile)"/><g stroke="url(#cable)" fill="none"><path d="M11.2 22.5 C20 22.5 12 9.5 20.8 9.5" stroke-width="3.2"/><circle cx="8" cy="22.5" r="3.1" stroke-width="2.2"/><circle cx="24" cy="9.5" r="3.1" stroke-width="2.2"/></g></g>
+<text x="60" y="40" font-size="21" fill="#eef1f7" text-anchor="start">Compile a scene from JSON</text>
+<g><rect x="87" y="65" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="103" font-size="17" fill="#c3c9d6" text-anchor="middle">1</text>
+<path transform="translate(130 85)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="92" font-size="18" fill="#eef1f7" text-anchor="start">Scene brief</text>
+<g font-weight="400">
+<text x="166" y="114" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="114" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="139" width="327" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="177" font-size="17" fill="#c3c9d6" text-anchor="middle">2</text>
+<path transform="translate(130 159)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="166" font-size="18" fill="#eef1f7" text-anchor="start">Ask for the decompile</text>
+<g font-weight="400">
+<text x="166" y="188" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="188" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="213" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="262" font-size="17" fill="#c3c9d6" text-anchor="middle">3</text>
+<path transform="translate(130 244)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="240" font-size="18" fill="#eef1f7" text-anchor="start">Ask for the second</text>
+<text x="166" y="262" font-size="18" fill="#eef1f7" text-anchor="start">decompile</text>
+<g font-weight="400">
+<text x="166" y="284" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="284" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="309" width="327" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="369" font-size="17" fill="#c3c9d6" text-anchor="middle">4</text>
+<path transform="translate(130 351)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="336" font-size="18" fill="#eef1f7" text-anchor="start">Compile the brief -</text>
+<text x="166" y="358" font-size="18" fill="#eef1f7" text-anchor="start">GLM writes the JSON</text>
+<text x="166" y="380" font-size="18" fill="#eef1f7" text-anchor="start">caption</text>
+<g font-weight="400">
+<text x="166" y="402" font-size="16" fill="#c3c9d6" text-anchor="start">From 1</text>
+<text x="398" y="402" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="427" width="327" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="487" font-size="17" fill="#c3c9d6" text-anchor="middle">5</text>
+<path transform="translate(130 469)" d="M10 4H6Q3 4 3 7V17Q3 20 6 20H18Q21 20 21 17V13M3 16L9 10L16 17M17 2Q17 7 12 7Q17 7 17 12Q17 7 22 7Q17 7 17 2Z" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="454" font-size="18" fill="#eef1f7" text-anchor="start">Render the caption -</text>
+<text x="166" y="476" font-size="18" fill="#eef1f7" text-anchor="start">Ideogram 4.6 paints</text>
+<text x="166" y="498" font-size="18" fill="#eef1f7" text-anchor="start">from JSON alone</text>
+<g font-weight="400">
+<text x="166" y="520" font-size="16" fill="#c3c9d6" text-anchor="start">From 4</text>
+<text x="398" y="520" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="87" y="545" width="327" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="605" font-size="17" fill="#c3c9d6" text-anchor="middle">6</text>
+<path transform="translate(130 587)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="572" font-size="18" fill="#eef1f7" text-anchor="start">Decompile the picture</text>
+<text x="166" y="594" font-size="18" fill="#eef1f7" text-anchor="start">- Gemini reads it into</text>
+<text x="166" y="616" font-size="18" fill="#eef1f7" text-anchor="start">JSON, blind</text>
+<g font-weight="400">
+<text x="166" y="638" font-size="16" fill="#c3c9d6" text-anchor="start">From 2, 5</text>
+<text x="398" y="638" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="663" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="712" font-size="17" fill="#c3c9d6" text-anchor="middle">7</text>
+<path transform="translate(130 694)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="690" font-size="18" fill="#eef1f7" text-anchor="start">Join Caption A +</text>
+<text x="166" y="712" font-size="18" fill="#eef1f7" text-anchor="start">decompiled caption</text>
+<g font-weight="400">
+<text x="166" y="734" font-size="16" fill="#c3c9d6" text-anchor="start">From 4, 6</text>
+<text x="398" y="734" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="759" width="327" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="819" font-size="17" fill="#c3c9d6" text-anchor="middle">8</text>
+<path transform="translate(130 801)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="786" font-size="18" fill="#eef1f7" text-anchor="start">Field diff - GLM</text>
+<text x="166" y="808" font-size="18" fill="#eef1f7" text-anchor="start">scores the two JSONs</text>
+<text x="166" y="830" font-size="18" fill="#eef1f7" text-anchor="start">field by field</text>
+<g font-weight="400">
+<text x="166" y="852" font-size="16" fill="#c3c9d6" text-anchor="start">From 7</text>
+<text x="398" y="852" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="877" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="926" font-size="17" fill="#c3c9d6" text-anchor="middle">9</text>
+<path transform="translate(130 908)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="904" font-size="18" fill="#eef1f7" text-anchor="start">Join Caption A + field</text>
+<text x="166" y="926" font-size="18" fill="#eef1f7" text-anchor="start">diff</text>
+<g font-weight="400">
+<text x="166" y="948" font-size="16" fill="#c3c9d6" text-anchor="start">From 4, 8</text>
+<text x="398" y="948" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="973" width="327" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1033" font-size="17" fill="#c3c9d6" text-anchor="middle">10</text>
+<path transform="translate(130 1015)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="1000" font-size="18" fill="#eef1f7" text-anchor="start">Fix the caption - GLM</text>
+<text x="166" y="1022" font-size="18" fill="#eef1f7" text-anchor="start">edits the JSON, not a</text>
+<text x="166" y="1044" font-size="18" fill="#eef1f7" text-anchor="start">prompt</text>
+<g font-weight="400">
+<text x="166" y="1066" font-size="16" fill="#c3c9d6" text-anchor="start">From 9</text>
+<text x="398" y="1066" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="1091" width="327" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1151" font-size="17" fill="#c3c9d6" text-anchor="middle">11</text>
+<path transform="translate(130 1133)" d="M10 4H6Q3 4 3 7V17Q3 20 6 20H18Q21 20 21 17V13M3 16L9 10L16 17M17 2Q17 7 12 7Q17 7 17 12Q17 7 22 7Q17 7 17 2Z" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="1118" font-size="18" fill="#eef1f7" text-anchor="start">Render the corrected</text>
+<text x="166" y="1140" font-size="18" fill="#eef1f7" text-anchor="start">caption - Ideogram 4.6</text>
+<text x="166" y="1162" font-size="18" fill="#eef1f7" text-anchor="start">paints again</text>
+<g font-weight="400">
+<text x="166" y="1184" font-size="16" fill="#c3c9d6" text-anchor="start">From 10</text>
+<text x="398" y="1184" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="87" y="1209" width="327" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1269" font-size="17" fill="#c3c9d6" text-anchor="middle">12</text>
+<path transform="translate(130 1251)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="1236" font-size="18" fill="#eef1f7" text-anchor="start">Decompile the</text>
+<text x="166" y="1258" font-size="18" fill="#eef1f7" text-anchor="start">corrected picture -</text>
+<text x="166" y="1280" font-size="18" fill="#eef1f7" text-anchor="start">Gemini, blind again</text>
+<g font-weight="400">
+<text x="166" y="1302" font-size="16" fill="#c3c9d6" text-anchor="start">From 3, 11</text>
+<text x="398" y="1302" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="1327" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1376" font-size="17" fill="#c3c9d6" text-anchor="middle">13</text>
+<path transform="translate(130 1358)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="1354" font-size="18" fill="#eef1f7" text-anchor="start">Join Corrected caption</text>
+<text x="166" y="1376" font-size="18" fill="#eef1f7" text-anchor="start">+ decompiled caption</text>
+<g font-weight="400">
+<text x="166" y="1398" font-size="16" fill="#c3c9d6" text-anchor="start">From 10, 12</text>
+<text x="398" y="1398" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="1423" width="327" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1483" font-size="17" fill="#c3c9d6" text-anchor="middle">14</text>
+<path transform="translate(130 1465)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="1450" font-size="18" fill="#eef1f7" text-anchor="start">Final field diff - GLM</text>
+<text x="166" y="1472" font-size="18" fill="#eef1f7" text-anchor="start">scores the corrected</text>
+<text x="166" y="1494" font-size="18" fill="#eef1f7" text-anchor="start">picture</text>
+<g font-weight="400">
+<text x="166" y="1516" font-size="16" fill="#c3c9d6" text-anchor="start">From 13</text>
+<text x="398" y="1516" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="1541" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1590" font-size="17" fill="#c3c9d6" text-anchor="middle">15</text>
+<path transform="translate(130 1572)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="1568" font-size="18" fill="#eef1f7" text-anchor="start">Join Corrected caption</text>
+<text x="166" y="1590" font-size="18" fill="#eef1f7" text-anchor="start">+ final diff</text>
+<g font-weight="400">
+<text x="166" y="1612" font-size="16" fill="#c3c9d6" text-anchor="start">From 10, 14</text>
+<text x="398" y="1612" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="87" y="1637" width="327" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="112" y="1686" font-size="17" fill="#c3c9d6" text-anchor="middle">16</text>
+<path transform="translate(130 1668)" d="M12 2L22 12L12 22L2 12ZM8.5 12L11 14.5L15.5 10" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="1664" font-size="18" fill="#eef1f7" text-anchor="start">Compiled exactly -</text>
+<text x="166" y="1686" font-size="18" fill="#eef1f7" text-anchor="start">audited</text>
+<g font-weight="400">
+<text x="166" y="1708" font-size="16" fill="#c3c9d6" text-anchor="start">From 15</text>
+<text x="398" y="1708" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 97H29Q19 97 19 107V345M19 345Q19 355 29 355H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 97H29Q19 97 19 107V345M19 345Q19 355 29 355H87"/>
+<circle cx="87" cy="97" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="355" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 371H29Q19 371 19 381V894M19 463Q19 473 29 473H87M19 680Q19 690 29 690H87M19 894Q19 904 29 904H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 371H29Q19 371 19 381V894M19 463Q19 473 29 473H87M19 680Q19 690 29 690H87M19 894Q19 904 29 904H87"/>
+<circle cx="87" cy="371" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="473" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="690" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="904" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 936H29Q19 936 19 946V1009M19 1009Q19 1019 29 1019H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 936H29Q19 936 19 946V1009M19 1009Q19 1019 29 1019H87"/>
+<circle cx="87" cy="936" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1019" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 1035H29Q19 1035 19 1045V1558M19 1127Q19 1137 29 1137H87M19 1344Q19 1354 29 1354H87M19 1558Q19 1568 29 1568H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 1035H29Q19 1035 19 1045V1558M19 1127Q19 1137 29 1137H87M19 1344Q19 1354 29 1354H87M19 1558Q19 1568 29 1568H87"/>
+<circle cx="87" cy="1035" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1137" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1354" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1568" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 1600H29Q19 1600 19 1610V1670M19 1670Q19 1680 29 1680H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 1600H29Q19 1600 19 1610V1670M19 1670Q19 1680 29 1680H87"/>
+<circle cx="87" cy="1600" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1680" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 171H43Q33 171 33 181V573M33 573Q33 583 43 583H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 171H43Q33 171 33 181V573M33 573Q33 583 43 583H87"/>
+<circle cx="87" cy="171" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="583" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 615H43Q33 615 33 625V696M33 696Q33 706 43 706H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 615H43Q33 615 33 625V696M33 696Q33 706 43 706H87"/>
+<circle cx="87" cy="615" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="706" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 722H43Q33 722 33 732V795M33 795Q33 805 43 805H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 722H43Q33 722 33 732V795M33 795Q33 805 43 805H87"/>
+<circle cx="87" cy="722" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="805" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 821H43Q33 821 33 831V910M33 910Q33 920 43 920H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 821H43Q33 821 33 831V910M33 910Q33 920 43 920H87"/>
+<circle cx="87" cy="821" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="920" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M87 1153H43Q33 1153 33 1163V1253M33 1253Q33 1263 43 1263H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 1153H43Q33 1153 33 1163V1253M33 1253Q33 1263 43 1263H87"/>
+<circle cx="87" cy="1153" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1263" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 1279H43Q33 1279 33 1289V1360M33 1360Q33 1370 43 1370H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 1279H43Q33 1279 33 1289V1360M33 1360Q33 1370 43 1370H87"/>
+<circle cx="87" cy="1279" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1370" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 1386H43Q33 1386 33 1396V1459M33 1459Q33 1469 43 1469H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 1386H43Q33 1386 33 1396V1459M33 1459Q33 1469 43 1469H87"/>
+<circle cx="87" cy="1386" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1469" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 1485H43Q33 1485 33 1495V1574M33 1574Q33 1584 43 1584H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 1485H43Q33 1485 33 1495V1574M33 1574Q33 1584 43 1584H87"/>
+<circle cx="87" cy="1485" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1584" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M87 256H57Q47 256 47 266V1237M47 1237Q47 1247 57 1247H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 256H57Q47 256 47 266V1237M47 1237Q47 1247 57 1247H87"/>
+<circle cx="87" cy="256" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="1247" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M87 489H71Q61 489 61 499V589M61 589Q61 599 71 599H87" stroke="#0b0d12" stroke-width="7"/><path d="M87 489H71Q61 489 61 499V589M61 589Q61 599 71 599H87"/>
+<circle cx="87" cy="489" r="4.6" fill="#171b25"/>
+<circle cx="87" cy="599" r="4.6" fill="#171b25"/>
+</g>
+</g>
+</svg>

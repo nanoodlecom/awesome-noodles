@@ -74,6 +74,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Make a spot-the-difference puzzle](spot-the-difference.md) | Scene brief | Sample text |
 | [Hide a word in objects](hidden-word.md) | Target word | Sample text |
 | [Recast a face in a new scene](face-recast.md) | Person brief | Sample text |
+| [Compile a scene from JSON](caption-compile.md) | Scene brief | Sample text |
 
 ## Everyday tasks
 
@@ -110,7 +111,6 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | --- | --- | --- |
 | [Score a scene two ways](composer-watches-your-film.md) | Shot | Sample text |
 | [Check a spoken announcement](say-it-back.md) | Announcement brief | Sample text |
-| [Read my lips](read-my-lips.md) | Speaker brief | Sample text |
 | [Clean speech in a noisy clip](clean-voice-rescue.md) | Filming brief | Sample text |
 | [Dub a clip into another language](dub-the-clip.md) | Your clip | Your clip |
 | [Foley a silent clip](foley-the-clip.md) | Your clip | Your clip |
@@ -123,6 +123,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Compare voice and emotion](feeling-check.md) | Listening instructions | Sample text |
 | [Check a spoken rhyme](rhyme-check.md) | Poem setting | Sample text |
 | [Read a melody from a score](sheet-music-check.md) | First reading instructions | Sample text |
+| [Read my lips](read-my-lips.md) | Speaker brief | Sample text |
 
 ## Puzzles and games
 
