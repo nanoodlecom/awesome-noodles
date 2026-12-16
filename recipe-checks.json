@@ -818,5 +818,10 @@
     "source": "the mechanism was first live-proven by an isolated probe",
     "observation": "On the full live run the compiled caption rendered EXACT at 17 of 17 fields kept, and the corrected re-render scored CLOSE at 14 of 17: every object, count, colour, position and the FRESH TODAY sign kept, three DETAIL lines drifted on detail choice.",
     "try": "Read the corrected caption, then look at the corrected picture field by field: count each object, name its colour and zone, and read the sign. Which fields match the data, and did anything appear that the JSON never ordered?"
+  },
+  "read-my-lips": {
+    "source": "the audit is the finding",
+    "observation": "On the live run the designed five-word line was performed by the statue and read back from eight silent frames by a blind lip reader, then scored word by word against the script.",
+    "try": "Watch the clip with the sound off and write down the five words yourself before reading the transcript. Which words could you read, and which only wore a readable shape?"
   }
 }
