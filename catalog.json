@@ -90,6 +90,14 @@
       "edit": "Write a first action that ends mid-story and a next action with one visible end state - a can set down, a cat waking, a door closing. The clearer the end state, the sharper the audit.",
       "check": "Compare the end card with the tail card subject by subject. A lost or replaced subject, or a changed setting, breaks the seam; a half-done next action is named separately.",
       "caution": "The extend model returns the full lengthened clip and its new seconds are its own: on the isolated probe the gardener clip grew from 5.2 to 10.1 seconds and the briefed action completed, but the framing drifted slightly wider and one sunflower of five left the frame."
+    },
+    "cue-the-references": {
+      "title": "Cue the references",
+      "task": "Paint a character, a prop and a setting as three separate stills, then cast them by address into one clip on a timeline - the setting alone first, the character entering with the prop, then raising it - and score every entrance against the script, repair the prompt and film it again.",
+      "first": "brief1",
+      "edit": "Rewrite any of the three briefs or the timeline script: keep one character with two or three named anchors (a coat, a hat, a beard), one portable prop with a visible end state (raised, opened, lit), and a setting that reads clearly in a single frame.",
+      "check": "Read the final cue audit against the corrected clip: an entrance is only ON CUE if the first sampled frame is empty of that reference, and the prop's state is scored on the last frame alone.",
+      "caution": "The audit reads three sampled frames, so an entrance between samples is timed by its neighbours; and the repair is a fresh render, not an edit - it can fix a cue and drift a face in the same spend, which is what the re-audit is for."
     }
   },
   "Photos and design": {
