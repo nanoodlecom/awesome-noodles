@@ -1,0 +1,390 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="2876" viewBox="0 0 428 2876" role="img" aria-labelledby="title desc">
+<title id="title">Hold the cast across the cuts</title>
+<desc id="desc">1. Reference 1 - the character. 2. Reference 2 - the setting. 3. Shot list. 4. Spec header - reference 1 label. 5. Ask for the round-1 card. 6. Ask for the round-2 card. 7. Paint reference 1 - Muse paints the character receives from 1 (Text). 8. Paint reference 2 - Muse paints the setting receives from 2 (Text). 9. Join Header + character brief receives from 4 (Text), 1 (Text). 10. Join Character + setting briefs receives from 9 (Text), 2 (Text). 11. Join Briefs + shot list receives from 10 (Text), 3 (Text). 12. Direct the film - GLM writes the HappyWan prompt receives from 11 (Text). 13. Film round 1 - HappyWan shoots three shots receives from 7 (Image), 8 (Image), 12 (Text). 14. Sample round 1 - six frames, two per shot receives from 13 (Video). 15. Card round 1 - Gemini reads frames, blind receives from 5 (Text), 14 (Image). 16. Join Spec + round-1 card receives from 11 (Text), 15 (Text). 17. Audit round 1 - GLM scores the cast receives from 16 (Text). 18. Join Prompt + round-1 audit receives from 12 (Text), 17 (Text). 19. Fix the prompt - GLM applies the fixes receives from 18 (Text). 20. Film round 2 - HappyWan, corrected prompt receives from 19 (Text), 7 (Image), 8 (Image). 21. Sample round 2 - six frames, two per shot receives from 20 (Video). 22. Card round 2 - Gemini reads frames, blind receives from 6 (Text), 21 (Image). 23. Join Spec + round-2 card receives from 11 (Text), 22 (Text). 24. Audit round 2 - GLM scores the corrected film receives from 23 (Text). 25. Join Shot list + final audit receives from 3 (Text), 24 (Text). 26. Cast held - audited receives from 25 (Text).</desc>
+<rect width="428" height="2876" fill="#0b0d12" rx="16"/>
+<g font-family="Manrope, Arial, sans-serif" font-weight="600">
+<g transform="translate(16 29)"><defs><linearGradient id="tile" x2=".6" y2="1"><stop stop-color="#242d4a"/><stop offset="1" stop-color="#0a0b16"/></linearGradient><linearGradient id="cable" x1="8" y1="22.5" x2="24" y2="9.5" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9"/><stop offset=".58" stop-color="#7c8cff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x=".4" y=".4" width="31.2" height="31.2" rx="8" stroke="#404869" stroke-width=".8" fill="url(#tile)"/><g stroke="url(#cable)" fill="none"><path d="M11.2 22.5 C20 22.5 12 9.5 20.8 9.5" stroke-width="3.2"/><circle cx="8" cy="22.5" r="3.1" stroke-width="2.2"/><circle cx="24" cy="9.5" r="3.1" stroke-width="2.2"/></g></g>
+<text x="60" y="40" font-size="21" fill="#eef1f7" text-anchor="start">Hold the cast across the</text>
+<text x="60" y="65" font-size="21" fill="#eef1f7" text-anchor="start">cuts</text>
+<g><rect x="143" y="90" width="271" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="139" font-size="17" fill="#c3c9d6" text-anchor="middle">1</text>
+<path transform="translate(186 121)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="117" font-size="18" fill="#eef1f7" text-anchor="start">Reference 1 - the</text>
+<text x="222" y="139" font-size="18" fill="#eef1f7" text-anchor="start">character</text>
+<g font-weight="400">
+<text x="222" y="161" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="161" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="143" y="186" width="271" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="235" font-size="17" fill="#c3c9d6" text-anchor="middle">2</text>
+<path transform="translate(186 217)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="213" font-size="18" fill="#eef1f7" text-anchor="start">Reference 2 -</text>
+<text x="222" y="235" font-size="18" fill="#eef1f7" text-anchor="start">the setting</text>
+<g font-weight="400">
+<text x="222" y="257" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="257" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="143" y="282" width="271" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="320" font-size="17" fill="#c3c9d6" text-anchor="middle">3</text>
+<path transform="translate(186 302)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="309" font-size="18" fill="#eef1f7" text-anchor="start">Shot list</text>
+<g font-weight="400">
+<text x="222" y="331" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="331" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="143" y="356" width="271" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="405" font-size="17" fill="#c3c9d6" text-anchor="middle">4</text>
+<path transform="translate(186 387)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="383" font-size="18" fill="#eef1f7" text-anchor="start">Spec header -</text>
+<text x="222" y="405" font-size="18" fill="#eef1f7" text-anchor="start">reference 1 label</text>
+<g font-weight="400">
+<text x="222" y="427" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="427" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="143" y="452" width="271" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="501" font-size="17" fill="#c3c9d6" text-anchor="middle">5</text>
+<path transform="translate(186 483)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="479" font-size="18" fill="#eef1f7" text-anchor="start">Ask for the</text>
+<text x="222" y="501" font-size="18" fill="#eef1f7" text-anchor="start">round-1 card</text>
+<g font-weight="400">
+<text x="222" y="523" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="523" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="143" y="548" width="271" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="597" font-size="17" fill="#c3c9d6" text-anchor="middle">6</text>
+<path transform="translate(186 579)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="575" font-size="18" fill="#eef1f7" text-anchor="start">Ask for the</text>
+<text x="222" y="597" font-size="18" fill="#eef1f7" text-anchor="start">round-2 card</text>
+<g font-weight="400">
+<text x="222" y="619" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="619" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="143" y="644" width="271" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="704" font-size="17" fill="#c3c9d6" text-anchor="middle">7</text>
+<path transform="translate(186 686)" d="M10 4H6Q3 4 3 7V17Q3 20 6 20H18Q21 20 21 17V13M3 16L9 10L16 17M17 2Q17 7 12 7Q17 7 17 12Q17 7 22 7Q17 7 17 2Z" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="671" font-size="18" fill="#eef1f7" text-anchor="start">Paint reference 1</text>
+<text x="222" y="693" font-size="18" fill="#eef1f7" text-anchor="start">- Muse paints the</text>
+<text x="222" y="715" font-size="18" fill="#eef1f7" text-anchor="start">character</text>
+<g font-weight="400">
+<text x="222" y="737" font-size="16" fill="#c3c9d6" text-anchor="start">From 1</text>
+<text x="398" y="737" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="143" y="762" width="271" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="822" font-size="17" fill="#c3c9d6" text-anchor="middle">8</text>
+<path transform="translate(186 804)" d="M10 4H6Q3 4 3 7V17Q3 20 6 20H18Q21 20 21 17V13M3 16L9 10L16 17M17 2Q17 7 12 7Q17 7 17 12Q17 7 22 7Q17 7 17 2Z" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="789" font-size="18" fill="#eef1f7" text-anchor="start">Paint reference 2</text>
+<text x="222" y="811" font-size="18" fill="#eef1f7" text-anchor="start">- Muse paints the</text>
+<text x="222" y="833" font-size="18" fill="#eef1f7" text-anchor="start">setting</text>
+<g font-weight="400">
+<text x="222" y="855" font-size="16" fill="#c3c9d6" text-anchor="start">From 2</text>
+<text x="398" y="855" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="143" y="880" width="271" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="929" font-size="17" fill="#c3c9d6" text-anchor="middle">9</text>
+<path transform="translate(186 911)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="907" font-size="18" fill="#eef1f7" text-anchor="start">Join Header +</text>
+<text x="222" y="929" font-size="18" fill="#eef1f7" text-anchor="start">character brief</text>
+<g font-weight="400">
+<text x="222" y="951" font-size="16" fill="#c3c9d6" text-anchor="start">From 4, 1</text>
+<text x="398" y="951" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="143" y="976" width="271" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="1025" font-size="17" fill="#c3c9d6" text-anchor="middle">10</text>
+<path transform="translate(186 1007)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="1003" font-size="18" fill="#eef1f7" text-anchor="start">Join Character +</text>
+<text x="222" y="1025" font-size="18" fill="#eef1f7" text-anchor="start">setting briefs</text>
+<g font-weight="400">
+<text x="222" y="1047" font-size="16" fill="#c3c9d6" text-anchor="start">From 9, 2</text>
+<text x="398" y="1047" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="143" y="1072" width="271" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="1121" font-size="17" fill="#c3c9d6" text-anchor="middle">11</text>
+<path transform="translate(186 1103)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="1099" font-size="18" fill="#eef1f7" text-anchor="start">Join Briefs +</text>
+<text x="222" y="1121" font-size="18" fill="#eef1f7" text-anchor="start">shot list</text>
+<g font-weight="400">
+<text x="222" y="1143" font-size="16" fill="#c3c9d6" text-anchor="start">From 10, 3</text>
+<text x="398" y="1143" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="143" y="1168" width="271" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="1228" font-size="17" fill="#c3c9d6" text-anchor="middle">12</text>
+<path transform="translate(186 1210)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="1195" font-size="18" fill="#eef1f7" text-anchor="start">Direct the film -</text>
+<text x="222" y="1217" font-size="18" fill="#eef1f7" text-anchor="start">GLM writes the</text>
+<text x="222" y="1239" font-size="18" fill="#eef1f7" text-anchor="start">HappyWan prompt</text>
+<g font-weight="400">
+<text x="222" y="1261" font-size="16" fill="#c3c9d6" text-anchor="start">From 11</text>
+<text x="398" y="1261" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="143" y="1286" width="271" height="127" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="1355.5" font-size="17" fill="#c3c9d6" text-anchor="middle">13</text>
+<path transform="translate(186 1337.5)" d="M3 7V4H13V7M8 4V20M5 20H11M15 11L22 15.5L15 20Z" fill="none" stroke="#5ad1e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="1313" font-size="18" fill="#eef1f7" text-anchor="start">Film round 1 -</text>
+<text x="222" y="1335" font-size="18" fill="#eef1f7" text-anchor="start">HappyWan shoots</text>
+<text x="222" y="1357" font-size="18" fill="#eef1f7" text-anchor="start">three shots</text>
+<g font-weight="400">
+<text x="222" y="1379" font-size="16" fill="#c3c9d6" text-anchor="start">From 7, 8,</text>
+<text x="222" y="1398" font-size="16" fill="#c3c9d6" text-anchor="start">12</text>
+<text x="398" y="1379" font-size="16" fill="#5ad1e6" text-anchor="end">→ Video</text>
+</g></g>
+<g><rect x="143" y="1423" width="271" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="1483" font-size="17" fill="#c3c9d6" text-anchor="middle">14</text>
+<path transform="translate(186 1465)" d="M3 7H17V20H3ZM7 3H21V16M3 17L8 12L13 17M13 11H13.1" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="1450" font-size="18" fill="#eef1f7" text-anchor="start">Sample round 1 -</text>
+<text x="222" y="1472" font-size="18" fill="#eef1f7" text-anchor="start">six frames, two</text>
+<text x="222" y="1494" font-size="18" fill="#eef1f7" text-anchor="start">per shot</text>
+<g font-weight="400">
+<text x="222" y="1516" font-size="16" fill="#c3c9d6" text-anchor="start">From 13</text>
+<text x="398" y="1516" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="143" y="1541" width="271" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="1601" font-size="17" fill="#c3c9d6" text-anchor="middle">15</text>
+<path transform="translate(186 1583)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="1568" font-size="18" fill="#eef1f7" text-anchor="start">Card round 1 -</text>
+<text x="222" y="1590" font-size="18" fill="#eef1f7" text-anchor="start">Gemini reads</text>
+<text x="222" y="1612" font-size="18" fill="#eef1f7" text-anchor="start">frames, blind</text>
+<g font-weight="400">
+<text x="222" y="1634" font-size="16" fill="#c3c9d6" text-anchor="start">From 5, 14</text>
+<text x="398" y="1634" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="143" y="1659" width="271" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="1708" font-size="17" fill="#c3c9d6" text-anchor="middle">16</text>
+<path transform="translate(186 1690)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="1686" font-size="18" fill="#eef1f7" text-anchor="start">Join Spec +</text>
+<text x="222" y="1708" font-size="18" fill="#eef1f7" text-anchor="start">round-1 card</text>
+<g font-weight="400">
+<text x="222" y="1730" font-size="16" fill="#c3c9d6" text-anchor="start">From 11, 15</text>
+<text x="398" y="1730" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="143" y="1755" width="271" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="1815" font-size="17" fill="#c3c9d6" text-anchor="middle">17</text>
+<path transform="translate(186 1797)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="1782" font-size="18" fill="#eef1f7" text-anchor="start">Audit round 1 -</text>
+<text x="222" y="1804" font-size="18" fill="#eef1f7" text-anchor="start">GLM scores the</text>
+<text x="222" y="1826" font-size="18" fill="#eef1f7" text-anchor="start">cast</text>
+<g font-weight="400">
+<text x="222" y="1848" font-size="16" fill="#c3c9d6" text-anchor="start">From 16</text>
+<text x="398" y="1848" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="143" y="1873" width="271" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="1922" font-size="17" fill="#c3c9d6" text-anchor="middle">18</text>
+<path transform="translate(186 1904)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="1900" font-size="18" fill="#eef1f7" text-anchor="start">Join Prompt +</text>
+<text x="222" y="1922" font-size="18" fill="#eef1f7" text-anchor="start">round-1 audit</text>
+<g font-weight="400">
+<text x="222" y="1944" font-size="16" fill="#c3c9d6" text-anchor="start">From 12, 17</text>
+<text x="398" y="1944" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="143" y="1969" width="271" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="2029" font-size="17" fill="#c3c9d6" text-anchor="middle">19</text>
+<path transform="translate(186 2011)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="1996" font-size="18" fill="#eef1f7" text-anchor="start">Fix the prompt -</text>
+<text x="222" y="2018" font-size="18" fill="#eef1f7" text-anchor="start">GLM applies the</text>
+<text x="222" y="2040" font-size="18" fill="#eef1f7" text-anchor="start">fixes</text>
+<g font-weight="400">
+<text x="222" y="2062" font-size="16" fill="#c3c9d6" text-anchor="start">From 18</text>
+<text x="398" y="2062" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="143" y="2087" width="271" height="127" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="2156.5" font-size="17" fill="#c3c9d6" text-anchor="middle">20</text>
+<path transform="translate(186 2138.5)" d="M3 7V4H13V7M8 4V20M5 20H11M15 11L22 15.5L15 20Z" fill="none" stroke="#5ad1e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="2114" font-size="18" fill="#eef1f7" text-anchor="start">Film round 2 -</text>
+<text x="222" y="2136" font-size="18" fill="#eef1f7" text-anchor="start">HappyWan,</text>
+<text x="222" y="2158" font-size="18" fill="#eef1f7" text-anchor="start">corrected prompt</text>
+<g font-weight="400">
+<text x="222" y="2180" font-size="16" fill="#c3c9d6" text-anchor="start">From 19, 7,</text>
+<text x="222" y="2199" font-size="16" fill="#c3c9d6" text-anchor="start">8</text>
+<text x="398" y="2180" font-size="16" fill="#5ad1e6" text-anchor="end">→ Video</text>
+</g></g>
+<g><rect x="143" y="2224" width="271" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="2284" font-size="17" fill="#c3c9d6" text-anchor="middle">21</text>
+<path transform="translate(186 2266)" d="M3 7H17V20H3ZM7 3H21V16M3 17L8 12L13 17M13 11H13.1" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="2251" font-size="18" fill="#eef1f7" text-anchor="start">Sample round 2 -</text>
+<text x="222" y="2273" font-size="18" fill="#eef1f7" text-anchor="start">six frames, two</text>
+<text x="222" y="2295" font-size="18" fill="#eef1f7" text-anchor="start">per shot</text>
+<g font-weight="400">
+<text x="222" y="2317" font-size="16" fill="#c3c9d6" text-anchor="start">From 20</text>
+<text x="398" y="2317" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="143" y="2342" width="271" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="2402" font-size="17" fill="#c3c9d6" text-anchor="middle">22</text>
+<path transform="translate(186 2384)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="2369" font-size="18" fill="#eef1f7" text-anchor="start">Card round 2 -</text>
+<text x="222" y="2391" font-size="18" fill="#eef1f7" text-anchor="start">Gemini reads</text>
+<text x="222" y="2413" font-size="18" fill="#eef1f7" text-anchor="start">frames, blind</text>
+<g font-weight="400">
+<text x="222" y="2435" font-size="16" fill="#c3c9d6" text-anchor="start">From 6, 21</text>
+<text x="398" y="2435" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="143" y="2460" width="271" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="2509" font-size="17" fill="#c3c9d6" text-anchor="middle">23</text>
+<path transform="translate(186 2491)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="2487" font-size="18" fill="#eef1f7" text-anchor="start">Join Spec +</text>
+<text x="222" y="2509" font-size="18" fill="#eef1f7" text-anchor="start">round-2 card</text>
+<g font-weight="400">
+<text x="222" y="2531" font-size="16" fill="#c3c9d6" text-anchor="start">From 11, 22</text>
+<text x="398" y="2531" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="143" y="2556" width="271" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="2616" font-size="17" fill="#c3c9d6" text-anchor="middle">24</text>
+<path transform="translate(186 2598)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="2583" font-size="18" fill="#eef1f7" text-anchor="start">Audit round 2 -</text>
+<text x="222" y="2605" font-size="18" fill="#eef1f7" text-anchor="start">GLM scores the</text>
+<text x="222" y="2627" font-size="18" fill="#eef1f7" text-anchor="start">corrected film</text>
+<g font-weight="400">
+<text x="222" y="2649" font-size="16" fill="#c3c9d6" text-anchor="start">From 23</text>
+<text x="398" y="2649" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="143" y="2674" width="271" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="2723" font-size="17" fill="#c3c9d6" text-anchor="middle">25</text>
+<path transform="translate(186 2705)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="2701" font-size="18" fill="#eef1f7" text-anchor="start">Join Shot list +</text>
+<text x="222" y="2723" font-size="18" fill="#eef1f7" text-anchor="start">final audit</text>
+<g font-weight="400">
+<text x="222" y="2745" font-size="16" fill="#c3c9d6" text-anchor="start">From 3, 24</text>
+<text x="398" y="2745" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="143" y="2770" width="271" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="168" y="2819" font-size="17" fill="#c3c9d6" text-anchor="middle">26</text>
+<path transform="translate(186 2801)" d="M12 2L22 12L12 22L2 12ZM8.5 12L11 14.5L15.5 10" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222" y="2797" font-size="18" fill="#eef1f7" text-anchor="start">Cast held -</text>
+<text x="222" y="2819" font-size="18" fill="#eef1f7" text-anchor="start">audited</text>
+<g font-weight="400">
+<text x="222" y="2841" font-size="16" fill="#c3c9d6" text-anchor="start">From 25</text>
+<text x="398" y="2841" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M143 133H29Q19 133 19 143V913M19 680Q19 690 29 690H143M19 913Q19 923 29 923H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 133H29Q19 133 19 143V913M19 680Q19 690 29 690H143M19 913Q19 923 29 923H143"/>
+<circle cx="143" cy="133" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="690" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="923" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M143 939H29Q19 939 19 949V993M19 993Q19 1003 29 1003H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 939H29Q19 939 19 949V993M19 993Q19 1003 29 1003H143"/>
+<circle cx="143" cy="939" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="1003" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M143 1035H29Q19 1035 19 1045V1089M19 1089Q19 1099 29 1099H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 1035H29Q19 1035 19 1045V1089M19 1089Q19 1099 29 1099H143"/>
+<circle cx="143" cy="1035" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="1099" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M143 1131H29Q19 1131 19 1141V2477M19 1204Q19 1214 29 1214H143M19 1676Q19 1686 29 1686H143M19 2477Q19 2487 29 2487H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 1131H29Q19 1131 19 1141V2477M19 1204Q19 1214 29 1214H143M19 1676Q19 1686 29 1686H143M19 2477Q19 2487 29 2487H143"/>
+<circle cx="143" cy="1131" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="1214" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="1686" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="2487" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M143 2519H29Q19 2519 19 2529V2592M19 2592Q19 2602 29 2602H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 2519H29Q19 2519 19 2529V2592M19 2592Q19 2602 29 2602H143"/>
+<circle cx="143" cy="2519" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="2602" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M143 2618H29Q19 2618 19 2628V2707M19 2707Q19 2717 29 2717H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 2618H29Q19 2618 19 2628V2707M19 2707Q19 2717 29 2717H143"/>
+<circle cx="143" cy="2618" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="2717" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M143 2733H29Q19 2733 19 2743V2803M19 2803Q19 2813 29 2813H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 2733H29Q19 2733 19 2743V2803M19 2803Q19 2813 29 2813H143"/>
+<circle cx="143" cy="2733" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="2813" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M143 229H43Q33 229 33 239V1009M33 798Q33 808 43 808H143M33 1009Q33 1019 43 1019H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 229H43Q33 229 33 239V1009M33 798Q33 808 43 808H143M33 1009Q33 1019 43 1019H143"/>
+<circle cx="143" cy="229" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="808" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="1019" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M143 1230H43Q33 1230 33 1240V1890M33 1347.5Q33 1357.5 43 1357.5H143M33 1890Q33 1900 43 1900H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 1230H43Q33 1230 33 1240V1890M33 1347.5Q33 1357.5 43 1357.5H143M33 1890Q33 1900 43 1900H143"/>
+<circle cx="143" cy="1230" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="1357.5" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="1900" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M143 1932H43Q33 1932 33 1942V2005M33 2005Q33 2015 43 2015H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 1932H43Q33 1932 33 1942V2005M33 2005Q33 2015 43 2015H143"/>
+<circle cx="143" cy="1932" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="2015" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M143 2031H43Q33 2031 33 2041V2116.5M33 2116.5Q33 2126.5 43 2126.5H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 2031H43Q33 2031 33 2041V2116.5M33 2116.5Q33 2126.5 43 2126.5H143"/>
+<circle cx="143" cy="2031" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="2126.5" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#5ad1e6" stroke-width="2.6">
+<path d="M143 2174.5H43Q33 2174.5 33 2184.5V2260M33 2260Q33 2270 43 2270H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 2174.5H43Q33 2174.5 33 2184.5V2260M33 2260Q33 2270 43 2270H143"/>
+<circle cx="143" cy="2174.5" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="2270" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M143 2286H43Q33 2286 33 2296V2386M33 2386Q33 2396 43 2396H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 2286H43Q33 2286 33 2296V2386M33 2386Q33 2396 43 2396H143"/>
+<circle cx="143" cy="2286" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="2396" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M143 2412H43Q33 2412 33 2422V2493M33 2493Q33 2503 43 2503H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 2412H43Q33 2412 33 2422V2493M33 2493Q33 2503 43 2503H143"/>
+<circle cx="143" cy="2412" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="2503" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M143 314H57Q47 314 47 324V2691M47 1105Q47 1115 57 1115H143M47 2691Q47 2701 57 2701H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 314H57Q47 314 47 324V2691M47 1105Q47 1115 57 1115H143M47 2691Q47 2701 57 2701H143"/>
+<circle cx="143" cy="314" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="1115" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="2701" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M143 399H71Q61 399 61 409V897M61 897Q61 907 71 907H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 399H71Q61 399 61 409V897M61 897Q61 907 71 907H143"/>
+<circle cx="143" cy="399" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="907" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#5ad1e6" stroke-width="2.6">
+<path d="M143 1373.5H71Q61 1373.5 61 1383.5V1459M61 1459Q61 1469 71 1469H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 1373.5H71Q61 1373.5 61 1383.5V1459M61 1459Q61 1469 71 1469H143"/>
+<circle cx="143" cy="1373.5" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="1469" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M143 1485H71Q61 1485 61 1495V1585M61 1585Q61 1595 71 1595H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 1485H71Q61 1485 61 1495V1585M61 1585Q61 1595 71 1595H143"/>
+<circle cx="143" cy="1485" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="1595" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M143 1611H71Q61 1611 61 1621V1692M61 1692Q61 1702 71 1702H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 1611H71Q61 1611 61 1621V1692M61 1692Q61 1702 71 1702H143"/>
+<circle cx="143" cy="1611" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="1702" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M143 1718H71Q61 1718 61 1728V1791M61 1791Q61 1801 71 1801H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 1718H71Q61 1718 61 1728V1791M61 1791Q61 1801 71 1801H143"/>
+<circle cx="143" cy="1718" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="1801" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M143 1817H71Q61 1817 61 1827V1906M61 1906Q61 1916 71 1916H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 1817H71Q61 1817 61 1827V1906M61 1906Q61 1916 71 1916H143"/>
+<circle cx="143" cy="1817" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="1916" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M143 495H85Q75 495 75 505V1569M75 1569Q75 1579 85 1579H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 495H85Q75 495 75 505V1569M75 1569Q75 1579 85 1579H143"/>
+<circle cx="143" cy="495" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="1579" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M143 591H99Q89 591 89 601V2370M89 2370Q89 2380 99 2380H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 591H99Q89 591 89 601V2370M89 2370Q89 2380 99 2380H143"/>
+<circle cx="143" cy="591" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="2380" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M143 706H113Q103 706 103 716V2132.5M103 1315.5Q103 1325.5 113 1325.5H143M103 2132.5Q103 2142.5 113 2142.5H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 706H113Q103 706 103 716V2132.5M103 1315.5Q103 1325.5 113 1325.5H143M103 2132.5Q103 2142.5 113 2142.5H143"/>
+<circle cx="143" cy="706" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="1325.5" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="2142.5" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M143 824H127Q117 824 117 834V2148.5M117 1331.5Q117 1341.5 127 1341.5H143M117 2148.5Q117 2158.5 127 2158.5H143" stroke="#0b0d12" stroke-width="7"/><path d="M143 824H127Q117 824 117 834V2148.5M117 1331.5Q117 1341.5 127 1341.5H143M117 2148.5Q117 2158.5 127 2158.5H143"/>
+<circle cx="143" cy="824" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="1341.5" r="4.6" fill="#171b25"/>
+<circle cx="143" cy="2158.5" r="4.6" fill="#171b25"/>
+</g>
+</g>
+</svg>

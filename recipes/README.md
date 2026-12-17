@@ -53,6 +53,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Reframe a clip for vertical](reframe-the-clip.md) | Scene brief | Sample text |
 | [Extend a clip past its ending](extend-the-clip.md) | Scene brief | Sample text |
 | [Cue the references](cue-the-references.md) | Reference 1 - the character | Sample text |
+| [Hold the cast across the cuts](hold-the-cast.md) | Reference 1 - the character | Sample text |
 
 ## Photos and design
 
