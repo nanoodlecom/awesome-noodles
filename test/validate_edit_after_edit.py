@@ -165,14 +165,15 @@ with MockNanoGPT() as mock:
     assert len(gens) == 6, len(gens)
     gmodels = [g.json["model"] for g in gens]
     assert gmodels == ["meta/muse-image/text-to-image"] + ["meta/muse-image/edit"] * 5, gmodels
-    # the four clerks are independent, so the runner may call them in any
-    # order and the positional mock queue can hand any clerk text to any
-    # clerk node; live, each clerk's own system prompt names its turn, so
-    # this is a mock artefact only. Assert the turn edits carry exactly the
+    # the four clerks and the stylist are all independent once the card
+    # exists, so the runner may call them in any order and the positional
+    # mock queue can hand any of their canned texts to any of them (CI
+    # shuffles them differently from a local run); live, each node's own
+    # system prompt names its job, so this is a mock artefact only. Assert
+    # the paint plus the four turn edits carry exactly the brief and the
     # four clerk instructions between them, in some order.
-    turn_prompts = {g.json["prompt"] for g in gens[1:5]}
-    assert turn_prompts == set(CLERK.values()), turn_prompts
-    assert gens[0].json["prompt"] in {BRIEF} | set(CLERK.values())
+    head_prompts = {g.json["prompt"] for g in gens[0:5]}
+    assert head_prompts == {BRIEF} | set(CLERK.values()), head_prompts
     assert NOTES in str(gens[5].json), "the repair must carry the editor's instruction verbatim"
 
     dec = mock.requests_to("/api/v1/decisions")
