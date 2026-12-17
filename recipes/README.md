@@ -65,6 +65,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Try on a garment](try-it-on.md) | Person brief | Sample text |
 | [Restyle a photo by its depth](depth-restyle.md) | Scene brief | Sample text |
 | [Shrink and regrow a photo](shrink-and-regrow.md) | Scene brief | Sample text |
+| [Edit a photo four turns in a row](edit-after-edit.md) | Starting scene | Sample text |
 | [Make a sale poster](one-photo-whole-campaign.md) | Product photo | Your photo |
 | [Move a product to a new scene](subject-anywhere.md) | Product photo | Your photo |
 | [Retouch a portrait](adetailer-finisher.md) | Portrait | Your photo |

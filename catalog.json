@@ -168,6 +168,15 @@
       "check": "Compare the two detail cards detail by detail. Lettering that changed, counts that drifted and details that appear only in the regrown card are the upscaler's inventions.",
       "caution": "The shrink is savage by design - full size to a 192-pixel thumbnail, then a roughly fifteen-fold regrowth - so the flow measures the extreme case. The repair round sees the original picture, which a real upscale never could; that advantage is the point, and the notes say so."
     },
+    "edit-after-edit": {
+      "title": "Edit a photo four turns in a row",
+      "task": "Describe a starting scene. It is painted once and then edited four times in a row - each turn adds or recolours exactly one thing and must change nothing else - while a blind reader inventories the picture after every turn, an auditor scores which turns are still standing at the end, and a repair edit restores whatever a later turn erased.",
+      "first": "scene",
+      "revision": "edit",
+      "edit": "Rewrite the starting scene with bold, nameable things - a coloured door, a striped awning, a tree, a bicycle - in distinct positions, so four small edits have room to land without touching each other.",
+      "check": "Read the five inventories in order against the final picture: each turn's change should appear in its own inventory and still be there in the last one. A change that vanishes mid-sequence was erased by a later turn, not by the turn that made it.",
+      "caution": "The auditor compares inventories, not pixels: a turn a painter landed but a reader failed to list scores as never landed, so check the pictures yourself before trusting a verdict. The repair is a fifth edit on the same picture and can drift something itself - the re-audit is what catches it."
+    },
     "one-photo-whole-campaign": {
       "title": "Make a sale poster",
       "task": "Change a product photo\u2019s background, add props and set the offer text.",
