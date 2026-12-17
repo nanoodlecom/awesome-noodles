@@ -841,7 +841,7 @@
  },
  "relief-carve": {
   "source": "A bas-relief destroys colour and texture on purpose",
-  "observation": "Not yet live-proven at build time: the chain is mock-proven offline, and one live run is owed in the building session before this entry merges.",
+  "observation": "Live-proven 2026-12-17: the carving kept all five elements, monochrome, light matched, but the survey read the pines ahead of the lighthouse (DEPTH FLATTENED); the re-carve set the pines back and re-audited CARVED LEGIBLY.",
   "try": "Cover the painting and read the relief alone. Can you name all five elements near to far from the stone, and is there any colour left anywhere in the panel?"
  }
 }

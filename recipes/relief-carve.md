@@ -16,7 +16,7 @@ The surveyor reads a photograph of the panel by eye, so relief height and light 
 
 ## Check the result
 
-Not yet live-proven at build time: the chain is mock-proven offline, and one live run is owed in the building session before this entry merges. [Run notes](../graphs/relief-carve.NOTE.txt#L2)
+Live-proven 2026-12-17: the carving kept all five elements, monochrome, light matched, but the survey read the pines ahead of the lighthouse (DEPTH FLATTENED); the re-carve set the pines back and re-audited CARVED LEGIBLY. [Run notes](../graphs/relief-carve.NOTE.txt#L2)
 
 Cover the painting and read the relief alone. Can you name all five elements near to far from the stone, and is there any colour left anywhere in the panel?
 
