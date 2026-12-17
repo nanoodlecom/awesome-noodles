@@ -838,5 +838,10 @@
   "source": "a cut is exactly where a generative film can quietly cheat",
   "observation": "Live-proven 2026-12-17: round 1 held the cast completely (identity, setting, all actions, two cuts - CAST HELD, prompt returned verbatim); the identical re-render kept the cast and cuts but scored two actions partial, ending CAST DRIFTED.",
   "try": "Watch the corrected film and pause at each cut. Is it the same woman in all three shots - same hair, jacket and scarf - and did the framing truly change twice?"
+ },
+ "relief-carve": {
+  "source": "A bas-relief destroys colour and texture on purpose",
+  "observation": "Not yet live-proven at build time: the chain is mock-proven offline, and one live run is owed in the building session before this entry merges.",
+  "try": "Cover the painting and read the relief alone. Can you name all five elements near to far from the stone, and is there any colour left anywhere in the panel?"
  }
 }

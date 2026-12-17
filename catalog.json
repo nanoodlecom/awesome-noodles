@@ -284,6 +284,15 @@
       "edit": "Describe a still-life scene with four nameable objects, one of them counted (a pair, a trio), one strong colour, and a small sign or label whose words matter.",
       "check": "Read the final field diff against the corrected picture. Every DRIFT names a field the data lost on its way through the render - count the kept fields out of 17 and look for the extras nobody compiled.",
       "caution": "The differ compares two JSON documents, not pixels: an object the decompiler names loosely can score a drift the picture does not deserve, and an extra the renderer invented is only caught if the decompiler lists it."
+    },
+    "relief-carve": {
+      "title": "Carve the painting into stone",
+      "task": "Describe a scene. It is painted in full colour, then carved into a pale limestone bas-relief - colour and texture destroyed on purpose - and a blind surveyor must recover every element from the stone by silhouette and carved depth alone.",
+      "first": "scene",
+      "revision": "edit",
+      "edit": "Describe a scene whose five elements have unmistakable silhouettes at clearly different depths - a boat, a lighthouse, a pine - shapes that still read when every colour is taken away.",
+      "check": "Read the final relief audit against the corrected panel: every carded element recovered by shape, the near-to-far order held as relief height, no colour anywhere, and the shadows all falling one way.",
+      "caution": "The surveyor reads a photograph of the panel by eye, so relief height and light direction are judged, not measured; and an edit can fake carved shadow with painted shading in a way a picture-reading survey cannot always catch."
     }
   },
   "Everyday tasks": {
