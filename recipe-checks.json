@@ -833,5 +833,10 @@
   "source": "the sampled frames are pixel-verified",
   "observation": "On the full live run both rounds kept the setting, the keeper's entrance and his identity, but the lantern's entrance scored LATE in both: the repair raised it fully overhead (state DOWN to RAISED), yet it still was not visible in the 2-second frame.",
   "try": "Watch the corrected clip against the timeline script: is the quay truly empty in the opening span, does the keeper enter from the left at about two seconds, and is the lantern high and glowing by the end? Which cue would you score differently?"
+ },
+ "hold-the-cast": {
+  "source": "a cut is exactly where a generative film can quietly cheat",
+  "observation": "Not yet live-proven: the building session's one attempt was killed mid-run after the round-1 film billed, before any output was saved, so no round of this film has been scored yet.",
+  "try": "Watch the corrected film and pause at each cut. Is it the same woman in all three shots - same hair, jacket and scarf - and did the framing truly change twice?"
  }
 }

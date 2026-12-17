@@ -1,6 +1,6 @@
 # Awesome Noodles
 
-Explore 172 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
+Explore 173 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
 
 [![Video and New sound both feed Video with sound.](brand/soundtrack.svg)](recipes/loop-a-soundtrack.md)
 
@@ -27,6 +27,7 @@ In [Repeat a sound under a video](recipes/loop-a-soundtrack.md), the cyan wire c
 | [Reframe a clip for vertical](https://nanoodle.com/#library=reframe-the-clip) | Describe a wide scene. A landscape clip is generated from it, reframed to vertical 9:16 following the action, then checked for which subjects and steps survived the narrower frame. | Sample text | [Recipe](recipes/reframe-the-clip.md) · [JSON](graphs/reframe-the-clip.noodle-graph.json) |
 | [Extend a clip past its ending](https://nanoodle.com/#library=extend-the-clip) | Describe a scene, a first action and one next action. A first clip is generated, a specialist extend model continues it from its real final frame, then the seam is checked subject by subject. | Sample text | [Recipe](recipes/extend-the-clip.md) · [JSON](graphs/extend-the-clip.noodle-graph.json) |
 | [Cue the references](https://nanoodle.com/#library=cue-the-references) | Paint a character, a prop and a setting as three separate stills, then cast them by address into one clip on a timeline - the setting alone first, the character entering with the prop, then raising it - and score every entrance against the script, repair the prompt and film it again. | Sample text | [Recipe](recipes/cue-the-references.md) · [JSON](graphs/cue-the-references.noodle-graph.json) |
+| [Hold the cast across the cuts](https://nanoodle.com/#library=hold-the-cast) | Paint a character and a setting as two stills, then film them in one 12-second pass as three shots joined by hard cuts - a wide shot, a close-up, a medium shot - and score whether the same actor and the same place survived every cut, repair the prompt and film it again. | Sample text | [Recipe](recipes/hold-the-cast.md) · [JSON](graphs/hold-the-cast.noodle-graph.json) |
 
 ## Photos and design
 

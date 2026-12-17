@@ -98,6 +98,14 @@
       "edit": "Rewrite any of the three briefs or the timeline script: keep one character with two or three named anchors (a coat, a hat, a beard), one portable prop with a visible end state (raised, opened, lit), and a setting that reads clearly in a single frame.",
       "check": "Read the final cue audit against the corrected clip: an entrance is only ON CUE if the first sampled frame is empty of that reference, and the prop's state is scored on the last frame alone.",
       "caution": "The audit reads three sampled frames, so an entrance between samples is timed by its neighbours; and the repair is a fresh render, not an edit - it can fix a cue and drift a face in the same spend, which is what the re-audit is for."
+    },
+    "hold-the-cast": {
+      "title": "Hold the cast across the cuts",
+      "task": "Paint a character and a setting as two stills, then film them in one 12-second pass as three shots joined by hard cuts - a wide shot, a close-up, a medium shot - and score whether the same actor and the same place survived every cut, repair the prompt and film it again.",
+      "first": "brief1",
+      "edit": "Rewrite either brief or the shot list: keep one character with three named anchors (hair, jacket, scarf), one setting that reads in any framing, and three shots whose framings and actions differ plainly - a wide action, a face close-up, a medium action with a visible end state.",
+      "check": "Read the final cast audit against the corrected film shot by shot: the actor's anchors in each shot, the setting in all three, each action, and whether the framing truly changes at both cuts.",
+      "caution": "The audit reads two sampled frames per shot, so a recast that recovers inside a shot's unsampled seconds is invisible to it; and the repair is a fresh render, not an edit - it can hold the cast and lose a cut in the same spend, which is what the re-audit is for."
     }
   },
   "Photos and design": {
