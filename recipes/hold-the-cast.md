@@ -14,7 +14,7 @@ The audit reads two sampled frames per shot, so a recast that recovers inside a 
 
 ## Check the result
 
-Not yet live-proven: the building session's one attempt was killed mid-run after the round-1 film billed, before any output was saved, so no round of this film has been scored yet. [Run notes](../graphs/hold-the-cast.NOTE.txt#L2)
+Live-proven 2026-12-17: round 1 held the cast completely (identity, setting, all actions, two cuts - CAST HELD, prompt returned verbatim); the identical re-render kept the cast and cuts but scored two actions partial, ending CAST DRIFTED. [Run notes](../graphs/hold-the-cast.NOTE.txt#L2)
 
 Watch the corrected film and pause at each cut. Is it the same woman in all three shots - same hair, jacket and scarf - and did the framing truly change twice?
 
