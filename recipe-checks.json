@@ -809,6 +809,11 @@
   "observation": "On the recorded run the regrowth held all 7 carded details (DETAIL HELD; sign and prices letter-perfect), yet its clock returned with invented pseudo-numerals no card caught, and the copy repair scored DETAIL LOST on a pattern its reader never listed.",
   "try": "Open the original and the regrown picture side by side and read the smallest lettering in each, then count the smallest repeated objects. Which details match, and which did the regrowth invent?"
  },
+ "edit-after-edit": {
+  "source": "the auditor compares inventories, not pixels",
+  "observation": "On the live run all four turns landed and stood - awning, red bicycle, teal sign, olive tree - with the base intact and no intruders (ALL STANDING in both rounds), though the repair editor's polish text restated the sign in both its pale and teal states.",
+  "try": "Run it on a scene you know well and read the five inventories against the pictures yourself. Which turn's change would you score differently, and did the repair hold everything else still?"
+ },
  "face-recast": {
   "source": "the auditor compares cards, not pixels",
   "observation": "On the recorded run both regenerations scored 6 of 8 anchors (IDENTITY DRIFTED): the eyes lightened from sage green to seafoam and the mole beside the mouth never crossed, though the repair restored the dense freckles.",
