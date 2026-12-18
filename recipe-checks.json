@@ -74,6 +74,11 @@
   "observation": "Both pictures got all 28 dates right on VELVET MONTH. It starts on Monday and ends on Sunday. This case has no empty cells to place.",
   "try": "Trace Monday down the calendar. You should see 1, 8, 15 and 22. Try the last column too. If you get a different month, check the blank cells before day one separately."
  },
+ "caption-the-clip": {
+  "source": "the one the captioning tool heard",
+  "observation": "Live-proven 2026-12-18: speech word-perfect in both takes and lines 1-2 captioned on time, but both audits returned CAPTIONS MISSING - line 3's caption sits in the final second (verified at 4.6s and 4.9s), past the last sampled frame at 4s.",
+  "try": "Watch the corrected clip with the sound off and read the captions alone: do they say exactly the three carded lines, each while its line is being spoken? Then listen with the captions covered and check the speech itself against the card."
+ },
  "capillary-check": {
   "source": "tube 1 came out hairline-thin",
   "observation": "BLUE BENCH called for the thinnest tube in position three. It appeared in position one. Two liquid levels still matched their planned heights.",

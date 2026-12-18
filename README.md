@@ -1,6 +1,6 @@
 # Awesome Noodles
 
-Explore 175 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
+Explore 176 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
 
 [![Video and New sound both feed Video with sound.](brand/soundtrack.svg)](recipes/loop-a-soundtrack.md)
 
@@ -103,6 +103,7 @@ In [Repeat a sound under a video](recipes/loop-a-soundtrack.md), the cyan wire c
 | [Check a spoken rhyme](https://nanoodle.com/#library=rhyme-check) | Write a four-line poem, perform it and compare the rhyme pattern with the plan. | Sample text | [Recipe](recipes/rhyme-check.md) · [JSON](graphs/rhyme-check.noodle-graph.json) |
 | [Read a melody from a score](https://nanoodle.com/#library=sheet-music-check) | Draw a short melody and compare the notes and timing with the original bars. | Sample text | [Recipe](recipes/sheet-music-check.md) · [JSON](graphs/sheet-music-check.noodle-graph.json) |
 | [Read my lips](https://nanoodle.com/#library=read-my-lips) | Design a five-word line where every word has a different mouth shape, have a statue speak it, then throw the sound away and let a blind reader transcribe the mouth alone from eight silent frames. | Sample text | [Recipe](recipes/read-my-lips.md) · [JSON](graphs/read-my-lips.noodle-graph.json) |
+| [Caption the speaking clip](https://nanoodle.com/#library=caption-the-clip) | Give a speaker three short lines. Film the take, burn a captioning tool's own subtitles onto it, then check every caption against the script and its time window. | Sample text | [Recipe](recipes/caption-the-clip.md) · [JSON](graphs/caption-the-clip.noodle-graph.json) |
 
 ## Puzzles and games
 
