@@ -293,6 +293,15 @@
       "edit": "Describe a scene whose five elements have unmistakable silhouettes at clearly different depths - a boat, a lighthouse, a pine - shapes that still read when every colour is taken away.",
       "check": "Read the final relief audit against the corrected panel: every carded element recovered by shape, the near-to-far order held as relief height, no colour anywhere, and the shadows all falling one way.",
       "caution": "The surveyor reads a photograph of the panel by eye, so relief height and light direction are judged, not measured; and an edit can fake carved shadow with painted shading in a way a picture-reading survey cannot always catch."
+    },
+    "red-pen-edit": {
+      "title": "Follow the red pen marks",
+      "task": "Describe a photo. Three edits are planned for it, drawn onto a copy in red pen - a numbered circle for the object to remove, one for the object to recolour, a red X where a new object goes - and a different editor executes the marks from the clean original plus the marked copy, leaving no trace of the pen.",
+      "first": "scene",
+      "revision": "edit",
+      "edit": "Describe a scene of separate, nameable objects with one stretch of surface deliberately left empty - the addition needs somewhere to land.",
+      "check": "Read the final red-pen audit against the corrected photo: every carded edit landed, no red marks remain anywhere, and every unmarked object survived untouched.",
+      "caution": "The marks are drawn by an image editor, not a graphics layer, so a circle can drift off its target; the audit grades from a blind surveyor's text, so a loosely named colour can score a miss the picture does not deserve."
     }
   },
   "Everyday tasks": {

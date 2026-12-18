@@ -1,6 +1,6 @@
 # Awesome Noodles
 
-Explore 174 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
+Explore 175 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
 
 [![Video and New sound both feed Video with sound.](brand/soundtrack.svg)](recipes/loop-a-soundtrack.md)
 
@@ -53,6 +53,7 @@ In [Repeat a sound under a video](recipes/loop-a-soundtrack.md), the cyan wire c
 | [Recast a face in a new scene](https://nanoodle.com/#library=face-recast) | Paint a portrait, then regenerate the same person from scratch in a scene you describe - no pixel of the original survives - and check the face anchor by anchor. | Sample text | [Recipe](recipes/face-recast.md) · [JSON](graphs/face-recast.noodle-graph.json) |
 | [Compile a scene from JSON](https://nanoodle.com/#library=caption-compile) | Describe a scene. A compiler turns it into a structured JSON caption, a renderer that eats JSON paints from the data alone, a blind decompiler reads the picture back into the same schema, and the two documents are diffed field by field and repaired. | Sample text | [Recipe](recipes/caption-compile.md) · [JSON](graphs/caption-compile.noodle-graph.json) |
 | [Carve the painting into stone](https://nanoodle.com/#library=relief-carve) | Describe a scene. It is painted in full colour, then carved into a pale limestone bas-relief - colour and texture destroyed on purpose - and a blind surveyor must recover every element from the stone by silhouette and carved depth alone. | Sample text | [Recipe](recipes/relief-carve.md) · [JSON](graphs/relief-carve.noodle-graph.json) |
+| [Follow the red pen marks](https://nanoodle.com/#library=red-pen-edit) | Describe a photo. Three edits are planned for it, drawn onto a copy in red pen - a numbered circle for the object to remove, one for the object to recolour, a red X where a new object goes - and a different editor executes the marks from the clean original plus the marked copy, leaving no trace of the pen. | Sample text | [Recipe](recipes/red-pen-edit.md) · [JSON](graphs/red-pen-edit.noodle-graph.json) |
 
 ## Everyday tasks
 
