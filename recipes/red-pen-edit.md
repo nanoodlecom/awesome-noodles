@@ -16,7 +16,7 @@ The marks are drawn by an image editor, not a graphics layer, so a circle can dr
 
 ## Check the result
 
-Built 2026-12-18: offline gates pass (inspect clean, mock run OK); live proof pending. [Run notes](../graphs/red-pen-edit.NOTE.txt#L2)
+Live-proven 2026-12-18: the pen was followed exactly - toaster removed, mug recoloured blue to purple, honey jar added where the X stood, no red left, all four keeps intact (MARKS FOLLOWED both rounds). [Run notes](../graphs/red-pen-edit.NOTE.txt#L2)
 
 Cover the marked copy and read the final photo alone. Can you tell what was removed, what changed colour and what was added - and is there any red left anywhere?
 
