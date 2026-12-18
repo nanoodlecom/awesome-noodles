@@ -79,6 +79,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Recast a face in a new scene](face-recast.md) | Person brief | Sample text |
 | [Compile a scene from JSON](caption-compile.md) | Scene brief | Sample text |
 | [Carve the painting into stone](relief-carve.md) | Scene brief | Sample text |
+| [Follow the red pen marks](red-pen-edit.md) | Photo brief | Sample text |
 
 ## Everyday tasks
 
