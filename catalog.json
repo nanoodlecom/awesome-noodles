@@ -615,6 +615,14 @@
       "first": "brief",
       "edit": "Change the speaker and the occasion, and keep the line to five short words. Words that slam the lips shut, round them, drop the jaw, stretch them wide or rest teeth on the lip are the ones a silent reader can tell apart.",
       "check": "Read the transcript against the script word by word. A NEAR word wore the right mouth shape but was not the word - the shape arrived and the word did not. Watch the clip and judge the lost words yourself."
+    },
+    "caption-the-clip": {
+      "title": "Caption the speaking clip",
+      "task": "Give a speaker three short lines. Film the take, burn a captioning tool's own subtitles onto it, then check every caption against the script and its time window.",
+      "first": "brief",
+      "edit": "Describe one speaker and one setting with three short announcements to make - the clip is five seconds, so keep the lines short and the scene simple.",
+      "check": "Read the final caption audit against the corrected clip: every line captioned completely, inside its frame window, with no extra words - and the speech itself word-perfect.",
+      "caution": "The captions are the captioning tool's own transcription, not a supplied subtitle file, and timing is judged at one-second frame granularity - a caption half a second late inside the right frame still scores on time."
     }
   },
   "Puzzles and games": {
