@@ -245,6 +245,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Read a tree’s rings](tree-ring-check.md) | First reading instructions | Sample text |
 | [Count spirals in a flower](phyllotaxis-check.md) | First reading instructions | Sample text |
 | [Trace a drawn knot](knot-check.md) | Tracing instructions | Sample text |
+| [Split a texture into material maps](material-maps.md) | Material brief | Sample text |
 
 ## Science and diagrams
 

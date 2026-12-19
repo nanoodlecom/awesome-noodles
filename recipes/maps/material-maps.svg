@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="1842" viewBox="0 0 428 1842" role="img" aria-labelledby="title desc">
+<title id="title">Split a texture into material maps</title>
+<desc id="desc">1. Material brief. 2. Ask for the survey. 3. Material card - GLM cards the surface receives from 1 (Text). 4. Texture prompt - GLM briefs by the card receives from 3 (Text). 5. Sheet instruction - GLM directs by the card receives from 3 (Text). 6. Paint the basecolor - Muse receives from 4 (Text). 7. Split into maps - Muse Edit builds the sheet receives from 5 (Text), 6 (Image). 8. Map survey - Gemini reads the sheet, blind receives from 2 (Text), 7 (Image). 9. Join Material card + map survey receives from 3 (Text), 8 (Text). 10. Map audit - GLM scores the channels against each other receives from 9 (Text). 11. Join Card + survey + audit receives from 9 (Text), 10 (Text). 12. Maps agree - audited receives from 11 (Text). 13. Repair instruction - GLM names what the channels lost receives from 11 (Text). 14. Repair the sheet - Muse Edit fixes the maps receives from 13 (Text), 7 (Image). 15. Corrected survey - Gemini reads the repaired sheet, blind receives from 2 (Text), 14 (Image). 16. Join Material card + corrected survey receives from 3 (Text), 15 (Text). 17. Map re-audit - GLM re-scores the corrected sheet receives from 16 (Text).</desc>
+<rect width="428" height="1842" fill="#0b0d12" rx="16"/>
+<g font-family="Manrope, Arial, sans-serif" font-weight="600">
+<g transform="translate(16 29)"><defs><linearGradient id="tile" x2=".6" y2="1"><stop stop-color="#242d4a"/><stop offset="1" stop-color="#0a0b16"/></linearGradient><linearGradient id="cable" x1="8" y1="22.5" x2="24" y2="9.5" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9"/><stop offset=".58" stop-color="#7c8cff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x=".4" y=".4" width="31.2" height="31.2" rx="8" stroke="#404869" stroke-width=".8" fill="url(#tile)"/><g stroke="url(#cable)" fill="none"><path d="M11.2 22.5 C20 22.5 12 9.5 20.8 9.5" stroke-width="3.2"/><circle cx="8" cy="22.5" r="3.1" stroke-width="2.2"/><circle cx="24" cy="9.5" r="3.1" stroke-width="2.2"/></g></g>
+<text x="60" y="40" font-size="21" fill="#eef1f7" text-anchor="start">Split a texture into material</text>
+<text x="60" y="65" font-size="21" fill="#eef1f7" text-anchor="start">maps</text>
+<g><rect x="101" y="90" width="313" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="128" font-size="17" fill="#c3c9d6" text-anchor="middle">1</text>
+<path transform="translate(144 110)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="117" font-size="18" fill="#eef1f7" text-anchor="start">Material brief</text>
+<g font-weight="400">
+<text x="180" y="139" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="139" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="164" width="313" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="202" font-size="17" fill="#c3c9d6" text-anchor="middle">2</text>
+<path transform="translate(144 184)" d="M4 8V5H20V8M12 5V20M8 20H16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="191" font-size="18" fill="#eef1f7" text-anchor="start">Ask for the survey</text>
+<g font-weight="400">
+<text x="180" y="213" font-size="16" fill="#c3c9d6" text-anchor="start">Input</text>
+<text x="398" y="213" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="238" width="313" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="287" font-size="17" fill="#c3c9d6" text-anchor="middle">3</text>
+<path transform="translate(144 269)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="265" font-size="18" fill="#eef1f7" text-anchor="start">Material card - GLM</text>
+<text x="180" y="287" font-size="18" fill="#eef1f7" text-anchor="start">cards the surface</text>
+<g font-weight="400">
+<text x="180" y="309" font-size="16" fill="#c3c9d6" text-anchor="start">From 1</text>
+<text x="398" y="309" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="334" width="313" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="394" font-size="17" fill="#c3c9d6" text-anchor="middle">4</text>
+<path transform="translate(144 376)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="361" font-size="18" fill="#eef1f7" text-anchor="start">Texture prompt -</text>
+<text x="180" y="383" font-size="18" fill="#eef1f7" text-anchor="start">GLM briefs by the</text>
+<text x="180" y="405" font-size="18" fill="#eef1f7" text-anchor="start">card</text>
+<g font-weight="400">
+<text x="180" y="427" font-size="16" fill="#c3c9d6" text-anchor="start">From 3</text>
+<text x="398" y="427" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="452" width="313" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="512" font-size="17" fill="#c3c9d6" text-anchor="middle">5</text>
+<path transform="translate(144 494)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="479" font-size="18" fill="#eef1f7" text-anchor="start">Sheet instruction -</text>
+<text x="180" y="501" font-size="18" fill="#eef1f7" text-anchor="start">GLM directs by the</text>
+<text x="180" y="523" font-size="18" fill="#eef1f7" text-anchor="start">card</text>
+<g font-weight="400">
+<text x="180" y="545" font-size="16" fill="#c3c9d6" text-anchor="start">From 3</text>
+<text x="398" y="545" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="570" width="313" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="619" font-size="17" fill="#c3c9d6" text-anchor="middle">6</text>
+<path transform="translate(144 601)" d="M10 4H6Q3 4 3 7V17Q3 20 6 20H18Q21 20 21 17V13M3 16L9 10L16 17M17 2Q17 7 12 7Q17 7 17 12Q17 7 22 7Q17 7 17 2Z" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="597" font-size="18" fill="#eef1f7" text-anchor="start">Paint the basecolor -</text>
+<text x="180" y="619" font-size="18" fill="#eef1f7" text-anchor="start">Muse</text>
+<g font-weight="400">
+<text x="180" y="641" font-size="16" fill="#c3c9d6" text-anchor="start">From 4</text>
+<text x="398" y="641" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="101" y="666" width="313" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="726" font-size="17" fill="#c3c9d6" text-anchor="middle">7</text>
+<path transform="translate(144 708)" d="M4 15L16 3Q17 2 18 3L21 6Q22 7 21 8L9 20L3 21ZM13 6L18 11M14 20H21" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="693" font-size="18" fill="#eef1f7" text-anchor="start">Split into maps -</text>
+<text x="180" y="715" font-size="18" fill="#eef1f7" text-anchor="start">Muse Edit builds the</text>
+<text x="180" y="737" font-size="18" fill="#eef1f7" text-anchor="start">sheet</text>
+<g font-weight="400">
+<text x="180" y="759" font-size="16" fill="#c3c9d6" text-anchor="start">From 5, 6</text>
+<text x="398" y="759" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="101" y="784" width="313" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="833" font-size="17" fill="#c3c9d6" text-anchor="middle">8</text>
+<path transform="translate(144 815)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="811" font-size="18" fill="#eef1f7" text-anchor="start">Map survey - Gemini</text>
+<text x="180" y="833" font-size="18" fill="#eef1f7" text-anchor="start">reads the sheet, blind</text>
+<g font-weight="400">
+<text x="180" y="855" font-size="16" fill="#c3c9d6" text-anchor="start">From 2, 7</text>
+<text x="398" y="855" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="880" width="313" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="929" font-size="17" fill="#c3c9d6" text-anchor="middle">9</text>
+<path transform="translate(144 911)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="907" font-size="18" fill="#eef1f7" text-anchor="start">Join Material card +</text>
+<text x="180" y="929" font-size="18" fill="#eef1f7" text-anchor="start">map survey</text>
+<g font-weight="400">
+<text x="180" y="951" font-size="16" fill="#c3c9d6" text-anchor="start">From 3, 8</text>
+<text x="398" y="951" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="976" width="313" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="1036" font-size="17" fill="#c3c9d6" text-anchor="middle">10</text>
+<path transform="translate(144 1018)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="1003" font-size="18" fill="#eef1f7" text-anchor="start">Map audit - GLM</text>
+<text x="180" y="1025" font-size="18" fill="#eef1f7" text-anchor="start">scores the channels</text>
+<text x="180" y="1047" font-size="18" fill="#eef1f7" text-anchor="start">against each other</text>
+<g font-weight="400">
+<text x="180" y="1069" font-size="16" fill="#c3c9d6" text-anchor="start">From 9</text>
+<text x="398" y="1069" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="1094" width="313" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="1143" font-size="17" fill="#c3c9d6" text-anchor="middle">11</text>
+<path transform="translate(144 1125)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="1121" font-size="18" fill="#eef1f7" text-anchor="start">Join Card + survey +</text>
+<text x="180" y="1143" font-size="18" fill="#eef1f7" text-anchor="start">audit</text>
+<g font-weight="400">
+<text x="180" y="1165" font-size="16" fill="#c3c9d6" text-anchor="start">From 9, 10</text>
+<text x="398" y="1165" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="1190" width="313" height="64" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="1228" font-size="17" fill="#c3c9d6" text-anchor="middle">12</text>
+<path transform="translate(144 1210)" d="M12 2L22 12L12 22L2 12ZM8.5 12L11 14.5L15.5 10" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="1217" font-size="18" fill="#eef1f7" text-anchor="start">Maps agree - audited</text>
+<g font-weight="400">
+<text x="180" y="1239" font-size="16" fill="#c3c9d6" text-anchor="start">From 11</text>
+<text x="398" y="1239" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="1264" width="313" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="1324" font-size="17" fill="#c3c9d6" text-anchor="middle">13</text>
+<path transform="translate(144 1306)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="1291" font-size="18" fill="#eef1f7" text-anchor="start">Repair instruction -</text>
+<text x="180" y="1313" font-size="18" fill="#eef1f7" text-anchor="start">GLM names what the</text>
+<text x="180" y="1335" font-size="18" fill="#eef1f7" text-anchor="start">channels lost</text>
+<g font-weight="400">
+<text x="180" y="1357" font-size="16" fill="#c3c9d6" text-anchor="start">From 11</text>
+<text x="398" y="1357" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="1382" width="313" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="1442" font-size="17" fill="#c3c9d6" text-anchor="middle">14</text>
+<path transform="translate(144 1424)" d="M4 15L16 3Q17 2 18 3L21 6Q22 7 21 8L9 20L3 21ZM13 6L18 11M14 20H21" fill="none" stroke="#ff79c6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="1409" font-size="18" fill="#eef1f7" text-anchor="start">Repair the sheet -</text>
+<text x="180" y="1431" font-size="18" fill="#eef1f7" text-anchor="start">Muse Edit fixes the</text>
+<text x="180" y="1453" font-size="18" fill="#eef1f7" text-anchor="start">maps</text>
+<g font-weight="400">
+<text x="180" y="1475" font-size="16" fill="#c3c9d6" text-anchor="start">From 13, 7</text>
+<text x="398" y="1475" font-size="16" fill="#ff79c6" text-anchor="end">→ Image</text>
+</g></g>
+<g><rect x="101" y="1500" width="313" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="1560" font-size="17" fill="#c3c9d6" text-anchor="middle">15</text>
+<path transform="translate(144 1542)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="1527" font-size="18" fill="#eef1f7" text-anchor="start">Corrected survey -</text>
+<text x="180" y="1549" font-size="18" fill="#eef1f7" text-anchor="start">Gemini reads the</text>
+<text x="180" y="1571" font-size="18" fill="#eef1f7" text-anchor="start">repaired sheet, blind</text>
+<g font-weight="400">
+<text x="180" y="1593" font-size="16" fill="#c3c9d6" text-anchor="start">From 2, 14</text>
+<text x="398" y="1593" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="1618" width="313" height="86" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="1667" font-size="17" fill="#c3c9d6" text-anchor="middle">16</text>
+<path transform="translate(144 1649)" d="M3 5H6C12 5 9 12 15 12H21M3 19H6C12 19 9 12 15 12M17 8L21 12L17 16" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="1645" font-size="18" fill="#eef1f7" text-anchor="start">Join Material card +</text>
+<text x="180" y="1667" font-size="18" fill="#eef1f7" text-anchor="start">corrected survey</text>
+<g font-weight="400">
+<text x="180" y="1689" font-size="16" fill="#c3c9d6" text-anchor="start">From 3, 15</text>
+<text x="398" y="1689" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g><rect x="101" y="1714" width="313" height="108" rx="12" fill="#171b25" stroke="#262c3a"/>
+<text x="126" y="1774" font-size="17" fill="#c3c9d6" text-anchor="middle">17</text>
+<path transform="translate(144 1756)" d="M5 4H19Q22 4 22 7V15Q22 18 19 18H10L5 21V18Q2 18 2 15V7Q2 4 5 4ZM7 9H17M7 13H13" fill="none" stroke="#7c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="1741" font-size="18" fill="#eef1f7" text-anchor="start">Map re-audit - GLM</text>
+<text x="180" y="1763" font-size="18" fill="#eef1f7" text-anchor="start">re-scores the</text>
+<text x="180" y="1785" font-size="18" fill="#eef1f7" text-anchor="start">corrected sheet</text>
+<g font-weight="400">
+<text x="180" y="1807" font-size="16" fill="#c3c9d6" text-anchor="start">From 16</text>
+<text x="398" y="1807" font-size="16" fill="#7c8cff" text-anchor="end">→ Text</text>
+</g></g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 122H29Q19 122 19 132V263M19 263Q19 273 29 273H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 122H29Q19 122 19 132V263M19 263Q19 273 29 273H101"/>
+<circle cx="101" cy="122" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="273" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 289H29Q19 289 19 299V1635M19 370Q19 380 29 380H101M19 488Q19 498 29 498H101M19 897Q19 907 29 907H101M19 1635Q19 1645 29 1645H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 289H29Q19 289 19 299V1635M19 370Q19 380 29 380H101M19 488Q19 498 29 498H101M19 897Q19 907 29 907H101M19 1635Q19 1645 29 1645H101"/>
+<circle cx="101" cy="289" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="380" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="498" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="907" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1645" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 1677H29Q19 1677 19 1687V1758M19 1758Q19 1768 29 1768H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 1677H29Q19 1677 19 1687V1758M19 1758Q19 1768 29 1768H101"/>
+<circle cx="101" cy="1677" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1768" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 196H43Q33 196 33 206V1528M33 801Q33 811 43 811H101M33 1528Q33 1538 43 1538H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 196H43Q33 196 33 206V1528M33 801Q33 811 43 811H101M33 1528Q33 1538 43 1538H101"/>
+<circle cx="101" cy="196" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="811" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1538" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 1570H43Q33 1570 33 1580V1651M33 1651Q33 1661 43 1661H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 1570H43Q33 1570 33 1580V1651M33 1651Q33 1661 43 1661H101"/>
+<circle cx="101" cy="1570" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1661" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 396H57Q47 396 47 406V595M47 595Q47 605 57 605H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 396H57Q47 396 47 406V595M47 595Q47 605 57 605H101"/>
+<circle cx="101" cy="396" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="605" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M101 621H57Q47 621 47 631V710M47 710Q47 720 57 720H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 621H57Q47 621 47 631V710M47 710Q47 720 57 720H101"/>
+<circle cx="101" cy="621" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="720" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M101 736H57Q47 736 47 746V1426M47 817Q47 827 57 827H101M47 1426Q47 1436 57 1436H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 736H57Q47 736 47 746V1426M47 817Q47 827 57 827H101M47 1426Q47 1436 57 1436H101"/>
+<circle cx="101" cy="736" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="827" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1436" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#ff79c6" stroke-width="2.6">
+<path d="M101 1452H57Q47 1452 47 1462V1544M47 1544Q47 1554 57 1554H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 1452H57Q47 1452 47 1462V1544M47 1544Q47 1554 57 1554H101"/>
+<circle cx="101" cy="1452" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1554" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 514H71Q61 514 61 524V694M61 694Q61 704 71 704H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 514H71Q61 514 61 524V694M61 694Q61 704 71 704H101"/>
+<circle cx="101" cy="514" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="704" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 843H71Q61 843 61 853V913M61 913Q61 923 71 923H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 843H71Q61 843 61 853V913M61 913Q61 923 71 923H101"/>
+<circle cx="101" cy="843" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="923" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 939H71Q61 939 61 949V1111M61 1012Q61 1022 71 1022H101M61 1111Q61 1121 71 1121H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 939H71Q61 939 61 949V1111M61 1012Q61 1022 71 1022H101M61 1111Q61 1121 71 1121H101"/>
+<circle cx="101" cy="939" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1022" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1121" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 1153H71Q61 1153 61 1163V1300M61 1212Q61 1222 71 1222H101M61 1300Q61 1310 71 1310H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 1153H71Q61 1153 61 1163V1300M61 1212Q61 1222 71 1222H101M61 1300Q61 1310 71 1310H101"/>
+<circle cx="101" cy="1153" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1222" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1310" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 1326H71Q61 1326 61 1336V1410M61 1410Q61 1420 71 1420H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 1326H71Q61 1326 61 1336V1410M61 1410Q61 1420 71 1420H101"/>
+<circle cx="101" cy="1326" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1420" r="4.6" fill="#171b25"/>
+</g>
+<g fill="none" stroke="#7c8cff" stroke-width="2.6">
+<path d="M101 1038H85Q75 1038 75 1048V1127M75 1127Q75 1137 85 1137H101" stroke="#0b0d12" stroke-width="7"/><path d="M101 1038H85Q75 1038 75 1048V1127M75 1127Q75 1137 85 1137H101"/>
+<circle cx="101" cy="1038" r="4.6" fill="#171b25"/>
+<circle cx="101" cy="1137" r="4.6" fill="#171b25"/>
+</g>
+</g>
+</svg>

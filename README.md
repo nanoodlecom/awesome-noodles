@@ -1,6 +1,6 @@
 # Awesome Noodles
 
-Explore 176 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
+Explore 177 editable [Nanoodle](https://nanoodle.com/) workflows. Each box does one job. A wire carries its result to another box.
 
 [![Video and New sound both feed Video with sound.](brand/soundtrack.svg)](recipes/loop-a-soundtrack.md)
 
@@ -219,6 +219,7 @@ In [Repeat a sound under a video](recipes/loop-a-soundtrack.md), the cyan wire c
 | [Read a tree’s rings](https://nanoodle.com/#library=tree-ring-check) | Illustrate a cross-section and compare its ring widths with a sequence of growing seasons. | Sample text | [Recipe](recipes/tree-ring-check.md) · [JSON](graphs/tree-ring-check.noodle-graph.json) |
 | [Count spirals in a flower](https://nanoodle.com/#library=phyllotaxis-check) | Illustrate a sunflower head and inspect the opposing families of seed spirals. | Sample text | [Recipe](recipes/phyllotaxis-check.md) · [JSON](graphs/phyllotaxis-check.noodle-graph.json) |
 | [Trace a drawn knot](https://nanoodle.com/#library=knot-check) | Draw a closed strand and compare the crossings with a knot diagram. | Sample text | [Recipe](recipes/knot-check.md) · [JSON](graphs/knot-check.noodle-graph.json) |
+| [Split a texture into material maps](https://nanoodle.com/#library=material-maps) | Describe one material surface. Paint its flat colour texture, decompose it into a 2x2 sheet of basecolor, normal, height and roughness maps, then check the channels agree feature by feature. | Sample text | [Recipe](recipes/material-maps.md) · [JSON](graphs/material-maps.noodle-graph.json) |
 
 ## Science and diagrams
 

@@ -853,5 +853,10 @@
   "source": "Three edits are planned for it, drawn onto a copy in red pen",
   "observation": "Live-proven 2026-12-18: the pen was followed exactly - toaster removed, mug recoloured blue to purple, honey jar added where the X stood, no red left, all four keeps intact (MARKS FOLLOWED both rounds).",
   "try": "Cover the marked copy and read the final photo alone. Can you tell what was removed, what changed colour and what was added - and is there any red left anywhere?"
+ },
+ "material-maps": {
+  "source": "a knot that stands proud in the height map but sinks in the normal map",
+  "observation": "Live-proven 2026-12-18: round 1 audited MAPS AGREE (5 of 5 features kept in every channel, heights and finishes agreeing, channels pure), but the re-audit of the polished sheet convicted the moss groove - BUMP in the normal map, DARK in height - HEIGHT DISAGREES.",
+  "try": "Pick one feature and follow it around the four quadrants: same position in each, bright or dark in height as its depth demands, bumped or dented in the normal map to match, and bright in roughness only if its finish is rough."
  }
 }
