@@ -140,7 +140,7 @@
    "x": 1600,
    "y": 940,
    "fields": {
-    "model": "alibaba/happy-wan",
+    "model": "alibaba/happy-wan/prime",
     "prompt": "",
     "resolution": "480p",
     "aspect": "16:9",
@@ -255,7 +255,7 @@
    "x": 4280,
    "y": 940,
    "fields": {
-    "model": "alibaba/happy-wan",
+    "model": "alibaba/happy-wan/prime",
     "prompt": "",
     "resolution": "480p",
     "aspect": "16:9",
