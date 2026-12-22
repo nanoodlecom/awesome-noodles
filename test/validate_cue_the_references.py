@@ -44,6 +44,15 @@ assert classify("KEPT", "LATE", "KEPT", "ON CUE", "RAISED") == "CUES DRIFTED"
 assert classify("KEPT", "ON CUE", "DRIFTED", "ON CUE", "RAISED") == "CUES DRIFTED"
 print("cue classification OK: all cues landed / cues drifted (early, late, partial, drifted, unraised) / cast lost (never, wrong setting) all classified")
 
+# A one-model stand-in for NanoGPT's video catalog. From nanoodle-py 0.10.0 on, a
+# resolution goes out only when the catalog lists it for the model.
+CATALOG = {"video": [{"id": "pixverse-v7", "supported_parameters": {"parameters": {
+    "resolution": {"type": "string", "options": [{"value": "480p"}]},
+    "aspect_ratio": {"type": "string"},
+    "duration": {"type": "integer"},
+    "reference_images": {"type": "array"},
+}}}]}
+
 PNG = ("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk"
        "+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==")
 
@@ -147,7 +156,7 @@ with tempfile.TemporaryDirectory(prefix="cue-mock-") as clipdir:
             mock.script("POST", "/api/v1/decisions", [
                 decision({"cues landed": 0.8, "cues drifted": 0.12, "cast lost": 0.08}),
             ])
-            wf = Workflow.load(GRAPH_PATH,
+            wf = Workflow.load(GRAPH_PATH, catalog=CATALOG,
                                base_url=mock.base_url, api_key="<redacted>",
                                poll_intervals={"video": 0.01}, timeouts={"video": 10})
             assert not wf.warnings, wf.warnings
