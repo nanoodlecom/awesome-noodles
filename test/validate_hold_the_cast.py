@@ -49,7 +49,7 @@ print("cast classification OK: cast held / cast drifted (anchor drift, partial s
 
 # A one-model stand-in for NanoGPT's video catalog. From nanoodle-py 0.10.0 on, a
 # resolution goes out only when the catalog lists it for the model.
-CATALOG = {"video": [{"id": "alibaba/happy-wan", "supported_parameters": {"parameters": {
+CATALOG = {"video": [{"id": "alibaba/happy-wan/prime", "supported_parameters": {"parameters": {
     "resolution": {"type": "string", "options": [{"value": "480p"}]},
     "aspect_ratio": {"type": "string"},
     "duration": {"type": "integer"},
@@ -216,7 +216,7 @@ with tempfile.TemporaryDirectory(prefix="cast-mock-") as clipdir:
             assert len(vids) == 2, len(vids)
             for i, want_prompt in enumerate((PROMPT1, PROMPT2)):
                 b = vids[i].json
-                assert b["model"] == "alibaba/happy-wan", b.get("model")
+                assert b["model"] == "alibaba/happy-wan/prime", b.get("model")
                 assert b["prompt"] == want_prompt, "film %d must carry the %s prompt verbatim" % (
                     i + 1, "director's" if i == 0 else "editor's")
                 refs = b.get("reference_images") or []
