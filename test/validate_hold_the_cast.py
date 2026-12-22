@@ -47,6 +47,15 @@ assert classify(K3, "KEPT", ["LANDED", "PARTIAL", "LANDED"], "TWO CUTS") == "CAS
 assert classify(K3, "KEPT", ["LANDED", "LANDED", "MISSED"], "TWO CUTS") == "CAST DRIFTED"
 print("cast classification OK: cast held / cast drifted (anchor drift, partial setting, partial action, one cut, no cuts) / recast (new face, absent actor, wrong setting) all classified")
 
+# A one-model stand-in for NanoGPT's video catalog. From nanoodle-py 0.10.0 on, a
+# resolution goes out only when the catalog lists it for the model.
+CATALOG = {"video": [{"id": "alibaba/happy-wan", "supported_parameters": {"parameters": {
+    "resolution": {"type": "string", "options": [{"value": "480p"}]},
+    "aspect_ratio": {"type": "string"},
+    "duration": {"type": "integer"},
+    "reference_images": {"type": "array"},
+}}}]}
+
 PNG = ("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk"
        "+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==")
 
@@ -163,7 +172,7 @@ with tempfile.TemporaryDirectory(prefix="cast-mock-") as clipdir:
             mock.script("POST", "/api/v1/decisions", [
                 decision({"cast held": 0.8, "cast drifted": 0.12, "recast": 0.08}),
             ])
-            wf = Workflow.load(GRAPH_PATH,
+            wf = Workflow.load(GRAPH_PATH, catalog=CATALOG,
                                base_url=mock.base_url, api_key="<redacted>",
                                poll_intervals={"video": 0.01}, timeouts={"video": 10})
             assert not wf.warnings, wf.warnings
