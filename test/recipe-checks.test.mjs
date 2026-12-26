@@ -78,7 +78,7 @@ test('the terminal edit includes every prompt in full and uses matching files on
     'storyboard-relay': ['first-brief', 'next-beat', 'rules'],
     'one-photo-whole-campaign': ['src', 'step1', 'step2', 'step3'],
     'edit-with-references': ['main', 'refjacket', 'refshades', 'refdog', 'instruction'],
-    'rewrite-check': ['ask', 'ask2'],
+    'fold-check': ['ask', 'ask2'],
   })) {
     const e = rows.find(r => r.slug === slug);
     assert.deepEqual([e.first, ...e.also].map(i => i.nodeId), ids, slug);

@@ -14,14 +14,28 @@ export function checkLinks(root = ROOT) {
   const problems = [];
   const readme = readFileSync(join(root, "README.md"), "utf8");
   const recipes = collectRecipes(root);
-  if (readme !== renderReadme(recipes)) problems.push("README.md is stale. Run npm run recipes.");
+  // A measured sample can be reviewed before its graph is in the live
+  // library. Check the graph itself even if the gzip encoder differs.
+  const byFile = new Map(recipes.map(e => [e.graphRel, e]));
+  const normalized = readme.split("\n").map(line => {
+    const entry = byFile.get(line.match(/\[JSON\]\((graphs\/[^)]+)\)/)?.[1]);
+    if (!entry?.measured) return line;
+    return line.replace(/https:\/\/nanoodle\.com\/#g=([A-Za-z0-9_-]+)/, (url, payload) => {
+      try {
+        const graph = JSON.parse(gunzipSync(Buffer.from(payload, "base64url")));
+        return isDeepStrictEqual(graph, entry.graph) ? entry.shareUrl : url;
+      } catch { return url; }
+    });
+  }).join("\n");
+  if (normalized !== renderReadme(recipes)) problems.push("README.md is stale. Run npm run recipes.");
   // Leave room for growth while keeping the rendered index well below GitHub's limit.
   if (Buffer.byteLength(readme) > 250_000) problems.push("Split the index before adding more entries.");
-  const rows = readme.split("\n").filter(line => line.includes("https://nanoodle.com/#library="));
+  const rows = normalized.split("\n").filter(line => /\(https:\/\/nanoodle\.com\/#(?:library|g)=/.test(line));
   if (!rows.length || rows.length !== recipes.length) problems.push("Expected one editor link per graph.");
-  for (const { slug, graph, graphRel } of recipes) {
+  for (const { slug, graph, graphRel, measured, shareUrl } of recipes) {
     const recipe = "recipes/" + slug + ".md";
-    const row = rows.find(line => line.includes("(https://nanoodle.com/#library=" + slug + ")"));
+    const link = measured ? shareUrl : "https://nanoodle.com/#library=" + slug;
+    const row = rows.find(line => line.includes("(" + link + ")"));
     if (!row?.includes("(" + graphRel + ")") || !row.includes("(" + recipe + ")"))
       problems.push("README.md must link to the editor, JSON and recipe for " + slug);
     try {

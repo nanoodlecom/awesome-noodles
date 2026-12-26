@@ -52,7 +52,7 @@ In **Outline**, expand a name to see its connections. Follow a name under **Rece
 | 4. Sample the clip's frames | Take stills | Your clip |
 | 5. Seen card - Gemini cards the sounds the picture calls for | Write a response | Ask for the seen card<br>Sample the clip's frames |
 | 6. Sound prompt - GLM turns the card into a foley prompt | Write a response | Seen card - Gemini cards the sounds the picture calls for |
-| 7. First track - ElevenLabs Sound Effects performs the prompt | Make music | Sound prompt - GLM turns the card into a foley prompt |
+| 7. First track - ElevenLabs Sound Effects performs the prompt | Make a sound effect | Sound prompt - GLM turns the card into a foley prompt |
 | 8. First foley clip - the new track on the original picture | Add a soundtrack | Your clip<br>First track - ElevenLabs Sound Effects performs the prompt |
 | 9. Track sound - the first foley clip's audio | Extract audio | First foley clip - the new track on the original picture |
 | 10. Heard card - Qwen listens to the first track, blind | Write a response | Ask for the heard card<br>Track sound - the first foley clip's audio |
@@ -62,7 +62,7 @@ In **Outline**, expand a name to see its connections. Follow a name under **Rece
 | 14. Sound matches - audited | Choose a label | Join Cards + foley audit |
 | 15. Join Audit bundle + round-1 prompt | Join text | Join Cards + foley audit<br>Sound prompt - GLM turns the card into a foley prompt |
 | 16. Repair prompt - GLM restores missing sounds and the ending | Write a response | Join Audit bundle + round-1 prompt |
-| 17. Second track - ElevenLabs Sound Effects performs the repair | Make music | Repair prompt - GLM restores missing sounds and the ending |
+| 17. Second track - ElevenLabs Sound Effects performs the repair | Make a sound effect | Repair prompt - GLM restores missing sounds and the ending |
 | 18. Foley clip - the corrected track on the original picture | Add a soundtrack | Your clip<br>Second track - ElevenLabs Sound Effects performs the repair |
 | 19. Final sound - the foley clip's audio track | Extract audio | Foley clip - the corrected track on the original picture |
 | 20. Final heard card - Qwen listens to the repair, blind | Write a response | Ask for the heard card<br>Final sound - the foley clip's audio track |

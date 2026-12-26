@@ -16,7 +16,7 @@ For examples with model steps, read **Check the result** first. The observations
 
 Open **Try the edit from step 1 in the terminal** in a recipe that uses text. Copy each full prompt into the file named above it and edit the file. Add the listed options together before `--out`. Keep any photo, audio or video inputs in the command.
 
-- In the [tile example](rewrite-check.md#use-the-terminal), the same reading instructions go to both pictures. Edit `input.txt` once and pass it to both readers.
+- In the [paper folding example](fold-check.md#use-the-terminal), the same reading instructions go to both pictures. Edit `input.txt` once and pass it to both readers.
 - In the [sale poster](one-photo-whole-campaign.md#use-the-terminal), the three edits have different jobs. Update the product and label in all three files.
 
 To keep the first results, change `--out ./out` to `--out ./second`. Running a model again can incur another charge.

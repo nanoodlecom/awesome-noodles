@@ -50,7 +50,7 @@ In **Outline**, expand a name to see its connections. Follow a name under **Rece
 | 4. Choose the sound and room | Write a response | Echo setting |
 | 5. Setting and echo plan | Join text | Echo setting<br>Choose the sound and room |
 | 6. Describe the echoes | Write a response | Setting and echo plan |
-| 7. Make the echoes | Make music | Describe the echoes |
+| 7. Make the echoes | Make a sound effect | Describe the echoes |
 | 8. Listen for repeats | Write a response | Make the echoes<br>First reading instructions |
 | 9. Plan and listening notes | Join text | Choose the sound and room<br>Listen for repeats |
 | 10. Compare echo spacing | Write a response | Plan and listening notes |
@@ -58,7 +58,7 @@ In **Outline**, expand a name to see its connections. Follow a name under **Rece
 | 12. Rate the first take | Choose a label | First review |
 | 13. Suggest corrections | Write a response | First review |
 | 14. Rewrite the sound prompt | Write a response | Suggest corrections |
-| 15. Make a second recording | Make music | Rewrite the sound prompt |
+| 15. Make a second recording | Make a sound effect | Rewrite the sound prompt |
 | 16. Listen to take two | Write a response | Make a second recording<br>Second reading instructions |
 | 17. Plan and new reading | Join text | Choose the sound and room<br>Listen to take two |
 | 18. Compare take two | Write a response | Plan and new reading |
