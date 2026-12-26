@@ -533,9 +533,10 @@
   "try": "Place the original beside the repair. Cover the damaged areas on both. Check the ears, collar and hairline for details that appeared where the original was already intact."
  },
  "rewrite-check": {
-  "source": "Both readings were A A A A B B A",
-  "observation": "Both SUN TERRACE drawings had four circles, two squares and one last circle. Reading the row backward gives the same totals but puts the squares in the wrong places.",
-  "try": "Start with A and replace it with BBA. For the next round, change each B to AA and each A to BBA at the same time. Join AA, AA and BBA. The squares should be fifth and sixth."
+  "source": "Four foxes fill the corners and four meet in the middle.",
+  "observation": "The AB/BA mural put a fox at each corner and four more in the center. Changing the third letter to A swapped the fox and moth positions in the lower left quarter.",
+  "try": "Sketch the four quarters of AB/AA. Which quarter has its pale tiles at top right and bottom left? Check your rows against ABBA, BAAB, ABAB, BABA, reading A as light.",
+  "measured": true
  },
  "rhyme-check": {
   "source": "the poem's actual 28 words",

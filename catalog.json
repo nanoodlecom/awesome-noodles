@@ -842,18 +842,6 @@
         "ask2"
       ]
     },
-    "rewrite-check": {
-      "title": "Check a mosaic one tile at a time",
-      "task": "Turn a letter pattern into a row of tiles. A means a gold circle and B means a teal square.",
-      "revision": "edit",
-      "first": "ask",
-      "edit": "Add “Trace the strip from the left. Count adjacent matching tiles separately.” Make the same change in Second reading instructions.",
-      "check": "Replace all letters at once in each round. On SUN TERRACE, A becomes BBA, then AAAABBA. Read both drawings from the left.",
-      "caution": "In the recorded run, both rows showed four circles, two squares and one circle. Check which card your run chose. Each has its own pattern.",
-      "also": [
-        "ask2"
-      ]
-    },
     "bst-check": {
       "title": "Check each line in a binary search tree",
       "task": "Draw a tree with seven numbers. Start each number at the top. Go left if it’s smaller than the number there and right if it’s larger.",
@@ -1378,6 +1366,16 @@
       "edit": "Describe one surface whose features have clear heights and finishes - a raised knot, a recessed crack, a patch worn smooth - so the channels have something definite to agree or disagree about.",
       "check": "Read the final map audit against the corrected sheet: every feature at the same position in all four quadrants, the normal and height channels agreeing on its height, the roughness channel matching its finish, and every channel pure.",
       "caution": "The maps are drawn by an image editor, not computed from geometry, and the surveyor reads their brightness and tints by eye - a normal map with the right colours but scrambled slope directions would pass while shading wrongly in a renderer."
+    },
+    "rewrite-check": {
+      "title": "Grow a ceramic tile mural",
+      "task": "Choose two motifs and turn a four-letter pattern into a mural of sixteen hand-painted tiles.",
+      "first": "setting",
+      "also": [
+        "seed"
+      ],
+      "edit": "Pick a motif for LIGHT tiles and another for DARK tiles. Keep the glazes pale and dark. In Seed square, change AB/BA to AB/AA to flip the pattern in the lower left quarter.",
+      "check": "Each seed letter controls one quarter. A puts light tiles at top left and bottom right. B puts them on the other diagonal."
     }
   },
   "Science and diagrams": {

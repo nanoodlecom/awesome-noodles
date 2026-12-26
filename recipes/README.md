@@ -155,7 +155,6 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Unfold a punched sheet](punch-check.md) | First reading instructions | Sample text |
 | [Fold a paper cube](cube-net-check.md) | First review instructions | Sample text |
 | [Fold a sheet twice and check the dots](fold-check.md) | First reading instructions | Sample text |
-| [Check a mosaic one tile at a time](rewrite-check.md) | First reading instructions | Sample text |
 | [Check each line in a binary search tree](bst-check.md) | Chart background | Sample text |
 | [Find the cheapest route on a map](dijkstra-check.md) | Map background | Sample text |
 | [Play a silent password duel](read-my-lips.md) | Silent clip | Sample clip |
@@ -234,6 +233,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Count spirals in a flower](phyllotaxis-check.md) | First reading instructions | Sample text |
 | [Trace a drawn knot](knot-check.md) | Tracing instructions | Sample text |
 | [Split a texture into material maps](material-maps.md) | Material brief | Sample text |
+| [Grow a ceramic tile mural](rewrite-check.md) | Tile motifs | Sample text |
 
 ## Science and diagrams
 
