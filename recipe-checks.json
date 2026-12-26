@@ -311,9 +311,10 @@
   "try": "Cover half the square and predict the direction of a matching tip on the other half. Uncover it. Even if the tips are mirror images of each other, do they face the way the plan asked?"
  },
  "kanizsa-check": {
-  "source": "the four slits actually gesture",
-  "observation": "The plan called for a square. The four cutouts pointed diagonally and suggested a diamond. The reader saw no complete shape in either version.",
-  "try": "Glance once and write down your first impression. For the square example, put a ruler along each edge of a cutout. Does it line up with an edge in the next disk?"
+  "source": "Four moons survived the outward turn",
+  "observation": "On the first night print the lower right moon vanished with the cutout. Turning the designs outward kept all four crescents. All four edges still had white gaps.",
+  "try": "Find the center of the top edge, between the two disks. Follow it down through the square. Is there any change in the paper color?",
+  "measured": true
  },
  "knight-check": {
   "source": "stars B4 and C3 correctly",

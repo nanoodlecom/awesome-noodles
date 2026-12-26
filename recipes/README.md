@@ -196,7 +196,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Camouflage an animal](blend-check.md) | First search instructions | Sample text |
 | [Draw an impossible triangle](impossible-loop-check.md) | First review instructions | Sample text |
 | [Hide a number in color](ishihara-check.md) | First review instructions | Sample text |
-| [Suggest a shape with gaps](kanizsa-check.md) | First impression prompt | Sample text |
+| [Make a square appear between stickers](kanizsa-check.md) | Sticker design | Sample text |
 | [Make a shape from empty space](negative-space-check.md) | Setting | Sample text |
 | [Reveal a second word](red-reveal-check.md) | Poster setting | Sample text |
 | [Read a picture at two sizes](squint-test.md) | Surface | Sample text |

@@ -1128,15 +1128,11 @@
       ]
     },
     "kanizsa-check": {
-      "title": "Suggest a shape with gaps",
-      "task": "Arrange cutout disks so an unwritten shape appears between them.",
-      "first": "ask",
-      "edit": "Add “Go with your first impression before looking at individual disks.” Make the same change in Revised image prompt.",
-      "check": "Trace the implied edges. Check that the picture did not add a literal outline.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
+      "title": "Make a square appear between stickers",
+      "task": "Design four round stickers. A missing quarter of each makes a white square seem to float above the page.",
+      "first": "setting",
+      "edit": "Try candy orange stickers with small blood orange slices and tiny cream pips. Keep each slice in the outer corner.",
+      "check": "Look for gaps halfway along all four sides. Cover the stickers with your hands. Can you still see a square?"
     },
     "negative-space-check": {
       "title": "Make a shape from empty space",
