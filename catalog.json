@@ -359,11 +359,14 @@
       "caution": "Use a chart and data you can share with the model. This checks printed labels only. Inspect the bar lengths and axis yourself."
     },
     "metro-map-audit": {
-      "title": "Check a transit map",
-      "task": "Draw a two-line network and compare the stops with the route plan.",
-      "first": "brief",
-      "edit": "Give the fictional city a theme for its station names. Keep five stops on each route and the transfer in the middle.",
-      "check": "Trace both lines in order. Check that they meet only at the intended station."
+      "title": "Find a route on a transit map",
+      "task": "Upload a map and name two stations. Get the line, direction and every stop for each train you take.",
+      "first": "map",
+      "also": [
+        "brief"
+      ],
+      "edit": "Use a clear map with line names and transfer symbols. In Trip, replace Bell and Reef with the station names on your map.",
+      "check": "Trace each train to its last station to confirm the direction. Change only at marked transfers. Verify current service with the operator."
     }
   },
   "Stories, motion and 3D": {

@@ -384,9 +384,13 @@
   "try": "List the small things you can pick out in the first panel. Find each one in the second, then compare a fixed point in the background."
  },
  "metro-map-audit": {
-  "source": "the vertical line overlap the middle",
-  "observation": "Larkspur was the third stop on both lines of Kestwick Metro. The routes and names earned full marks, even though the vertical line crossed the label at the transfer.",
-  "try": "Trace five stops in each direction. Count the shared stop once to get nine distinct stations, then see if you can read its name without the plan."
+  "source": "Bell to Reef takes six stops and two transfers.",
+  "observation": "On Ternhaven, the route from Bell to Reef used six stops and two transfers. The planner changed at Market and Cove and ignored the unmarked crossing between Clock and Market.",
+  "try": "Follow the arrows from Bell to Market, then to Cove and on to Reef. Count the three red, one blue and two green segments. Which symbol would turn the bare crossing into a transfer?",
+  "measured": true,
+  "samples": {
+   "map": "ternhaven.png"
+  }
  },
  "minesweeper-check": {
   "source": "the single blank at row 5 column 3",
