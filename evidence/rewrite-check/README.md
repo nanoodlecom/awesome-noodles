@@ -2,7 +2,7 @@
 
 [Open the recipe](../../recipes/rewrite-check.md) · [Get the graph](../../graphs/rewrite-check.noodle-graph.json) · [See the measurements](trials.csv)
 
-Change one letter and watch the lower left quarter. The four tiles there trade places in the pattern. The other twelve keep their subjects, even as the brushwork changes.
+Change the third letter of the seed. Foxes and moths trade places in the lower left quarter. The other twelve tiles keep their subjects, even as the brushwork changes.
 
 | Woodland · `AB/BA` | Woodland · `AB/AA` |
 | --- | --- |
@@ -10,9 +10,9 @@ Change one letter and watch the lower left quarter. The four tiles there trade p
 
 ## Design a set
 
-Fill **Seed square** with two pairs of letters separated by a slash. Each letter grows into a two-by-two block in the same part of the mural. An A gives you `AB/BA`. A B gives you `BA/AB`. In the finished plan, A means light and B means dark. Every design needs eight of each.
+In **Seed square**, separate two pairs of letters with a slash. Each letter controls one quarter. Replace A with `AB/BA` and B with `BA/AB`. Read A as light and B as dark in the finished plan. You’ll need eight of each.
 
-Choose two designs in **Tile motifs**. Use contrasting glazes so you can read the pattern at a glance. Here are two prompts to copy.
+Copy either prompt below into **Tile motifs**, or invent your own pair with contrasting glazes.
 
 | Tide pool · `BB/AB` | Lemon grove · `AA/BA` |
 | --- | --- |
@@ -41,10 +41,10 @@ On 26 December 2026 we tested four prompts with the same two woodland seeds and 
 | Rule and seed, more open glaze | 16 | 16 | 13 | 45/48 | 0.03000000 |
 | Four written rows, more open glaze | 16 | 14 | 16 | 46/48 | 0.03019788 |
 
-The open glaze prompt kept motifs in the middle two thirds of each tile. On the first two woodland layouts its smallest brightness margin rose from 1 to 24 levels. It then misplaced three tiles in the lower left quarter of the sea mural. We brought the sea case into the comparison and tested a separate layout step with both glaze instructions. Its six written plans were correct, yet the painter misplaced two tiles in two of the images.
+Asking for open glaze around each subject raised the smallest brightness margin from 1 to 24 levels on the two woodland layouts. That prompt then missed three positions in the sea mural. We added the sea design to the comparison. A separate model wrote six correct plans, yet the painter misplaced two tiles in each of two pictures.
 
 We kept the original rule and seed prompt. A fresh design with lemons and stars then matched **16/16** on both checks. These are single runs per combination. A new rendering can change the subjects, grid or placement.
 
 **How we measured.** [The checker](measure.py) expands the seed independently. It divides the original square image into sixteen cells and reads the median grayscale value in a band around each motif. It ignores the outer eighth on each side and the central half-width square. Light starts at 155 and dark ends at 105 on a scale of 0 to 255. An intermediate value counts as a miss. The margin is the distance from the expected cutoff, negative on a miss. Large motifs can cover the sampled band. Verify the grid and subjects by eye.
 
-**Cost.** The 13 runs cost $0.13036216 in total. Each of the four unmodified 1552 × 1552 WebP images above cost $0.01. The NanoGPT catalog listed `meta/muse-image-2` from 17 December at $0.01 per square image. The six extra layout calls used `mistralai/mistral-5-flash` from 19 December. [The trial log](trials.csv) records exact charges, positions, brightness readings and image hashes. The four selected pictures are included here.
+The 13 runs cost **$0.13036216**. Each original 1552 × 1552 WebP above cost $0.01. The NanoGPT catalog dated `meta/muse-image-2` to 17 December and the optional planner `mistralai/mistral-5-flash` to 19 December. [The trial log](trials.csv) records exact charges, positions, brightness readings and image hashes.

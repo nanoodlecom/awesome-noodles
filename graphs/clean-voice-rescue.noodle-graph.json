@@ -5,8 +5,8 @@
       "id": "c1",
       "type": "comment",
       "name": "Start here",
-      "x": 40,
-      "y": 60,
+      "x": 30,
+      "y": 20,
       "w": 320,
       "fields": {
         "color": "yellow",
@@ -17,8 +17,8 @@
       "id": "raw",
       "type": "aupload",
       "name": "Public recording",
-      "x": 422,
-      "y": 330,
+      "x": 36,
+      "y": 340,
       "w": 310,
       "fields": {}
     },
@@ -26,7 +26,7 @@
       "id": "before",
       "type": "transcribe",
       "name": "Original transcript",
-      "x": 1540,
+      "x": 1200,
       "y": 40,
       "w": 355,
       "fields": {
@@ -38,8 +38,8 @@
       "id": "clean",
       "type": "cleanvoice",
       "name": "Isolated voice",
-      "x": 802,
-      "y": 610,
+      "x": 426,
+      "y": 735,
       "w": 310,
       "fields": {
         "model": "veed/clean-audio",
@@ -50,8 +50,8 @@
       "id": "wav",
       "type": "trim",
       "name": "WAV for Scribe",
-      "x": 1180,
-      "y": 610,
+      "x": 822,
+      "y": 668,
       "w": 300,
       "fields": {
         "start": 0,
@@ -62,8 +62,8 @@
       "id": "after",
       "type": "transcribe",
       "name": "Cleaned transcript",
-      "x": 1540,
-      "y": 610,
+      "x": 1200,
+      "y": 600,
       "w": 355,
       "fields": {
         "model": "elevenlabs/scribe-v3",

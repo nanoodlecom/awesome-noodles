@@ -23,7 +23,7 @@ nanoodle run graphs/clean-voice-rescue.noodle-graph.json \
 
 ## What changed on December 26, 2026
 
-The target was a gain of at least 3 dB in scale-invariant signal-to-distortion ratio (SI-SDR), both key details in the cleaned transcript and no increase in word errors. Higher SI-SDR means a closer match to the original waveform after accounting for volume. The score alone cannot tell you how easy the words are to hear.
+The target was a gain of at least 3 dB in scale-invariant signal-to-distortion ratio (SI-SDR), both key details in the cleaned transcript and no increase in word errors. Higher SI-SDR means a closer match to the original waveform after accounting for volume. I checked “gate seven” and “nine fifteen” on the ferry and “half a cup” and “twelve minutes” in the kitchen.
 
 | Clip | Cleaner | Recognizer | SI-SDR gain | Word errors before → after | Details after | Target |
 | --- | --- | --- | ---: | ---: | ---: | --- |
@@ -34,13 +34,13 @@ The target was a gain of at least 3 dB in scale-invariant signal-to-distortion r
 | Ferry | VEED | Scribe v3 | +9.17 dB | 0 → 1 of 15 | 2/2 | Missed |
 | Kitchen, held out | VEED | Scribe v3 | +16.16 dB | 0 → 0 of 16 | 2/2 | Passed |
 
-Neither initial cleaner met all three criteria. VEED kept both details and improved the signal most, so I tried three more recognizers on the same ferry audio. Scribe made the fewest errors while preserving both details. I kept that pair and ran the complete graph once on the kitchen clip, checking “half a cup” and “twelve minutes”.
+Neither initial cleaner met all three criteria. VEED kept both details and improved the signal most, so I tried three more recognizers on the same ferry audio. Scribe made the fewest errors while preserving both details. The improvement came from switching recognizers. I kept that pair and ran the complete graph once on the kitchen clip.
 
-Voxtral rejected the first cleaner’s MP3 with the filename extension `.mpeg`. Scribe rejected VEED’s FLAC. I converted each affected output to WAV locally and completed only the missing transcription. The graph now does this conversion for Scribe with a 30-second Trim audio step. The kitchen run reported $0.01375 for cleaning and omitted transcription charges. The balance changed by about $0.01708 during that run, which may include other activity.
+Voxtral rejected ElevenLabs’ MP3 with the filename extension `.mpeg`. Scribe rejected VEED’s FLAC. I converted each affected output to WAV locally and completed only the missing transcription. The graph now does this conversion for Scribe with a 30-second Trim audio step. The kitchen run reported `$0.01375` for cleaning and omitted transcription charges. The balance changed by about `$0.01708` during that run, which may include other activity.
 
 ## Check the numbers offline
 
-The references are original lines spoken by two stock Voxtral TTS 3 voices. I added synthetic noise locally at −5 dB and −2 dB signal-to-noise ratios over the full clips. The graph uses the recording itself. The recognizers received no script or hints. Two synthetic clips cannot establish performance on real speakers or prove speaker identity.
+I used two stock Voxtral TTS 3 voices to read original lines. I added synthetic noise locally at −5 dB and −2 dB signal-to-noise ratios over the full clips. The graph uses the recording itself. The recognizers received no script or hints. Two synthetic clips cannot establish performance on real speakers or prove speaker identity.
 
 [measure.py](measure.py) compares 16 kHz mono WAVs against the clean references. It removes the mean, aligns one delay within 250 milliseconds, zero-pads unmatched ends and fits one gain. Word error rate counts substitutions, deletions and insertions against the scripts in [transcripts.json](transcripts.json). It ignores case and punctuation and expands digits in the test phrases.
 

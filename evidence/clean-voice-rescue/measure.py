@@ -25,7 +25,8 @@ def word_errors(script, text, details):
         for i, b in enumerate(heard):
             row.append(min(row[-1] + 1, d[i + 1] + 1, d[i] + (a != b)))
         d = row
-    hits = sum(f" {key} " in f" {' '.join(heard)} " for key in details)
+    transcript = " " + " ".join(heard) + " "
+    hits = sum(f" {key} " in transcript for key in details)
     return d[-1], len(expected), hits
 
 
@@ -47,28 +48,31 @@ def si_sdr(ref, out):
     n = max(len(ref), len(out))
     ref = np.pad(ref, (0, n - len(ref)))
     out = np.pad(out, (0, n - len(out)))
-    target = ref * ((ref @ out) / (ref @ ref))
+    target = ref * (np.sum(ref * out) / np.sum(ref**2))
     energy, error = np.sum(target**2), np.sum((out - target)**2)
-    score = 10 * np.log10(energy / error) if energy > 0 else -np.inf
-    return score, lag
+    if energy == 0:
+        return -np.inf, lag
+    return (10 * np.log10(energy / error) if error else np.inf), lag
 
 
 def main():
     cases = json.loads((HERE / "transcripts.json").read_text())
     for case, data in cases.items():
         ref = load(case, "reference")
+        variants = {"noisy"} | {run["cleaner"] for run in data["runs"]}
+        scores = {v: si_sdr(ref, load(case, v)) for v in variants}
         for run in data["runs"]:
             print(f"\n{run['recognizer']}")
             print("Clip / cleaner          SI-SDR   Gain    Lag     Word errors    Details")
-            scores = []
+            errors = {}
             for side, clip in (("before", "noisy"), ("after", run["cleaner"])):
-                db, lag = si_sdr(ref, load(case, clip))
+                db, lag = scores[clip]
+                gain = db - scores["noisy"][0]
                 n, total, hits = word_errors(data["script"], run[side], data["details"])
-                scores.append((db, n, hits))
-                gain = db - scores[0][0]
+                errors[side] = n
                 print(f"{case + ' / ' + clip:<23} {db:5.2f}  {gain:+6.2f}  {lag:+4}  "
                       f"{n:3}/{total} ({100*n/total:4.1f}%)    {hits}/{len(data['details'])}")
-            ok = gain >= 3 and n <= scores[0][1] and hits == len(data["details"])
+            ok = gain >= 3 and errors["after"] <= errors["before"] and hits == len(data["details"])
             print("Passed" if ok else "Missed target")
 
 
