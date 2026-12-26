@@ -2,7 +2,7 @@
 
 ## 26 December 2026
 
-[Current 141 ranked](2026-12-26/second-pass/current.md) · [Original 161 ranked](2026-12-26/ranking/README.md) · [Thirteen more experiments](2026-12-26/second-pass/README.md) · [Twenty retired exercises](../experiments/model-checks/README.md)
+[Current 111 ranked](2026-12-26/cleanup/README.md) · [Previous 141 ranked](2026-12-26/second-pass/current.md) · [Original 161 ranked](2026-12-26/ranking/README.md) · [Thirteen more experiments](2026-12-26/second-pass/README.md) · [All 66 retired exercises](../experiments/model-checks/README.md)
 
 Check a [barcode label](barcode-check/README.md), [time a subtitle](caption-the-clip/README.md) or [deliver the night mail](knight-check/README.md). The second round includes 81 trials with real outputs, problems and follow-up tests.
 

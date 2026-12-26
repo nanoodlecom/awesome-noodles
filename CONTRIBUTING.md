@@ -52,7 +52,7 @@ Add an entry under the same slug in [recipe-checks.json](recipe-checks.json).
 
 - `source` is an exact phrase that appears once in the note, on a single line. It locates the relevant passage even if the line number changes.
 - `observation` describes the earlier result. Include a concrete detail. A high score alone can hide a missing line or a change in wording.
-- `try` gives the reader a short task they can do without a key. For example, [trace the path from 52 to 35](recipes/bst-check.md#check-the-result).
+- `try` gives the reader a short task they can do without a key. For example, [check the centers of a puzzle cube](recipes/twist-check.md#check-the-result).
 
 Use one line of plain text for each field. Use at most 270 characters each for the observation and the task. Both appear in the editor and library as well as the recipe. A local practice edit uses its saved sample and `practice.result` instead.
 
@@ -91,19 +91,19 @@ The portable link works immediately. To publish the short editor link, sync the 
 
 ### Check the recipe logic
 
-You can test a recipe’s logic before paying for a run. For example, the [Tower of Hanoi test](test/validate_hanoi.py) works out the legal moves, then feeds the workflow a set of prepared answers. A passing test tells you the steps handled those answers correctly. You still need to look at a real drawing to check the disks.
+You can test a recipe’s logic before paying for a run. For example, the [puzzle cube test](test/validate_twist.py) simulates the turns, then feeds the workflow a set of prepared answers. A passing test tells you the steps handled those answers correctly. You still need to look at a real drawing to check the stickers.
 
 Use Python 3.11 or newer and a checkout of [nanoodle-py](https://github.com/nanoodlecom/nanoodle-py) beside this repository. The test server lives in the checkout. If you keep it elsewhere, set `NANOODLE_PY` to its path. Install FFmpeg with ffprobe for the media tests. From the root of awesome-noodles, run the following in a Python virtual environment.
 
 ```sh
 python3 -m pip install "Pillow>=11.3"
-python3 test/validate_hanoi.py
+python3 test/validate_twist.py
 python3 scripts/check-simulations.py
 ```
 
 The last command runs all the simulations in temporary directories without keys. The Python requests go to a local server. The video test also makes a small MP4, extracts real frames and removes the temporary files.
 
-To add a simulation, use `test/validate_<name>.py`. Drop a final `-check` from the recipe slug and replace hyphens with underscores. Load the actual graph with `graph_path("hanoi-check")` using your recipe’s slug. Check the requests as well as the answers. Run `npm run recipes` to link the simulation from the recipe and `npm test` to verify the links.
+To add a simulation, use `test/validate_<name>.py`. Drop a final `-check` from the recipe slug and replace hyphens with underscores. Load the actual graph with `graph_path("twist-check")` using your recipe’s slug. Check the requests as well as the answers. Run `npm run recipes` to link the simulation from the recipe and `npm test` to verify the links.
 
 ### Try the terminal commands
 

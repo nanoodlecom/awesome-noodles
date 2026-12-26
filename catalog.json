@@ -603,14 +603,6 @@
       "edit": "In Sound source, swap the woodblock knocks for short high-pitched arcade laser zaps.",
       "check": "Tap along. Are there four hits half a second apart? Does each get quieter? Play First hit on its own before reusing it."
     },
-    "rhyme-check": {
-      "title": "Check a spoken rhyme",
-      "task": "Write a four-line poem, perform it and compare the rhyme pattern with the plan.",
-      "first": "setting",
-      "edit": "Replace the lighthouse keeper’s cat with a small train climbing to a hill town at dawn. Keep four lines of eight syllables.",
-      "check": "Listen to each line ending. Similar spelling can hide a different sound.",
-      "revision": "tts"
-    },
     "sheet-music-check": {
       "title": "Read a staff one beat at a time",
       "task": "Turn a short treble exercise into a practice chart with one pitch per beat and a dash for each hold.",
@@ -661,100 +653,12 @@
       "check": "Count the jumps in YOU and BEST. Their difference should equal EXTRA. Each jump goes two squares one way and one across, landing clear of the blocks.",
       "caution": "An answer can contain illegal jumps or miss a shorter route. Check it by hand or with the saved offline board."
     },
-    "checkers-check": {
-      "title": "Trace a double jump",
-      "task": "Draw a checkers position and test each jump in the proposed path.",
-      "first": "ask",
-      "edit": "Add “Check for a crown on each piece before recording its square.” Make the same change in Second reading instructions.",
-      "check": "Check that the landing squares are empty and each jump clears an opposing piece.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "minesweeper-check": {
-      "title": "Count neighboring mines",
-      "task": "Draw a small minefield and verify the clue numbers against the pictured mines.",
-      "first": "ask",
-      "edit": "Add “Record a blank square separately from a digit you can’t read.” Make the same change in Second reading instructions.",
-      "check": "Count diagonal neighbors too. Start with a corner, then try an interior square.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "mastermind-check": {
-      "title": "Score a code-breaking guess",
-      "task": "Make a code and guess, then check the feedback for color and position.",
-      "first": "ask",
-      "edit": "Add “Copy both rows of pegs before inspecting the small feedback pegs.” Make the same change in Second reading instructions.",
-      "check": "Count exact matches first. Use each remaining peg only once when matching colors.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "lights-out-check": {
-      "title": "Check a grid of changing lights",
-      "task": "Draw the starting lights, the button presses and the result. Check which lights flip more than once.",
-      "first": "ask",
-      "edit": "Add “Read the three panels in order. Check the corner lights on each one.” Make the same change in Second reading instructions.",
-      "check": "Each press flips its light and its neighbors above, below and to either side. A light flipped an even number of times should finish as it started.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "flow-check": {
-      "title": "Connect matching dots",
-      "task": "Draw paths between paired endpoints and check the routes on the grid.",
-      "first": "ask",
-      "edit": "Add “Record the two endpoint dots of each color separately from the path cells.” Make the same change in Second reading instructions.",
-      "check": "Follow each color from end to end. Watch for crossings and cells left empty.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "domino-check": {
-      "title": "Check a domino chain",
-      "task": "Draw a set of dominoes and check the chain against the puzzle rules.",
-      "first": "ask",
-      "edit": "Add “Look for the divider on each tile before counting dots on either side.” Make the same change in Second reading instructions.",
-      "check": "Read both halves of each tile. Check the touching ends and count the pieces.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
     "map-colouring-check": {
       "title": "Color a map",
       "task": "Fill neighboring regions with colors and inspect every shared boundary.",
       "first": "ask",
       "edit": "Add “Read every square separately, even when neighboring cells share a color.” Make the same change in Second reading instructions.",
       "check": "Check long borders and tiny shared edges. Distinguish a shared edge from a corner.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "jug-check": {
-      "title": "Measure water with two jugs",
-      "task": "Draw a sequence of fills, pours and emptyings to reach a target volume.",
-      "first": "ask",
-      "edit": "Add “Read the digits under the jugs. Keep the left and right amounts in that order.” Make the same change in Second reading instructions.",
-      "check": "Read the amounts below the two jugs in each panel. Check each transfer, fill and emptying against the plan.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "hanoi-check": {
-      "title": "Move a stack of disks",
-      "task": "Illustrate a Tower of Hanoi solution and check the disks after each move.",
-      "first": "ask",
-      "edit": "Add “Read each group of A, B and C pegs separately, even where a border is missing.” Make the same change in Second reading instructions.",
-      "check": "Move one top disk at a time. Check that a larger disk never rests on a smaller one.",
       "revision": "edit",
       "also": [
         "ask2"
@@ -790,17 +694,6 @@
       "check": "In Awesome Noodles, open evidence/life-check/player.html and paste the seed. Press Play seed, then Reset. Step four turns. Each glider should shift one cell on each axis.",
       "caution": "Download the player once and open the file in a browser. Each run produces a plain text seed. The player applies the rules offline."
     },
-    "punch-check": {
-      "title": "Unfold a punched sheet",
-      "task": "Draw a folded paper puzzle and predict where the holes appear after unfolding.",
-      "first": "ask",
-      "edit": "Add “Read the open sheet row by row and include the holes closest to the creases.” Make the same change in Second reading instructions.",
-      "check": "Undo one fold at a time and reflect each hole across the crease.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
     "cube-net-check": {
       "title": "Fold a paper cube",
       "task": "Illustrate a flat cube pattern and compare the markings with the folded cube.",
@@ -822,15 +715,6 @@
       "also": [
         "ask2"
       ]
-    },
-    "dijkstra-check": {
-      "title": "Find the cheapest route on a map",
-      "task": "Draw six stations. Each line has a price. Mark the cheapest route from A to F in red, then check whether the map shows all ten lines.",
-      "revision": "edit",
-      "first": "setting",
-      "edit": "Change the frame color. Keep the station letters and prices easy to read where lines cross.",
-      "check": "Check the ten lines and their prices against the chosen card. Then add the prices along the red route. On COPPER LINE, A to C to E to F costs 3 + 2 + 1 = 6.",
-      "caution": "Both COPPER LINE maps showed the cheapest route. Both left out the line from D to E. The first rating accepted the route, but the written checks could not verify either map."
     },
     "read-my-lips": {
       "title": "Play a silent password duel",
@@ -873,17 +757,6 @@
     }
   },
   "Words, symbols and codes": {
-    "word-square-check": {
-      "title": "Build a word square",
-      "task": "Fill a four-letter grid and compare each row with the matching column.",
-      "first": "ask",
-      "edit": "Add “Keep an odd spelling if that is what the letters show, even in a familiar word.” Make the same change in Second review instructions.",
-      "check": "Compare row 1 with column 1, row 2 with column 2 and so on. Each pair should spell the same word.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
     "ladder-check": {
       "title": "Build a word ladder",
       "task": "Connect two words by changing one letter at each step, then check the printed ladder.",
@@ -935,17 +808,6 @@
     }
   },
   "Numbers, time and notation": {
-    "venn-check": {
-      "title": "Sort objects into sets",
-      "task": "Make a Venn diagram and check which region contains each object.",
-      "first": "ask",
-      "edit": "Add “Check the entire outline of each object, including small parts that cross a circle.” Make the same change in Second review instructions.",
-      "check": "Name the two rules, then check the overlap and the area outside both sets.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
     "clock-check": {
       "title": "Can you catch the train?",
       "task": "Read two station clocks and work out whether you can walk to the platform before departure.",
@@ -969,28 +831,6 @@
       ],
       "edit": "Try TIDE in Poster word and a breaching whale over turquoise waves in Illustration. Use three to six capital letters.",
       "check": "Open the Wide strip first. Look along its long edge until the red sun looks round, then check the spelling in Square reveal."
-    },
-    "bistable-check": {
-      "title": "Flip a wireframe cube",
-      "task": "Draw a Necker cube and test whether the same lines suggest two orientations.",
-      "first": "ask",
-      "edit": "Add “Record the first face you see before looking for clues in the lines.” Make the same change in Revised image prompt.",
-      "check": "Pick one corner as the front, then try the other reading. Look for depth cues that force a choice.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "blend-check": {
-      "title": "Camouflage an animal",
-      "task": "Hide an animal in a habitat and see whether a fresh viewer can find it.",
-      "first": "ask",
-      "edit": "Add “Scan the edges as carefully as the center. Flag any uncertain sighting.” Make the same change in Second search instructions.",
-      "check": "Look without the answer first. Trace the outline and check the markings after the reveal.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
     },
     "impossible-loop-check": {
       "title": "Draw an impossible triangle",
@@ -1021,34 +861,12 @@
       "edit": "Try candy orange stickers with small blood orange slices and tiny cream pips. Keep each slice in the outer corner.",
       "check": "Look for gaps halfway along all four sides. Cover the stickers with your hands. Can you still see a square?"
     },
-    "negative-space-check": {
-      "title": "Make a shape from empty space",
-      "task": "Arrange silhouettes so that the gap between them forms a shape in the sky.",
-      "first": "setting",
-      "edit": "Change the sky behind the silhouettes. Keep it evenly lit so the gaps read as clearly as the solid shapes.",
-      "check": "Look at the empty region first. Check its outline against the requested shape."
-    },
-    "red-reveal-check": {
-      "title": "Reveal a second word",
-      "task": "Layer two words in different colors and see what a simulated red filter reveals.",
-      "first": "setting",
-      "edit": "Ask for a pattern of red stars and ribbons around the words. Keep both ink colors and the Red filter instructions unchanged.",
-      "check": "Read the poster before and after filtering. Check for letters that show through too soon.",
-      "revision": "edit"
-    },
     "squint-test": {
       "title": "Read a picture at two sizes",
       "task": "Arrange small objects to form a larger shape that stays clear in a tiny preview.",
       "first": "surface",
       "edit": "Swap the linen for another plain tablecloth. Look at a tiny thumbnail before opening the full image.",
       "check": "Compare the full picture with the small preview. Name each shape before checking the prompt."
-    },
-    "stereo-check": {
-      "title": "Compare a stereo pair",
-      "task": "Draw the same tabletop scene from two slightly different viewpoints.",
-      "first": "setting",
-      "edit": "Change the painted scenery behind the five pieces. Keep the sun on the backdrop and the pieces on the board.",
-      "check": "Compare the horizontal shift of near and far objects. Look for changes in size or height."
     },
     "stroop-check": {
       "title": "Separate words from ink colors",
@@ -1164,17 +982,6 @@
         "ask2"
       ]
     },
-    "strobe-check": {
-      "title": "Freeze a moving ball",
-      "task": "Show successive positions of a ball at equal time intervals in one picture.",
-      "first": "ask",
-      "edit": "Add “Compare the first pair of positions separately before judging the whole path.” Make the same change in Second reading instructions.",
-      "check": "Trace the centers. Compare the horizontal and vertical gaps between successive images.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
     "constellation-check": {
       "title": "Hide an initial in the stars",
       "task": "Make a night postcard that hides a secret letter above a place you remember.",
@@ -1187,45 +994,12 @@
     }
   },
   "Patterns and materials": {
-    "tile-check": {
-      "title": "Test a repeating tile",
-      "task": "Create a repeating pattern and look for visible seams along the edges.",
-      "first": "ask",
-      "edit": "Add “Trace the center seams and the outer edges separately, including all four corners.” Make the same change in Second review instructions.",
-      "check": "Repeat the tile in both directions. Follow motifs across the joins and inspect the corners.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
     "glow-check": {
       "title": "Show fluorescent colors",
       "task": "Illustrate different materials under ultraviolet light and check the colors they emit.",
       "first": "ask",
       "edit": "Add “Look for color throughout the material. Check for reflections along the edges.” Make the same change in Second reading instructions.",
       "check": "Match each item to its requested glow. Look for unrelated surfaces that light up too.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "settle-check": {
-      "title": "Layer liquids by density",
-      "task": "Draw five layers in a clear cylinder and compare their order with the density list.",
-      "first": "ask",
-      "edit": "Add “Start with the top band and work down, counting a new layer at each boundary.” Make the same change in Second review instructions.",
-      "check": "Read the colors from top to bottom. Compare them with the plan, starting with the least dense liquid.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "phyllotaxis-check": {
-      "title": "Count spirals in a flower",
-      "task": "Illustrate a sunflower head and inspect the opposing families of seed spirals.",
-      "first": "ask",
-      "edit": "Add “Mark a count as unclear when two neighboring spirals become hard to separate.” Make the same change in Second reading instructions.",
-      "check": "Follow the two spiral directions separately. Check where individual seeds become hard to distinguish.",
       "revision": "edit",
       "also": [
         "ask2"
@@ -1252,17 +1026,6 @@
     }
   },
   "Science and diagrams": {
-    "balance-check": {
-      "title": "Balance a beam",
-      "task": "Illustrate a beam with weights and check which end should dip.",
-      "first": "ask",
-      "edit": "Add “Use the center of each object to judge how far it sits from the pivot.” Make the same change in Second review instructions.",
-      "check": "Use the plan to multiply each weight by its distance from the pivot. Add the results on each side. The higher total should tip that end down. A tie should leave the beam level.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
     "cradle-check": {
       "title": "Follow a Newton’s cradle",
       "task": "Picture a row of swinging balls and check the motion at the opposite end.",
@@ -1274,67 +1037,12 @@
         "ask2"
       ]
     },
-    "gear-check": {
-      "title": "Follow a gear train",
-      "task": "Draw two states of a set of gears and inspect how far each has turned.",
-      "first": "ask",
-      "edit": "Add “Read each marker as a clock position before choosing the closest direction.” Make the same change in Revised start panel prompt.",
-      "check": "Trace the direction at every contact. Compare marked teeth in the two views.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
     "trajectory-check": {
       "title": "Trace a ball in flight",
       "task": "Illustrate a ball crossing a field and compare the arc with its starting direction.",
       "first": "ask",
       "edit": "Add “Check the highest dot against both ends of the arc before judging its position.” Make the same change in Second reading instructions.",
       "check": "Check the rise, highest point and landing against the requested path.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "cycloid-check": {
-      "title": "Trace a rolling wheel",
-      "task": "Picture the path of a point on a wheel as it rolls along a line.",
-      "first": "ask",
-      "edit": "Add “Look closely at the lowest points of the trail. Do they touch the ground?” Make the same change in Second reading instructions.",
-      "check": "Follow the mark through one turn and inspect where the curve meets the ground.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "level-check": {
-      "title": "Compare connected water levels",
-      "task": "Illustrate oddly shaped vessels joined at the bottom and check their water surfaces.",
-      "first": "ask",
-      "edit": "Add “Measure every surface from the same picture edge, including the separate vessel.” Make the same change in Second review instructions.",
-      "check": "Draw a horizontal line through one water surface and compare the others.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "diffusion-check": {
-      "title": "Track a spreading spot",
-      "task": "Draw a dye stain at several times and compare its size in each view.",
-      "first": "ask",
-      "edit": "Add “Check the size and the color at the center of each spot separately.” Make the same change in Second reading instructions.",
-      "check": "Read the times, then compare the radii. Check the expected pattern for the supplied example.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "lissajous-check": {
-      "title": "Trace an oscilloscope curve",
-      "task": "Draw a Lissajous figure and compare its loops with the signal settings.",
-      "first": "ask",
-      "edit": "Add “Trace the line to check for open ends before counting peaks and side contacts.” Make the same change in Second reading instructions.",
-      "check": "Trace one complete curve and count the turns along each axis.",
       "revision": "edit",
       "also": [
         "ask2"
@@ -1361,25 +1069,6 @@
       "also": [
         "ask2"
       ]
-    },
-    "spectrum-check": {
-      "title": "Split light with a prism",
-      "task": "Draw a beam passing through a prism and compare the emerging colors.",
-      "first": "ask",
-      "edit": "Add “Read the bands in order on the screen and inspect the separate spot for any color.” Make the same change in Second reading instructions.",
-      "check": "Count the bands and compare their order with the plan. Check the color of the separate spot on the screen.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "molecule-check": {
-      "title": "Inspect a ball-and-stick model",
-      "task": "Draw a molecular illustration and compare its atoms and bonds with the supplied key.",
-      "first": "setting",
-      "edit": "Change the studio backdrop. Keep the color key fixed and leave gaps between the spheres so you can count the connections.",
-      "check": "Count each color and trace the visible connections. Look for missing or extra bonds.",
-      "revision": "edit"
     },
     "moon-phase-check": {
       "title": "Light a crescent moon",

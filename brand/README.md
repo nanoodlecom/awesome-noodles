@@ -18,7 +18,7 @@ crossing means the wires pass each other. The open rings mark connections.
    `test/wiring.test.mjs`. Run `npm run recipes` and `npm test` from the project root.
 4. Compare the [three-step example](../recipes/maps/loop-a-soundtrack.svg),
    [a step with five inputs](../recipes/maps/edit-with-references.svg) and
-   [a long, branching example](../recipes/maps/bistable-check.svg) at phone
+   [a long, branching example](../recipes/maps/edit-after-edit.svg) at phone
    and desktop widths. Check names, numbers, color contrast and intersections.
 
 The SVGs include their own paths, titles and text descriptions. They use

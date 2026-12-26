@@ -6,9 +6,9 @@ Can you guess an object from a patch of embroidery, get a ferry through the gate
 | --- | --- | --- |
 | [![Close detail of a teal seam](../../lens-check/round-1-1.jpg)](../../lens-check/README.md) | [![The midnight ferry at the dock](../../float-check/dock.webp)](../../float-check/README.md) | [![A tiny lunar post office](../../scale-check/moon-combined.webp)](../../scale-check/README.md) |
 
-We started with [two reviews of all 161 recipes](../ranking/README.md). Of the lowest 32, we [retired 20](../../../experiments/model-checks/README.md) and changed 12. The product poster at #118 also appears in the [Nanoodle gallery](https://nanoodle.com/guide/examples/one-photo-whole-campaign), where a small lettering error mattered. We rebuilt that one in both places. The library now has **141 active recipes**. Earlier graphs and their original instructions remain available.
+We started with [two reviews of all 161 recipes](../ranking/README.md). Of the lowest 32, we [retired 20](../../../experiments/model-checks/README.md) and changed 12. The product poster at #118 also appears in the [Nanoodle gallery](https://nanoodle.com/guide/examples/one-photo-whole-campaign), where a small lettering error mattered. We rebuilt that one in both places. This left **141 recipes** at the end of that review. Earlier graphs and their original instructions remain available.
 
-[Compare all 141 active recipes](current.md) · [Download the rankings](ranking.csv) · [Play the saved examples](https://nanoodle.com/examples/library/play/)
+[Current ranking](../cleanup/README.md) · [Compare the 141 recipes from this round](current.md) · [Download the rankings](ranking.csv) · [Play the saved examples](https://nanoodle.com/examples/library/play/)
 
 Two new reviewers scored each revision. The median editorial score for the 13 rose from 12 to 32.5 out of 40. [Tap a Morse riddle](https://nanoodle.com/examples/library/play/morse-check/) rose from 8 to 38.5. The table below measures how each workflow performed on its own task.
 

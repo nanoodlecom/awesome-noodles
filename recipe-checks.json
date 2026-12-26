@@ -15,11 +15,6 @@
   "try": "Open the first strip and bring one short edge of the screen toward you until the sun looks round. Can you spot the shooting star before opening the square?",
   "measured": true
  },
- "balance-check": {
-  "source": "sunk halfway into the beam",
-  "observation": "The lighter watering can tilted the beam down because it sat farther from the pivot. The edit moved the stone closer to the pivot but left it halfway inside the beam.",
-  "try": "Use the card’s distance steps. The stone gives 9 × 1 and the can gives 4 × 3. Check which side should drop, then look under each object to see whether it rests on the beam."
- },
  "bar-chart-audit": {
   "source": "The chart said Sunday orders",
   "observation": "The chart said Sunday orders and showed 86 cups for Latte. The source said Saturday and 68 cups. Flat white had no printed number, so the report flagged it for review.",
@@ -38,20 +33,10 @@
   },
   "measured": true
  },
- "bistable-check": {
-  "source": "BROKEN EDGE cue",
-  "observation": "Readers could see the original cube with either corner in front. A reader called an edge broken on the copy, even though the contributor could trace all twelve lines.",
-  "try": "Draw two overlapping squares and connect their matching corners with four straight lines. Try bringing the lower left square forward, then the upper right. Compare this with each version of the drawing."
- },
  "blazon-check": {
   "source": "battlements, body and base",
   "observation": "The ASHFORD TOWER picture put a black tower on the white half and a white tower on the black half. Both halves met at the same dividing line.",
   "try": "Fold a piece of paper down the middle to make a straight edge. Place it on the dividing line and check the top, walls and base. Does the tower switch colors at that line every time?"
- },
- "blend-check": {
-  "source": "the halo skirt gone",
-  "observation": "The edit made the cuttlefish paler and softened its bright outline. The reader still spotted it immediately. The eye and folded arms stood out.",
-  "try": "Show only the revised picture to someone who hasn’t seen the answer. Ask what they notice first. Once you point out the cuttlefish, can they find the five marks in the brief?"
  },
  "bookshelf-next-read": {
   "source": "printed '60' inside the cover",
@@ -73,11 +58,6 @@
   "source": "one skin of 52 joints",
   "observation": "The robot gardener’s first model had no skeleton. The rigged model contained a skin with 52 joints. That count alone says little about how the character moves.",
   "try": "Open the rigged file and bend one elbow. Watch the wrist and sleeve. The forearm should follow the elbow without pulling the torso with it."
- },
- "checkers-check": {
-  "source": "the captured squares C4 and E4 empty",
-  "observation": "The red king on COPPER ZIGZAG finished at F3 in both pictures. The two jumped pieces were gone. The other pieces remained at A6 and A2.",
-  "try": "On a six by six grid, move a counter from B3 to D5 to F3. Cross out C4 and E4 as you pass over them. The start and both captured squares should be empty, as should D5."
  },
  "chladni-check": {
   "source": "The DUST BLOOM print had eight pointed petals",
@@ -159,30 +139,10 @@
   "observation": "The tower clock had all five requested parts. The reader placed the pendulum in the middle left by its rod. Its brass weight was already at the bottom left.",
   "try": "Divide the picture into nine equal boxes. Mark the top and bottom of the pendulum separately. Decide which point you will use to compare the position across drawings."
  },
- "cycloid-check": {
-  "source": "the humps' bottoms are narrow",
-  "observation": "The reader called the red trail three arches touching the cobbles, then a floating wave on the copy. The contributor saw nearly identical curves with rounded tips.",
-  "try": "Follow the red line from one low point to the next and count three arches. Zoom in on each low point. Can you see daylight between the line and the ground? Trace the blue line separately."
- },
  "depth-restyle": {
   "source": "The auditor compares cards, not pixels",
   "observation": "On the recorded run the winter restyle kept the scene's geometry on the pixels, yet its depth card read the cottage a band nearer (4 of 5, DEPTH DRIFTED); the repair shrank the cottage to a speck the re-reader never carded - SUBJECT LOST.",
   "try": "Open the scene and its depth map side by side, then the restyle and its depth map. Name the subjects near to far in each map - does the order and brightness band of each subject match?"
- },
- "diffusion-check": {
-  "source": "every front one band too large",
-  "observation": "GREEN RETURN put the oldest drop on the left. The drops grew paler in the right order, but each colored area was one size larger than the card specified.",
-  "try": "Start at time 1 on the right. The three radii should cover one fifth, two fifths and three fifths of a dish radius as you move left. Mark those distances on a strip of paper."
- },
- "dijkstra-check": {
-  "source": "Neither picture draws the line from D to E.",
-  "observation": "Both COPPER LINE maps marked the route that costs 6. The price 3 for the missing line from D to E appeared beside the direct line from A to F, which already had a 9.",
-  "try": "On COPPER LINE, compare three trips. A to F costs 9. Taking the cheapest next line each time costs 1 + 2 + 1 + 2 + 1. Going through C and E costs 3 + 2 + 1. Which trip costs least?"
- },
- "domino-check": {
-  "source": "STAR-MOON, MOON-FISH",
-  "observation": "The HARBOUR chain began with a star and ended with the sun. All four joins matched.",
-  "try": "Sketch five dominoes in a line. At the four joins, look for matching pairs of moons, fish, keys and leaves, in that order. A missing tile can leave the first and last symbols unchanged."
  },
  "dub-the-clip": {
   "source": "fewer words, longer audio",
@@ -236,11 +196,6 @@
   "try": "Move the gate to 16. Start at 2. A weighs 2, B weighs 3, C weighs 5, D weighs 6 and E weighs 9. Which two sets of three crates add 14?",
   "measured": true
  },
- "flow-check": {
-  "source": "the painter SOLVED the board",
-  "observation": "The four paths covered all 16 cells. Every path joined its own two dots, and the second picture matched the first.",
-  "try": "Number the squares along each path. Add the four counts and check you touched each square just once. Each dot needs one neighbor of its color. Each other square needs two."
- },
  "focus-check": {
   "source": "The brass key stayed behind the crab",
   "observation": "The crab’s brass key came into focus in the top frame. The bottom frame revealed engravings around the octopus’s yellow eyes. A shell at the lower left stayed unusually sharp even when the crab blurred.",
@@ -271,11 +226,6 @@
   "observation": "The example started with a generated fridge photo. One partially hidden vegetable could have been zucchini or cucumber. The suggested meal was cheddar fried rice.",
   "try": "Cover the recipe and make your own inventory. Separate the items you recognize, the ones you’re unsure about and the extra staples allowed in Constraints. Where did each ingredient come from?"
  },
- "gear-check": {
-  "source": "about 11 o'clock",
-  "observation": "The final positions earned three out of three. In both starting panels the left marker sat near eleven o’clock, one tooth away from the planned twelve.",
-  "try": "Draw a clock face over each gear. Mark the start and end separately. Check for a second faint mark on the large gear before deciding how far it turned."
- },
  "glow-check": {
   "source": "a faint green reflection stripe",
   "observation": "The drawing showed a green stripe on the water glass. The reader treated it as a reflection from the neighboring vial and still called the water dark.",
@@ -285,11 +235,6 @@
   "source": "the anchor audit scored 5 of 7 kept",
   "observation": "The review accepted the new bob, but the feature check gave five of seven. One description said “rounded chin” and the other said “soft square jawline.”",
   "try": "Crop both versions to the same face size. Cover the hair and compare the outlines of the chin and lips. Decide whether the picture changed or the descriptions used different words."
- },
- "hanoi-check": {
-  "source": "the first live return of that headline verdict in ten attempts",
-  "observation": "In the tenth attempt, the first drawing still duplicated disks. The redraw matched all eight arrangements. It dropped the panel borders, so the repeated A, B, C labels matter.",
-  "try": "Use three coins of different sizes and three places on a table. Recreate the first arrangement. Move just one top coin to match each next picture. Can you reach the last one in seven moves?"
  },
  "hear-it-paint-it": {
   "source": "heard 2 of 4 events, painted 3 of 3",
@@ -326,11 +271,6 @@
   "observation": "In the saved design, the reader saw a green 74 among red and orange dots. Both grayscale versions hid the number.",
   "try": "Look at the gray image first. Can you trace any outline before seeing the colors? Compare dot sizes and spacing too. Use this as an art exercise only."
  },
- "jug-check": {
-  "source": "panel 3's 3 litres",
-  "observation": "The printed amounts earned full marks. In panel three, the label said three liters in a seven-liter jug, but the drawing showed it more than half full.",
-  "try": "Cover the drawings. Add the two numbers in successive panels that show a transfer between jugs. The total should stay the same. Then compare each picture with its labels."
- },
  "kanizsa-check": {
   "source": "Four moons survived the outward turn",
   "observation": "On the first night print the lower right moon vanished with the cutout. Turning the designs outward kept all four crescents. All four edges still had white gaps.",
@@ -354,36 +294,16 @@
   "try": "Look at the first detail card in the samples. What is the orange thread part of? Name the whole object before you open the hint, then find the same stitches in the reveal.",
   "measured": true
  },
- "level-check": {
-  "source": "SPREAD 11 still misses the 8-point EQUALITY band",
-  "observation": "The gap between the highest and lowest connected surfaces fell from 35 points to 11. The plan allowed eight. The separate jug on the right was meant to sit outside that comparison.",
-  "try": "Trace the tube along the bottom with your finger. Mark only the four connected vessels. Measure each waterline from the top of the picture using the same ruler."
- },
  "life-check": {
   "source": "The pinwheel opened with 28 live cells",
   "observation": "The pinwheel opened with 28 live cells. By turn 62 it had 152. Switching off just one cell at the start left only 11 at the same turn.",
   "try": "In the saved player, choose Pinwheel, press Reset and tap the top middle cell of the small ring. Slide to turn 62 and check the count. Undo the flip and compare the same turn.",
   "measured": true
  },
- "lights-out-check": {
-  "source": "B1 and A2, each toggled by both presses",
-  "observation": "The Copper panel had all nine final lights right. The separate rating called the ending wrong. B1 and A2 both changed twice, so they stayed dark.",
-  "try": "Draw a three-by-three grid. Mark A1 and its side neighbors, then B2 and its side neighbors. Cross out any pair of marks on the same square. Which lights change?"
- },
- "lissajous-check": {
-  "source": "it never closes",
-  "observation": "The editor asked for a closed curve with three peaks and two touches on the right. The new drawing had all three peaks, one touch on the right and a loose end.",
-  "try": "Follow the curve with a pencil on tracing paper. Mark each contact with the top and right edges in different colors. Can you reach your starting point without lifting the pencil?"
- },
  "map-colouring-check": {
   "source": "it swapped BLUE and GREEN",
   "observation": "The map swapped blue and green between two regions. Seven of the sixteen cells differed from the plan, yet all nine shared borders still separated different colors.",
   "try": "Follow the edge of region B, then region C. Check the color on both sides of each border and confirm the fixed red region stayed red. Which differences can you accept?"
- },
- "mastermind-check": {
-  "source": "the guess's doubled RED",
-  "observation": "The top row had orange, red, blue and purple. The guess was orange, blue, red and red. The feedback showed one exact match, two misplaced colors and one empty hole.",
-  "try": "Cross out the matching oranges first. Pair each blue and then each red across the two rows. Why does one red get no credit?"
  },
  "material-maps": {
   "source": "a knot that stands proud in the height map but sinks in the normal map",
@@ -419,20 +339,10 @@
    "map": "ternhaven.png"
   }
  },
- "minesweeper-check": {
-  "source": "the single blank at row 5 column 3",
-  "observation": "The Orchard board showed five symbols, 19 numbers and one blank. The reader counted the blank as a zero, which explains how 20 clues could match.",
-  "try": "Find a blank cell and check every square touching it, including the diagonals. A blank should have no neighboring symbols."
- },
  "mirror-check": {
   "source": "the painter gave the sailboat two sails",
   "observation": "The sailboat and its reflection matched. The boat had two sails, though the scene brief called for one.",
   "try": "Compare the real object with the brief before checking its reflection. Which details could be wrong in both places?"
- },
- "molecule-check": {
-  "source": "same six spheres, same five rods",
-  "observation": "The editor was asked to copy the picture exactly. It kept all six spheres and five rods but turned three white spheres gold and a red one blue.",
-  "try": "Compare the colors with the key twice, once for each picture. Then trace the rods to see whether the same pairs are still joined."
  },
  "moon-phase-check": {
   "source": "the bright sliver on the disc's left limb",
@@ -444,11 +354,6 @@
   "observation": "Both direct prompts got all 34 marks right. The chosen clue described a balloon tugging on a string. A cheaper clue suggested a ride through the clouds, and a stricter prompt returned no riddle.",
   "try": "Open the saved player and choose Group 2. Watch the light, then tap once, hold for three beats and tap twice. Try the whole signal and pause for seven beats after E.",
   "measured": true
- },
- "negative-space-check": {
-  "source": "a lighter heart visibly glowing behind the silhouettes",
-  "observation": "All five objects were present, but a pale heart was painted behind them. The straight sides of the spire and lighthouse never formed the curves of a heart.",
-  "try": "Trace the boundary of the gap. Where does it follow the silhouettes? Where does it depend on a change of color in the sky?"
  },
  "nonogram-check": {
   "source": "19 of 25 is the true count",
@@ -509,20 +414,10 @@
   "observation": "In the attic scene, the guide put the telescope, sewing table and lantern in depth order. It flagged the thin tripod legs and lantern glass as uncertain. The file check confirmed a mesh and texture.",
   "try": "Start from the original viewpoint and move slightly to one side. Look for a thin object that stretches into the wall or leaves a gap behind it."
  },
- "phyllotaxis-check": {
-  "source": "both rounds returned UNCLEAR",
-  "observation": "After the edit, the florets were small in the center and grew larger toward the edge. Spirals were visible both times, but neither reading could count the two sets reliably.",
-  "try": "Follow one spiral from the outside inward. Switch direction and try again. If neighboring spirals merge, note where you lost the path and leave the count open."
- },
  "pictogram-check": {
   "source": "recycling and trash disposal here",
   "observation": "A bin under the recycling arrows led the first reader to see two messages, recycling and general trash disposal. The revised sign still showed a bin but the reader took it to mean recycling alone.",
   "try": "Describe each sign without looking at the plan. Cover a smaller detail and see whether that changes which action you would take."
- },
- "punch-check": {
-  "source": "plus one survivor, R2C2",
-  "observation": "After the edit, the folded paper had the right hole. The open sheet showed all four expected holes plus an extra one in row 2, column 2.",
-  "try": "Mark the expected holes on a separate grid. Cross them off one by one, then look for any extra holes still visible on the sheet."
  },
  "read-my-lips": {
   "source": "The blind test changed the character and the legend",
@@ -537,11 +432,6 @@
   "source": "Three edits are planned for it, drawn onto a copy in red pen",
   "observation": "Live-proven 2026-12-18: the pen was followed exactly - toaster removed, mug recoloured blue to purple, honey jar added where the X stood, no red left, all four keeps intact (MARKS FOLLOWED both rounds).",
   "try": "Cover the marked copy and read the final photo alone. Can you tell what was removed, what changed colour and what was added - and is there any red left anywhere?"
- },
- "red-reveal-check": {
-  "source": "FIRST READ flipping from SPELL to MAGIC",
-  "observation": "The simulated filter made MAGIC easy to read both times. The edit faded SPELL so much that the reader saw MAGIC first even without the filter.",
-  "try": "Take a quick look at the original poster and write down the first word you see. Then check the filtered version. A clear reveal can still fail as a hiding place."
  },
  "refraction-check": {
   "source": "still reading its stripes correctly as NARROWER",
@@ -583,11 +473,6 @@
   "try": "Sketch the four quarters of AB/AA. Which quarter has its pale tiles at top right and bottom left? Check your rows against ABBA, BAAB, ABAB, BABA, reading A as light.",
   "measured": true
  },
- "rhyme-check": {
-  "source": "the poem's actual 28 words",
-  "observation": "The cat poem paired light with night and sea with free. All four lines had eight syllables, but the first report counted 25 words where there were 28.",
-  "try": "Write down the four end words as you hear them. Join the rhyming pairs, then tap out the syllables in each line and compare with the written plan."
- },
  "river-check": {
   "source": "The mouse can return on trip 2.",
   "observation": "The mouse can return on trip 2. That leaves it on the starting bank, where it is alone with the cheese after trip 3. Trip 6 then asks it to board from the other bank. The corrected route works in all seven trips.",
@@ -608,11 +493,6 @@
   "source": "the listener heard a build",
   "observation": "The listener heard fast, dramatic strings and a steady build. The plan called for the music to swell and then settle, so the last of five checks was only a near match.",
   "try": "Replay just the final seconds. Listen for a drop in intensity, then compare your impression with the ending described in the plan."
- },
- "settle-check": {
-  "source": "the navy/teal swap",
-  "observation": "The edit swapped the navy and teal layers and left the other three in place. The reader called navy dark blue and gold yellow. All five colors matched once the names were compared.",
-  "try": "List the colors from top to bottom. Put the planned liquids in order from least dense to most dense and compare the lists one boundary at a time."
  },
  "shadow-check": {
   "source": "DIRECTION: 5 of 5, LENGTH: 0 of 5",
@@ -648,11 +528,6 @@
   "observation": "Both axes leaned left, but the suns were on the wrong sides. After the edit the north pole was lit in the first panel and dark in the second.",
   "try": "Use the small star to find the north pole in each panel. Compare the two tilts, then check which end of each axis is lit."
  },
- "spectrum-check": {
-  "source": "six flat bands stacked red at the top",
-  "observation": "The screen showed six bands, with red at the top and violet at the bottom. The separate white spot touched the violet band, and the glass looked more like a pyramid than a prism.",
-  "try": "Start at the top of the screen and name each band. Then check whether the white spot is clear of the colors. Inspect the glass separately from the result on the screen."
- },
  "spot-the-difference": {
   "source": "one of the two red wax seals vanished",
   "observation": "The finder caught all five planned changes on the desk and two extras. A red wax seal and a loose feather disappeared.",
@@ -663,20 +538,10 @@
   "observation": "The full picture showed dark red and cream beans. At 64 pixels across, the reader saw a red heart but could no longer identify the beans.",
   "try": "Look at the small preview first. Name the shape without zooming, then open the large version and identify a single object along its edge."
  },
- "stereo-check": {
-  "source": "rowboat 2, dog 4",
-  "observation": "The painted sun stayed put and all five pieces appeared twice. The nearby rowboat shifted by only two units, while the distant lighthouse shifted by four. The depth order failed.",
-  "try": "Measure from the left edge of each panel to the same point on a near object and a far one. Which shifts more between the two views?"
- },
  "storyboard-relay": {
   "source": "removed the duplicate and improved the pose",
   "observation": "The robot’s draft showed one seedling in the capsule and another being planted. The revision removed the extra plant and improved the pose, but the hatch stayed closed.",
   "try": "Count the plants in all three frames. Then check the hatch, the robot’s pose and the satchel separately. Which parts of the draft criticism still apply?"
- },
- "strobe-check": {
-  "source": "the launch segment's initial rise",
-  "observation": "After the edit the ball dropped farther with each interval, but the start of the path still rose. The score improved from three of five to four of five.",
-  "try": "Dot the center of each ball. Check the direction between the first two dots before comparing the later gaps."
  },
  "stroop-check": {
   "source": "BLUE in green, YELLOW in purple",
@@ -692,11 +557,6 @@
   "source": "mouth open mid-line, closed on the ellipsis pause",
   "observation": "In the revised performance, the statue’s mouth moved during the line, closed at the pause and pursed on the final word, NOW.",
   "try": "Pick a pause and a word with a clear ending. Listen once without watching, then replay the clip and check whether the lips stop and start at those moments."
- },
- "tile-check": {
-  "source": "a vertical vine border grew down the right side",
-  "observation": "The revised gold star crossed both center lines. At the edges, half stars disappeared and a border grew down the right side, so neighboring copies no longer joined cleanly.",
-  "try": "Slide a copy against the right edge and another below. Check whether cut shapes continue across both joins, especially where four corners would meet."
  },
  "trajectory-check": {
   "source": "the apex height measures about 0.39 of the range",
@@ -722,16 +582,6 @@
   "source": "a faint warm brightening remains on the wall",
   "observation": "The candle, shadow and reflection disappeared. A faint warm patch remained on the wall. Both readings treated it as daylight.",
   "try": "Cover the place where the object stood. Inspect nearby surfaces for a reflection or a change in brightness, then compare those spots with the original."
- },
- "venn-check": {
-  "source": "circle with tabs",
-  "observation": "The buoy was in the correct overlap. The reader kept rejecting it as round because of a small fitting at the top, even after the edit.",
-  "try": "Name each object’s color and shape before you assign it to a region. Check whether a small attachment changes your answer or crosses a circle."
- },
- "word-square-check": {
-  "source": "FISH / IDEA / SEAL / HALL",
-  "observation": "The four clues led to FISH, IDEA, SEAL and HALL. Each word also appeared down the column with the same number, and the edit kept all 16 letters.",
-  "try": "Write the four rows on paper. Read the second column from the top and check it against the second row, then repeat for the other three pairs."
  },
  "words-only-repaint": {
   "source": "the repaint's umbrella is in the woman's other hand",
