@@ -342,9 +342,10 @@
   "try": "Trace the tube along the bottom with your finger. Mark only the four connected vessels. Measure each waterline from the top of the picture using the same ruler."
  },
  "life-check": {
-  "source": "BIRTHS 2 of 2, SURVIVALS 3 of 3, DEATHS 2 of 2",
-  "observation": "In the glider example, two cells turned on, two turned off and three stayed on. Both grids had five live cells, but the shape changed.",
-  "try": "Place a tracing of the second grid over the first and mark the new cells. Each should have exactly three live neighbors in the original grid, counting diagonals."
+  "source": "The pinwheel opened with 28 live cells",
+  "observation": "The pinwheel opened with 28 live cells. By turn 62 it had 152. Switching off just one cell at the start left only 11 at the same turn.",
+  "try": "In the saved player, choose Pinwheel, press Reset and tap the top middle cell of the small ring. Slide to turn 62 and check the count. Undo the flip and compare the same turn.",
+  "measured": true
  },
  "lights-out-check": {
   "source": "B1 and A2, each toggled by both presses",

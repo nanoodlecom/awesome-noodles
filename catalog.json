@@ -806,15 +806,12 @@
       ]
     },
     "life-check": {
-      "title": "Advance a grid one turn",
-      "task": "Picture one generation of Conway’s Game of Life and compare it with the starting cells.",
-      "first": "ask",
-      "edit": "Add “Read the two grids independently. Check every corner before moving to the next grid.” Make the same change in Second reading instructions.",
-      "check": "Count live neighbors in the starting grid, including diagonals. A live cell stays on with two or three neighbors. An empty one turns on with three.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
+      "title": "Stage a collision in Conway’s Life",
+      "task": "Describe a starting pattern, then paste the generated seed into an offline player to watch it evolve for 64 turns.",
+      "first": "setting",
+      "edit": "Replace the center square with a horizontal line of three live cells. Keep the four gliders in place.",
+      "check": "In Awesome Noodles, open evidence/life-check/player.html and paste the seed. Press Play seed, then Reset. Step four turns. Each glider should shift one cell on each axis.",
+      "caution": "Download the player once and open the file in a browser. Each run produces a plain text seed. The player applies the rules offline."
     },
     "punch-check": {
       "title": "Unfold a punched sheet",

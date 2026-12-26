@@ -1,0 +1,57 @@
+[
+  {
+    "scene": "pinwheel",
+    "model": "mistralai/mistral-5-flash",
+    "temperature": 0.1,
+    "maxTokens": 2400,
+    "reasoningEffort": "low",
+    "placementHints": false,
+    "costUsd": 0.000518685,
+    "reply": "#Life 1.05\n#N\n#P -1 -1\n***\n*.*\n***\n#P -7 -10\n.*.\n..*\n***\n#P 8 -7\n*..\n*.*\n**.\n#P 5 8\n***\n*..\n.*.\n#P -10 5\n.**\n*.*\n..*",
+    "exactTurns": 64
+  },
+  {
+    "scene": "pinwheel",
+    "model": "tencent/hy4.1-flash",
+    "temperature": 0.1,
+    "maxTokens": 2400,
+    "reasoningEffort": "low",
+    "placementHints": false,
+    "costUsd": null,
+    "reply": null,
+    "exactTurns": null
+  },
+  {
+    "scene": "pinwheel",
+    "model": "tencent/hy4.1-flash",
+    "temperature": 0.1,
+    "maxTokens": 3600,
+    "reasoningEffort": "high",
+    "placementHints": false,
+    "costUsd": 0.000514795,
+    "reply": "",
+    "exactTurns": 0
+  },
+  {
+    "scene": "pinwheel",
+    "model": "mistralai/mistral-5-nano",
+    "temperature": 0.1,
+    "maxTokens": 2400,
+    "reasoningEffort": "low",
+    "placementHints": true,
+    "costUsd": 0.0002890425,
+    "reply": "#Life 1.05\n#N\n#P -1 -1\n***\n*.*\n***\n#P -7 -10\n.*.\n..*\n***\n#P 8 -7\n*..\n*.* \n**.\n#P 5 8\n***\n*..\n.*.\n#P -10 5\n.**\n*.* \n..*",
+    "exactTurns": 64
+  },
+  {
+    "scene": "acorn",
+    "model": "mistralai/mistral-5-nano",
+    "temperature": 0.1,
+    "maxTokens": 2400,
+    "reasoningEffort": "low",
+    "placementHints": true,
+    "costUsd": 0.0001032075,
+    "reply": "#Life 1.05\n#N\n#P -3 -1\n.*.....\n...*...\n**..***\n#P -8 -7\n***\n#P 6 -7\n***\n#P -8 7\n***\n#P 6 7\n***",
+    "exactTurns": 64
+  }
+]

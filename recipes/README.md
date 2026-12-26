@@ -151,7 +151,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Move a stack of disks](hanoi-check.md) | First reading instructions | Sample text |
 | [Plan a river crossing](river-check.md) | First reading instructions | Sample text |
 | [Turn a cube and check the stickers](twist-check.md) | First reading instructions | Sample text |
-| [Advance a grid one turn](life-check.md) | First reading instructions | Sample text |
+| [Stage a collision in Conway’s Life](life-check.md) | Describe a scene | Sample text |
 | [Unfold a punched sheet](punch-check.md) | First reading instructions | Sample text |
 | [Fold a paper cube](cube-net-check.md) | First review instructions | Sample text |
 | [Fold a sheet twice and check the dots](fold-check.md) | First reading instructions | Sample text |
