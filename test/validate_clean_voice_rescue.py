@@ -50,15 +50,21 @@ with MockNanoGPT() as server:
     # The two branches can run concurrently. Match each reply to its request.
     replies = {}
     for req, reply in zip(reads, ["Gate eleven", "Gate seven"]):
+        # Recent runners preserve the 8 kHz WAV. Older versions resample it
+        # to 16 kHz. In both cases check the full duration and the signal.
+        before = original in req.body
+        assert not (before and cleaned in req.body)
+        rate = 8000 if cleaned in req.body else 16000
         with wave.open(io.BytesIO(req.body[req.body.index(b"RIFF"):]), "rb") as f:
-            assert (f.getnchannels(), f.getframerate(), f.getsampwidth()) == (1, 16000, 2)
-            f.setpos(8000)
+            assert (f.getnchannels(), f.getframerate(), f.getsampwidth()) == (1, rate, 2)
+            assert f.getnframes() == rate
+            f.setpos(rate // 2)
             level = int.from_bytes(f.readframes(1), "little", signed=True)
-        assert abs(level - (4096 if original in req.body else -4096)) <= 1
+        assert abs(level - (4096 if before else -4096)) <= 1
         assert b"audio/wav" in req.body
         assert b"elevenlabs/scribe-v3" in req.body
         assert b"Gate " not in req.body
-        replies["before" if original in req.body else "after"] = reply
+        replies["before" if before else "after"] = reply
     assert set(replies) == {"before", "after"}
     for key, text in replies.items():
         assert result.nodes[key].out["text"] == text
