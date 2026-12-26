@@ -1,0 +1,4 @@
+PLUM = small round pucker
+SAGE = lips together
+PEAR = wide toothy grin
+CHILI = large open mouth with tongue showing

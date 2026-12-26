@@ -129,7 +129,6 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Compare voice and emotion](feeling-check.md) | Listening instructions | Sample text |
 | [Check a spoken rhyme](rhyme-check.md) | Poem setting | Sample text |
 | [Read a staff one beat at a time](sheet-music-check.md) | Staff image | Sample image |
-| [Read my lips](read-my-lips.md) | Speaker brief | Sample text |
 | [Caption the speaking clip](caption-the-clip.md) | Speaker brief | Sample text |
 
 ## Puzzles and games
@@ -159,6 +158,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Check a mosaic one tile at a time](rewrite-check.md) | First reading instructions | Sample text |
 | [Check each line in a binary search tree](bst-check.md) | Chart background | Sample text |
 | [Find the cheapest route on a map](dijkstra-check.md) | Map background | Sample text |
+| [Play a silent password duel](read-my-lips.md) | Silent clip | Sample clip |
 
 ## Words, symbols and codes
 
