@@ -64,7 +64,7 @@
    "fields": {
     "model": "meta/muse-image/text-to-image",
     "prompt": "",
-    "size": "1024x1024",
+    "size": "1:1",
     "variations": 1
    },
    "w": 280,
@@ -78,7 +78,7 @@
    "fields": {
     "model": "meta/muse-image/text-to-image",
     "prompt": "",
-    "size": "1024x1024",
+    "size": "1:1",
     "variations": 1
    },
    "w": 280,
@@ -92,7 +92,7 @@
    "fields": {
     "model": "meta/muse-image/text-to-image",
     "prompt": "",
-    "size": "1536x1024",
+    "size": "3:2",
     "variations": 1
    },
    "w": 280,
