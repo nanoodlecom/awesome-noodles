@@ -1,4 +1,57 @@
 # recipe-note
+Hide an initial in the stars
+2026-12-26
+
+Pick a place you would both recognize from two or three details.
+Try a favorite camping spot or invent one. Put those details in
+Place to remember and a single capital in Secret initial. Leave out
+addresses, full names and private details.
+
+The five brightest stars traced a W over the pine island.
+Send just the picture to a friend. For a hint, say “Start on the
+left and join the bright stars with your finger.” Turn the card
+upside down for a second letter. This sky is imaginary.
+
+How the puzzle changed
+
+A single image model now paints the place and the star pattern.
+An early request to mark every bend and endpoint produced a readable
+W on both models. When we changed only the initial to M, Muse Image 2
+left out the middle star and Recraft drew a trail of stray lines.
+
+We added the height sequence for both letters. With the new wording,
+Muse placed all five stars for each letter and left the path for the
+reader to find. All three landmarks survived in both test pictures,
+including the pine reflections. Each render paints the scene anew,
+so the canoe and tent can move when the initial changes.
+
+We next tried V over a lighthouse, a breaching whale and turquoise
+waves. All three stars were visible. The first counter also picked
+up four bright patches around the lighthouse, returning seven lights.
+Requiring a star shape reduced that count to three. The picture itself
+did not change. The three lights follow the high, low, high path of V.
+
+With that check in place we tried a snowy valley for the first time.
+Five stars made an M above a yellow cable car, a red chalet with lit
+windows and a winding turquoise stream. We only tested W, M and V.
+The model can still drop a star. Check the result before sending it.
+
+On 26 December 2026 the eight calls cost $0.074 altogether. Each card
+cost $0.010 on Muse Image 2 and $0.007 on Recraft V4.1 Flash V2.
+
+See evidence/constellation-check/README.md for the cards, trial log
+and offline position check. Count the stars yourself if a bright
+landmark reaches into the sky. The detector can mistake it for a star.
+
+Place to remember keeps the setting.text key. Secret initial uses
+initial.text. This version removes the old reader prompts ask.text
+and ask2.text.
+
+--------------------------------------------------------------------
+Previous version • Map a constellation
+--------------------------------------------------------------------
+
+# recipe-note
 Can a painter be trusted to chart a constellation it cannot label? A star chart looks like the freest picture there is - dots on navy - until you demand the dots be a SPECIFIC asterism: six stars, each with one correct grid cell, each sized strictly by its magnitude rank, joined by exactly the five lines of a carded chain. The stars carry no names and no labels, so size alone carries identity: paint two stars in each other's size order and you have swapped two stars without moving either dot, a failure no position-only audit could even see. Hand an image model six stars and a chart to draw and it will paint a handsome, plausible sky whose asterism is vibes: a star one cell off, the faintest star drawn grand, a line joining neighbours the chain never visits. This flow makes the charting the picture - and then it does something about a mis-charted sky. Give it a chart setting and a GLM director picks one constellation from a menu printed in its own prompt (ORISON, UMBEL, TANDEM and VEYRA - four invented asterisms of six stars each, every card verified in code before any model saw it) and copies it onto a CHART CARD: the six stars by magnitude rank with their grid cells (the rank 1 star named as the CONTROL), the CHAIN the connecting line must follow, the five EDGES as cell pairs, and the SCRAMBLE the stars are handed over in. A second GLM turns the card into one plain painter brief that hands the painter the six stars in scramble order plus the size law, never in rank order and never as a drawn map - the assembly is the painter's own work. Muse paints the chart. A blind Gemini reader, who never saw the card, reports the stars LARGEST FIRST with the cell each stands in, and every line segment as a pair of cells. A GLM auditor scores the read two ways: against the card (CELLS - how many ranks stand in their carded cell, identity read off size alone - and CONTROL), and as a set (EDGES - how many of the five carded segments are drawn, and EXTRA LINES), with verdicts CHARTED TRUE, POSITION DRIFTED, LINES WRONG and UNCHARTED. A Decide judge headlines round 1 as a side output; a gated GLM editor turns any slip into concrete re-charting notes (a true chart demands a verbatim copy; drifted stars are moved cell by cell; wrong lines are struck and redrawn while every star stands still), Muse Edit re-charts the sky, and a blind re-read plus the same auditor re-score the corrected chart, which is the flow's final output.
 
 Why this axis is new: the catalog's nearest neighbours are queens-check, scale-check and molecule-check, and the differences are mechanical. Queens-check audits a RELATIONAL law on a board - a queen's cell is correct if no other queen attacks it, so whole families of placements pass and no star-like point has one true home; here every star has exactly ONE correct cell and the audit is absolute, cell by cell. Scale-check audits a perceptual size order, but its objects are named and self-identifying - a lamp is a lamp at any height, and size is a property measured on an identity the picture already gives; here size is the identity itself, carried on unlabelled dots, so the painter can put every dot in its exact cell and still swap two stars purely by grading their sizes wrong, a failure that exists in no position-only or named-object audit. Molecule-check places labelled atoms joined by bonds whose count is the law; here the joining lines are audited as a SET of cell pairs against a carded chain - the right five segments or not - which no catalog flow scores: a chart can be star-perfect and still fail on its lines alone, and the verdict ladder keeps the two failures apart (POSITION DRIFTED before LINES WRONG). The painter's task is also new: not copying a dealt arrangement, not sorting symbols, but translating a symbolic table (rank, cell) into a graded visual field - placement, sizing and path-drawing in one pass, with the answer withheld from the brief, which hands the stars over scrambled and never draws the map.

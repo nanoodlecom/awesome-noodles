@@ -1,0 +1,7 @@
+0 | 68% | WIDE | blue car right of sun, orange near left edge
+1 | 62% | WIDE | blue car center-right, orange at left quarter
+2 | 50% | BOTH | cars nearly touching mid-frame over mountains
+3 | 56% | BOTH | blue below-left, orange above-right near sun
+4 | 42% | WIDE | blue car left of center, orange by the sun
+
+Each number is the horizontal crop center as a percent from the left edge of the wide source; the 9:16 crop spans about 15.8% either side of it. On WIDE rows the two cars exceed the crop width, so if both matter in those beats, consider a full-frame shot with color padding instead of a hard portrait crop. Cars are moving between the one-second samples, so double-check positions on your actual timeline frames before cutting.

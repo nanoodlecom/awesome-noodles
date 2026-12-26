@@ -1,0 +1,346 @@
+{
+  "keys": {
+    "yuzu-tea": {
+      "headline": "STEEP THE SUN.",
+      "offer": "20% OFF",
+      "label": "YUZU TEA",
+      "logo": "orange half sun over three cream waves"
+    },
+    "rose-soap": {
+      "headline": "PETAL POWER!",
+      "offer": "2 FOR $9",
+      "label": "ROSE SOAP",
+      "logo": "seven coral petals around a plum ring and yellow center"
+    }
+  },
+  "runs": [
+    {
+      "trial": "tea-plain",
+      "product": "yuzu-tea",
+      "cost_usd": 0.03,
+      "images": [
+        {
+          "file": "tea-plain-post.webp",
+          "format": "post",
+          "sha256": "7466777585666e49a572fd9bc96cce09548aa2aa74cbf0d4cd5247865a9b867e",
+          "headline": "STEEP THE SUN.",
+          "offer": "20% OFF",
+          "offer_after_headline": true,
+          "extra": "",
+          "label": "YUZU TEA",
+          "package_clear": false,
+          "logo": "orange half sun over three cream waves",
+          "layout_ok": true,
+          "set_ok": true,
+          "readable_at_360": true,
+          "note": "The fruit covers the lower left edge of the tin. The headline uses italic type with two different sizes.",
+          "dot": [
+            1136,
+            419,
+            25
+          ],
+          "width": 1552,
+          "height": 1552,
+          "contrast": 5.9,
+          "score": 9
+        },
+        {
+          "file": "tea-plain-banner.webp",
+          "format": "banner",
+          "sha256": "631d3d62197a8d955b29a5cd9e31bb56905d98c7b55fee23ad5fcaecf2f35732",
+          "headline": "STEEP THE SUN.",
+          "offer": "20% OFF",
+          "offer_after_headline": true,
+          "extra": "",
+          "label": "YUZU TEA",
+          "package_clear": false,
+          "logo": "orange half sun over three cream waves",
+          "layout_ok": true,
+          "set_ok": true,
+          "readable_at_360": true,
+          "note": "The yuzu overlaps the lower right corner of the tin. The orange period has less contrast than the letters.",
+          "dot": [
+            855,
+            484,
+            20
+          ],
+          "width": 2064,
+          "height": 1168,
+          "contrast": 1.74,
+          "score": 9
+        },
+        {
+          "file": "tea-plain-poster.webp",
+          "format": "poster",
+          "sha256": "f65a1d3df079c25d645b3c95c365fbe17061ddf26355ba267c5fc3d7f2f55f10",
+          "headline": "STEEP THE SUN.",
+          "offer": "20% OFF",
+          "offer_after_headline": true,
+          "extra": "",
+          "label": "YUZU TEA",
+          "package_clear": false,
+          "logo": "orange half sun over three cream waves",
+          "layout_ok": true,
+          "set_ok": true,
+          "readable_at_360": true,
+          "note": "The fruit and a wave partly hide the base. The tin has three visible leaves nearby. The period blends into the sky.",
+          "dot": [
+            1109,
+            703,
+            29
+          ],
+          "width": 1264,
+          "height": 1904,
+          "contrast": 1.04,
+          "score": 9
+        }
+      ]
+    },
+    {
+      "trial": "tea-ink",
+      "product": "yuzu-tea",
+      "cost_usd": 0.03,
+      "images": [
+        {
+          "file": "tea-ink-post.webp",
+          "format": "post",
+          "sha256": "54aa021f36eba6b05cf79bef994fd0faad596aedf96f5d323b5f9166d4d5a065",
+          "headline": "STEEP THE SUN.",
+          "offer": "20% OFF",
+          "offer_after_headline": true,
+          "extra": "",
+          "label": "YUZU TEA",
+          "package_clear": false,
+          "logo": "orange half sun over three cream waves",
+          "layout_ok": true,
+          "set_ok": true,
+          "readable_at_360": true,
+          "note": "The period is now dark teal. The cut fruit covers the lower right edge.",
+          "dot": [
+            1370,
+            253,
+            11
+          ],
+          "width": 1552,
+          "height": 1552,
+          "contrast": 4.99,
+          "score": 9
+        },
+        {
+          "file": "tea-ink-banner.webp",
+          "format": "banner",
+          "sha256": "875d2b1c510fd5e97956b0f287d74937eb99de4fd88443f5112d9fc73725afcd",
+          "headline": "STEEP THE SUN.",
+          "offer": "20% OFF",
+          "offer_after_headline": true,
+          "extra": "",
+          "label": "YUZU TEA",
+          "package_clear": false,
+          "logo": "orange half sun over three cream waves",
+          "layout_ok": true,
+          "set_ok": true,
+          "readable_at_360": true,
+          "note": "The orange peel and green leaf sit in front of the lower rim. The package and type separate clearly.",
+          "dot": [
+            627,
+            508,
+            13
+          ],
+          "width": 2064,
+          "height": 1168,
+          "contrast": 5.87,
+          "score": 9
+        },
+        {
+          "file": "tea-ink-poster.webp",
+          "format": "poster",
+          "sha256": "2780889c2ae8996f9965d2d612d5b4bf3ef283ccb3312a7410075a91c87fea18",
+          "headline": "STEEP THE SUN.",
+          "offer": "20% OFF",
+          "offer_after_headline": true,
+          "extra": "",
+          "label": "YUZU TEA",
+          "package_clear": false,
+          "logo": "orange half sun over three cream waves",
+          "layout_ok": true,
+          "set_ok": true,
+          "readable_at_360": true,
+          "note": "The period stands out against the golden sky. The citrus and its peel both cross the lower rim.",
+          "dot": [
+            899,
+            564,
+            20
+          ],
+          "width": 1264,
+          "height": 1904,
+          "contrast": 8.27,
+          "score": 9
+        }
+      ]
+    },
+    {
+      "trial": "tea-plinth",
+      "product": "yuzu-tea",
+      "cost_usd": 0.03,
+      "images": [
+        {
+          "file": "tea-plinth-post.webp",
+          "format": "post",
+          "sha256": "0561e8bebd1cd636f875f50a4b40ce21b628722fe593a4364b8568e98ca2a8d9",
+          "headline": "STEEP THE SUN.",
+          "offer": "20% OFF",
+          "offer_after_headline": true,
+          "extra": "",
+          "label": "YUZU TEA",
+          "package_clear": true,
+          "logo": "orange half sun over three cream waves",
+          "layout_ok": true,
+          "set_ok": true,
+          "readable_at_360": true,
+          "note": "A round stand shows the full bottom rim. The fruit and the curl of peel sit far below the label.",
+          "dot": [
+            1280,
+            264,
+            10
+          ],
+          "width": 1552,
+          "height": 1552,
+          "contrast": 4.04,
+          "score": 10
+        },
+        {
+          "file": "tea-plinth-banner.webp",
+          "format": "banner",
+          "sha256": "449f5a7634660656159b7e419df13e4296ccda43c0fcc8e10a591cb3864de8bc",
+          "headline": "STEEP THE SUN.",
+          "offer": "20% OFF",
+          "offer_after_headline": true,
+          "extra": "",
+          "label": "YUZU TEA",
+          "package_clear": true,
+          "logo": "orange half sun over three cream waves",
+          "layout_ok": true,
+          "set_ok": true,
+          "readable_at_360": true,
+          "note": "The tin sits on a square block to the right. The headline wraps on the left and retains its period.",
+          "dot": [
+            497,
+            475,
+            14
+          ],
+          "width": 2064,
+          "height": 1168,
+          "contrast": 6.42,
+          "score": 10
+        },
+        {
+          "file": "tea-plinth-poster.webp",
+          "format": "poster",
+          "sha256": "f06eab6ba1ccc88b5abad731c27a41669b6923e250bc6cbac6e3a21ca7f27dce",
+          "headline": "STEEP THE SUN.",
+          "offer": "20% OFF",
+          "offer_after_headline": true,
+          "extra": "",
+          "label": "YUZU TEA",
+          "package_clear": true,
+          "logo": "orange half sun over three cream waves",
+          "layout_ok": true,
+          "set_ok": true,
+          "readable_at_360": true,
+          "note": "The orange lid and lower rim are unobstructed. The dark period and all three waves remain visible.",
+          "dot": [
+            900,
+            459,
+            16
+          ],
+          "width": 1264,
+          "height": 1904,
+          "contrast": 7.04,
+          "score": 10
+        }
+      ]
+    },
+    {
+      "trial": "soap-fresh",
+      "product": "rose-soap",
+      "cost_usd": 0.03,
+      "images": [
+        {
+          "file": "soap-fresh-post.webp",
+          "format": "post",
+          "sha256": "105b670dce5de5c690e0ae3e51e310a308f1e510d06d07937fab2afcc6145668",
+          "headline": "PETAL POWER!",
+          "offer": "2 FOR $9",
+          "offer_after_headline": true,
+          "extra": "",
+          "label": "ROSE SOAP",
+          "package_clear": true,
+          "logo": "seven coral petals around a plum ring and yellow center",
+          "layout_ok": true,
+          "set_ok": true,
+          "readable_at_360": true,
+          "note": "Seven lobes, plum ring and yellow center all visible. The burgundy rules flank the price.",
+          "dot": [
+            1252,
+            253,
+            8
+          ],
+          "width": 1552,
+          "height": 1552,
+          "contrast": 6.7,
+          "score": 10
+        },
+        {
+          "file": "soap-fresh-banner.webp",
+          "format": "banner",
+          "sha256": "da0e48057503f312f0f9764cff3215f7fab6b267ef53861d884056cb05403f4a",
+          "headline": "PETAL POWER!",
+          "offer": "2 FOR $9",
+          "offer_after_headline": true,
+          "extra": "",
+          "label": "ROSE SOAP",
+          "package_clear": true,
+          "logo": "seven coral petals around a plum ring and yellow center",
+          "layout_ok": true,
+          "set_ok": true,
+          "readable_at_360": true,
+          "note": "Seven petals and the dollar sign are visible. A small diamond sits on a divider below the price.",
+          "dot": [
+            1202,
+            458,
+            10
+          ],
+          "width": 2064,
+          "height": 1168,
+          "contrast": 8.08,
+          "score": 10
+        },
+        {
+          "file": "soap-fresh-poster.webp",
+          "format": "poster",
+          "sha256": "edee8473b1a3be01b5202b4a83e93009b1044813cc4399449b8d3b1b810474db",
+          "headline": "PETAL POWER!",
+          "offer": "2 FOR $9",
+          "offer_after_headline": true,
+          "extra": "",
+          "label": "ROSE SOAP",
+          "package_clear": true,
+          "logo": "seven coral petals around a plum ring and yellow center",
+          "layout_ok": true,
+          "set_ok": true,
+          "readable_at_360": true,
+          "note": "Front border, seven petals and wording are intact. The fine flap seam on the right side disappeared.",
+          "dot": [
+            1138,
+            354,
+            8
+          ],
+          "width": 1264,
+          "height": 1904,
+          "contrast": 6.87,
+          "score": 10
+        }
+      ]
+    }
+  ]
+}

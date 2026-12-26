@@ -1,0 +1,13 @@
+HINT A trusty trail companion stuffed with snacks and mysteries
+SEND -... .- -.-. -.- .--. .- -.-. -.-
+ANSWER BACKPACK
+B -... ███·█·█·█ +3
+A .- █·███ +3
+C -.-. ███·█·███·█ +3
+K -.- ███·█·███ +3
+P .--. █·███·███·█ +3
+A .- █·███ +3
+C -.-. ███·█·███·█ +3
+K -.- ███·█·███ +0
+
+Share HINT and SEND. Keep ANSWER and the rows for yourself. Hold one beat for each █, lift for each ·, then rest the number of beats after +. Try sending it back.

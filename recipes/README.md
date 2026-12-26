@@ -17,7 +17,7 @@ For examples with model steps, read **Check the result** first. The observations
 Open **Try the edit from step 1 in the terminal** in a recipe that uses text. Copy each full prompt into the file named above it and edit the file. Add the listed options together before `--out`. Keep any photo, audio or video inputs in the command.
 
 - In the [paper folding example](fold-check.md#use-the-terminal), the same reading instructions go to both pictures. Edit `input.txt` once and pass it to both readers.
-- In the [sale poster](one-photo-whole-campaign.md#use-the-terminal), the three edits have different jobs. Update the product and label in all three files.
+- For [three ads from one photo](one-photo-whole-campaign.md#use-the-terminal), choose your product photo. Edit **Set design**, **Props** and **Ad copy** once each. All three layouts use the same brief.
 
 To keep the first results, change `--out ./out` to `--out ./second`. Running a model again can incur another charge.
 
@@ -28,13 +28,13 @@ Choose **one** of the versions tested with these recipes. The first download nee
 **[JavaScript](https://github.com/nanoodlecom/nanoodle-js)** — Use a current Node.js 24 release. Run this in your copy of awesome-noodles.
 
 ```sh
-npm install --no-save https://github.com/nanoodlecom/nanoodle-js/archive/107843f7fc602d416bb07bdec993fb623b7eb4e1.tar.gz
+npm install --no-save https://github.com/nanoodlecom/nanoodle-js/archive/d65586bbef8198926de465e3218fa541420e6607.tar.gz
 ```
 
 **[Python](https://github.com/nanoodlecom/nanoodle-py)** — Use Python 3.11 or newer. Activate a fresh virtual environment first.
 
 ```sh
-python -m pip install https://github.com/nanoodlecom/nanoodle-py/archive/14b21d1c2124b00f1004442dc03ba31160ed1737.tar.gz
+python -m pip install https://github.com/nanoodlecom/nanoodle-py/archive/92dbba95924991fae06a1a07733c9ccd0cdb6401.tar.gz
 ```
 
 Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to keep drafts, pictures and recordings that another step reviews. For video work, also look for `--video-models`. The version number alone may be the same as an older package.
@@ -50,7 +50,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Repeat a sound under a video](loop-a-soundtrack.md) | Video | 1 video + audio |
 | [Inspect four moments in a video](inspect-four-frames.md) | Video | Your clip |
 | [Save a short sound bite](save-a-sound-bite.md) | Video with sound | Your clip |
-| [Reframe a clip for vertical](reframe-the-clip.md) | Scene brief | Sample text |
+| [Plan a vertical crop](reframe-the-clip.md) | Wide clip | Sample clip |
 | [Extend a clip past its ending](extend-the-clip.md) | Scene brief | Sample text |
 | [Cue the references](cue-the-references.md) | Reference 1 - the character | Sample text |
 | [Hold the cast across the cuts](hold-the-cast.md) | Reference 1 - the character | Sample text |
@@ -67,7 +67,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Restyle a photo by its depth](depth-restyle.md) | Scene brief | Sample text |
 | [Shrink and regrow a photo](shrink-and-regrow.md) | Scene brief | Sample text |
 | [Edit a photo four turns in a row](edit-after-edit.md) | Starting scene | Sample text |
-| [Make a sale poster](one-photo-whole-campaign.md) | Product photo | Your photo |
+| [Turn a product photo into three ads](one-photo-whole-campaign.md) | Product photo | Sample image |
 | [Move a product to a new scene](subject-anywhere.md) | Product photo | Your photo |
 | [Retouch a portrait](adetailer-finisher.md) | Portrait | Your photo |
 | [Preview a haircut](haircut-preview.md) | Portrait photo | Your photo |
@@ -92,6 +92,8 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Rewrite a reply](humanize-comment.md) | Draft | Sample text |
 | [Proofread a bar chart](bar-chart-audit.md) | Chart image | Sample image |
 | [Find a route on a transit map](metro-map-audit.md) | Transit map | Sample image |
+| [Catch a shelf label mix-up](barcode-check.md) | Label photo | Sample image |
+| [Turn timed lines into subtitles](caption-the-clip.md) | Timed lines | Sample text |
 
 ## Stories, motion and 3D
 
@@ -124,12 +126,9 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Draw a scene from its sound](hear-it-paint-it.md) | Sound script | Sample text |
 | [Turn a picture into music and back](paint-through-music.md) | Scene brief | Sample text |
 | [Score a still image](score-the-still.md) | Scene brief | Sample text |
-| [Listen for a chord](chord-check.md) | First reading instructions | Sample text |
 | [Make a game countdown](echo-check.md) | Sound source | Sample text |
-| [Compare voice and emotion](feeling-check.md) | Listening instructions | Sample text |
 | [Check a spoken rhyme](rhyme-check.md) | Poem setting | Sample text |
 | [Read a staff one beat at a time](sheet-music-check.md) | Staff image | Sample image |
-| [Caption the speaking clip](caption-the-clip.md) | Speaker brief | Sample text |
 | [Play a chord from a diagram](fret-check.md) | Chord box | Sample image |
 
 ## Puzzles and games
@@ -137,10 +136,8 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | Recipe | First input to edit | What you need |
 | --- | --- | --- |
 | [Trace a maze](maze-solve-audit.md) | Maze theme | Sample text |
-| [Check a 4×4 Sudoku](sudoku-check.md) | First review instructions | Sample text |
 | [Solve a picture grid](nonogram-check.md) | First reading instructions | Sample text |
-| [Place chess queens](queens-check.md) | First reading instructions | Sample text |
-| [Find a knight’s moves](knight-check.md) | First reading instructions | Sample text |
+| [Race a knight through the night](knight-check.md) | Your first jump | Sample text |
 | [Trace a double jump](checkers-check.md) | First reading instructions | Sample text |
 | [Count neighboring mines](minesweeper-check.md) | First reading instructions | Sample text |
 | [Score a code-breaking guess](mastermind-check.md) | First reading instructions | Sample text |
@@ -156,9 +153,11 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Unfold a punched sheet](punch-check.md) | First reading instructions | Sample text |
 | [Fold a paper cube](cube-net-check.md) | First review instructions | Sample text |
 | [Fold a sheet twice and check the dots](fold-check.md) | First reading instructions | Sample text |
-| [Check each line in a binary search tree](bst-check.md) | Chart background | Sample text |
 | [Find the cheapest route on a map](dijkstra-check.md) | Map background | Sample text |
 | [Play a silent password duel](read-my-lips.md) | Silent clip | Sample clip |
+| [Load the midnight ferry](float-check.md) | Cargo list | Sample text |
+| [Guess the object from a close-up](lens-check.md) | Secret object | Sample text |
+| [Beat the tide to two chests](contour-check.md) | Treasure map | Sample image |
 
 ## Words, symbols and codes
 
@@ -167,24 +166,16 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Build a word square](word-square-check.md) | First review instructions | Sample text |
 | [Build a word ladder](ladder-check.md) | First reading instructions | Sample text |
 | [Spell with element symbols](element-check.md) | First reading instructions | Sample text |
-| [Decode a symbol cipher](pigpen-check.md) | First reading instructions | Sample text |
-| [Read dots and dashes](morse-check.md) | First reading instructions | Sample text |
-| [Read a raised-dot word](braille-check.md) | Plaque setting | Sample text |
-| [Read a handshape](fingerspell-check.md) | First reading instructions | Sample text |
-| [Read flag positions](semaphore-check.md) | First reading instructions | Sample text |
+| [Tap a Morse riddle](morse-check.md) | Riddle answer | Sample text |
 | [Test a public sign](pictogram-check.md) | Venue | Sample text |
 | [Draw a coat of arms](blazon-check.md) | First reading instructions | Sample text |
-| [Inspect a fingerprint drawing](fingerprint-check.md) | First reading instructions | Sample text |
-| [Can a scanner read the label?](barcode-check.md) | First reading instructions | Sample text |
 
 ## Numbers, time and notation
 
 | Recipe | First input to edit | What you need |
 | --- | --- | --- |
-| [Add on an abacus](abacus-check.md) | First reading instructions | Sample text |
-| [Solve a letter sum](alphametic-check.md) | First reading instructions | Sample text |
 | [Sort objects into sets](venn-check.md) | First review instructions | Sample text |
-| [Read a clock face](clock-check.md) | First review instructions | Sample text |
+| [Can you catch the train?](clock-check.md) | Now | Sample image |
 
 ## Pictures that play tricks
 
@@ -201,7 +192,6 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Read a picture at two sizes](squint-test.md) | Surface | Sample text |
 | [Compare a stereo pair](stereo-check.md) | Setting | Sample text |
 | [Separate words from ink colors](stroop-check.md) | Word reading instructions | Sample text |
-| [Check the picture inside the frame](droste-check.md) | Setting | Sample text |
 
 ## Composition and illustration
 
@@ -212,26 +202,24 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Compare front and back views](turnaround-check.md) | Setting | Sample text |
 | [Show a change over time](metamorphosis-check.md) | Left panel instructions | Sample text |
 | [Remove an object and its traces](vanish-check.md) | First reading instructions | Sample text |
-| [Place the focus in a scene](focus-check.md) | Setting | Sample text |
-| [Compare object sizes](scale-check.md) | Setting | Sample text |
+| [Pull focus between two characters](focus-check.md) | Scene | Sample text |
+| [Plan a miniature paper scene](scale-check.md) | Scene brief | Sample text |
 | [Test a vanishing point](perspective-check.md) | Setting | Sample text |
 | [Match a reflection](mirror-check.md) | Shore brief | Sample text |
 | [Check the direction of shadows](shadow-check.md) | Scene | Sample text |
 | [Make a shadow picture](shadow-play-check.md) | First review instructions | Sample text |
 | [Compare water and rock detail](shutter-check.md) | First reading instructions | Sample text |
 | [Freeze a moving ball](strobe-check.md) | First reading instructions | Sample text |
+| [Hide an initial in the stars](constellation-check.md) | Place to remember | Sample text |
 
 ## Patterns and materials
 
 | Recipe | First input to edit | What you need |
 | --- | --- | --- |
 | [Test a repeating tile](tile-check.md) | First review instructions | Sample text |
-| [Reflect a pattern across a square](kaleidoscope-check.md) | First review instructions | Sample text |
 | [Show fluorescent colors](glow-check.md) | First reading instructions | Sample text |
-| [Draw a heat map](thermal-check.md) | First review instructions | Sample text |
 | [Layer liquids by density](settle-check.md) | First review instructions | Sample text |
 | [Count spirals in a flower](phyllotaxis-check.md) | First reading instructions | Sample text |
-| [Trace a drawn knot](knot-check.md) | Tracing instructions | Sample text |
 | [Split a texture into material maps](material-maps.md) | Material brief | Sample text |
 | [Grow a ceramic tile mural](rewrite-check.md) | Tile motifs | Sample text |
 
@@ -242,22 +230,14 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Balance a beam](balance-check.md) | First review instructions | Sample text |
 | [Follow a Newton’s cradle](cradle-check.md) | First reading instructions | Sample text |
 | [Follow a gear train](gear-check.md) | Start panel instructions | Sample text |
-| [Trace a pulley system](pulley-check.md) | First reading instructions | Sample text |
-| [Compare stretched springs](spring-check.md) | First reading instructions | Sample text |
 | [Trace a ball in flight](trajectory-check.md) | First reading instructions | Sample text |
 | [Trace a rolling wheel](cycloid-check.md) | First reading instructions | Sample text |
-| [Compare floating objects](float-check.md) | First reading instructions | Sample text |
 | [Compare connected water levels](level-check.md) | First review instructions | Sample text |
 | [Track a spreading spot](diffusion-check.md) | First reading instructions | Sample text |
 | [Trace an oscilloscope curve](lissajous-check.md) | First reading instructions | Sample text |
-| [Add two waveforms](superposition-check.md) | First reading instructions | Sample text |
 | [Trace a circuit diagram](circuit-check.md) | First review instructions | Sample text |
-| [Compare compass directions](field-check.md) | First review instructions | Sample text |
 | [Draw light bending in glass](refraction-check.md) | First review instructions | Sample text |
-| [Check a lens diagram](lens-check.md) | First reading instructions | Sample text |
 | [Split light with a prism](spectrum-check.md) | First reading instructions | Sample text |
 | [Inspect a ball-and-stick model](molecule-check.md) | Model setting | Sample text |
-| [Read a contour map](contour-check.md) | First reading instructions | Sample text |
-| [Map a constellation](constellation-check.md) | First reading instructions | Sample text |
 | [Light a crescent moon](moon-phase-check.md) | First reading instructions | Sample text |
 | [Compare seasons in orbit](solstice-check.md) | First reading instructions | Sample text |

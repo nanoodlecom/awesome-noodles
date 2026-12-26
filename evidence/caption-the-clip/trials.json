@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-26",
+  "selected": "mistralai/mistral-5-flash",
+  "settings": {
+    "temperature": 0,
+    "maxTokens": 2400,
+    "reasoningEffort": "low"
+  },
+  "runs": [
+    {
+      "model": "moonshotai/kimi-k3.2-flash",
+      "input": "umbrella.txt",
+      "prompt": "Original",
+      "costUsd": 0.0004452,
+      "chosen": false,
+      "output": "umbrella-kimi.srt",
+      "score": {
+        "cues": 7,
+        "correct": 7,
+        "final": true,
+        "valid": true,
+        "blocks": 7,
+        "packets": 7,
+        "maxLine": 28,
+        "maxCps": 12.94,
+        "issues": {}
+      },
+      "phrases": {
+        "pause": true,
+        "hanging": []
+      }
+    },
+    {
+      "model": "mistralai/mistral-5-flash",
+      "input": "umbrella.txt",
+      "prompt": "Original",
+      "costUsd": 0.00038853,
+      "chosen": false,
+      "output": "umbrella-mistral.srt",
+      "score": {
+        "cues": 7,
+        "correct": 7,
+        "final": true,
+        "valid": true,
+        "blocks": 7,
+        "packets": 7,
+        "maxLine": 36,
+        "maxCps": 12.94,
+        "issues": {}
+      },
+      "phrases": {
+        "pause": false,
+        "hanging": [
+          2
+        ]
+      }
+    },
+    {
+      "model": "mistralai/mistral-5-flash",
+      "input": "umbrella.txt",
+      "prompt": "Phrases",
+      "costUsd": 0.000343965,
+      "chosen": true,
+      "output": "umbrella.srt",
+      "score": {
+        "cues": 7,
+        "correct": 7,
+        "final": true,
+        "valid": true,
+        "blocks": 7,
+        "packets": 7,
+        "maxLine": 36,
+        "maxCps": 12.94,
+        "issues": {}
+      },
+      "phrases": {
+        "pause": true,
+        "hanging": []
+      }
+    },
+    {
+      "model": "mistralai/mistral-5-flash",
+      "input": "parcel.txt",
+      "prompt": "Phrases",
+      "costUsd": 0.0003468,
+      "chosen": true,
+      "output": "parcel.srt",
+      "score": {
+        "cues": 7,
+        "correct": 7,
+        "final": true,
+        "valid": true,
+        "blocks": 7,
+        "packets": 7,
+        "maxLine": 33,
+        "maxCps": 12.82,
+        "issues": {}
+      }
+    }
+  ],
+  "overlap": {
+    "model": "mistralai/mistral-5-flash",
+    "input": "overlap.txt",
+    "prompt": "Phrases",
+    "costUsd": 7.578e-05,
+    "output": "warning.txt",
+    "expected": "CHECK TIMING 2",
+    "passed": true
+  },
+  "totalUsd": 0.001600275
+}

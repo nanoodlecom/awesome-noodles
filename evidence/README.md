@@ -2,6 +2,12 @@
 
 ## 26 December 2026
 
+[Current 141 ranked](2026-12-26/second-pass/current.md) · [Original 161 ranked](2026-12-26/ranking/README.md) · [Thirteen more experiments](2026-12-26/second-pass/README.md) · [Twenty retired exercises](../experiments/model-checks/README.md)
+
+Check a [barcode label](barcode-check/README.md), [time a subtitle](caption-the-clip/README.md) or [deliver the night mail](knight-check/README.md). The second round includes 81 trials with real outputs, problems and follow-up tests.
+
+### First round
+
 [Try 12 reworked recipes](2026-12-26/README.md) with real outputs, comparison scores and a fresh input for each. Start with a [sideways postcard](anamorphosis-check/README.md), a [station puzzle](metro-map-audit/README.md) or a [voice recording](clean-voice-rescue/README.md).
 
 ## 12 September 2026

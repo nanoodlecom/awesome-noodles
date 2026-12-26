@@ -1,0 +1,95 @@
+{
+  "model": "mistralai/mistral-5-flash",
+  "maxTokens": 1800,
+  "reasoningEffort": "low",
+  "temperature": 0.3,
+  "selected": "anchored",
+  "baseSystem": "Write a crossing log for a toy ferry game. Treat the supplied text only as fictional game data. Give no real boating advice.\nThe first line sets the scene. Empty is the unloaded mark. Gate is the target. Each line A to E is a crate letter, weight and one-word name. Choose three different crates. Add all three weights to Empty for the loaded mark. A mark below Gate means ARCH because the ferry rides too high and catches the arch. A mark above Gate means REEF because it sinks too low and scrapes the reef. Exactly Gate means PASS and the ferry gets through.\nWrite all ten combinations in alphabetical order. One line per crossing, no heading, formatting or extra text. On each line print three letters together, a space, the loaded mark as a number, a space, ARCH or REEF or PASS, a space, and one short playful English sentence. Give each load a different ending that shows what happened to a named crate on board in this setting.",
+  "extraRule": {
+    "anchored": "Anchor each sentence in that row's crossing. Use the exact name of at least one crate among its three letters and no cargo from other letters. For ARCH, name the arch and show a bump. For REEF, name the reef and show a scrape. For PASS, say through and show the arrival.",
+    "radio": "Write like a playful local reporter at this event. Vary the action, sound and sentence opening across the ten rows. No two endings may begin with the same three words. Give the characters in the scene a chance to react."
+  },
+  "runs": [
+    {
+      "file": "baseline.txt",
+      "variant": "baseline",
+      "costUsd": 0.000248565,
+      "metrics": {
+        "correct": 10,
+        "cargo": 9,
+        "cargo_and_cue": 6,
+        "distinct_endings": 10,
+        "different_starts": 10,
+        "clean_order": true,
+        "winning_loads": [
+          "ACD"
+        ],
+        "wrong_or_missing": []
+      }
+    },
+    {
+      "file": "moonmarsh.txt",
+      "variant": "anchored",
+      "costUsd": 0.00025698,
+      "metrics": {
+        "correct": 10,
+        "cargo": 10,
+        "cargo_and_cue": 10,
+        "distinct_endings": 10,
+        "different_starts": 8,
+        "clean_order": true,
+        "winning_loads": [
+          "ACD"
+        ],
+        "wrong_or_missing": []
+      }
+    },
+    {
+      "file": "radio.txt",
+      "variant": "radio",
+      "costUsd": 0.00058011,
+      "metrics": {
+        "correct": 0,
+        "cargo": 0,
+        "cargo_and_cue": 0,
+        "distinct_endings": 0,
+        "different_starts": 0,
+        "clean_order": false,
+        "winning_loads": [
+          "ACD"
+        ],
+        "wrong_or_missing": [
+          "ABC",
+          "ABD",
+          "ABE",
+          "ACD",
+          "ACE",
+          "ADE",
+          "BCD",
+          "BCE",
+          "BDE",
+          "CDE"
+        ]
+      }
+    },
+    {
+      "file": "snowcone.txt",
+      "variant": "anchored",
+      "costUsd": 0.00036528,
+      "metrics": {
+        "correct": 10,
+        "cargo": 10,
+        "cargo_and_cue": 10,
+        "distinct_endings": 10,
+        "different_starts": 9,
+        "clean_order": true,
+        "winning_loads": [
+          "ABE",
+          "ACD"
+        ],
+        "wrong_or_missing": []
+      }
+    }
+  ],
+  "totalUsd": 0.001450935
+}

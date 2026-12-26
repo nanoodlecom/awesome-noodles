@@ -1,0 +1,7 @@
+0 | 84% | WIDE | ferry at right edge near wake, lighthouse rock behind
+1 | 72% | BOTH | ferry crossing in front of lighthouse rock
+2 | 60% | BOTH | ferry left of rock, lighthouse tower right
+3 | 38% | WIDE | ferry mid-left with yellow flag, lighthouse on right
+4 | 21% | WIDE | ferry near left shore, sun behind it
+
+Each number is the horizontal crop center as a percent from the left edge of the 16:9 source; the 9:16 crop spans about ±15.8% around it. On WIDE frames the ferry and lighthouse can't share one portrait crop, so the ferry stays centered — if both subjects matter, consider fitting the full wide shot with padding instead. Check ferry motion between the 1-second samples, since it travels fast and the crop center swings from 84% to 21%. I haven't produced or previewed a finished edit — verify these against your timeline.

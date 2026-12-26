@@ -10,7 +10,7 @@ const read = name => readFileSync(new URL(name, folder), 'utf8');
 test('archived checks retain their graph and notes outside the editor catalog', () => {
   const index = read('README.md');
   const names = readdirSync(folder).filter(f => f.endsWith('.noodle-graph.json'));
-  assert.equal(names.length, 16);
+  assert.equal(names.length, 36);
   for (const name of names) {
     const slug = name.split('.')[0];
     const notes = slug + '.NOTE.txt';

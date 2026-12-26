@@ -85,17 +85,17 @@ test('the terminal edit includes every prompt in full and uses matching files on
   }
 });
 
-test('the new report limits cover both readings and warn readers about longer replies', () => {
-  for (const slug of ['float-check', 'pulley-check', 'superposition-check', 'words-only-repaint']) {
-    const entry = rows.find(e => e.slug === slug);
-    const comparison = slug === 'words-only-repaint';
-    const limit = comparison ? 1200 : 2400;
-    for (const id of comparison ? ['checker'] : ['surveyor', 'surveyor2']) {
-      const node = entry.graph.nodes.find(n => n.id === id);
-      assert.equal(Number(node.fields.maxTokens), limit, slug + ' ' + id);
+test('longer reports keep their limits and active readers see the cost warning', () => {
+  const entry = rows.find(e => e.slug === 'words-only-repaint');
+  assert.equal(Number(entry.graph.nodes.find(n => n.id === 'checker').fields.maxTokens), 1200);
+  assert(entry.caution.includes('1,200') && entry.caution.includes('can cost more'));
+  assert(renderRecipe(entry).split('## Inputs')[0].includes(entry.caution));
+  for (const slug of ['pulley-check', 'superposition-check']) {
+    const path = new URL('../experiments/model-checks/' + slug + '.noodle-graph.json',import.meta.url);
+    const graph = JSON.parse(readFileSync(path, 'utf8'));
+    for (const id of ['surveyor', 'surveyor2']) {
+      assert.equal(Number(graph.nodes.find(n => n.id === id).fields.maxTokens), 2400, slug + ' ' + id);
     }
-    assert(entry.caution.includes(limit.toLocaleString('en-US')) && entry.caution.includes('can cost more'), slug);
-    assert(renderRecipe(entry).split('## Inputs')[0].includes(entry.caution), slug + ' warning missing');
   }
 });
 

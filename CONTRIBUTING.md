@@ -32,7 +32,7 @@ For a damaged scan, show which features to compare with the original.
 }
 ```
 
-When one edit needs several inputs, put their remaining IDs in `also`, in the order someone should visit them. Each must be editable without a wire. Name the text inputs in `edit` so readers can find them. For example, the [folding recipe](recipes/fold-check.md) uses `"first": "ask"` and `"also": ["ask2"]` to give both pictures the same reading instructions. Keep the answer out of both prompts. The [poster recipe](recipes/one-photo-whole-campaign.md) starts with a photo and follows it with three different prompts.
+When one edit needs several inputs, put their remaining IDs in `also`, in the order someone should visit them. Each must be editable without a wire. Name the text inputs in `edit` so readers can find them. For example, the [folding recipe](recipes/fold-check.md) uses `"first": "ask"` and `"also": ["ask2"]` to give both pictures the same reading instructions. Keep the answer out of both prompts. The [ad recipe](recipes/one-photo-whole-campaign.md) starts with a product photo. Its three layouts share the same **Set design**, **Props** and **Ad copy**.
 
 If you include a measured comparison, save the examples, scoring method and limitations in `evidence/SLUG/README.md`. Set `"measured": true` in the recipe’s `recipe-checks.json` record. For each upload, map its node ID to the PNG or MP4 filename in the same directory under `samples`. The voice cleanup sample uses a pinned public WAV link. Check that the input is safe to share. The title will open this exact graph and both commands will use the sample files.
 

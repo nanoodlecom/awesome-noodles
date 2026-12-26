@@ -1,0 +1,21 @@
+Moonmarsh. A frog choir races to a midnight wedding.
+Empty 2
+Gate 15
+A 2 veil
+B 3 trumpet
+C 5 fireflies
+D 6 cake
+E 9 tuba
+
+Ticket ACE 18
+
+ABC 12 ARCH The veil bumps the arch and flutters upside down.
+ABD 13 ARCH The trumpet bumps the arch and honks a flat note.
+ABE 16 REEF The tuba scrapes the reef and splutters bubbles.
+ACD 15 PASS The cake glides through and arrives for the wedding.
+ACE 18 REEF The fireflies scrape the reef and blink in dizzy spirals.
+ADE 19 REEF The veil scrapes the reef and trails frothy lace.
+BCD 16 REEF The trumpet scrapes the reef and coughs up a bubble.
+BCE 19 REEF The fireflies scrape the reef and form a sorry glow.
+BDE 20 REEF The cake scrapes the reef and loses a sugary layer.
+CDE 22 REEF The tuba scrapes the reef and toots one last blub.

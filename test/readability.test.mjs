@@ -127,7 +127,7 @@ test('the wiring distinguishes an independent edit from a gated or parallel pict
 
 test('run commands and result tables keep the work that was reviewed', () => {
   // Check the published commands as text. No shell or provider is needed.
-  const media = new Set(['image','edit','resize','vframes','ivideo','tvideo','lipsync',
+  const media = new Set(['image','edit','resize','composite','vframes','ivideo','tvideo','lipsync',
     'combine','soundtrack','extractaudio','trim','music','remix','tts','cleanvoice','model3d']);
   for (const e of entries) {
     const body = renderRecipe(e).split('## Use the terminal')[1];
@@ -154,6 +154,7 @@ test('run commands and result tables keep the work that was reviewed', () => {
     }
     const rows = table.split('\n').filter(line => /^\| \d+\./.test(line));
     const expected = [];
+    let cursor = 0;
     for (const [i, n] of steps.entries()) {
       const final = !e.graph.links.some(l => l.from.node === n.id);
       const label = e.slug + ' ' + n.id;
@@ -163,7 +164,7 @@ test('run commands and result tables keep the work that was reviewed', () => {
       if (final) assert.equal(selected.has(n.id), saveText, label + ' final text file');
       else if (needsFile) assert(selected.has(n.id), label + ' omitted from the command');
       if (!final && !selected.has(n.id)) continue;
-      const row = rows[expected.length];
+      const row = rows[cursor++];
       assert(row?.startsWith('| ' + (i + 1) + '. ' + n.name.replaceAll('|','\\|') + ' | '), label);
       if (final) {
         const prefix = n.name.split(/[^a-zA-Z0-9._-]+/).join('_');
@@ -171,9 +172,15 @@ test('run commands and result tables keep the work that was reviewed', () => {
         assert(row.endsWith(media.has(n.type) ? '· `' + prefix + '` |' : text), label);
       }
       else assert(row.endsWith('`step-' + n.id + (media.has(n.type) ? '' : '.txt') + '` |'), label);
+      if (n.type === 'decide' && n.fields.mode === 'pick' &&
+          e.graph.links.some(l => l.from.node === n.id && l.from.port === 'image')) {
+        const title = '| ' + (i + 1) + '. ' + n.name + ' | ';
+        assert.equal(rows[cursor++], title + 'Decision details · `step-' + n.id + '_decision.json` |');
+        assert.equal(rows[cursor++], title + 'Chosen picture · `step-' + n.id + '_image` |');
+      }
       expected.push(n.id);
     }
-    assert.equal(rows.length, expected.length, e.slug + ' stale row');
+    assert.equal(rows.length, cursor, e.slug + ' stale row');
     assert.deepEqual(flags, expected.filter(id => selected.has(id)), e.slug + ' unknown or unordered flag');
   }
 });

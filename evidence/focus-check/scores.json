@@ -1,0 +1,375 @@
+[
+  {
+    "label": "Short instruction",
+    "palette": "tide",
+    "near": "start.webp",
+    "far": "simple.webp",
+    "original": {
+      "detail_top": [
+        5.562,
+        3.07
+      ],
+      "detail_bottom": [
+        4.012,
+        4.276
+      ],
+      "focus_gain": [
+        1.386,
+        1.393
+      ],
+      "sharp_to_soft": [
+        1.812,
+        1.066
+      ],
+      "shift_percent": [
+        0.12,
+        0.27
+      ],
+      "passed": false
+    },
+    "preview": {
+      "detail_top": [
+        5.534,
+        3.062
+      ],
+      "detail_bottom": [
+        3.98,
+        4.239
+      ],
+      "focus_gain": [
+        1.39,
+        1.384
+      ],
+      "sharp_to_soft": [
+        1.807,
+        1.065
+      ],
+      "shift_percent": [
+        0.181,
+        0.302
+      ],
+      "passed": false
+    },
+    "notes": "The crab stayed detailed and the far side barely won the second shot.",
+    "cost_usd": 0.02,
+    "selected": false,
+    "inputs": {
+      "setting": "A handmade tide pool on a moonlit theater stage. Near left, a tiny scarlet windup crab with shiny enamel claws, black glass eyes and a brass key. Far right, a much larger turquoise tin octopus with engraved curling arms and bright yellow eyes peers at it from the wet black rocks. Silver light glints on still water. A deep charcoal backdrop.",
+      "camera": "Single cinematic macro photograph of the whole miniature scene from ground level. Frame both characters fully with a clear gap between them. They fill similar areas of the picture, centered at the left and right quarter marks. The near LEFT character is in perfect sharp focus, with crisp edges and intricate surface detail. The RIGHT character is farther away and very out of focus, with a soft recognizable silhouette. Strong optical lens blur, shallow depth of field. No writing or borders.",
+      "pull": "Shift focus to the distant character on the right. Keep the shot exactly the same."
+    }
+  },
+  {
+    "label": "Explicit blur",
+    "palette": "tide",
+    "near": "start.webp",
+    "far": "stronger.webp",
+    "original": {
+      "detail_top": [
+        5.562,
+        3.07
+      ],
+      "detail_bottom": [
+        3.194,
+        3.665
+      ],
+      "focus_gain": [
+        1.741,
+        1.194
+      ],
+      "sharp_to_soft": [
+        1.812,
+        1.147
+      ],
+      "shift_percent": [
+        0.44,
+        0.406
+      ],
+      "passed": false
+    },
+    "preview": {
+      "detail_top": [
+        5.534,
+        3.062
+      ],
+      "detail_bottom": [
+        3.16,
+        3.645
+      ],
+      "focus_gain": [
+        1.751,
+        1.19
+      ],
+      "sharp_to_soft": [
+        1.807,
+        1.153
+      ],
+      "shift_percent": [
+        0.543,
+        0.478
+      ],
+      "passed": false
+    },
+    "notes": "The same crab softened a little more. The curls of the octopus stayed indistinct.",
+    "cost_usd": 0.01,
+    "selected": false,
+    "inputs": {
+      "source": "start.webp before resizing",
+      "pull": "Refocus @Image1 without moving the camera. The entire foreground character on the LEFT is now heavily defocused, a soft silhouette with no surface texture or crisp edges. The distant character on the RIGHT is now tack sharp. Resolve fine surface details and sharp eyes there. Strong shallow depth of field. Preserve the exact positions, poses, colors, lighting and framing. Return one photograph."
+    }
+  },
+  {
+    "label": "Local 48",
+    "palette": "tide",
+    "pair": "local-48.webp",
+    "gap": 6,
+    "original": {
+      "detail_top": [
+        5.522,
+        0.363
+      ],
+      "detail_bottom": [
+        0.204,
+        3.075
+      ],
+      "focus_gain": [
+        27.018,
+        8.472
+      ],
+      "sharp_to_soft": [
+        15.21,
+        15.048
+      ],
+      "shift_percent": [
+        1.001,
+        1.525
+      ],
+      "passed": true
+    },
+    "preview": {
+      "detail_top": [
+        5.392,
+        0.523
+      ],
+      "detail_bottom": [
+        0.31,
+        3.092
+      ],
+      "focus_gain": [
+        17.421,
+        5.91
+      ],
+      "sharp_to_soft": [
+        10.306,
+        9.991
+      ],
+      "shift_percent": [
+        0.647,
+        1.039
+      ],
+      "passed": true
+    },
+    "notes": "The blurred side broke into large blocks. The join showed through the water.",
+    "cost_usd": 0,
+    "selected": false,
+    "inputs": {
+      "source": "start.webp before resizing",
+      "half_size": [
+        768,
+        864
+      ],
+      "reduced_size": [
+        48,
+        54
+      ]
+    }
+  },
+  {
+    "label": "Local 120",
+    "palette": "tide",
+    "pair": "local-120.webp",
+    "gap": 6,
+    "original": {
+      "detail_top": [
+        5.522,
+        0.981
+      ],
+      "detail_bottom": [
+        0.896,
+        3.075
+      ],
+      "focus_gain": [
+        6.164,
+        3.136
+      ],
+      "sharp_to_soft": [
+        5.63,
+        3.433
+      ],
+      "shift_percent": [
+        0.522,
+        0.617
+      ],
+      "passed": true
+    },
+    "preview": {
+      "detail_top": [
+        5.401,
+        1.186
+      ],
+      "detail_bottom": [
+        1.009,
+        3.089
+      ],
+      "focus_gain": [
+        5.355,
+        2.605
+      ],
+      "sharp_to_soft": [
+        4.556,
+        3.062
+      ],
+      "shift_percent": [
+        0.32,
+        0.518
+      ],
+      "passed": true
+    },
+    "notes": "The blocks were smaller. The join stayed visible and the head engraving stayed soft.",
+    "cost_usd": 0,
+    "selected": false,
+    "inputs": {
+      "source": "start.webp before resizing",
+      "half_size": [
+        768,
+        864
+      ],
+      "reduced_size": [
+        120,
+        135
+      ]
+    }
+  },
+  {
+    "label": "Shared original",
+    "palette": "tide",
+    "near": "tide-near.webp",
+    "far": "tide-far.webp",
+    "original": {
+      "detail_top": [
+        4.246,
+        1.915
+      ],
+      "detail_bottom": [
+        1.491,
+        7.707
+      ],
+      "focus_gain": [
+        2.848,
+        4.025
+      ],
+      "sharp_to_soft": [
+        2.217,
+        5.17
+      ],
+      "shift_percent": [
+        0.303,
+        0.622
+      ],
+      "passed": true
+    },
+    "preview": {
+      "detail_top": [
+        4.217,
+        1.93
+      ],
+      "detail_bottom": [
+        1.489,
+        7.702
+      ],
+      "focus_gain": [
+        2.833,
+        3.99
+      ],
+      "sharp_to_soft": [
+        2.185,
+        5.174
+      ],
+      "shift_percent": [
+        0.295,
+        0.959
+      ],
+      "passed": true
+    },
+    "notes": "The key and engraved curls came into focus in turn. A shell at lower left stayed unusually sharp.",
+    "cost_usd": 0.03,
+    "selected": true,
+    "inputs": {
+      "setting": "A handmade tide pool on a moonlit theater stage. Near left, a tiny scarlet windup crab with shiny enamel claws, black glass eyes and a brass key. Far right, a much larger turquoise tin octopus with engraved curling arms and bright yellow eyes peers at it from the wet black rocks. Silver light glints on still water. A deep charcoal backdrop.",
+      "camera": "A single cinematic photograph of this miniature scene at eye level with the characters. Tight framing. A clear gap at center separates the two characters. Each character fills its own half of the shot. Center their eyes at one quarter and three quarters of the width, halfway down the frame. Both characters are fully in focus. Use deep focus with extremely crisp eyes, intricate material textures and clear edges from front to back. Dim uncluttered background, no writing or borders.",
+      "front": "Use @Image1 as the exact scene. Apply a strong optical defocus effect across the entire RIGHT half, including the whole distant character, its eyes, and the surrounding scenery. Turn all the detail on the right into very soft, indistinct shapes with large discs of bokeh. Keep the entire near character on the LEFT tack sharp with its fine textures intact. Smooth transition across the empty middle. Only change the focus. Keep the exact framing, lighting, poses and positions.",
+      "back": "Use @Image1 as the exact scene. Apply a strong optical defocus effect across the entire LEFT half, including the whole foreground character, its eyes, and the surrounding scenery. Turn all the detail on the left into very soft, indistinct shapes with large discs of bokeh. Keep the entire distant character on the RIGHT tack sharp with its fine textures intact. Smooth transition across the empty middle. Only change the focus. Keep the exact framing, lighting, poses and positions."
+    }
+  },
+  {
+    "label": "New scene",
+    "palette": "forest",
+    "near": "forest-near.webp",
+    "far": "forest-far.webp",
+    "original": {
+      "detail_top": [
+        5.723,
+        0.598
+      ],
+      "detail_bottom": [
+        0.903,
+        5.826
+      ],
+      "focus_gain": [
+        6.336,
+        9.743
+      ],
+      "sharp_to_soft": [
+        9.572,
+        6.449
+      ],
+      "shift_percent": [
+        0.679,
+        0.495
+      ],
+      "passed": true
+    },
+    "preview": {
+      "detail_top": [
+        5.672,
+        0.641
+      ],
+      "detail_bottom": [
+        0.94,
+        5.763
+      ],
+      "focus_gain": [
+        6.033,
+        8.995
+      ],
+      "sharp_to_soft": [
+        8.853,
+        6.13
+      ],
+      "shift_percent": [
+        0.579,
+        0.348
+      ],
+      "passed": true
+    },
+    "notes": "The knitted tail and branch stayed put. The whiskers and the loops around the eyes came into focus in turn.",
+    "cost_usd": 0.03,
+    "selected": true,
+    "inputs": {
+      "setting": "A tiny knitting basket turned into a midnight forest. Near left, a golden yellow knitted mouse with a long curled tail and a black bead nose. Far right, a much larger violet crocheted owl with ivory eye rings watches it from a twig. Soft white moonlight catches the loose fibers. Dark moss underfoot and black felt behind them.",
+      "camera": "A single cinematic photograph of this miniature scene at eye level with the characters. Tight framing. A clear gap at center separates the two characters. Each character fills its own half of the shot. Center their eyes at one quarter and three quarters of the width, halfway down the frame. Both characters are fully in focus. Use deep focus with extremely crisp eyes, intricate material textures and clear edges from front to back. Dim uncluttered background, no writing or borders.",
+      "front": "Use @Image1 as the exact scene. Apply a strong optical defocus effect across the entire RIGHT half, including the whole distant character, its eyes, and the surrounding scenery. Turn all the detail on the right into very soft, indistinct shapes with large discs of bokeh. Keep the entire near character on the LEFT tack sharp with its fine textures intact. Smooth transition across the empty middle. Only change the focus. Keep the exact framing, lighting, poses and positions.",
+      "back": "Use @Image1 as the exact scene. Apply a strong optical defocus effect across the entire LEFT half, including the whole foreground character, its eyes, and the surrounding scenery. Turn all the detail on the left into very soft, indistinct shapes with large discs of bokeh. Keep the entire distant character on the RIGHT tack sharp with its fine textures intact. Smooth transition across the empty middle. Only change the focus. Keep the exact framing, lighting, poses and positions."
+    }
+  }
+]

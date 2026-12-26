@@ -62,4 +62,4 @@ python3 evidence/2026-12-26/recheck.py
 
 The last command prints the losing results too. “Missed target” is expected for the ferry. Check words, motifs, listening quality and the strength of an illusion yourself. The log’s `graph_sha256` covers stored defaults, model settings, prompts and wires. It ignores canvas placement, names and notes. Input files and text overrides vary across trials. A blank price means the runner supplied no amount.
 
-[All workflows](../../README.md) · [16 archived model checks](../../experiments/model-checks/README.md) · [Curation notes](../../CURATION.md)
+[All workflows](../../README.md) · [First 16 archived exercises](../../experiments/model-checks/README.md#first-review--16-exercises) · [Second round](second-pass/README.md) · [Curation notes](../../CURATION.md)

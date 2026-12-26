@@ -1,0 +1,3 @@
+Start F5
+Finish B1
+Blocked C3 D2 E2

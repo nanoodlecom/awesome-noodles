@@ -178,7 +178,7 @@ const actions = {
   text: "Supply text", choice: "Pick an option", upload: "Supply a picture",
   aupload: "Supply audio", vupload: "Supply a video", join: "Join text",
   llm: "Write a response", vision: "Read a picture", image: "Make a picture",
-  edit: "Edit a picture", inpaint: "Replace a region", resize: "Resize a picture",
+  edit: "Edit a picture", inpaint: "Replace a region", resize: "Resize a picture", composite: "Arrange pictures",
   combine: "Join clips", soundtrack: "Add a soundtrack", vframes: "Take stills",
   extractaudio: "Extract audio", trim: "Trim audio", music: "Make music",
   tts: "Read aloud", transcribe: "Transcribe audio", cleanvoice: "Isolate a voice",
@@ -250,9 +250,10 @@ Explore ${entries.length} editable [Nanoodle](https://nanoodle.com/) workflows. 
 In [Repeat a sound under a video](recipes/loop-a-soundtrack.md), the cyan wire carries the video and the green wire carries the new audio. [See all five wire types](https://branding.nanoodle.com/noodles/).
 
 - **First visit?** [Join two train shots](recipes/join-two-shots.md) or [animate a pixel fox](https://nanoodle.com/guide/examples/slice-3d) in your browser without a key. You can also [compare saved storyboard frames](evidence/README.md#storyboard-relay) or [try rewriting a short reply](recipes/humanize-comment.md).
-- **Play before you run.** [Try a silent password](evidence/read-my-lips/README.md), [flip one cell in Life](evidence/life-check/README.md) or [find five chart errors](evidence/bar-chart-audit/README.md). [See all 12 comparisons](evidence/2026-12-26/README.md) with their samples, scores and costs.
+- **[Play before you run](https://nanoodle.com/examples/library/play/).** [Try a silent password](evidence/read-my-lips/README.md), [flip one cell in Life](evidence/life-check/README.md) or [find five chart errors](evidence/bar-chart-audit/README.md). [See the first 12 comparisons](evidence/2026-12-26/README.md) with their samples, scores and costs.
+- **Second round.** [Catch a shelf label mix-up](evidence/barcode-check/README.md), [deliver the night mail](evidence/knight-check/README.md) or [follow a moving car](evidence/reframe-the-clip/README.md). [Compare all 13 changes](evidence/2026-12-26/second-pass/README.md).
 - **Explore a workflow.** Open a title to see the canvas or a recipe to see its **Wiring diagram**. In **Outline**, expand a name to trace its wires or choose **Read text** to copy a prompt. “Sample text” means you can keep the supplied inputs.
-- **Read a result before spending.** A recipe pairs an observation from a contributor’s notes with a check you can do yourself. In the [tree example](recipes/bst-check.md#check-the-result), all seven numbers are present but one missing line cuts off a branch.
+- **Read a result before spending.** In the [spot-the-difference game](recipes/spot-the-difference.md#check-the-result), a feather and a wax seal went missing on top of the five planned changes. [Browse the 141 current scores](evidence/2026-12-26/second-pass/current.md) or [see all 161 original rankings](evidence/2026-12-26/ranking/README.md).
 - **Run with care.** Check **Details** for what a run involves and how to judge the result. Generating new results sends the relevant inputs to the provider and can spend NanoGPT balance. Review the models and estimate first. A model’s own review can miss mistakes.
 
 [Five free edits with previews](https://nanoodle.com/guide/local-edits) · [Live library](https://nanoodle.com/examples/library/) · [Run from a terminal](recipes/) · [Contribute](CONTRIBUTING.md) · [Curation notes](CURATION.md)
@@ -292,7 +293,7 @@ For examples with model steps, read **Check the result** first. The observations
 Open **Try the edit from step 1 in the terminal** in a recipe that uses text. Copy each full prompt into the file named above it and edit the file. Add the listed options together before ${code("--out")}. Keep any photo, audio or video inputs in the command.
 
 - In the [paper folding example](fold-check.md#use-the-terminal), the same reading instructions go to both pictures. Edit ${code("input.txt")} once and pass it to both readers.
-- In the [sale poster](one-photo-whole-campaign.md#use-the-terminal), the three edits have different jobs. Update the product and label in all three files.
+- For [three ads from one photo](one-photo-whole-campaign.md#use-the-terminal), choose your product photo. Edit **Set design**, **Props** and **Ad copy** once each. All three layouts use the same brief.
 
 To keep the first results, change ${code("--out ./out")} to ${code("--out ./second")}. Running a model again can incur another charge.
 
@@ -302,11 +303,11 @@ Choose **one** of the versions tested with these recipes. The first download nee
 
 **[JavaScript](https://github.com/nanoodlecom/nanoodle-js)** — Use a current Node.js 24 release. Run this in your copy of awesome-noodles.
 
-${block("npm install --no-save https://github.com/nanoodlecom/nanoodle-js/archive/107843f7fc602d416bb07bdec993fb623b7eb4e1.tar.gz")}
+${block("npm install --no-save https://github.com/nanoodlecom/nanoodle-js/archive/d65586bbef8198926de465e3218fa541420e6607.tar.gz")}
 
 **[Python](https://github.com/nanoodlecom/nanoodle-py)** — Use Python 3.11 or newer. Activate a fresh virtual environment first.
 
-${block("python -m pip install https://github.com/nanoodlecom/nanoodle-py/archive/14b21d1c2124b00f1004442dc03ba31160ed1737.tar.gz")}
+${block("python -m pip install https://github.com/nanoodlecom/nanoodle-py/archive/92dbba95924991fae06a1a07733c9ccd0cdb6401.tar.gz")}
 
 Try ${code("npx nanoodle --help")} or ${code("nanoodle-py run --help")}. Look for ${code("--save-step")} to keep drafts, pictures and recordings that another step reviews. For video work, also look for ${code("--video-models")}. The version number alone may be the same as an older package.
 
@@ -348,7 +349,7 @@ const exercises = {
 // Runners print final text and save final media. If a later step reviews
 // a picture, leaving it out of the command can cost readers a second run.
 const resultKinds = {
-  image: "Picture", edit: "Picture", resize: "Picture", vframes: "Stills",
+  image: "Picture", edit: "Picture", resize: "Picture", composite: "Picture", vframes: "Stills",
   ivideo: "Video", tvideo: "Video", lipsync: "Video", combine: "Video", soundtrack: "Video",
   extractaudio: "Audio", trim: "Audio", music: "Audio", remix: "Audio", tts: "Audio",
   cleanvoice: "Audio", model3d: "3D file",
@@ -383,7 +384,15 @@ function planResults(e, steps) {
       if (e.practice || (!kind && !writing)) continue;
       where = (kind || "Text") + save(n.id, kind);
     }
-    rows.push("| " + (i + 1) + ". " + cell(n.name) + " | " + where + " |");
+    const row = "| " + (i + 1) + ". " + cell(n.name) + " | ";
+    rows.push(row + where + " |");
+    // A saved image selection includes the decision record and the chosen
+    // picture. Its extension depends on which of the inputs won.
+    if (keep.includes(n.id) && n.type === "decide" && n.fields.mode === "pick" &&
+        e.graph.links.some(l => l.from.node === n.id && l.from.port === "image")) {
+      rows.push(row + "Decision details · " + code("step-" + n.id + "_decision.json") + " |");
+      rows.push(row + "Chosen picture · " + code("step-" + n.id + "_image") + " |");
+    }
   }
   return { keep, rows, printed };
 }
@@ -459,16 +468,23 @@ export function renderRecipe(e, steps = recipeSteps(e)) {
       "[The rating is a separate result](../docs/check-a-revision.md).\n\n"
     : "";
   const own = "Find **" + e.first.key + "** on the canvas or use the magnifier beside its name in **Outline**. " + e.edit;
-  const sample = files.find(i => i.example);
-  const first = e.practice ? "Choose **Use sample** to fill the empty inputs." : own + (sample ?
+  const examples = files.filter(i => i.example);
+  const sample = examples[0];
+  const sampleLinks = examples.map(i => "[" + i.key + "](" + (i.hosted || "../" + i.example) + ")");
+  const first = e.practice ? "Choose **Use sample** to fill the empty inputs." :
+    examples.length > 1 ? own + " To reproduce the original run, load the samples for " +
+      sampleLinks.slice(0, -1).join(", ") + " and " + sampleLinks.at(-1) + " and keep the supplied text." :
+    own + (sample ?
     (sample.hosted ? " Copy the [sample URL](" + sample.hosted + ") to try the saved recording." :
       " To follow the worked example, download the [sample " + sample.kind + "](../" + sample.example + ") and keep the supplied text.") : "");
   const run = e.practice
     ? "Choose **Run** and keep the tab visible. These steps run on this device without a model or API key."
     : review + "Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.";
-  const ffmpeg = e.measured && steps.some(n => ["resize", "trim", "vframes"].includes(n.type));
+  const ffmpeg = e.measured && steps.some(n => ["trim", "vframes"].includes(n.type));
+  const images = e.measured && steps.some(n => ["resize", "composite"].includes(n.type));
   const cost = e.practice ? "Install FFmpeg with ffprobe. You can run this edit offline without a key." :
-    (ffmpeg ? "Install FFmpeg with ffprobe for the local media steps. " : "") +
+    (ffmpeg ? "Install FFmpeg with ffprobe for the local media steps. " :
+      images ? "The JavaScript runner can need FFmpeg and ffprobe for local image steps. Python uses Pillow. " : "") +
     "Generating results sends the relevant inputs to the provider and **spends balance**. Set " + code("NANOGPT_API_KEY") + " in your environment.";
   const practice = e.practice ? "\nUse your own files or save the examples in the table. They come from the [original run](https://nanoodle.com/guide/field-notes/#" + e.practice.story + "). Save each file under its linked name in the repository root for the commands below.\n" : "";
   const joinTip = steps.some(n => n.type === "join")
@@ -533,6 +549,7 @@ ${block("python3 " + e.simulation)}
     ". To keep these files next time, change " + code("--out ./out") + " to " + code("--out ./second") + ".\n\n| Step | Where to look |\n| --- | --- |\n" + rows.join("\n") + "\n\n";
   const example = [
     sample?.hosted ? "The commands use the public sample URL. Replace it with a direct HTTPS link to audio you have permission to share. Leave off the " + code("@") + "." :
+      examples.length > 1 ? "The commands use the samples from this repository. To try your own files, replace the paths after " + code("@") + "." :
       sample ? "The commands use the sample from this repository. To try your own file, replace the path after " + code("@") + "." :
       files.length ? "Use the paths to your files after " + code("@") + "." : "",
     textEdit(e),
@@ -546,6 +563,12 @@ ${block("python3 " + e.simulation)}
     e.worked.exercise,
     "",
   ].join("\n\n") : "";
+  const playable = [
+    "caption-the-clip", "clock-check", "contour-check", "float-check", "kanizsa-check",
+    "knight-check", "lens-check", "life-check", "morse-check", "read-my-lips", "reframe-the-clip"
+  ];
+  const player = playable.includes(e.slug)
+    ? "[Try without a key](https://nanoodle.com/examples/library/play/" + e.slug + "/) · " : "";
   const links = e.measured
     ? "[Open this version in Nanoodle](" + e.shareUrl + ") · [Graph JSON](../" + e.graphRel + ") · [Samples and scores](../" + e.measured + ")"
     : "[Open in Nanoodle](https://nanoodle.com/#library=" + e.slug + ") · [Graph JSON](../" + e.graphRel + ") · [Portable link](" + e.shareUrl + ")";
@@ -553,7 +576,7 @@ ${block("python3 " + e.simulation)}
 
 ${e.task}
 
-${links}${more}
+${player}${links}${more}${e.slug === "float-check" ? "\n\n**Avoid spoilers.** The player reveals your crossing alone. The graph produces all ten endings so you can play another round from the same log." : ""}
 
 ## Try it in the editor
 

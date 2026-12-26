@@ -1,0 +1,8 @@
+Tidepool Cinema
+Scale 1:18
+Backdrop 128 x 140 mm
+Gap 5 mm
+Full-size cutouts from left to right, width x height in cm
+A | Turquoise ticket booth with a scalloped roof | 94 x 212
+B | Yellow popcorn tub with red stripes | 72 x 112
+C | Red velvet cinema seat | 57 x 90

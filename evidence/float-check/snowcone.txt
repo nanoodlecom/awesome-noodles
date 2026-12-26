@@ -1,0 +1,21 @@
+Snowcone Bay. Penguins open a beach arcade at sunrise.
+Empty 3
+Gate 17
+A 1 tickets
+B 4 snowcones
+C 5 kites
+D 8 tokens
+E 9 jukebox
+
+Ticket ABE 17
+
+ABC 13 ARCH The tickets bumped the arch and fluttered into a penguin’s cap.
+ABD 16 ARCH The snowcones bumped the arch and became chilly hats for the penguins.
+ABE 17 PASS The jukebox rolled through, arriving to a sunrise dance on the dock.
+ACD 17 PASS The kites sailed through and arrived tangled in the arcade’s welcome banner.
+ACE 18 REEF The tickets scraped the reef and ended as a fluttery penguin flag.
+ADE 21 REEF The jukebox scraped the reef and ended playing a soggy victory tune.
+BCD 20 REEF The tokens scraped the reef and ended in a penguin’s snack jar.
+BCE 21 REEF The snowcones scraped the reef and ended as sandy penguin sundaes.
+BDE 24 REEF The snowcones scraped the reef and ended decorating a hermit crab’s sundae.
+CDE 25 REEF The kites scraped the reef and ended folded into a soggy seagull nest.
