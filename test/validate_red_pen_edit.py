@@ -155,7 +155,8 @@ with MockNanoGPT() as mock:
 
     wf = Workflow.load(GRAPH_PATH, base_url=mock.base_url, api_key="<redacted>")
     assert not wf.warnings, wf.warnings
-    result = wf.run({})
+    # Give independent steps their own replies in the mock server’s queue order.
+    result = wf.run({}, max_concurrency=1)
     for nid, run in result.nodes.items():
         print(f"  node {nid:10s} status={run.status} cost={run.cost_usd}")
     assert not result.errors, result.errors
