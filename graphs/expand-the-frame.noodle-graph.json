@@ -80,7 +80,7 @@
       "name": "Expand the frame",
       "fields": {
         "model": "bria/fibo-edit-1.5/expand",
-        "size": "1792x1024",
+        "size": "auto",
         "modelOpts": {
           "aspect_ratio": "16:9"
         }
