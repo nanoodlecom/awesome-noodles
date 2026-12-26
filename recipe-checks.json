@@ -570,9 +570,13 @@
   "try": "Hide the props and name the shadow. Uncover the table and check each prop. How much of the outline can you trace back to a particular object?"
  },
  "sheet-music-check": {
-  "source": "2 of 6 pitches are true on pixels",
-  "observation": "All six notes had the requested durations, but only two pitches matched on a manual check. The reader credited one. The edit added a seventh note.",
-  "try": "Find the center of each note head and identify its line or space. Compare pitch first, then recount the beats on both sides of the bar line."
+  "source": "held E4 across beats three and four",
+  "observation": "The 4/4 reading matched all six notes and both holds. In the first bar, E4 starts on beat three and continues on beat four. The second bar starts with a held F4.",
+  "try": "Count four taps while saying A4, G4, E4. Keep E4 going on the fourth tap. Then say F4 for two taps followed by A4 and B4.",
+  "measured": true,
+  "samples": {
+   "sheet": "lower.png"
+  }
  },
  "shutter-check": {
   "source": "the edit grew the water's soft zone",

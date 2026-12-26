@@ -599,15 +599,12 @@
       "revision": "tts"
     },
     "sheet-music-check": {
-      "title": "Read a melody from a score",
-      "task": "Draw a short melody and compare the notes and timing with the original bars.",
-      "first": "ask",
-      "edit": "Add “Use the center of each note head to decide whether it sits on a line or in a space.” Make the same change in Second reading instructions.",
-      "check": "Count the beats in each measure and check the pitches against the requested melody.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
+      "title": "Read a staff one beat at a time",
+      "task": "Turn a short treble exercise into a practice chart with one pitch per beat and a dash for each hold.",
+      "first": "sheet",
+      "edit": "Upload a clear crop of one or two complete bars, including the treble clef and time signature. Keep only quarter and half notes within the staff.",
+      "check": "Tap a steady pulse and read across each row. Check that each hollow note lasts two taps.",
+      "caution": "Use 3/4 or 4/4 with no sharps, flats, rests or chords. Check each pitch against the oval center. A question mark signals an uncertain note. If you get RETAKE, try a clearer crop or a simpler bar."
     },
     "read-my-lips": {
       "title": "Read my lips",

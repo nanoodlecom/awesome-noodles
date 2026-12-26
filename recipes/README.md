@@ -127,7 +127,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Listen for three echoes](echo-check.md) | First reading instructions | Sample text |
 | [Compare voice and emotion](feeling-check.md) | Listening instructions | Sample text |
 | [Check a spoken rhyme](rhyme-check.md) | Poem setting | Sample text |
-| [Read a melody from a score](sheet-music-check.md) | First reading instructions | Sample text |
+| [Read a staff one beat at a time](sheet-music-check.md) | Staff image | Sample image |
 | [Read my lips](read-my-lips.md) | Speaker brief | Sample text |
 | [Caption the speaking clip](caption-the-clip.md) | Speaker brief | Sample text |
 

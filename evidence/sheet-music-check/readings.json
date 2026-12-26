@@ -1,0 +1,62 @@
+[
+  {
+    "name": "bare-kimi",
+    "sample": "lower",
+    "model": "moonshotai/kimi-k3.2-flash",
+    "reply": "Bar 1 | F4 F4 E4 -\nBar 2 | E4 - F4 G4",
+    "measured": {
+      "pitch": "1/6",
+      "duration": "6/6",
+      "both": "1/6",
+      "beat": "3/8",
+      "bar": "0/2"
+    },
+    "costUSD": 0.0003327,
+    "costExact": true
+  },
+  {
+    "name": "guide-kimi",
+    "sample": "lower",
+    "model": "moonshotai/kimi-k3.2-flash",
+    "reply": "Bar 1 | A4 G4 E4 -\nBar 2 | G4 - F4 -\nBar 3 | G4 C5",
+    "measured": {
+      "pitch": "3/8",
+      "duration": "4/8",
+      "both": "3/8",
+      "beat": "5/10",
+      "bar": "1/3"
+    },
+    "costUSD": 0.0004134,
+    "costExact": true
+  },
+  {
+    "name": "guide-helium",
+    "sample": "lower",
+    "model": "google/gemini-4-helium",
+    "reply": "Bar 1 | A4 G4 E4 -\nBar 2 | F4 - A4 B4",
+    "measured": {
+      "pitch": "6/6",
+      "duration": "6/6",
+      "both": "6/6",
+      "beat": "8/8",
+      "bar": "2/2"
+    },
+    "costUSD": 0.005064,
+    "costExact": true
+  },
+  {
+    "name": "verify-helium-upper",
+    "sample": "upper",
+    "model": "google/gemini-4-helium",
+    "reply": "Bar 1 | F5 C5 -\nBar 2 | D5 E5 B4",
+    "measured": {
+      "pitch": "5/5",
+      "duration": "5/5",
+      "both": "5/5",
+      "beat": "6/6",
+      "bar": "2/2"
+    },
+    "costUSD": 0.004818,
+    "costExact": true
+  }
+]
