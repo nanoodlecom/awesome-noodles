@@ -191,7 +191,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 
 | Recipe | First input to edit | What you need |
 | --- | --- | --- |
-| [Stretch a hidden word](anamorphosis-check.md) | First reading instructions | Sample text |
+| [Make a tilt-to-read postcard](anamorphosis-check.md) | Poster word | Sample text |
 | [Flip a wireframe cube](bistable-check.md) | First impression prompt | Sample text |
 | [Camouflage an animal](blend-check.md) | First search instructions | Sample text |
 | [Draw an impossible triangle](impossible-loop-check.md) | First review instructions | Sample text |

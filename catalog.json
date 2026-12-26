@@ -1074,15 +1074,14 @@
   },
   "Pictures that play tricks": {
     "anamorphosis-check": {
-      "title": "Stretch a hidden word",
-      "task": "Paint a word so wide it becomes readable only after squeezing the image.",
-      "first": "ask",
-      "edit": "Add “Look at the shape in the corner separately from the letters.” Make the same change in Second reading instructions.",
-      "check": "Compare the wide and compressed views. Try reading the letters before seeing the answer.",
-      "revision": "edit",
+      "title": "Make a tilt-to-read postcard",
+      "task": "Turn a word and a scene into a long strip. Look along it from one end, then open the square reveal.",
+      "first": "word",
       "also": [
-        "ask2"
-      ]
+        "setting"
+      ],
+      "edit": "Try TIDE in Poster word and a breaching whale over turquoise waves in Illustration. Use three to six capital letters.",
+      "check": "Open the Wide strip first. Look along its long edge until the red sun looks round, then check the spelling in Square reveal."
     },
     "bistable-check": {
       "title": "Flip a wireframe cube",

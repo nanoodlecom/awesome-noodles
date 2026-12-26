@@ -20,9 +20,10 @@
   "try": "Underline just the first letter of each word. G stands for 5 and T for 1. O stands for 0, but it never comes first. Check the sum again."
  },
  "anamorphosis-check": {
-  "source": "COMET in clean, normal-proportioned capitals",
-  "observation": "COMET was already easy to read on the wide sign. Squeezing it made the letters tall and narrow and turned the round reference disc into an oval.",
-  "try": "Cover the word and compare the disc in the two views. Then uncover the word. Does it only become easy to read after squeezing?"
+  "source": "COMET came back with all five letters intact.",
+  "observation": "The strip turned the sun into a red streak 705 pixels wide and 59 high. After the squeeze it measured 176 by 177, with COMET above the observatory.",
+  "try": "Open the first strip and bring one short edge of the screen toward you until the sun looks round. Can you spot the shooting star before opening the square?",
+  "measured": true
  },
  "balance-check": {
   "source": "sunk halfway into the beam",
