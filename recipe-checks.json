@@ -89,9 +89,10 @@
   "try": "On a six by six grid, move a counter from B3 to D5 to F3. Cross out C4 and E4 as you pass over them. The start and both captured squares should be empty, as should D5."
  },
  "chladni-check": {
-  "source": "one crisp vertical",
-  "observation": "Both FOUR SQUARES images showed two sand lines crossing in the middle of the plate. They divided it into four equal areas.",
-  "try": "Trace each line all the way across. A cross has four arms but only two full lines. Check that no extra ridge cuts one of the four areas in half."
+  "source": "The DUST BLOOM print had eight pointed petals",
+  "observation": "The DUST BLOOM print had eight pointed petals with alternating gold and turquoise lines. The cover moved the design up for the title and changed some details at the center.",
+  "try": "Follow one tip clockwise to the next. Do the two petals have the same number of separate sand lines? Now compare the center on both pictures.",
+  "measured": true
  },
  "chord-check": {
   "source": "never played the lone control note",

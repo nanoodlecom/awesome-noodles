@@ -302,6 +302,16 @@
       "edit": "Describe a scene of separate, nameable objects with one stretch of surface deliberately left empty - the addition needs somewhere to land.",
       "check": "Read the final red-pen audit against the corrected photo: every carded edit landed, no red marks remain anywhere, and every unmarked object survived untouched.",
       "caution": "The marks are drawn by an image editor, not a graphics layer, so a circle can drift off its target; the audit grades from a blind surveyor's text, so a loosely named colour can score a miss the picture does not deserve."
+    },
+    "chladni-check": {
+      "title": "Make a sand rosette and album cover",
+      "task": "Design a Chladni-inspired sand print and turn it into a square cover with your own title.",
+      "first": "setting",
+      "also": [
+        "title"
+      ],
+      "edit": "Try six rounded petals in coral and ivory sand. Set Cover title to SOFT SIGNAL.",
+      "check": "Count the petals. Read the cover title and look for changes to the sand trails."
     }
   },
   "Everyday tasks": {
@@ -1486,17 +1496,6 @@
       "first": "ask",
       "edit": "Add “Check the size and the color at the center of each spot separately.” Make the same change in Second reading instructions.",
       "check": "Read the times, then compare the radii. Check the expected pattern for the supplied example.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "chladni-check": {
-      "title": "Draw a vibrating plate pattern",
-      "task": "Picture sand on a vibrating plate and compare the lines with the selected pattern.",
-      "first": "ask",
-      "edit": "Add “Trace each line from edge to edge. Mention any line that stops partway.” Make the same change in Second review instructions.",
-      "check": "Count the lines and inspect their crossings and symmetry against the plan.",
       "revision": "edit",
       "also": [
         "ask2"

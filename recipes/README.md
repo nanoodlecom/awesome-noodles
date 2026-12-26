@@ -80,6 +80,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Compile a scene from JSON](caption-compile.md) | Scene brief | Sample text |
 | [Carve the painting into stone](relief-carve.md) | Scene brief | Sample text |
 | [Follow the red pen marks](red-pen-edit.md) | Photo brief | Sample text |
+| [Make a sand rosette and album cover](chladni-check.md) | Sand motif | Sample text |
 
 ## Everyday tasks
 
@@ -248,7 +249,6 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Compare floating objects](float-check.md) | First reading instructions | Sample text |
 | [Compare connected water levels](level-check.md) | First review instructions | Sample text |
 | [Track a spreading spot](diffusion-check.md) | First reading instructions | Sample text |
-| [Draw a vibrating plate pattern](chladni-check.md) | First review instructions | Sample text |
 | [Trace an oscilloscope curve](lissajous-check.md) | First reading instructions | Sample text |
 | [Add two waveforms](superposition-check.md) | First reading instructions | Sample text |
 | [Trace a circuit diagram](circuit-check.md) | First review instructions | Sample text |
