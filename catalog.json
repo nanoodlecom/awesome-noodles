@@ -516,14 +516,12 @@
       "check": "Compare names, dates and numbers with the brief. Listen to each disputed word."
     },
     "clean-voice-rescue": {
-      "title": "Clean speech in a noisy clip",
-      "task": "Make a noisy market scene and compare transcripts before and after isolating the voice.",
-      "first": "brief",
-      "edit": "Change the offer in Filming brief and copy those exact words into The line. The transcripts are compared against it.",
-      "check": "Listen for lost syllables. Check the spoken line against both transcripts.",
-      "also": [
-        "line"
-      ]
+      "title": "Clean up a noisy voice note",
+      "task": "Paste a public WAV link to isolate the speaker and compare transcripts before and after cleanup.",
+      "first": "raw",
+      "edit": "Paste a direct HTTPS link under “or a public link”. Use a WAV up to 30 seconds and under 3 MB with a name, number or time you can check.",
+      "check": "Play both clips at the same volume. Listen to the pauses, then compare any words the transcripts disagree on.",
+      "caution": "Use only non-sensitive audio you may share. Local uploads cannot reach the cleaner. The cleaned transcript covers the first 30 seconds."
     },
     "dub-the-clip": {
       "title": "Dub a clip into another language",

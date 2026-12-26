@@ -106,9 +106,13 @@
   "try": "Read the four bulbs as two pairs. Blue and green should look equally bright. Compare them with yellow to see whether either one is actually glowing."
  },
  "clean-voice-rescue": {
-  "source": "Raw: 14 of 14 words heard",
-  "observation": "The final label said the voice was rescued, yet both transcripts already contained all fourteen words. The comparison found no recovered words.",
-  "try": "Listen to the original before reading either transcript. Write down any syllables you miss. Replay just those spots in the cleaned recording. Can you hear something new?"
+  "source": "Ferry test with the motor running.",
+  "observation": "The motor grew quieter and both transcripts kept gate 7 and 9:15. The cleaned transcript changed “blue ticket” to “boat ticket”. Both versions of the kitchen note matched all 16 words.",
+  "try": "Play the two ferry clips before reading the transcripts. Write down the last two words you hear in each. Compare them with the clean reference, then listen to the pauses in the kitchen clips.",
+  "measured": true,
+  "samples": {
+   "raw": "https://raw.githubusercontent.com/nanoodlecom/awesome-noodles/b01a69782703677beba1799394f1ce7b4d8ad765/evidence/clean-voice-rescue/ferry-noisy.wav"
+  }
  },
  "clip-to-comic": {
   "source": "the whole chain standing with the bell upright",
