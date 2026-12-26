@@ -348,11 +348,15 @@
       ]
     },
     "bar-chart-audit": {
-      "title": "Check a bar chart",
-      "task": "Turn a short brief into a dataset, draw the bars and read their values back.",
-      "first": "brief",
-      "edit": "Replace Saturday with another day in the title and the brief. Keep five drinks, one unit and a common baseline.",
-      "check": "Match each label, color and height to the table. Recheck the numbers yourself."
+      "title": "Proofread a bar chart",
+      "task": "Compare the title, unit and printed values in your chart with a source table. Get a list of corrections and missing labels.",
+      "first": "chart",
+      "also": [
+        "brief"
+      ],
+      "edit": "Upload a single-series bar chart. In Source table, replace the sample title, unit and category values. Use one line per category in any order.",
+      "check": "Compare the Chart and Source columns. Look for missing bars and check any question marks by eye.",
+      "caution": "Use a chart and data you can share with the model. This checks printed labels only. Inspect the bar lengths and axis yourself."
     },
     "metro-map-audit": {
       "title": "Check a transit map",

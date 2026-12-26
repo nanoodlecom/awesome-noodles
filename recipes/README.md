@@ -89,7 +89,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Preview a dish from a menu](menu-to-plate.md) | Menu photo | Your photo |
 | [Pick a book from your shelf](bookshelf-next-read.md) | Shelf photo | Your photo |
 | [Rewrite a reply](humanize-comment.md) | Draft | Sample text |
-| [Check a bar chart](bar-chart-audit.md) | Chart brief | Sample text |
+| [Proofread a bar chart](bar-chart-audit.md) | Chart image | Sample image |
 | [Check a transit map](metro-map-audit.md) | Metro brief | Sample text |
 
 ## Stories, motion and 3D

@@ -30,9 +30,13 @@
   "try": "Use the card’s distance steps. The stone gives 9 × 1 and the can gives 4 × 3. Check which side should drop, then look under each object to see whether it rests on the beam."
  },
  "bar-chart-audit": {
-  "source": "poster is titled",
-  "observation": "All five drink names and values matched. The poster said “Cafe Drinks” where the brief asked for “Saturday in Cups”.",
-  "try": "Read the title from the brief first. Then cover the printed numbers. Cold Brew at 84 should stand about three times as high as Espresso at 27. Do the heights tell the same story as the labels?"
+  "source": "The chart said Sunday orders",
+  "observation": "The chart said Sunday orders and showed 86 cups for Latte. The source said Saturday and 68 cups. Flat white had no printed number, so the report flagged it for review.",
+  "try": "Find Flat white in the sample chart. Is 31 printed above that bar or only in the source table? Look for a missing category and a new one before opening the list of corrections.",
+  "measured": true,
+  "samples": {
+   "chart": "coffee.png"
+  }
  },
  "barcode-check": {
   "source": "finds NO barcode",

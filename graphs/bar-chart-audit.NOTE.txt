@@ -1,4 +1,20 @@
 # recipe-note
+Proofread a bar chart • 2026-12-26
+
+Upload a chart and paste the source table, including the title and unit. Use one series with short, distinct category names and clear printed values. The workflow sends both inputs to Tencent HY 4.1 Flash. Only use material you can share. The earlier brief.text input now takes the source table. The chart.image upload is required.
+
+The chart said Sunday orders and printed 86 cups for Latte. The source said Saturday orders and 68. The model also spotted a missing Cappuccino, an extra Filter and a Flat white bar with no number. It put a question mark beside Flat white and kept the source value of 31 in its own column. Mocha had moved, but the label and value still matched.
+
+We set the expected rows by reading the charts and comparing with the source files. On the coffee chart, a direct comparison got 9 of 9 rows right. A separate transcription followed by a comparison cut off during row six at a 1,600 token limit per step. A shorter single prompt and a longer allowance for the direct prompt both got all 9. We chose the shorter single prompt at 1,600 tokens because it cost the least of the complete results. One earlier configuration with an unsupported reasoning setting failed before it could produce a comparison.
+
+After selection, we tried two new charts. The model correctly left all seven fields alone on a horizontal chart with percentage labels. It caught both problems in the packing chart, the unit kits instead of cases and 967 instead of 976 for Bay 2. All six rows matched our expected report.
+
+The three runs with the selected prompt cost $0.000214 for coffee, $0.000231 for seats and $0.000165 for packing, rounded from NanoGPT's reported charges. Each used one vision call at temperature 0. Future prices and results may vary.
+
+Read every row against the original, especially if the list ends abruptly. A correct printed label can sit above a misleading bar. Check the bar lengths, axis and source data yourself. The three charts, source tables, raw answers and scoring code are in evidence/bar-chart-audit/.
+
+---- Previous version, generated café poster (2026-11-11) ----
+
 Ask an image model for a bar chart and it will happily invent the data: bars that look plausible, numbers that were never yours, a sixth bar nobody ordered — and the poster looks so clean that nobody checks. This graph makes the chart answer for its numbers. A GLM data clerk writes a 5-line dataset from a brief — five real cafe drinks, each with an exact whole number of cups sold between 20 and 90, all five numbers different, each drink with its own bar colour (the default brief is a fictional cafe's 'Saturday in Cups' poster) — a second GLM turns the dataset into a chart-design brief, and Muse renders the poster: five bars on one shared baseline, heights proportional to the numbers, the drink's name under each bar and its exact number in large type above it. Then a Gemini vision chart checker reads only what is actually printed in the render, bar by bar, left to right, a GLM auditor scores the dataset against that read-back line by line (CHARTED / WRONG NUMBER / WRONG ORDER / MISSING, EXTRA lines for any bar that was never in the data, ending in an "X of 5 charted" summary), and a ⚖️ Decide judge (PPLX Decider) gives the headline verdict: **charted to data**, **numbers drifted**, **bars missing**, or **wrong chart**. The poster is not decoration here; it is a claim about five numbers, and two independent reads hold it to them.
 
 Why the loop matters: a chart is the one image whose entire job is to be believed. A swapped digit, a bar quietly taller than its label, a drink renamed to something more chart-like — each is a small lie that survives precisely because the design looks authoritative. Splitting the jobs across four model families is what makes the check honest: the model that wrote the numbers is not the model that drew them, and neither of them reads them back. The printed number above each bar is the contract — bar heights are vibes, but a printed 47 either says 47 or it does not, and the read-back scores the print, not the vibe.

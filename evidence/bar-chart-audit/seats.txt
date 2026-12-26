@@ -1,0 +1,7 @@
+Title: Seats filled
+Unit: %
+North hall: 44.6
+Dock 4: 75
+Sky loft: 91.5
+Studio: 68.2
+Courtyard: 61.9

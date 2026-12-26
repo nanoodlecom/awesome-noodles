@@ -1,0 +1,6 @@
+Title: Packing line
+Unit: cases
+Bay 1: 1024
+Bay 2: 976
+Bay 5: 1180
+Bay 10: 1109
