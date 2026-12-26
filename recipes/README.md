@@ -130,6 +130,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Check a spoken rhyme](rhyme-check.md) | Poem setting | Sample text |
 | [Read a staff one beat at a time](sheet-music-check.md) | Staff image | Sample image |
 | [Caption the speaking clip](caption-the-clip.md) | Speaker brief | Sample text |
+| [Play a chord from a diagram](fret-check.md) | Chord box | Sample image |
 
 ## Puzzles and games
 
@@ -184,7 +185,6 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Solve a letter sum](alphametic-check.md) | First reading instructions | Sample text |
 | [Sort objects into sets](venn-check.md) | First review instructions | Sample text |
 | [Read a clock face](clock-check.md) | First review instructions | Sample text |
-| [Check a guitar chord chart](fret-check.md) | First reading instructions | Sample text |
 
 ## Pictures that play tricks
 

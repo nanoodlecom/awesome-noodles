@@ -626,6 +626,17 @@
       "edit": "Describe one speaker and one setting with three short announcements to make - the clip is five seconds, so keep the lines short and the scene simple.",
       "check": "Read the final caption audit against the corrected clip: every line captioned completely, inside its frame window, with no extra words - and the speech itself word-perfect.",
       "caution": "The captions are the captioning tool's own transcription, not a supplied subtitle file, and timing is judged at one-second frame granularity - a caption half a second late inside the right frame still scores on time."
+    },
+    "fret-check": {
+      "title": "Play a chord from a diagram",
+      "task": "Upload a guitar chord box. See where to put your fingers, which strings to skip and where to start your strum.",
+      "first": "chart",
+      "also": [
+        "ask"
+      ],
+      "edit": "Upload one upright six-string diagram with the thick nut at the top and low E on the left. In Practice question, try “How can I avoid sounding the muted string as I strum?”",
+      "check": "Read from low E to high E. An X means skip and a ring means open. Count spaces down to each dot for its fret. A number inside a dot names a finger.",
+      "caution": "Use a single open-position shape without a capo or a barre. Crop out unrelated material before uploading."
     }
   },
   "Puzzles and games": {
@@ -1040,17 +1051,6 @@
       "first": "ask",
       "edit": "Add “Trace each hand from the center to its tip. Check which hand is longer.” Make the same change in Second review instructions.",
       "check": "Check the minute hand first, then where the hour hand should fall between numbers.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "fret-check": {
-      "title": "Check a guitar chord chart",
-      "task": "Draw a fingering diagram and work out the pitches from the strings and frets.",
-      "first": "ask",
-      "edit": "Add “Count vertical lines and spaces between frets before reading any markers.” Make the same change in Second reading instructions.",
-      "check": "Read from low string to high. Check the tuning, open strings and muted strings.",
       "revision": "edit",
       "also": [
         "ask2"

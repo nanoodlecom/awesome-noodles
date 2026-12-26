@@ -242,9 +242,13 @@
   "try": "Copy the six dots from the FIRST EDITION grid at the start of the run notes. Tuck the left half underneath, then fold the bottom half up. Which two dots can you see?"
  },
  "fret-check": {
-  "source": "phantom narrow column",
-  "observation": "The chord chart gained an extra vertical line beside the lowest string and seven rows instead of five. The edit moved some marks but left the extra lines.",
-  "try": "Count six string lines and five fret spaces before working out any notes. If you counted seven verticals, is one actually the edge of the box?"
+  "source": "On Amber the ring finger and little finger both land at fret 2.",
+  "observation": "On the amber chart, the dots marked 3 and 4 both sit at fret 2. The reader put the ring finger on G, the little finger on high E and left B open.",
+  "try": "Cover those two numbers and count spaces from the thick top line. Pluck G, B and high E separately. Can you keep the open B ringing between your fingertips?",
+  "measured": true,
+  "samples": {
+   "chart": "amber.png"
+  }
  },
  "fridge-to-feast": {
   "source": "One-Pan Cheddar Garden Fried Rice",
