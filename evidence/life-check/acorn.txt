@@ -1,0 +1,1 @@
+Plant my acorn drawing .O..... / ...O... / OO..OOO with the middle of its rectangle at (0,0). O means alive. Add a horizontal blinker centered at each corner of the square from (−7,−7) to (7,7). Leave everything else empty.

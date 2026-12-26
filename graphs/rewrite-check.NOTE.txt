@@ -1,4 +1,60 @@
 # recipe-note
+Grow a ceramic tile mural
+2026-12-26
+
+Pick one motif for pale tiles and another for dark ones. Enter two
+pairs of letters separated by a slash in Seed square, using A and B.
+Each letter grows into a 2 by 2 block. A puts pale tiles on the
+diagonal from top left to bottom right. B reverses that diagonal.
+
+Four foxes fill the corners and four meet in the middle.
+This is the default AB/BA mural. Replace the third letter to get AB/AA.
+In the second mural the foxes and moths swapped places in the lower
+left quarter. All twelve other tile positions kept the same motif.
+Changing a letter gives you a fresh painting, so brushwork can vary
+anywhere in the picture.
+
+To sketch a plan, give each A the two rows AB and BA. Give each B
+the rows BA and AB. Join the blocks side by side. Read A as pale and
+B as dark in the finished grid. Any valid seed uses eight of each.
+Try a different layout without spending credit by running
+python3 evidence/rewrite-check/measure.py AA/BB
+
+What the runs showed
+
+The NanoGPT catalog on 2026-12-26 listed meta/muse-image-2 at $0.01
+per square image. We chose it to handle both the placement rule and
+the painting in one call. Each run of the selected recipe cost $0.01.
+
+We compared four designs on the two woodland patterns and BB/AB with
+fish and shells. Asking for more open glaze improved contrast on the
+woodland patterns, but that design misplaced three tiles in the sea mural.
+A separate mistralai/mistral-5-flash step wrote correct rows each time.
+Each design using that step misplaced two tiles in one of its murals.
+
+We kept the one-call version with standard spacing. All 48 tile
+backgrounds matched the rule. We checked all 48 motifs by eye as well.
+With that choice fixed, we tried AA/BA with lemons on white and stars
+on cobalt. All 16 backgrounds and motifs matched again. Every mural
+had four complete rows and columns with no stray text. The 13 runs
+cost $0.13036216 in total, including the discarded versions.
+
+Check the subjects and the grid by eye. A brightness check on its own
+can miss a swapped motif or count a broad brushstroke as background.
+See evidence/rewrite-check/README.md for the artwork, full measurements,
+prices and alternate input. Fresh generations may differ.
+
+Input changes
+
+Tile motifs uses the old setting.text key for the artwork description.
+Seed square uses seed.text for the layout. This version removes the image
+readers and their ask.text and ask2.text prompts. The notes below cover
+the earlier seven-tile workflow and its original test.
+
+--------------------------------------------------------------------
+Previous version • SUN TERRACE
+--------------------------------------------------------------------
+
 Can you predict the row of tiles before you see the picture?
 
 Try SUN TERRACE on paper

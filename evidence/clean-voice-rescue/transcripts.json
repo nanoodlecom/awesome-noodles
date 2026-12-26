@@ -1,0 +1,56 @@
+{
+  "ferry": {
+    "script": "Meet me at gate seven. The ferry leaves at nine fifteen. Bring your blue ticket.",
+    "details": [
+      "gate seven",
+      "nine fifteen"
+    ],
+    "runs": [
+      {
+        "cleaner": "elevenlabs",
+        "recognizer": "voxtral-small-transcribe-3-0",
+        "before": "Meet me at gate 7. The ferry leaves at 9:15. Bring your blue ticket.",
+        "after": "Meet me at gate 7, the ferry lane is at gate 15, bring your blue ticket."
+      },
+      {
+        "cleaner": "veed",
+        "recognizer": "voxtral-small-transcribe-3-0",
+        "before": "Meet me at gate 7. The ferry leaves at 9:15. Bring your blue ticket.",
+        "after": "Mutiny at Gate 7. The ferry leaves at 9.15. Bring your boat ticket."
+      },
+      {
+        "cleaner": "veed",
+        "recognizer": "microsoft/mai-transcribe-2.5",
+        "before": "Meet me at Gate 7. The ferry leaves at 9:15. Bring your blue ticket.",
+        "after": "Nutni at gate 7. The ferry leaves at 9:15. Bring your board ticket."
+      },
+      {
+        "cleaner": "veed",
+        "recognizer": "gemini-transcribe-1",
+        "before": "Meet me at the ferry lanes at 9:15. Bring your boarding ticket.",
+        "after": "Meet me again sir. The ferry leaves at 9:15. Bring your boat ticket."
+      },
+      {
+        "cleaner": "veed",
+        "recognizer": "elevenlabs/scribe-v3",
+        "before": "Meet me at Gate 7. The ferry leaves at 9:15. Bring your blue ticket.",
+        "after": "Meet me at Gate 7. The ferry leaves at 9:15. Bring your boat ticket."
+      }
+    ]
+  },
+  "kitchen": {
+    "script": "Fold in half a cup of oats. Bake for twelve minutes, then let the cookies cool.",
+    "details": [
+      "half a cup",
+      "twelve minutes"
+    ],
+    "runs": [
+      {
+        "cleaner": "veed",
+        "recognizer": "elevenlabs/scribe-v3",
+        "before": "Fold in half a cup of oats. Bake for 12 minutes, then let the cookies cool.",
+        "after": "Fold in half a cup of oats. Bake for 12 minutes, then let the cookies cool."
+      }
+    ]
+  }
+}

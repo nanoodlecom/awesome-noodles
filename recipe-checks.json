@@ -20,9 +20,10 @@
   "try": "Underline just the first letter of each word. G stands for 5 and T for 1. O stands for 0, but it never comes first. Check the sum again."
  },
  "anamorphosis-check": {
-  "source": "COMET in clean, normal-proportioned capitals",
-  "observation": "COMET was already easy to read on the wide sign. Squeezing it made the letters tall and narrow and turned the round reference disc into an oval.",
-  "try": "Cover the word and compare the disc in the two views. Then uncover the word. Does it only become easy to read after squeezing?"
+  "source": "COMET came back with all five letters intact.",
+  "observation": "The strip turned the sun into a red streak 705 pixels wide and 59 high. After the squeeze it measured 176 by 177, with COMET above the observatory.",
+  "try": "Open the first strip and bring one short edge of the screen toward you until the sun looks round. Can you spot the shooting star before opening the square?",
+  "measured": true
  },
  "balance-check": {
   "source": "sunk halfway into the beam",
@@ -30,9 +31,13 @@
   "try": "Use the card’s distance steps. The stone gives 9 × 1 and the can gives 4 × 3. Check which side should drop, then look under each object to see whether it rests on the beam."
  },
  "bar-chart-audit": {
-  "source": "poster is titled",
-  "observation": "All five drink names and values matched. The poster said “Cafe Drinks” where the brief asked for “Saturday in Cups”.",
-  "try": "Read the title from the brief first. Then cover the printed numbers. Cold Brew at 84 should stand about three times as high as Espresso at 27. Do the heights tell the same story as the labels?"
+  "source": "The chart said Sunday orders",
+  "observation": "The chart said Sunday orders and showed 86 cups for Latte. The source said Saturday and 68 cups. Flat white had no printed number, so the report flagged it for review.",
+  "try": "Find Flat white in the sample chart. Is 31 printed above that bar or only in the source table? Look for a missing category and a new one before opening the list of corrections.",
+  "measured": true,
+  "samples": {
+   "chart": "coffee.png"
+  }
  },
  "barcode-check": {
   "source": "finds NO barcode",
@@ -69,20 +74,10 @@
   "observation": "Both COPPER BEECH pictures had all seven numbers. The missing line from 28 to 41 meant you could reach neither 41 nor 35 from the top.",
   "try": "Cover the line from 28 to 41 in the diagram at the start of the run notes. Try to reach 35 from 52 without lifting your finger. Uncover the line and try again."
  },
- "calendar-check": {
-  "source": "28 under SUNDAY",
-  "observation": "Both pictures got all 28 dates right on VELVET MONTH. It starts on Monday and ends on Sunday. This case has no empty cells to place.",
-  "try": "Trace Monday down the calendar. You should see 1, 8, 15 and 22. Try the last column too. If you get a different month, check the blank cells before day one separately."
- },
  "caption-the-clip": {
   "source": "the one the captioning tool heard",
   "observation": "Live-proven 2026-12-18: speech word-perfect in both takes and lines 1-2 captioned on time, but both audits returned CAPTIONS MISSING - line 3's caption sits in the final second (verified at 4.6s and 4.9s), past the last sampled frame at 4s.",
   "try": "Watch the corrected clip with the sound off and read the captions alone: do they say exactly the three carded lines, each while its line is being spoken? Then listen with the captions covered and check the speech itself against the card."
- },
- "capillary-check": {
-  "source": "tube 1 came out hairline-thin",
-  "observation": "BLUE BENCH called for the thinnest tube in position three. It appeared in position one. Two liquid levels still matched their planned heights.",
-  "try": "Rank the tubes by width. Then measure from the water line in the trough to the top of each blue column. Does the narrowest tube show the greatest rise?"
  },
  "character-to-rigged": {
   "source": "one skin of 52 joints",
@@ -95,9 +90,10 @@
   "try": "On a six by six grid, move a counter from B3 to D5 to F3. Cross out C4 and E4 as you pass over them. The start and both captured squares should be empty, as should D5."
  },
  "chladni-check": {
-  "source": "one crisp vertical",
-  "observation": "Both FOUR SQUARES images showed two sand lines crossing in the middle of the plate. They divided it into four equal areas.",
-  "try": "Trace each line all the way across. A cross has four arms but only two full lines. Check that no extra ridge cuts one of the four areas in half."
+  "source": "The DUST BLOOM print had eight pointed petals",
+  "observation": "The DUST BLOOM print had eight pointed petals with alternating gold and turquoise lines. The cover moved the design up for the title and changed some details at the center.",
+  "try": "Follow one tip clockwise to the next. Do the two petals have the same number of separate sand lines? Now compare the center on both pictures.",
+  "measured": true
  },
  "chord-check": {
   "source": "never played the lone control note",
@@ -110,9 +106,13 @@
   "try": "Read the four bulbs as two pairs. Blue and green should look equally bright. Compare them with yellow to see whether either one is actually glowing."
  },
  "clean-voice-rescue": {
-  "source": "Raw: 14 of 14 words heard",
-  "observation": "The final label said the voice was rescued, yet both transcripts already contained all fourteen words. The comparison found no recovered words.",
-  "try": "Listen to the original before reading either transcript. Write down any syllables you miss. Replay just those spots in the cleaned recording. Can you hear something new?"
+  "source": "Ferry test with the motor running.",
+  "observation": "The motor grew quieter and both transcripts kept gate 7 and 9:15. The cleaned transcript changed “blue ticket” to “boat ticket”. Both versions of the kitchen note matched all 16 words.",
+  "try": "Play the two ferry clips before reading the transcripts. Write down the last two words you hear in each. Compare them with the clean reference, then listen to the pauses in the kitchen clips.",
+  "measured": true,
+  "samples": {
+   "raw": "https://raw.githubusercontent.com/nanoodlecom/awesome-noodles/b01a69782703677beba1799394f1ce7b4d8ad765/evidence/clean-voice-rescue/ferry-noisy.wav"
+  }
  },
  "clip-to-comic": {
   "source": "the whole chain standing with the bell upright",
@@ -164,20 +164,10 @@
   "observation": "The reader called the red trail three arches touching the cobbles, then a floating wave on the copy. The contributor saw nearly identical curves with rounded tips.",
   "try": "Follow the red line from one low point to the next and count three arches. Zoom in on each low point. Can you see daylight between the line and the ground? Trace the blue line separately."
  },
- "dewey-check": {
-  "source": "641.508 FEASTS",
-  "observation": "The KITCHEN shelf placed SUPPERS at 641.5 before FEASTS at 641.508. It also put BROTHS at 641.09 before SAUCES at 641.1.",
-  "try": "Give each number three digits after the point by adding zeros on the right. Compare 641.500 with 641.508, then 641.090 with 641.100. Do the pairs appear in that order?"
- },
  "diffusion-check": {
   "source": "every front one band too large",
   "observation": "GREEN RETURN put the oldest drop on the left. The drops grew paler in the right order, but each colored area was one size larger than the card specified.",
   "try": "Start at time 1 on the right. The three radii should cover one fifth, two fifths and three fifths of a dish radius as you move left. Mark those distances on a strip of paper."
- },
- "dna-check": {
-  "source": "gold stars at opposite ends",
-  "observation": "The FERN picture had two rows of eight tiles and two gold stars. The upper star sat at the left end and the lower star at the right.",
-  "try": "Cover the letters. Count eight spaces in each row and mark both starred corners. Uncover the tiles one at a time and compare their positions with the diagram card."
  },
  "domino-check": {
   "source": "STAR-MOON, MOON-FISH",
@@ -190,9 +180,10 @@
   "try": "Cover the room with paper, leaving the painting visible. Write down the five objects in the order you see them. Which come before the lighthouse? Uncover the room and check it for stray objects."
  },
  "echo-check": {
-  "source": "only three strikes in all",
-  "observation": "The canyon recording asked for one wood block strike plus three echoes. The first listener counted three sounds altogether, at uneven intervals.",
-  "try": "Tap once for every sound you hear. Set the first tap aside. Do three repeats remain? Compare the gaps, then listen again for a drop in volume after each repeat."
+  "source": "The woodblock hit four times at 5, 500, 1000 and 1500 ms.",
+  "observation": "The woodblock countdown grew louder. The arcade zaps landed exactly half a second apart, but the third was louder than the second. The free mixer gave both a steady fade.",
+  "try": "Play the saved laser countdown, then its echo mix. Tap four times and listen for the third zap getting quieter. Try the first zap as a button sound.",
+  "measured": true
  },
  "edit-with-references": {
   "source": "the blind reader hedged on fine detail",
@@ -213,11 +204,6 @@
   "source": "plunger rod topped with its black knob",
   "observation": "The plan listed six parts for a French press. The picture showed five separate pieces because the knob was still attached to the plunger rod.",
   "try": "Sketch the six parts in order. Mark each gap you can see. If a gap is absent, can you still point to both of the parts it should separate?"
- },
- "falloff-check": {
-  "source": "the edit hid the control card entirely",
-  "observation": "After the edit, the three cards went from white to light gray to mid gray. The fourth card disappeared behind the screen, so the reader couldn’t check its shade.",
-  "try": "Find all four card outlines first. Put the three lit cards in order of distance from the bulb. Which pair shows the biggest change in shade?"
  },
  "feeling-check": {
   "source": "4.83s against round 1",
@@ -260,9 +246,13 @@
   "try": "Copy the six dots from the FIRST EDITION grid at the start of the run notes. Tuck the left half underneath, then fold the bottom half up. Which two dots can you see?"
  },
  "fret-check": {
-  "source": "phantom narrow column",
-  "observation": "The chord chart gained an extra vertical line beside the lowest string and seven rows instead of five. The edit moved some marks but left the extra lines.",
-  "try": "Count six string lines and five fret spaces before working out any notes. If you counted seven verticals, is one actually the edge of the box?"
+  "source": "On Amber the ring finger and little finger both land at fret 2.",
+  "observation": "On the amber chart, the dots marked 3 and 4 both sit at fret 2. The reader put the ring finger on G, the little finger on high E and left B open.",
+  "try": "Cover those two numbers and count spaces from the thick top line. Pluck G, B and high E separately. Can you keep the open B ringing between your fingertips?",
+  "measured": true,
+  "samples": {
+   "chart": "amber.png"
+  }
  },
  "fridge-to-feast": {
   "source": "One-Pan Cheddar Garden Fried Rice",
@@ -283,11 +273,6 @@
   "source": "the anchor audit scored 5 of 7 kept",
   "observation": "The review accepted the new bob, but the feature check gave five of seven. One description said “rounded chin” and the other said “soft square jawline.”",
   "try": "Crop both versions to the same face size. Cover the hair and compare the outlines of the chin and lips. Decide whether the picture changed or the descriptions used different words."
- },
- "hamming-check": {
-  "source": "ivory, black, black, ivory, ivory, black, black",
-  "observation": "The Lantern row read 0110011, with ivory for zero and black for one. It carried 1011. Both readings matched the plan.",
-  "try": "Take the third, fifth, sixth and seventh digits to recover the message. For one parity check, count the ones at positions 1, 3, 5 and 7. Is the total even?"
  },
  "hanoi-check": {
   "source": "the first live return of that headline verdict in ten attempts",
@@ -335,9 +320,10 @@
   "try": "Cover half the square and predict the direction of a matching tip on the other half. Uncover it. Even if the tips are mirror images of each other, do they face the way the plan asked?"
  },
  "kanizsa-check": {
-  "source": "the four slits actually gesture",
-  "observation": "The plan called for a square. The four cutouts pointed diagonally and suggested a diamond. The reader saw no complete shape in either version.",
-  "try": "Glance once and write down your first impression. For the square example, put a ruler along each edge of a cutout. Does it line up with an edge in the next disk?"
+  "source": "Four moons survived the outward turn",
+  "observation": "On the first night print the lower right moon vanished with the cutout. Turning the designs outward kept all four crescents. All four edges still had white gaps.",
+  "try": "Find the center of the top edge, between the two disks. Follow it down through the square. Is there any change in the paper color?",
+  "measured": true
  },
  "knight-check": {
   "source": "stars B4 and C3 correctly",
@@ -365,9 +351,10 @@
   "try": "Trace the tube along the bottom with your finger. Mark only the four connected vessels. Measure each waterline from the top of the picture using the same ruler."
  },
  "life-check": {
-  "source": "BIRTHS 2 of 2, SURVIVALS 3 of 3, DEATHS 2 of 2",
-  "observation": "In the glider example, two cells turned on, two turned off and three stayed on. Both grids had five live cells, but the shape changed.",
-  "try": "Place a tracing of the second grid over the first and mark the new cells. Each should have exactly three live neighbors in the original grid, counting diagonals."
+  "source": "The pinwheel opened with 28 live cells",
+  "observation": "The pinwheel opened with 28 live cells. By turn 62 it had 152. Switching off just one cell at the start left only 11 at the same turn.",
+  "try": "In the saved player, choose Pinwheel, press Reset and tap the top middle cell of the small ring. Slide to turn 62 and check the count. Undo the flip and compare the same turn.",
+  "measured": true
  },
  "lights-out-check": {
   "source": "B1 and A2, each toggled by both presses",
@@ -378,11 +365,6 @@
   "source": "it never closes",
   "observation": "The editor asked for a closed curve with three peaks and two touches on the right. The new drawing had all three peaks, one touch on the right and a loose end.",
   "try": "Follow the curve with a pencil on tracing paper. Mark each contact with the top and right edges in different colors. Can you reach your starting point without lifting the pencil?"
- },
- "luhn-check": {
-  "source": "3141592 on cream",
-  "observation": "The seven cream tiles read 3141592. The weighted sum was 30. The gold tile showed 0, which kept the total a multiple of ten.",
-  "try": "Cover the gold tile. Double the rightmost cream digit and then every other digit, adding the digits of any two-digit result. From left to right you should have 6, 1, 8, 1, 1, 9 and 4. Add them."
  },
  "map-colouring-check": {
   "source": "it swapped BLUE and GREEN",
@@ -415,9 +397,13 @@
   "try": "List the small things you can pick out in the first panel. Find each one in the second, then compare a fixed point in the background."
  },
  "metro-map-audit": {
-  "source": "the vertical line overlap the middle",
-  "observation": "Larkspur was the third stop on both lines of Kestwick Metro. The routes and names earned full marks, even though the vertical line crossed the label at the transfer.",
-  "try": "Trace five stops in each direction. Count the shared stop once to get nine distinct stations, then see if you can read its name without the plan."
+  "source": "Bell to Reef takes six stops and two transfers.",
+  "observation": "On Ternhaven, the route from Bell to Reef used six stops and two transfers. The planner changed at Market and Cove and ignored the unmarked crossing between Clock and Market.",
+  "try": "Follow the arrows from Bell to Market, then to Cove and on to Reef. Count the three red, one blue and two green segments. Which symbol would turn the bare crossing into a transfer?",
+  "measured": true,
+  "samples": {
+   "map": "ternhaven.png"
+  }
  },
  "minesweeper-check": {
   "source": "the single blank at row 5 column 3",
@@ -458,11 +444,6 @@
   "source": "a decorative opening quote mark",
   "observation": "The candle label survived all three edits. The sale text had the right words and an extra opening quotation mark.",
   "try": "Read the label and offer character by character, including punctuation. If a report mentions a change to the lid, compare the pictures to see if only the descriptions changed."
- },
- "paint-mix-check": {
-  "source": "a pale pink, a pale sky blue",
-  "observation": "Adding white gave pale pink and pale blue. With black, the results were maroon and navy. All four mixtures looked uniform.",
-  "try": "Cover the result column and predict which samples should get lighter or darker. Then look for streaks of either starting color in each result."
  },
  "paint-through-music": {
   "source": "a misty dawn over a quiet stone bridge",
@@ -554,25 +535,16 @@
   "observation": "The first picture had the planned six parasols, but its description said seven. By the third picture there were eight, all closed.",
   "try": "Choose a detail with a count. Make a row for each picture and write the actual count beside the number in its description. Where did they first disagree?"
  },
- "repose-check": {
-  "source": "the round-2 blind read truncated mid-line",
-  "observation": "The edit lowered the sand and marbles too far while leaving the gravel alone. The second report stopped mid-sentence, so that comparison came from the pictures.",
-  "try": "Measure each pile from the bench to its peak. Divide by the width of that same pile. A pile half as high as it is wide should read about 50."
- },
- "resistor-check": {
-  "source": "the VIOLET band is painted a pale lavender",
-  "observation": "All the color sequences matched. The faint lavender stripe was read as violet, and the picture showed the three bodies end to end instead of side by side.",
-  "try": "Read each set of bands from the same end and circle the hardest color to name. Check the arrangement of the three bodies separately."
- },
  "restore-the-photo": {
   "source": "the first probe restore invented a necklace",
   "observation": "An early repair added a necklace to a portrait. The first review missed it. A later version kept the neck bare while filling in the torn corner.",
   "try": "Place the original beside the repair. Cover the damaged areas on both. Check the ears, collar and hairline for details that appeared where the original was already intact."
  },
  "rewrite-check": {
-  "source": "Both readings were A A A A B B A",
-  "observation": "Both SUN TERRACE drawings had four circles, two squares and one last circle. Reading the row backward gives the same totals but puts the squares in the wrong places.",
-  "try": "Start with A and replace it with BBA. For the next round, change each B to AA and each A to BBA at the same time. Join AA, AA and BBA. The squares should be fifth and sixth."
+  "source": "Four foxes fill the corners and four meet in the middle.",
+  "observation": "The AB/BA mural put a fox at each corner and four more in the center. Changing the third letter to A swapped the fox and moth positions in the lower left quarter.",
+  "try": "Sketch the four quarters of AB/AA. Which quarter has its pale tiles at top right and bottom left? Check your rows against ABBA, BAAB, ABAB, BABA, reading A as light.",
+  "measured": true
  },
  "rhyme-check": {
   "source": "the poem's actual 28 words",
@@ -583,11 +555,6 @@
   "source": "crossings 2 and 6 carry the mouse",
   "observation": "Two trips called for the mouse when it was on the other bank. The revised chart showed the farmer returning alone on trips 2 and 6, and all seven trips worked.",
   "try": "Move three counters between two drawn banks. Before each trip, check that the passenger is there. Afterward, check who has been left together."
- },
- "roman-check": {
-  "source": "CM for 900, XL for 40, IV for 4",
-  "observation": "For 944, the plaque read CMXLIV. The three pairs stood for 900, 40 and 4, and the edit preserved all six letters.",
-  "try": "Copy the letters first. Group a smaller value with the larger one immediately after it, subtract within each allowed pair and add the results."
  },
  "say-it-back": {
   "source": "the cafe's name as a ninth fact",
@@ -603,11 +570,6 @@
   "source": "the listener heard a build",
   "observation": "The listener heard fast, dramatic strings and a steady build. The plan called for the music to swell and then settle, so the last of five checks was only a near match.",
   "try": "Replay just the final seconds. Listen for a drop in intensity, then compare your impression with the ending described in the plan."
- },
- "segment-check": {
-  "source": "every unlit segment shows as a faint dark outline",
-  "observation": "Three zeros and a nine glowed red on the display. Both readers left out the faint outlines of unlit bars, including the middle bar on each zero.",
-  "try": "Cover all but one digit. List only the bars that glow. Compare the middle and lower left bars of a zero with the same positions on a nine."
  },
  "semaphore-check": {
   "source": "the edit let figure 2's left arm fall",
@@ -630,9 +592,13 @@
   "try": "Hide the props and name the shadow. Uncover the table and check each prop. How much of the outline can you trace back to a particular object?"
  },
  "sheet-music-check": {
-  "source": "2 of 6 pitches are true on pixels",
-  "observation": "All six notes had the requested durations, but only two pitches matched on a manual check. The reader credited one. The edit added a seventh note.",
-  "try": "Find the center of each note head and identify its line or space. Compare pitch first, then recount the beats on both sides of the bar line."
+  "source": "held E4 across beats three and four",
+  "observation": "The 4/4 reading matched all six notes and both holds. In the first bar, E4 starts on beat three and continues on beat four. The second bar starts with a held F4.",
+  "try": "Count four taps while saying A4, G4, E4. Keep E4 going on the fourth tap. Then say F4 for two taps followed by A4 and B4.",
+  "measured": true,
+  "samples": {
+   "sheet": "lower.png"
+  }
  },
  "shutter-check": {
   "source": "the edit grew the water's soft zone",
@@ -643,11 +609,6 @@
   "source": "north pole lit then dark",
   "observation": "Both axes leaned left, but the suns were on the wrong sides. After the edit the north pole was lit in the first panel and dark in the second.",
   "try": "Use the small star to find the north pole in each panel. Compare the two tilts, then check which end of each axis is lit."
- },
- "sort-check": {
-  "source": "9 red, 7 yellow, 5 green, 8 blue",
-  "observation": "The four digits kept their colors through all three steps. Each intermediate column matched the sorting rule, and the second image preserved the whole sequence.",
-  "try": "Number the rows from the top. Compare rows 1 and 2, then 3 and 4. In the next step compare 1 with 3 and 2 with 4. Finish with 2 and 3, always putting the smaller digit above."
  },
  "spectrum-check": {
   "source": "six flat bands stacked red at the top",
@@ -668,11 +629,6 @@
   "source": "at 64 pixels the beans really are gone",
   "observation": "The full picture showed dark red and cream beans. At 64 pixels across, the reader saw a red heart but could no longer identify the beans.",
   "try": "Look at the small preview first. Name the shape without zooming, then open the large version and identify a single object along its edge."
- },
- "stack-check": {
-  "source": "CONTACT full at all six levels",
-  "observation": "The stack went from crate to lunchbox, book, tin, platter and pot. All six supports matched, although the reader called the platter a saucer.",
-  "try": "Start at the table and name what touches it. At each level, check what the next object is resting on before you compare the names."
  },
  "stereo-check": {
   "source": "rowboat 2, dog 4",
@@ -729,11 +685,6 @@
   "observation": "The arch peaked halfway across. A manual check put its height at about 39% of the horizontal distance. The closest choice the reader had was three sevenths, about 43%.",
   "try": "Mark the highest dot. Compare its height above the starting level with the horizontal distance across the whole arch. How close is that ratio to the reader’s choice?"
  },
- "tree-ring-check": {
-  "source": "the reader counted those sub-lines as rings",
-  "observation": "The plan had nine rings. The first reader found 12 by counting faint lines inside broad bands. After the edit it found 10 and called them all medium width.",
-  "try": "Trace two paths outward from the center. Check whether a faint line lies inside one broad band or marks the start of another."
- },
  "turnaround-check": {
   "source": "a position-by-position count gives at least 4 of 5",
   "observation": "The back of the clock was mistaken for a birdhouse. The report credited only one position, although the car, sunflower, robot and teddy were all in the expected places.",
@@ -753,11 +704,6 @@
   "source": "circle with tabs",
   "observation": "The buoy was in the correct overlap. The reader kept rejecting it as round because of a small fitting at the top, even after the edit.",
   "try": "Name each object’s color and shape before you assign it to a region. Check whether a small attachment changes your answer or crosses a circle."
- },
- "weave-check": {
-  "source": "the alternation readable at all 20 crossings",
-  "observation": "All 20 crossings alternated in both pictures. Small pieces of extra rows were visible along the top and bottom edges.",
-  "try": "Start with a complete crossing at the upper left. Record which strand is on top, work across one row and then down one column. Count complete crossings separately from clipped ones."
  },
  "word-square-check": {
   "source": "FISH / IDEA / SEAL / HALL",
@@ -830,9 +776,13 @@
   "try": "Read the corrected caption, then look at the corrected picture field by field: count each object, name its colour and zone, and read the sign. Which fields match the data, and did anything appear that the JSON never ordered?"
  },
  "read-my-lips": {
-  "source": "the audit is the finding",
-  "observation": "On the live run the designed five-word line was performed by the statue and read back from eight silent frames by a blind lip reader, then scored word by word against the script.",
-  "try": "Watch the clip with the sound off and write down the five words yourself before reading the transcript. Which words could you read, and which only wore a readable shape?"
+  "source": "The blind test changed the character and the legend",
+  "observation": "Reef repeated a shape and changed the code words. Mistral 5 Flash got both uses of the repeated shape right. Covering the mouth in the control drew four question marks.",
+  "try": "Try the two rounds in the offline game. Enter your four guesses before revealing the saved answer. A replay is free. Can you match the model on both rounds?",
+  "measured": true,
+  "samples": {
+   "clip": "orbit.mp4"
+  }
  },
  "cue-the-references": {
   "source": "the sampled frames are pixel-verified",

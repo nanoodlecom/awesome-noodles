@@ -140,7 +140,8 @@ with MockNanoGPT() as mock:
 
     wf = Workflow.load(GRAPH_PATH, base_url=mock.base_url, api_key="<redacted>")
     assert not wf.warnings, wf.warnings
-    result = wf.run({})
+    # Several steps are ready together. Keep their replies in the mock server’s queue order.
+    result = wf.run({}, max_concurrency=1)
     for nid, run in result.nodes.items():
         print(f"  node {nid:10s} status={run.status} cost={run.cost_usd}")
     assert not result.errors, result.errors
@@ -165,13 +166,7 @@ with MockNanoGPT() as mock:
     assert len(gens) == 6, len(gens)
     gmodels = [g.json["model"] for g in gens]
     assert gmodels == ["meta/muse-image/text-to-image"] + ["meta/muse-image/edit"] * 5, gmodels
-    # the four clerks and the stylist are all independent once the card
-    # exists, so the runner may call them in any order and the positional
-    # mock queue can hand any of their canned texts to any of them (CI
-    # shuffles them differently from a local run); live, each node's own
-    # system prompt names its job, so this is a mock artefact only. Assert
-    # the paint plus the four turn edits carry exactly the brief and the
-    # four clerk instructions between them, in some order.
+    # The first five pictures must account for the base brief and all four edits.
     head_prompts = {g.json["prompt"] for g in gens[0:5]}
     assert head_prompts == {BRIEF} | set(CLERK.values()), head_prompts
     assert NOTES in str(gens[5].json), "the repair must carry the editor's instruction verbatim"

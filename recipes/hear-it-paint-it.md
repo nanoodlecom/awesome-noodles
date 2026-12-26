@@ -43,7 +43,7 @@ In **Outline**, expand a name to see its connections. Follow a name under **Rece
 | --- | --- | --- |
 | 1. Sound script | Supply text | — |
 | 2. Listening instructions | Supply text | — |
-| 3. Make the soundscape | Make music | Sound script |
+| 3. Make the soundscape | Make a sound effect | Sound script |
 | 4. Identify the sounds | Write a response | Listening instructions<br>Make the soundscape |
 | 5. Describe a scene | Write a response | Identify the sounds |
 | 6. Script and sounds | Join text | Sound script<br>Identify the sounds |

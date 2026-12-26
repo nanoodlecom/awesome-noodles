@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // catalog.json is the editor-written copy. Derive names, filenames, inputs,
 // example commands and portable share links from the actual graphs.
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync, realpathSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync, realpathSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { authorInputs, independentRevision } from "./graph-io.mjs";
@@ -47,6 +47,37 @@ export function workedCheck(slug, note, record) {
   return { line: note.slice(0, start).split("\n").length, observation, exercise };
 }
 
+// A measured recipe pairs the exact graph with the material it was tested on.
+// Only voice isolation needs a hosted input. Pin its copy to a public commit.
+function measuredFiles(root, slug, inputs, record) {
+  if (!record?.measured && !record?.samples) return;
+  const dir = "evidence/" + slug + "/";
+  const page = dir + "README.md";
+  if (record.measured !== true || !existsSync(join(root, page)))
+    throw new Error("Missing measurements for " + slug);
+  const files = inputs.filter(i => i.required);
+  const samples = record.samples ?? {};
+  if (Object.keys(samples).length !== files.length) throw new Error("Unexpected sample count for " + slug);
+  for (const input of files) {
+    const sample = samples[input.nodeId];
+    if (typeof sample !== "string") throw new Error("Missing sample for " + input.cli);
+    let name = sample;
+    if (input.kind === "audio") {
+      const match = /^https:\/\/raw\.githubusercontent\.com\/nanoodlecom\/awesome-noodles\/[0-9a-f]{40}\/evidence\/clean-voice-rescue\/([\w-]+\.wav)$/.exec(sample);
+      if (slug !== "clean-voice-rescue" || !match) throw new Error("Expected a pinned voice sample");
+      input.hosted = sample;
+      name = match[1];
+    }
+    const ext = { image: "png", video: "mp4", audio: "wav" }[input.kind];
+    const path = join(realpathSync(root), dir, name);
+    if (!/^[\w-]+\.\w+$/.test(name) || !name.endsWith("." + ext) || !existsSync(path) ||
+        realpathSync(path) !== path || !statSync(path).isFile() || !statSync(path).size)
+      throw new Error("Invalid " + slug + " sample for " + input.cli);
+    input.example = dir + name;
+  }
+  return page;
+}
+
 export function collectRecipes(root = ROOT) {
   const entries = [];
   const groups = readJson(join(root, "catalog.json"));
@@ -68,6 +99,7 @@ export function collectRecipes(root = ROOT) {
         throw new Error(slug + (revision ? " needs revision set to " + revision : " has no separate revision. Remove revision."));
       const inputs = authorInputs(graph);
       if (copy.practice) practiceFiles(copy.practice, graph, inputs, slug);
+      const measured = measuredFiles(root, slug, inputs, checks.get(slug));
       const first = inputs.find(i => i.nodeId === copy.first);
       if (!first) throw new Error(slug + " needs an editable first input");
       const otherIds = copy.also ?? [];
@@ -93,7 +125,7 @@ export function collectRecipes(root = ROOT) {
       }
       const testFile = "test/validate_" + slug.replace(/-check$/, "").replaceAll("-", "_") + ".py";
       const simulation = existsSync(join(root, testFile)) ? testFile : null;
-      entries.push({ ...copy, group, slug, graphRel, graph, inputs, first, also, note, worked, simulation, shareUrl: makeLink(graph) });
+      entries.push({ ...copy, group, slug, graphRel, graph, inputs, first, also, note, worked, simulation, measured, shareUrl: makeLink(graph) });
     }
   }
   if (checks.size) throw new Error("Unknown recipes in recipe-checks.json: " + [...checks].join(", "));
@@ -154,6 +186,7 @@ const actions = {
   ivideo: "Animate a picture", vedit: "Edit a video", model3d: "Build a 3D model",
 };
 function action(n) {
+  if (n.type === "music" && /sound-effects|sfx/.test(n.fields.model)) return "Make a sound effect";
   if (n.type === "model3d" && n.fields.model === "hyper3d/lowpoly") return "Reduce mesh detail";
   if (n.type === "model3d" && n.fields.model === "hyper3d/rigging") return "Rig a character";
   if (n.type === "decide") {
@@ -188,6 +221,8 @@ function filename(input) {
 function needs(e) {
   const required = e.inputs.filter(i => i.required);
   if (!required.length) return "Sample text";
+  if (required[0].hosted) return "Public audio link";
+  if (required[0].example) return required[0].kind === "video" ? "Sample clip" : "Sample image";
   if (required.length === 1) return { image: "Your photo", video: "Your clip", audio: "Your audio" }[required[0].kind];
   const files = Object.groupBy(required, i => i.kind);
   return Object.entries(files).map(([kind, list]) => kind === "audio" ? "audio" :
@@ -202,7 +237,7 @@ function sections(entries, row, heading) {
 
 export function renderReadme(entries) {
   const table = sections(entries, e =>
-    `| [${e.title}](https://nanoodle.com/#library=${e.slug}) | ${e.task} | ${needs(e)} | [Recipe](recipes/${e.slug}.md) · [JSON](${e.graphRel}) |`,
+    `| [${e.title}](${e.measured ? e.shareUrl : "https://nanoodle.com/#library=" + e.slug}) | ${e.task} | ${needs(e)} | [Recipe](recipes/${e.slug}.md) · [JSON](${e.graphRel})${e.measured ? " · [Samples](" + e.measured + ")" : ""} |`,
     "| Open in Nanoodle | What you’ll do | Start with | Files |\n| --- | --- | --- | --- |");
   const contents = [...new Set(entries.map(e => e.group))].map(g =>
     `[${g}](#${g.toLowerCase().replace(/[^\w -]/g, "").replaceAll(" ", "-")})`).join(" · ");
@@ -215,11 +250,12 @@ Explore ${entries.length} editable [Nanoodle](https://nanoodle.com/) workflows. 
 In [Repeat a sound under a video](recipes/loop-a-soundtrack.md), the cyan wire carries the video and the green wire carries the new audio. [See all five wire types](https://branding.nanoodle.com/noodles/).
 
 - **First visit?** [Join two train shots](recipes/join-two-shots.md) or [animate a pixel fox](https://nanoodle.com/guide/examples/slice-3d) in your browser without a key. You can also [compare saved storyboard frames](evidence/README.md#storyboard-relay) or [try rewriting a short reply](recipes/humanize-comment.md).
+- **Play before you run.** [Try a silent password](evidence/read-my-lips/README.md), [flip one cell in Life](evidence/life-check/README.md) or [find five chart errors](evidence/bar-chart-audit/README.md). [See all 12 comparisons](evidence/2026-12-26/README.md) with their samples, scores and costs.
 - **Explore a workflow.** Open a title to see the canvas or a recipe to see its **Wiring diagram**. In **Outline**, expand a name to trace its wires or choose **Read text** to copy a prompt. “Sample text” means you can keep the supplied inputs.
 - **Read a result before spending.** A recipe pairs an observation from a contributor’s notes with a check you can do yourself. In the [tree example](recipes/bst-check.md#check-the-result), all seven numbers are present but one missing line cuts off a branch.
 - **Run with care.** Check **Details** for what a run involves and how to judge the result. Generating new results sends the relevant inputs to the provider and can spend NanoGPT balance. Review the models and estimate first. A model’s own review can miss mistakes.
 
-[Five free edits with previews](https://nanoodle.com/guide/local-edits) · [Search all workflows](https://nanoodle.com/examples/library/) · [Run from a terminal](recipes/) · [Contribute](CONTRIBUTING.md) · [Curation notes](CURATION.md)
+[Five free edits with previews](https://nanoodle.com/guide/local-edits) · [Live library](https://nanoodle.com/examples/library/) · [Run from a terminal](recipes/) · [Contribute](CONTRIBUTING.md) · [Curation notes](CURATION.md)
 
 ${contents}
 
@@ -247,7 +283,7 @@ For examples with model steps, read **Check the result** first. The observations
 
 1. [Set up one runner](#current-runners). Skip this if your runner already offers the options in your recipe.
 2. Open a recipe and try ${code("inspect")}. Once installed, the runner reads the file offline without a key. Review the prompts, models and file inputs.
-3. The [local video edits](#local-video-editing) run without a key. Install FFmpeg, including ffprobe. For model steps, set ${code("NANOGPT_API_KEY")} in your environment. Each model run can spend balance. Use media you have permission to send to the provider. Keep keys out of graphs, shell history and version control.
+3. Install FFmpeg with ffprobe for local media steps, including the [five video edits](#local-video-editing) that run without a key. For model steps, set ${code("NANOGPT_API_KEY")} in your environment. Each model run can spend balance. Use media you have permission to send to the provider. Keep keys out of graphs, shell history and version control.
 
 [Compare the five sample edits](https://nanoodle.com/guide/local-edits). Try one change in each recipe and save the second version in a new folder.
 
@@ -255,7 +291,7 @@ For examples with model steps, read **Check the result** first. The observations
 
 Open **Try the edit from step 1 in the terminal** in a recipe that uses text. Copy each full prompt into the file named above it and edit the file. Add the listed options together before ${code("--out")}. Keep any photo, audio or video inputs in the command.
 
-- In the [tile example](rewrite-check.md#use-the-terminal), the same reading instructions go to both pictures. Edit ${code("input.txt")} once and pass it to both readers.
+- In the [paper folding example](fold-check.md#use-the-terminal), the same reading instructions go to both pictures. Edit ${code("input.txt")} once and pass it to both readers.
 - In the [sale poster](one-photo-whole-campaign.md#use-the-terminal), the three edits have different jobs. Update the product and label in all three files.
 
 To keep the first results, change ${code("--out ./out")} to ${code("--out ./second")}. Running a model again can incur another charge.
@@ -321,6 +357,11 @@ const resultKinds = {
 function planResults(e, steps) {
   const used = new Set(e.graph.links.map(l => l.from.node));
   const keep = [], rows = [];
+  function save(id, media) {
+    if (!/^[A-Za-z0-9][A-Za-z0-9_-]*$/.test(id)) throw new Error("Unsafe step ID for CLI: " + id);
+    keep.push(id);
+    return " · " + code("step-" + id + (media ? "" : ".txt"));
+  }
   let printed = false;
   for (const [i, n] of steps.entries()) {
     const kind = resultKinds[n.type];
@@ -332,17 +373,15 @@ function planResults(e, steps) {
         where = kind + " · " + code(prefix);
       } else {
         printed = true;
-        where = "Read in the terminal";
+        where = "Read in the terminal" + (e.measured ? save(n.id, false) : "");
       }
     } else {
       // Keep the assignment and first review for independent comparison,
       // plus the transcripts, replies and selection behind a verdict.
       const writing = ["director", "checker", "guard"].includes(n.id) ||
-        n.type === "transcribe" || n.type === "decide" || (e.slug === "humanize-comment" && n.type === "llm");
+        n.type === "transcribe" || n.type === "decide" || ((e.measured || e.slug === "humanize-comment") && n.type === "llm");
       if (e.practice || (!kind && !writing)) continue;
-      if (!/^[A-Za-z0-9][A-Za-z0-9_-]*$/.test(n.id)) throw new Error("Unsafe step ID for CLI: " + n.id);
-      keep.push(n.id);
-      where = (kind || "Text") + " · " + code("step-" + n.id + (kind ? "" : ".txt"));
+      where = (kind || "Text") + save(n.id, kind);
     }
     rows.push("| " + (i + 1) + ". " + cell(n.name) + " | " + where + " |");
   }
@@ -395,7 +434,7 @@ export function renderRecipe(e, steps = recipeSteps(e)) {
   const hasVideo = e.graph.nodes.some(node => ["tvideo", "ivideo", "vedit", "lipsync"].includes(node.type));
   const { keep, rows, printed } = planResults(e, steps);
   const separator = keep.length || files.length > 1 || (hasVideo && files.length) ? " \\\n  " : " ";
-  const flags = files.map(i => separator + "--input " + i.cli + "=@" + filename(i)).join("") +
+  const flags = files.map(i => separator + "--input " + i.cli + "=" + (i.hosted || "@" + (i.example || filename(i)))).join("") +
     (hasVideo ? separator + "--video-models video-models.json" : "") +
     keep.map((id, i) => (i % 2 ? " " : separator) + "--save-step " + id).join("");
   const settings = hasVideo ? "Save the [public video settings](https://nano-gpt.com/api/v1/video-models) as " +
@@ -407,7 +446,8 @@ export function renderRecipe(e, steps = recipeSteps(e)) {
   const previews = e.inputs.some(i => samples.get(i.nodeId)?.endsWith("…"));
   const order = new Map(steps.map((node, i) => [node.id, i]));
   const inputRows = [...e.inputs].sort((a, b) => order.get(a.nodeId) - order.get(b.nodeId)).map(i => {
-    const how = i.sample ? "[" + filename(i) + "](" + i.sample + ")" : i.required ? "Your " + i.kind + ", e.g. " + code(filename(i)) : i.kind === "choice"
+    const how = i.example ? "[" + i.example.split("/").at(-1) + "](" + (i.hosted || "../" + i.example) + ")" :
+      i.sample ? "[" + filename(i) + "](" + i.sample + ")" : i.required ? "Your " + i.kind + ", e.g. " + code(filename(i)) : i.kind === "choice"
       ? "Pick " + i.options.map(code).join(" or ") : samples.get(i.nodeId);
     return `| ${cell(i.key)} | ${cell(how)} | ${code(i.cli)} |`;
   }).join("\n");
@@ -419,11 +459,16 @@ export function renderRecipe(e, steps = recipeSteps(e)) {
       "[The rating is a separate result](../docs/check-a-revision.md).\n\n"
     : "";
   const own = "Find **" + e.first.key + "** on the canvas or use the magnifier beside its name in **Outline**. " + e.edit;
-  const first = e.practice ? "Choose **Use sample** to fill the empty inputs." : own;
+  const sample = files.find(i => i.example);
+  const first = e.practice ? "Choose **Use sample** to fill the empty inputs." : own + (sample ?
+    (sample.hosted ? " Copy the [sample URL](" + sample.hosted + ") to try the saved recording." :
+      " To follow the worked example, download the [sample " + sample.kind + "](../" + sample.example + ") and keep the supplied text.") : "");
   const run = e.practice
     ? "Choose **Run** and keep the tab visible. These steps run on this device without a model or API key."
     : review + "Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.";
+  const ffmpeg = e.measured && steps.some(n => ["resize", "trim", "vframes"].includes(n.type));
   const cost = e.practice ? "Install FFmpeg with ffprobe. You can run this edit offline without a key." :
+    (ffmpeg ? "Install FFmpeg with ffprobe for the local media steps. " : "") +
     "Generating results sends the relevant inputs to the provider and **spends balance**. Set " + code("NANOGPT_API_KEY") + " in your environment.";
   const practice = e.practice ? "\nUse your own files or save the examples in the table. They come from the [original run](https://nanoodle.com/guide/field-notes/#" + e.practice.story + "). Save each file under its linked name in the repository root for the commands below.\n" : "";
   const joinTip = steps.some(n => n.type === "join")
@@ -481,13 +526,15 @@ ${block("python3 " + e.simulation)}
     " in Settings. If it is missing, [update the runner](README.md#current-runners) before continuing. Older versions save only the first picture.\n\n" : "";
   const save = keep.length ? "Check that " + code("npx nanoodle --help") + " or " + code("nanoodle-py run --help") +
     " lists " + code("--save-step") + ". If it’s missing, [install the current runner](README.md#current-runners). " +
-    "This option saves earlier results without repeating the model calls.\n\n" : "";
+    "This option saves " + (e.measured ? "the selected" : "earlier") + " results without repeating the model calls.\n\n" : "";
   const results = e.practice ? "" : "### Find your results\n\n" +
     "Open " + code("./out") + " and match the start of each filename to the step below. " +
     "The terminal shows the file paths" + (printed ? " and final text" : "") +
     ". To keep these files next time, change " + code("--out ./out") + " to " + code("--out ./second") + ".\n\n| Step | Where to look |\n| --- | --- |\n" + rows.join("\n") + "\n\n";
   const example = [
-    files.length ? "Use the paths to your files after " + code("@") + "." : "",
+    sample?.hosted ? "The commands use the public sample URL. Replace it with a direct HTTPS link to audio you have permission to share. Leave off the " + code("@") + "." :
+      sample ? "The commands use the sample from this repository. To try your own file, replace the path after " + code("@") + "." :
+      files.length ? "Use the paths to your files after " + code("@") + "." : "",
     textEdit(e),
   ].filter(Boolean).join("\n\n");
   const more = (e.guide ? " · [Saved result](https://nanoodle.com/guide/examples/" + e.slug + ")" : "") +
@@ -499,11 +546,14 @@ ${block("python3 " + e.simulation)}
     e.worked.exercise,
     "",
   ].join("\n\n") : "";
+  const links = e.measured
+    ? "[Open this version in Nanoodle](" + e.shareUrl + ") · [Graph JSON](../" + e.graphRel + ") · [Samples and scores](../" + e.measured + ")"
+    : "[Open in Nanoodle](https://nanoodle.com/#library=" + e.slug + ") · [Graph JSON](../" + e.graphRel + ") · [Portable link](" + e.shareUrl + ")";
   return `# ${e.title}
 
 ${e.task}
 
-[Open in Nanoodle](https://nanoodle.com/#library=${e.slug}) · [Graph JSON](../${e.graphRel}) · [Portable link](${e.shareUrl})${more}
+${links}${more}
 
 ## Try it in the editor
 

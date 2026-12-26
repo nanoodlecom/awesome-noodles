@@ -32,7 +32,9 @@ For a damaged scan, show which features to compare with the original.
 }
 ```
 
-When one edit needs several inputs, put their remaining IDs in `also`, in the order someone should visit them. Each must be editable without a wire. Name the text inputs in `edit` so readers can find them. For example, the [tile recipe](recipes/rewrite-check.md) uses `"first": "ask"` and `"also": ["ask2"]` to give both pictures the same reading instructions. Keep the answer out of both prompts. The [poster recipe](recipes/one-photo-whole-campaign.md) starts with a photo and follows it with three different prompts.
+When one edit needs several inputs, put their remaining IDs in `also`, in the order someone should visit them. Each must be editable without a wire. Name the text inputs in `edit` so readers can find them. For example, the [folding recipe](recipes/fold-check.md) uses `"first": "ask"` and `"also": ["ask2"]` to give both pictures the same reading instructions. Keep the answer out of both prompts. The [poster recipe](recipes/one-photo-whole-campaign.md) starts with a photo and follows it with three different prompts.
+
+If you include a measured comparison, save the examples, scoring method and limitations in `evidence/SLUG/README.md`. Set `"measured": true` in the recipe’s `recipe-checks.json` record. For each upload, map its node ID to the PNG or MP4 filename in the same directory under `samples`. The voice cleanup sample uses a pinned public WAV link. Check that the input is safe to share. The title will open this exact graph and both commands will use the sample files.
 
 If a rating ends a branch and another branch revises the same work, add
 `revision` with the type of the extra step (`edit`, `tts`, `music` or
@@ -91,7 +93,7 @@ The portable link works immediately. To publish the short editor link, sync the 
 
 You can test a recipe’s logic before paying for a run. For example, the [Tower of Hanoi test](test/validate_hanoi.py) works out the legal moves, then feeds the workflow a set of prepared answers. A passing test tells you the steps handled those answers correctly. You still need to look at a real drawing to check the disks.
 
-Use Python 3.11 or newer and a checkout of [nanoodle-py](https://github.com/nanoodlecom/nanoodle-py) beside this repository. The test server lives in the checkout. If you keep it elsewhere, set `NANOODLE_PY` to its path. Install FFmpeg with ffprobe for the video test. From the root of awesome-noodles, run the following in a Python virtual environment.
+Use Python 3.11 or newer and a checkout of [nanoodle-py](https://github.com/nanoodlecom/nanoodle-py) beside this repository. The test server lives in the checkout. If you keep it elsewhere, set `NANOODLE_PY` to its path. Install FFmpeg with ffprobe for the media tests. From the root of awesome-noodles, run the following in a Python virtual environment.
 
 ```sh
 python3 -m pip install "Pillow>=11.3"

@@ -1,0 +1,88 @@
+workflow	trial	purpose	status	models	completed_steps	reported_usd	complete_price	graph_sha256
+anamorphosis-check	direct01	comparison	complete	meta/muse-image-2	1	0.0100000000	yes	9401f0abf98faf0318c295e7d4d2353f4354bfb95a1268827bb0bb9d63dbd918
+anamorphosis-check	square01	comparison	complete	meta/muse-image-2	1	0.0100000000	yes	5ae14bd845e1fe6d62fde3527174fc59b4141ca6c6f6ac2a77c4aff1928fef04
+anamorphosis-check	margin01	comparison	complete	meta/muse-image-2	1	0.0100000000	yes	1164b451973470f05ed4c437777ffec779e65fd278ee4e834077d7e01e91ac9d
+anamorphosis-check	tide01	fresh input	complete	meta/muse-image-2	1	0.0100000000	yes	1164b451973470f05ed4c437777ffec779e65fd278ee4e834077d7e01e91ac9d
+bar-chart-audit	direct-coffee	comparison	rejected	tencent/hy4.1-flash	0		no	bb5fa02dc2b8969c7e8db0257a180e713be2a348838a81739045198b1cd7031a
+bar-chart-audit	direct-hy	comparison	complete	tencent/hy4.1-flash	1	0.0002363595	yes	183d7ead257f308cda39bb955ebe5a4a598f21d0ff6a4448648b7d2e3986a680
+bar-chart-audit	blind-hy	comparison	complete	tencent/hy4.1-flash + tencent/hy4.1-flash	2	0.0003835440	yes	546d29b33a69df6c6d1da93144befa5d81e1bd1356b7d2c46bd392be49838c54
+bar-chart-audit	concise-hy	comparison	complete	tencent/hy4.1-flash	1	0.0002137820	yes	c5143398ea088b8546b6d47118d1144a9693bae19351352ccc0d61c091515a0a
+bar-chart-audit	full-hy	comparison	complete	tencent/hy4.1-flash	1	0.0002334910	yes	8a7dbc0d7c0e418fbad3be0712dde0ccdbc9a892286b850b8992334af1d82cc5
+bar-chart-audit	final-depot	fresh input	complete	tencent/hy4.1-flash	1	0.0001647835	yes	c5143398ea088b8546b6d47118d1144a9693bae19351352ccc0d61c091515a0a
+bar-chart-audit	final-seats	fresh input	complete	tencent/hy4.1-flash	1	0.0002307825	yes	c5143398ea088b8546b6d47118d1144a9693bae19351352ccc0d61c091515a0a
+chladni-check	plain	comparison	complete	meta/muse-image-2 + meta/muse-image-2	2	0.0200000000	yes	443bccdf3a705c810de20845da619d050842de03b450204f3760161913c6aab7
+chladni-check	ripples	comparison	complete	meta/muse-image-2 + meta/muse-image-2	2	0.0200000000	yes	ce0601095dd8f3c7780a7fbf94fa123fb176a3c3f5ab7b4e1993911b9da67c83
+chladni-check	colors	comparison	complete	meta/muse-image-2 + meta/muse-image-2	2	0.0200000000	yes	7e3fc6ef14b6162919da2dda994502b995f56bceadc0ecaf64a83d119a4e7de3
+chladni-check	signal	fresh input	complete	meta/muse-image-2 + meta/muse-image-2	2	0.0200000000	yes	7e3fc6ef14b6162919da2dda994502b995f56bceadc0ecaf64a83d119a4e7de3
+chladni-check	repeat	repeat	complete	meta/muse-image-2 + meta/muse-image-2	2	0.0200000000	yes	7e3fc6ef14b6162919da2dda994502b995f56bceadc0ecaf64a83d119a4e7de3
+clean-voice-rescue	sources	make samples	complete	voxtral-mini-tts-3-0 + voxtral-mini-tts-3-0	2		no	76935ea9dd9801aff7fe52511749a76d18844769e2b06f77bd39d28436db83ba
+clean-voice-rescue	ferry-eleven	comparison	partial	voxtral-small-transcribe-3-0 + elevenlabs/audio-isolation + voxtral-small-transcribe-3-0	2	0.0105673333	no	333f450ff9b09ca1005078a6a19e0b9f659f29a69a5b14a1ae1aaccb0d2c66f1
+clean-voice-rescue	ferry-veed	comparison	complete	voxtral-small-transcribe-3-0 + veed/clean-audio + voxtral-small-transcribe-3-0	3	0.0137500000	no	909297d0e0f2444a5210593dc7dd6ebe1cc59ed614ba218cb8edc26147545822
+clean-voice-rescue	ferry-eleven-transcript	comparison	complete	voxtral-small-transcribe-3-0	1		no	d753411c8c1252fbe32794f40a0282aae50fde64cf76929505383662fbdd8388
+clean-voice-rescue	ferry-mai	comparison	complete	microsoft/mai-transcribe-2.5 + microsoft/mai-transcribe-2.5	2		no	11fc1f14d7074af7402b5d6193fe7a7c539126efd844d602092c37e0afdd340a
+clean-voice-rescue	ferry-gemini	comparison	complete	gemini-transcribe-1 + gemini-transcribe-1	2		no	f859679cabd16d5c912ba61b536384eb69ad07b30ee8b2f2aa8d79bfa7520074
+clean-voice-rescue	ferry-scribe	comparison	partial	elevenlabs/scribe-v3 + elevenlabs/scribe-v3	1		no	a5d62e8370d962d1071e63fa22bbe965ea16c98a269ba1622eb3d48eb1f0ee79
+clean-voice-rescue	ferry-scribe-wav	comparison	complete	elevenlabs/scribe-v3	1		no	a6c07d4c60a6cb38fd7dc38a653588c13fd75a9bb2ba934536671e4327fa9d2e
+clean-voice-rescue	kitchen-scribe	fresh input	complete	elevenlabs/scribe-v3 + veed/clean-audio + elevenlabs/scribe-v3	3	0.0137500000	no	2cc5462ab477794972804eb1170c1bfb42f0b2ef5a7348307cee03105e9d2886
+echo-check	plain-wood	comparison	complete	elevenlabs/sound-effects/v3	1	0.0080000000	yes	d04e386f9a59fdc85afec196816acbcca1be82c573803400aef527d4d206f657
+echo-check	timed-wood	comparison	complete	elevenlabs/sound-effects/v3	1	0.0080000000	yes	f57a309b79d6b331d1039cf71a75573441ca9023ec64f71339357d1269fafc16
+echo-check	pulse-wood	comparison	complete	elevenlabs/sound-effects/v3	1	0.0080000000	yes	46875856c4d62a6696bcafdae4f7fef200a149d57751b25c96e1a98beec66565
+echo-check	slow-wood	comparison	complete	elevenlabs/sound-effects/v3	1	0.0080000000	yes	15445ec1edf660b9bb3eabacc14778b1ebea863c98ca979cc8ff373807afe1da
+echo-check	sonilo-wood	comparison	complete	sonilo/v1.1/sound-effects	1	0.0054000000	yes	41b9a21ff86b460a25c995649e00a7dcdc817a1f60d318c69ae2123f77eafcee
+echo-check	cue-wood	comparison	complete	sonilo/v1.1/sound-effects	1	0.0036000000	yes	019b428a98a2066a5b6b1339674aee2444b31d47102ff02eb09447eac26a04b4
+echo-check	timer-wood	comparison	complete	elevenlabs/sound-effects/v3	1	0.0060000000	yes	b10ca7f428e7f74b9a6a5a85994f6057dadf57619b840be4bbda9e9570ddd9a8
+echo-check	timer-laser	fresh input	complete	elevenlabs/sound-effects/v3	1	0.0060000000	yes	b10ca7f428e7f74b9a6a5a85994f6057dadf57619b840be4bbda9e9570ddd9a8
+fret-check	baseline-amber	comparison	complete	mistralai/mistral-5-flash	1	0.0002917950	yes	bda51abbea38abb00aa110dbbed8abe7fad2ffdebc543f5fb98806c9c10e224c
+fret-check	baseline-indigo	comparison	complete	mistralai/mistral-5-flash	1	0.0001684800	yes	bda51abbea38abb00aa110dbbed8abe7fad2ffdebc543f5fb98806c9c10e224c
+fret-check	hy1-amber	comparison	rejected	tencent/hy4.1-flash	0		no	ec3b32c72f8809097ea5dec01e6eca1019a5b88d70b2fc9bdffb8732534d2524
+fret-check	hy1-indigo	comparison	rejected	tencent/hy4.1-flash	0		no	ec3b32c72f8809097ea5dec01e6eca1019a5b88d70b2fc9bdffb8732534d2524
+fret-check	high-amber	comparison	complete	tencent/hy4.1-flash	1	0.0003705160	yes	dd599f4807f48556321cdf2a59baf59f75930746d86bed444b3db800c8a028e5
+fret-check	high-indigo	comparison	complete	tencent/hy4.1-flash	1	0.0002724470	yes	dd599f4807f48556321cdf2a59baf59f75930746d86bed444b3db800c8a028e5
+fret-check	nano-amber	comparison	complete	mistralai/mistral-5-nano	1	0.0001668150	yes	b40e180f05f2acce18ce9d0df935798308f52616e5d4cfc450a45030b2f016e9
+fret-check	nano-indigo	comparison	complete	mistralai/mistral-5-nano	1	0.0001032075	yes	b40e180f05f2acce18ce9d0df935798308f52616e5d4cfc450a45030b2f016e9
+fret-check	baseline-rose	comparison	complete	mistralai/mistral-5-flash	1	0.0002611800	yes	bda51abbea38abb00aa110dbbed8abe7fad2ffdebc543f5fb98806c9c10e224c
+fret-check	baseline-ink	comparison	complete	mistralai/mistral-5-flash	1	0.0001655700	yes	bda51abbea38abb00aa110dbbed8abe7fad2ffdebc543f5fb98806c9c10e224c
+fret-check	stroke-ink	comparison	complete	mistralai/mistral-5-flash	1	0.0001760250	yes	7d723334ed0a6b250b46aed5c7dea07f6a48528aeff602871a0561b778524174
+fret-check	stroke-amber	comparison	complete	mistralai/mistral-5-flash	1	0.0002815500	yes	7d723334ed0a6b250b46aed5c7dea07f6a48528aeff602871a0561b778524174
+fret-check	stroke-rose	comparison	complete	mistralai/mistral-5-flash	1	0.0002455350	yes	7d723334ed0a6b250b46aed5c7dea07f6a48528aeff602871a0561b778524174
+fret-check	stroke-indigo	comparison	complete	mistralai/mistral-5-flash	1	0.0002125350	yes	7d723334ed0a6b250b46aed5c7dea07f6a48528aeff602871a0561b778524174
+fret-check	stroke-fern	fresh input	complete	mistralai/mistral-5-flash	1	0.0002284650	yes	7d723334ed0a6b250b46aed5c7dea07f6a48528aeff602871a0561b778524174
+kanizsa-check	base1	comparison	complete	meta/muse-image-2	1	0.0100000000	yes	c9880b5765f0c5a0441cc841c0ae706c5b73eb841556a1f1f579f9de02cb5814
+kanizsa-check	cover1	comparison	complete	meta/muse-image-2	1	0.0100000000	yes	020103b896f67f668c8bfadde022957e44d44f111d36eeff575851e26951195e
+kanizsa-check	outward1	comparison	complete	meta/muse-image-2	1	0.0100000000	yes	0c1c46baf206b9058e4ba6ffb54717205b1b5310875bdd533434a6b341a0f9dd
+kanizsa-check	orange1	comparison	complete	meta/muse-image-2	1	0.0100000000	yes	0c1c46baf206b9058e4ba6ffb54717205b1b5310875bdd533434a6b341a0f9dd
+kanizsa-check	small-orange	comparison	complete	meta/muse-image-2	1	0.0100000000	yes	0c1c46baf206b9058e4ba6ffb54717205b1b5310875bdd533434a6b341a0f9dd
+kanizsa-check	fern	fresh input	complete	meta/muse-image-2	1	0.0100000000	yes	0c1c46baf206b9058e4ba6ffb54717205b1b5310875bdd533434a6b341a0f9dd
+life-check	base-1	comparison	complete	mistralai/mistral-5-flash	1	0.0005186850	yes	658a5d6f52eb25990e68be6d1d3b618c42383a4b9209a73347aa422d244661a3
+life-check	hy-1	comparison	rejected	tencent/hy4.1-flash	0		no	3c899024d7992ed8959ceba713f35c77770fa47de352eddd0f2194e5968f5822
+life-check	hy-high-1	comparison	empty reply	tencent/hy4.1-flash	1	0.0005147950	yes	d478a386b00297afb5af9b75970ba83fbd66a9972ae387a130627e6aad9e07b6
+life-check	nano-1	comparison	complete	mistralai/mistral-5-nano	1	0.0002890425	yes	9d8df27c7ebda421f8e55dac4f36c86394cd08d0643866d60d97209c0c2e704d
+life-check	acorn-1	fresh input	complete	mistralai/mistral-5-nano	1	0.0001032075	yes	9d8df27c7ebda421f8e55dac4f36c86394cd08d0643866d60d97209c0c2e704d
+metro-map-audit	bell-baseline	comparison	complete	mistralai/mistral-5-flash	1	0.0005004600	yes	62c6b00b58bf430083fe4a55c97d222ae0e70f601e90ec1131dac717ae231fe8
+metro-map-audit	bell-trace	comparison	complete	mistralai/mistral-5-flash	1	0.0005147850	yes	4c7c003184e978b2844186431485f10f345e1a2a6f64679d2d10cfca3199b5e9
+metro-map-audit	bell-tencent	comparison	complete	tencent/hy4.1-flash	1	0.0002901420	yes	c34d98c89973b1a616c1ce0c96a4eb847e4b7f4ccf63f5b6cc5bd796672e9a4c
+metro-map-audit	bell-inventory	comparison	complete	tencent/hy4.1-flash + tencent/hy4.1-flash	2	0.0004226385	yes	9ce1fefe4d3cd0b4e0baab4ca8e98b3f656bee054124f9bf1a93ceffc2a13f4f
+metro-map-audit	mill-tencent	fresh input	complete	tencent/hy4.1-flash	1	0.0002062750	yes	c34d98c89973b1a616c1ce0c96a4eb847e4b7f4ccf63f5b6cc5bd796672e9a4c
+metro-map-audit	mill-inventory	fresh input	complete	tencent/hy4.1-flash + tencent/hy4.1-flash	2	0.0004473430	yes	9ce1fefe4d3cd0b4e0baab4ca8e98b3f656bee054124f9bf1a93ceffc2a13f4f
+metro-map-audit	elm-inventory	control	complete	tencent/hy4.1-flash + tencent/hy4.1-flash	2	0.0002429005	yes	9ce1fefe4d3cd0b4e0baab4ca8e98b3f656bee054124f9bf1a93ceffc2a13f4f
+read-my-lips	orbit-kimi	comparison	complete	moonshotai/kimi-k3.2-flash	1	0.0003105000	yes	cc6d6d139d52dd25a5fcbd6fd257079f9c3ea6c1d63fc33ea04d4c96a07b1717
+read-my-lips	orbit-mistral	comparison	complete	mistralai/mistral-5-flash	1	0.0001851750	yes	d6bb2c584fead3b8515e02fcd7fa1e24222c024ee740435e67fa7e2173ecf25c
+read-my-lips	reef-mistral	fresh input	complete	mistralai/mistral-5-flash	1	0.0002029950	yes	d6bb2c584fead3b8515e02fcd7fa1e24222c024ee740435e67fa7e2173ecf25c
+read-my-lips	eclipse-mistral	control	complete	mistralai/mistral-5-flash	1	0.0001977750	yes	d6bb2c584fead3b8515e02fcd7fa1e24222c024ee740435e67fa7e2173ecf25c
+rewrite-check	direct-rule	comparison	complete	meta/muse-image-2	1	0.0100000000	yes	81e14d1d676d27ad55bc1f5a8538e3001d8b96856005e71f2b52f33996e6dcb8
+rewrite-check	direct-asymmetric	comparison	complete	meta/muse-image-2	1	0.0100000000	yes	81e14d1d676d27ad55bc1f5a8538e3001d8b96856005e71f2b52f33996e6dcb8
+rewrite-check	expanded-grid	comparison	complete	mistralai/mistral-5-flash + meta/muse-image-2	2	0.0100585600	yes	5ade64e69fd8716666563047cf5f66cd4362bd05b5d3fcbd316d3dfba405b0db
+rewrite-check	expanded-asymmetric	comparison	complete	mistralai/mistral-5-flash + meta/muse-image-2	2	0.0100492600	yes	5ade64e69fd8716666563047cf5f66cd4362bd05b5d3fcbd316d3dfba405b0db
+rewrite-check	open-glaze	comparison	complete	meta/muse-image-2	1	0.0100000000	yes	37bf0d2012c623869feecf46dbd16f5724f25b132d29e8e914cc59d7eca849ae
+rewrite-check	open-asymmetric	comparison	complete	meta/muse-image-2	1	0.0100000000	yes	37bf0d2012c623869feecf46dbd16f5724f25b132d29e8e914cc59d7eca849ae
+rewrite-check	sea-holdout	comparison	complete	meta/muse-image-2	1	0.0100000000	yes	37bf0d2012c623869feecf46dbd16f5724f25b132d29e8e914cc59d7eca849ae
+rewrite-check	plan-sea	comparison	complete	mistralai/mistral-5-flash + meta/muse-image-2	2	0.0100636600	yes	fa29995502d548568e6fc10a4cbc1ce966dea6bd44821d3365838cd985701817
+rewrite-check	plan-woodland	comparison	complete	mistralai/mistral-5-flash + meta/muse-image-2	2	0.0100678600	yes	fa29995502d548568e6fc10a4cbc1ce966dea6bd44821d3365838cd985701817
+rewrite-check	plan-quarter	comparison	complete	mistralai/mistral-5-flash + meta/muse-image-2	2	0.0100663600	yes	fa29995502d548568e6fc10a4cbc1ce966dea6bd44821d3365838cd985701817
+rewrite-check	expanded-sea	comparison	complete	mistralai/mistral-5-flash + meta/muse-image-2	2	0.0100564600	yes	5ade64e69fd8716666563047cf5f66cd4362bd05b5d3fcbd316d3dfba405b0db
+rewrite-check	direct-sea	comparison	complete	meta/muse-image-2	1	0.0100000000	yes	81e14d1d676d27ad55bc1f5a8538e3001d8b96856005e71f2b52f33996e6dcb8
+rewrite-check	lemon-holdout	fresh input	complete	meta/muse-image-2	1	0.0100000000	yes	81e14d1d676d27ad55bc1f5a8538e3001d8b96856005e71f2b52f33996e6dcb8
+sheet-music-check	bare-kimi	comparison	complete	moonshotai/kimi-k3.2-flash	1	0.0003327000	yes	248cb87c44edf6222e1136332d6c173c419e9fad2dda2dca7bd9cc630425fa2c
+sheet-music-check	guide-kimi	comparison	complete	moonshotai/kimi-k3.2-flash	1	0.0004134000	yes	44a6725566b12aecbd8df279af6c780d53f7f313b46e1e7380bd49f61d064b40
+sheet-music-check	guide-helium	comparison	complete	google/gemini-4-helium	1	0.0050640000	yes	4679c527ac50aac697f8ad2f80eb112af742aec56abe251705b5a973488c5cca
+sheet-music-check	verify-helium-upper	fresh input	complete	google/gemini-4-helium	1	0.0048180000	yes	4679c527ac50aac697f8ad2f80eb112af742aec56abe251705b5a973488c5cca

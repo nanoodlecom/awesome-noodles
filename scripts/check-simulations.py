@@ -18,6 +18,7 @@ def simulate(script):
             "HOME": scratch,
             "TMPDIR": scratch,
             "NANOODLE_PY": str(SDK),
+            "PYTHONPATH": str(ROOT / "test"),
             "PYTHONUTF8": "1",
         }
         try:
@@ -40,10 +41,11 @@ def main():
     scripts = sorted((ROOT / "test").glob("validate_*.py"))
     if not scripts:
         raise SystemExit("No recipe simulations found")
-    failed = [s.name for s in scripts if not simulate(s)]
+    archived = sorted((ROOT / "experiments" / "model-checks").glob("validate_*.py"))
+    failed = [s.name for s in scripts + archived if not simulate(s)]
     if failed:
         raise SystemExit(f"{len(failed)} simulations failed: {', '.join(failed)}")
-    print(f"{len(scripts)} recipe simulations passed with local responses.")
+    print(f"{len(scripts)} recipe and {len(archived)} archived simulations passed with local responses.")
 
 
 if __name__ == "__main__":

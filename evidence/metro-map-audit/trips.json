@@ -1,0 +1,61 @@
+[
+  {
+    "trial": "bell-baseline",
+    "map": "ternhaven",
+    "trip": "Bell to Reef",
+    "card": "Line A toward Beach | Bell → Gull → Clock → Market\nLine B toward Spire | Market → Cove\nLine C toward Reef | Cove → Hill → Reef\n6 stops · 2 transfers",
+    "pass": true,
+    "meteredUsd": 0.00050046
+  },
+  {
+    "trial": "bell-trace",
+    "map": "ternhaven",
+    "trip": "Bell to Reef",
+    "card": "Line A toward Beach | Bell → Gull → Clock → Market\nLine B toward Spire | Market → Cove\nLine C toward Reef | Cove → Hill → Reef\n6 stops · 2 transfers",
+    "pass": true,
+    "meteredUsd": 0.000514785
+  },
+  {
+    "trial": "bell-tencent",
+    "map": "ternhaven",
+    "trip": "Bell to Reef",
+    "card": "Line A toward Beach | Bell → Gull → Clock → Market\nLine B toward Spire | Market → Cove\nLine C toward Reef | Cove → Hill → Reef\n6 stops · 2 transfers",
+    "pass": true,
+    "meteredUsd": 0.000290142
+  },
+  {
+    "trial": "bell-inventory",
+    "map": "ternhaven",
+    "trip": "Bell to Reef",
+    "card": "Line A toward Beach | Bell → Gull → Clock → Market\nLine B toward Spire | Market → Cove\nLine C toward Reef | Cove → Hill → Reef\n6 stops · 2 transfers",
+    "pass": true,
+    "index": "A: Bell → Gull → Clock → Market → Lime → Beach  \nB: Spire → Cove → Market → Abbey → Pier  \nC: Reef → Hill → Cove → Delta → Kite  \n\nTransfers:  \nCove: B, C  \nMarket: A, B",
+    "meteredUsd": 0.0004226385
+  },
+  {
+    "trial": "mill-tencent",
+    "map": "night-orchard",
+    "trip": "Mill to Gate",
+    "card": "Line 1 toward Pine | Mill → Forum → Oak\nLine 2 toward Gate | Oak → Cedar → Rise → Pond → Gate\n6 stops · 1 transfer",
+    "pass": true,
+    "meteredUsd": 0.000206275
+  },
+  {
+    "trial": "mill-inventory",
+    "map": "night-orchard",
+    "trip": "Mill to Gate",
+    "card": "Line 1 toward Pine | Mill → Forum → Oak\nLine 2 toward Gate | Oak → Cedar → Rise → Pond → Gate\n6 stops · 1 transfer",
+    "pass": true,
+    "index": "1: Pine -> Oak -> Forum -> Mill\n2: Lake -> Oak -> Cedar -> Rise -> Pond -> Gate\n3: Ferry -> Forum -> Port -> Pond -> Zoo\n\nTransfers: Oak (1, 2); Forum (1, 3); Pond (2, 3)",
+    "meteredUsd": 0.000447343
+  },
+  {
+    "trial": "elm-inventory",
+    "map": "ternhaven",
+    "trip": "Cove to Elm",
+    "card": "Unsure — Elm is not listed in the station index.",
+    "pass": true,
+    "index": "A: Bell -> Gull -> Clock -> Market -> Lime -> Beach  \nB: Spire -> Cove -> Market -> Abbey -> Pier  \nC: Reef -> Hill -> Cove -> Delta -> Kite  \n\nTransfers: Cove (B, C); Market (A, B)",
+    "meteredUsd": 0.0002429005
+  }
+]

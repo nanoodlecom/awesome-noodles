@@ -29,7 +29,8 @@ test('every guide leads to an editable input, the next step and a result check',
     assert.equal(recipe.includes('https://nano-gpt.com/api/v1/video-models'), video);
     assert(!/ +$/m.test(recipe), e.slug + ' trailing whitespace');
     for (const i of e.inputs.filter(i => i.required)) {
-      assert.equal(recipe.split('--input ' + i.cli + '=@').length, 3, e.slug + ' missing JS or Python input');
+      const source = i.hosted || '@' + (i.example ?? '');
+      assert.equal(recipe.split('--input ' + i.cli + '=' + source).length, 3, e.slug + ' missing JS or Python input');
     }
   }
 });
@@ -144,7 +145,7 @@ test('run commands and result tables keep the work that was reviewed', () => {
       assert.equal(flags.length, 0, e.slug + ' keep the practice command simple');
       continue;
     }
-    const steps = orderedSteps(e.graph, e.first.nodeId);
+    const steps = orderedSteps(e.graph, e.first.nodeId, e.also.map(i => i.nodeId));
     const table = body.split('### Find your results')[1];
     assert(table, e.slug);
     if (flags.length) {
@@ -157,15 +158,17 @@ test('run commands and result tables keep the work that was reviewed', () => {
       const final = !e.graph.links.some(l => l.from.node === n.id);
       const label = e.slug + ' ' + n.id;
       const needsFile = media.has(n.type) || n.type === 'transcribe' ||
-        (e.slug === 'humanize-comment' && n.type === 'llm') || (e.revision && ['director', 'checker'].includes(n.id));
-      if (final) assert(!selected.has(n.id), label + ' already a final result');
+        ((e.measured || e.slug === 'humanize-comment') && n.type === 'llm') || (e.revision && ['director', 'checker'].includes(n.id));
+      const saveText = Boolean(e.measured && !media.has(n.type));
+      if (final) assert.equal(selected.has(n.id), saveText, label + ' final text file');
       else if (needsFile) assert(selected.has(n.id), label + ' omitted from the command');
       if (!final && !selected.has(n.id)) continue;
       const row = rows[expected.length];
       assert(row?.startsWith('| ' + (i + 1) + '. ' + n.name.replaceAll('|','\\|') + ' | '), label);
       if (final) {
         const prefix = n.name.split(/[^a-zA-Z0-9._-]+/).join('_');
-        assert(row.endsWith(media.has(n.type) ? '· `' + prefix + '` |' : 'Read in the terminal |'), label);
+        const text = 'Read in the terminal' + (saveText ? ' · `step-' + n.id + '.txt`' : '') + ' |';
+        assert(row.endsWith(media.has(n.type) ? '· `' + prefix + '` |' : text), label);
       }
       else assert(row.endsWith('`step-' + n.id + (media.has(n.type) ? '' : '.txt') + '` |'), label);
       expected.push(n.id);

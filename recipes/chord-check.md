@@ -50,7 +50,7 @@ In **Outline**, expand a name to see its connections. Follow a name under **Rece
 | 4. Choose a chord | Write a response | Performance setting |
 | 5. Room and chord | Join text | Performance setting<br>Choose a chord |
 | 6. Describe the performance | Write a response | Room and chord |
-| 7. Play the notes | Make music | Describe the performance |
+| 7. Play the notes | Make a sound effect | Describe the performance |
 | 8. Identify the notes | Write a response | Play the notes<br>First reading instructions |
 | 9. Plan and listening notes | Join text | Choose a chord<br>Identify the notes |
 | 10. Compare the pitches | Write a response | Plan and listening notes |
@@ -58,7 +58,7 @@ In **Outline**, expand a name to see its connections. Follow a name under **Rece
 | 12. Rate the first take | Choose a label | First review |
 | 13. Suggest corrections | Write a response | First review |
 | 14. Rewrite the music prompt | Write a response | Suggest corrections |
-| 15. Play the revised chord | Make music | Rewrite the music prompt |
+| 15. Play the revised chord | Make a sound effect | Rewrite the music prompt |
 | 16. Listen to take two | Write a response | Play the revised chord<br>Second reading instructions |
 | 17. Plan and new reading | Join text | Choose a chord<br>Listen to take two |
 | 18. Compare take two | Write a response | Plan and new reading |

@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-26",
+  "clips": {
+    "orbit": "bec1c502a178a19bef819fee0ae1f1fb010623d0de1ce3ca757162bbe01702ae",
+    "reef": "943c9fc2dc5e028e51091d78a949d920e5ac6de46b1978c2f22aa7da4b89d90c",
+    "eclipse": "d7b017411a9495df8f899bd440c49db44fe0f030b7643e4cb9fc1a558980c000"
+  },
+  "runs": [
+    {
+      "clip": "orbit",
+      "model": "moonshotai/kimi-k3.2-flash",
+      "reply": "OO M AH EE\nsmall round mouth/flat closed line/large open mouth with tongue/wide toothy grin",
+      "matches": 4,
+      "costUsd": 0.0003105
+    },
+    {
+      "clip": "orbit",
+      "model": "mistralai/mistral-5-flash",
+      "reply": "OO M AH EE\nsmall round open mouth/closed straight lips/large open mouth with tongue/wide smile showing teeth",
+      "matches": 4,
+      "costUsd": 0.000185175
+    },
+    {
+      "clip": "reef",
+      "model": "mistralai/mistral-5-flash",
+      "reply": "PEAR CHILI PEAR PLUM\nwide toothy grin/open mouth with tongue/wide toothy grin/small round pucker",
+      "matches": 4,
+      "costUsd": 0.000202995
+    },
+    {
+      "clip": "eclipse",
+      "model": "mistralai/mistral-5-flash",
+      "reply": "? ? ? ?\nMouth hidden by dark X panel / Mouth hidden by dark X panel / Mouth hidden by dark X panel / Mouth hidden by dark X panel",
+      "matches": 4,
+      "costUsd": 0.000197775
+    }
+  ]
+}
