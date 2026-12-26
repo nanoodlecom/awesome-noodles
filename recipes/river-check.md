@@ -14,7 +14,7 @@ Draw seven boat trips that get everyone across a river without leaving a forbidd
 
 ## Check the result
 
-Two trips called for the mouse when it was on the other bank. The revised chart showed the farmer returning alone on trips 2 and 6, and all seven trips worked. [Run notes](../graphs/river-check.NOTE.txt#L8)
+The mouse can return on trip 2. That leaves it on the starting bank, where it is alone with the cheese after trip 3. Trip 6 then asks it to board from the other bank. The corrected route works in all seven trips. [Run notes](../graphs/river-check.NOTE.txt#L2)
 
 Move three counters between two drawn banks. Before each trip, check that the passenger is there. Afterward, check who has been left together.
 

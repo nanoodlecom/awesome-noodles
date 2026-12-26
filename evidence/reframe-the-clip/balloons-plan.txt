@@ -1,0 +1,7 @@
+0 | 23% | WIDE | red balloon left of the crescent moon, above rooftops
+1 | 35% | WIDE | red balloon drifting right, left of the moon
+2 | 47% | WIDE | red balloon near the vertical midline
+3 | 59% | WIDE | red balloon right of midline, nearing green balloon
+4 | 71% | BOTH | red and mint green balloons stacked, right of midline near moon
+
+Each number is the crop center measured from the left edge of the wide 16:9 source; the 9:16 crop spans about 32% of the width around it. The balloons only overlap horizontally in the final second, so earlier rows are WIDE with the red balloon centered. If both balloons matter throughout, fit the entire shot with padding instead. Check motion between samples — the red balloon travels far between seconds, so add intermediate keyframes. I haven't rendered or seen a finished edit.

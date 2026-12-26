@@ -1,0 +1,7 @@
+0 | 44% | WIDE | blue car right of orange, over huts
+1 | 40% | WIDE | blue car mid-frame, orange upper-left
+2 | 35% | WIDE | both cars near center, orange above blue
+3 | 31% | WIDE | blue lower-center, orange nearing sun
+4 | 27% | WIDE | blue car left-center, orange at sun
+
+Each number is the crop center as a percent of the wide source's width from the left edge. Since the two cars never fit in one 9:16 portrait, I kept the blue main subject centered each second. If both cars matter to the story, fit the entire wide shot with padding instead of cropping. Check motion between these one-second samples—cars travel smoothly, so interpolated frames may drift off-center. I haven't produced or previewed a finished edit; verify crops in your editor.

@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-26",
+  "courses": {
+    "pine": {
+      "start": "A2",
+      "finish": "F6",
+      "blocked": [
+        "B4",
+        "E4"
+      ],
+      "first": "C1"
+    },
+    "island": {
+      "start": "F5",
+      "finish": "B1",
+      "blocked": [
+        "C3",
+        "D2",
+        "E2"
+      ],
+      "first": "E3"
+    },
+    "lantern": {
+      "start": "B2",
+      "finish": "E5",
+      "blocked": [
+        "D3",
+        "F3",
+        "C6"
+      ],
+      "first": "D1"
+    }
+  },
+  "settings": {
+    "temperature": 0.1,
+    "reasoningEffort": "low",
+    "maxTokens": 3600
+  },
+  "selected": "mistralai/mistral-5-flash",
+  "trials": [
+    {
+      "course": "pine",
+      "model": "mistralai/mistral-5-flash",
+      "costUsd": 0.000326445,
+      "reply": "OPEN C1 C3\nYOU 5 A2 C1 D3 F4 D5 F6\nBEST 3 A2 C3 D5 F6\nEXTRA 2",
+      "measurement": {
+        "score": 6,
+        "checks": {
+          "openings": true,
+          "your_path": true,
+          "your_length": true,
+          "best_path": true,
+          "best_length": true,
+          "extra": true
+        },
+        "expected": {
+          "open": [
+            "C1",
+            "C3"
+          ],
+          "you": 5,
+          "best": 3,
+          "extra": "2"
+        }
+      }
+    },
+    {
+      "course": "pine",
+      "model": "mistralai/mistral-5-nano",
+      "costUsd": 0.0002112225,
+      "reply": "OPEN C1 C3\nYOU 5 A2 C1 E2 C3 D5 F6\nBEST 3 A2 C3 D5 F6\nEXTRA 2",
+      "measurement": {
+        "score": 6,
+        "checks": {
+          "openings": true,
+          "your_path": true,
+          "your_length": true,
+          "best_path": true,
+          "best_length": true,
+          "extra": true
+        },
+        "expected": {
+          "open": [
+            "C1",
+            "C3"
+          ],
+          "you": 5,
+          "best": 3,
+          "extra": "2"
+        }
+      }
+    },
+    {
+      "course": "island",
+      "model": "mistralai/mistral-5-nano",
+      "costUsd": 0.0001702275,
+      "reply": "OPEN D4 D6 E3\nYOU 3 F5 E3 C2 A3 B1\nBEST 4 F5 D4 C2 A3 B1\nEXTRA -1",
+      "measurement": {
+        "score": 4,
+        "checks": {
+          "openings": true,
+          "your_path": true,
+          "your_length": false,
+          "best_path": true,
+          "best_length": true,
+          "extra": false
+        },
+        "expected": {
+          "open": [
+            "D4",
+            "D6",
+            "E3"
+          ],
+          "you": 4,
+          "best": 4,
+          "extra": "0"
+        }
+      }
+    },
+    {
+      "course": "island",
+      "model": "mistralai/mistral-5-flash",
+      "costUsd": 0.000236055,
+      "reply": "OPEN D4 D6 E3\nYOU 4 F5 E3 C2 A3 B1\nBEST 4 F5 E3 C2 A3 B1\nEXTRA 0",
+      "measurement": {
+        "score": 6,
+        "checks": {
+          "openings": true,
+          "your_path": true,
+          "your_length": true,
+          "best_path": true,
+          "best_length": true,
+          "extra": true
+        },
+        "expected": {
+          "open": [
+            "D4",
+            "D6",
+            "E3"
+          ],
+          "you": 4,
+          "best": 4,
+          "extra": "0"
+        }
+      }
+    },
+    {
+      "course": "lantern",
+      "model": "mistralai/mistral-5-flash",
+      "costUsd": 0.000325755,
+      "reply": "OPEN D1 C4 A4\nYOU 4 B2 D1 E3 C4 E5\nBEST 2 B2 C4 E5\nEXTRA 2",
+      "measurement": {
+        "score": 6,
+        "checks": {
+          "openings": true,
+          "your_path": true,
+          "your_length": true,
+          "best_path": true,
+          "best_length": true,
+          "extra": true
+        },
+        "expected": {
+          "open": [
+            "A4",
+            "C4",
+            "D1"
+          ],
+          "you": 4,
+          "best": 2,
+          "extra": "2"
+        }
+      }
+    }
+  ]
+}

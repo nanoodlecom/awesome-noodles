@@ -20,7 +20,12 @@ test('measured recipes open the tested version and keep the sample and score lin
       if (/^(?:https:|#)/.test(path)) continue;
       assert(existsSync(new URL(path.split('#')[0], new URL(e.measured, root))), e.slug + ' missing ' + path);
     }
-    for (const input of e.inputs.filter(i => i.required)) {
+    const required = e.inputs.filter(i => i.required);
+    for (const input of required) {
+      if (required.length > 1) {
+        assert(body.split("## Inputs")[0].includes("[" + input.key + "](" + (input.hosted || '../' + input.example) + ")"),
+          e.slug + " missing sample in the first edit for " + input.key);
+      }
       assert(input.example.startsWith('evidence/' + e.slug + '/'), e.slug);
       assert(body.includes('](' + (input.hosted || '../' + input.example) + ')'), e.slug);
       if (input.hosted) assert.match(input.hosted, /^https:\/\/raw\.githubusercontent\.com\/nanoodlecom\/awesome-noodles\/[a-f0-9]{40}\//);
@@ -68,4 +73,13 @@ test('bundled examples stay inside the recipe and portable index links tolerate 
   } finally {
     rmSync(root, { recursive: true, force: true });
   }
+});
+
+test('the subtitle recipe suggests a new cue after all seven sample cues', () => {
+  const e = collectRecipes().find(e => e.slug === 'caption-the-clip');
+  const cues = e.graph.nodes.find(n => n.id === 'brief').fields.text.split('\n');
+  const match = e.edit.match(/“([\d.]+) ([\d.]+) .+?”/);
+  assert(match);
+  const [, start, end] = match.map(Number);
+  assert(cues.length === 7 && start >= Math.max(...cues.map(cue => Number(cue.split(' ')[1]))) && start < end);
 });

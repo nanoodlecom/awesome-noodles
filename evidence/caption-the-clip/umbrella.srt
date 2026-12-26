@@ -1,0 +1,29 @@
+1
+00:00:00,200 --> 00:00:01,340
+[bell rings]
+
+2
+00:00:01,500 --> 00:00:05,000
+Next stop:
+the museum of lost umbrellas.
+
+3
+00:00:05,250 --> 00:00:09,125
+Has anyone seen a yellow one
+with a wooden handle?
+
+4
+00:00:09,300 --> 00:00:11,000
+It's right behind you.
+
+5
+00:00:11,240 --> 00:00:14,750
+Wait, that's the one I lost in 2007.
+
+6
+00:00:15,000 --> 00:00:16,300
+[doors close]
+
+7
+00:00:16,450 --> 00:00:17,250
+Keep it.

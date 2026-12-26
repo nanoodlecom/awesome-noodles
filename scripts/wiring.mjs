@@ -5,6 +5,8 @@ import { readFileSync } from "node:fs";
 const kit = file => readFileSync(new URL("../brand/nanoodle-v1.2.0/" + file, import.meta.url), "utf8");
 const { color } = JSON.parse(kit("tokens.json"));
 const { nodes } = JSON.parse(kit("icons.json"));
+// The editor added composite after brand kit v1.2.0. Match its step-drawing-composite.
+nodes.composite = { kind: "image", path: "M4 3H15V8M11 16H4V3M11 9H21V21H11ZM11 18L14.5 14.5L18 18M18 12H18.1" };
 const connector = kit("connector.svg").replace(/^<svg[^>]*>|<\/svg>\s*$/g, "");
 const labels = { text: "Text", image: "Image", video: "Video", audio: "Audio", model3d: "3D" };
 const ink = kind => color[kind + "-port"];
@@ -17,7 +19,7 @@ function portKind(port) {
   return port;
 }
 
-// Join and combine respect port order, even if a later step supplies the
+// Joins, combined videos and composite pictures respect port order, even if a later step supplies the
 // first part. The text table and numbered diagram share this ordering.
 export function sourceIds(n, links) {
   const incoming = links.filter(l => l.to.node === n.id);
@@ -26,10 +28,10 @@ export function sourceIds(n, links) {
       throw new Error("Join needs both texts: " + n.id);
     incoming.sort((x, y) => x.to.port.localeCompare(y.to.port, "en"));
   }
-  if (n.type === "combine") incoming.sort((x, y) =>
+  if (["combine", "composite"].includes(n.type)) incoming.sort((x, y) =>
     x.to.port.localeCompare(y.to.port, "en", { numeric: true }));
   const sources = incoming.map(l => l.from.node);
-  return ["join", "combine"].includes(n.type) ? sources : [...new Set(sources)];
+  return ["join", "combine", "composite"].includes(n.type) ? sources : [...new Set(sources)];
 }
 
 // A source keeps its lane through its last consumer. Multiple frame ports

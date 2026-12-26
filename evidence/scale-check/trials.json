@@ -1,0 +1,256 @@
+[
+  {
+    "trial": "moon-basic",
+    "brief": "post-office.txt",
+    "planModel": "mistralai/mistral-5-flash",
+    "instructions": "basic",
+    "artModel": "meta/muse-image-2",
+    "artPrompt": "standard",
+    "meteredUsd": 0.010416985,
+    "answer": "A | Scarlet postbox with a gold crescent | 37 x 72 mm | 4 mm\nB | Arched navy door dotted with gold stars | 63 x 163 mm | 45 mm\nC | Mint parcel with a coral bow | 30 x 50 mm | 112 mm\nD | White rabbit courier in a blue cap | 38 x 80 mm | 146 mm\nNEED 180 x 163 mm\nBOARD 188 x 175 mm\nKEEP",
+    "score": {
+      "cuts": 8,
+      "starts": 4,
+      "backdrop": 4,
+      "labeledStarts": 0,
+      "correctDecision": true,
+      "maxErrorMm": 0,
+      "pass": true,
+      "heightErrorPoints": 16.7
+    },
+    "art": {
+      "file": "moon-basic.webp",
+      "sha256": "caeb7fa0c96825907f1656d6ab872d4abd3debecd2c3fdf39573ab1e9ad69900",
+      "boundsPx": [
+        [
+          709,
+          1341
+        ],
+        [
+          277,
+          1341
+        ],
+        [
+          973,
+          1337
+        ],
+        [
+          496,
+          1353
+        ]
+      ],
+      "inspection": "Four objects in order with a common floor and the door tallest. No lettering. The last column omitted the word left."
+    }
+  },
+  {
+    "trial": "moon-steps",
+    "brief": "post-office.txt",
+    "planModel": "mistralai/mistral-5-flash",
+    "instructions": "guided",
+    "artModel": "meta/muse-image-2",
+    "artPrompt": "standard",
+    "meteredUsd": 0.01033441,
+    "answer": "A | Scarlet postbox with a gold crescent | 37 x 72 mm | left 4 mm\nB | Arched navy door dotted with gold stars | 63 x 163 mm | left 45 mm\nC | Mint parcel with a coral bow | 30 x 50 mm | left 112 mm\nD | White rabbit courier in a blue cap | 38 x 80 mm | left 146 mm\nNEED 180 x 163 mm\nBOARD 188 x 175 mm\nKEEP",
+    "score": {
+      "cuts": 8,
+      "starts": 4,
+      "backdrop": 4,
+      "labeledStarts": 4,
+      "correctDecision": true,
+      "maxErrorMm": 0,
+      "pass": true,
+      "heightErrorPoints": 27.9
+    },
+    "art": {
+      "file": "moon-steps.webp",
+      "sha256": "02fee41b1b362f096c9f37409b1f8c86924d793c093a89e26d6fccd4ec9b9c43",
+      "boundsPx": [
+        [
+          528,
+          1234
+        ],
+        [
+          377,
+          1229
+        ],
+        [
+          866,
+          1238
+        ],
+        [
+          549,
+          1239
+        ]
+      ],
+      "inspection": "Four objects in order with a common floor and the door tallest. No lettering. The postbox rose almost as high as the rabbit."
+    }
+  },
+  {
+    "trial": "moon-cheap",
+    "brief": "post-office.txt",
+    "planModel": "tencent/hy4.1-flash",
+    "instructions": "guided",
+    "artModel": "meta/muse-image-2",
+    "artPrompt": "standard",
+    "meteredUsd": 0.0102404775,
+    "answer": "A | Scarlet postbox with a gold crescent | 37 x 72 mm | left 4 mm\nB | Arched navy door dotted with gold stars | 63 x 163 mm | left 45 mm\nC | Mint parcel with a coral bow | 30 x 50 mm | left 112 mm\nD | White rabbit courier in a blue cap | 38 x 80 mm | left 146 mm\nNEED 180 x 163 mm\nBOARD 188 x 175 mm\nKEEP",
+    "score": {
+      "cuts": 8,
+      "starts": 4,
+      "backdrop": 4,
+      "labeledStarts": 4,
+      "correctDecision": true,
+      "maxErrorMm": 0,
+      "pass": true,
+      "heightErrorPoints": 12.6
+    },
+    "art": {
+      "file": "moon-cheap.webp",
+      "sha256": "5d04b9f801de28e8a6c14259af8d5227f4d69a7e98d5695e87e4050c893b1b64",
+      "boundsPx": [
+        [
+          611,
+          1273
+        ],
+        [
+          254,
+          1275
+        ],
+        [
+          968,
+          1280
+        ],
+        [
+          624,
+          1298
+        ]
+      ],
+      "inspection": "All four in order, fully visible on a common floor. Tallest is the door, no lettering. A decorative lantern appeared on the door. The rabbit still looked too tall."
+    }
+  },
+  {
+    "trial": "moon-proportion",
+    "brief": "post-office.txt",
+    "planModel": "mistralai/mistral-5-flash",
+    "instructions": "guided",
+    "artModel": "meta/muse-image-2",
+    "artPrompt": "proportions",
+    "meteredUsd": 0.01030141,
+    "answer": "A | Scarlet postbox with a gold crescent | 37 x 72 mm | 4 mm\nB | Arched navy door dotted with gold stars | 63 x 163 mm | 45 mm\nC | Mint parcel with a coral bow | 30 x 50 mm | 112 mm\nD | White rabbit courier in a blue cap | 38 x 80 mm | 146 mm\nNEED 180 x 163 mm\nBOARD 188 x 175 mm\nKEEP",
+    "score": {
+      "cuts": 8,
+      "starts": 4,
+      "backdrop": 4,
+      "labeledStarts": 0,
+      "correctDecision": true,
+      "maxErrorMm": 0,
+      "pass": true,
+      "heightErrorPoints": 8.0
+    },
+    "art": {
+      "file": "moon-proportion.webp",
+      "sha256": "8e92739b9271b4c3fc81a0f3bdd50c2e7b98cab69714db82e9a3d1a7913ee550",
+      "boundsPx": [
+        [
+          764,
+          1278
+        ],
+        [
+          311,
+          1274
+        ],
+        [
+          987,
+          1284
+        ],
+        [
+          679,
+          1293
+        ]
+      ],
+      "inspection": "Four props on the same floor, in order with a clear view of each. The doorway was tallest. No lettering. The cut list again omitted the left labels."
+    }
+  },
+  {
+    "trial": "moon-combined",
+    "brief": "post-office.txt",
+    "planModel": "tencent/hy4.1-flash",
+    "instructions": "guided",
+    "artModel": "meta/muse-image-2",
+    "artPrompt": "proportions",
+    "meteredUsd": 0.0102365435,
+    "answer": "A | Scarlet postbox with a gold crescent | 37 x 72 mm | left 4 mm\nB | Arched navy door dotted with gold stars | 63 x 163 mm | left 45 mm\nC | Mint parcel with a coral bow | 30 x 50 mm | left 112 mm\nD | White rabbit courier in a blue cap | 38 x 80 mm | left 146 mm\nNEED 180 x 163 mm\nBOARD 188 x 175 mm\nKEEP",
+    "score": {
+      "cuts": 8,
+      "starts": 4,
+      "backdrop": 4,
+      "labeledStarts": 4,
+      "correctDecision": true,
+      "maxErrorMm": 0,
+      "pass": true,
+      "heightErrorPoints": 7.5
+    },
+    "art": {
+      "file": "moon-combined.webp",
+      "sha256": "9ebca55cd8726bcade4921635a72574bbc21dfb29373c13094a9c57a7f04a693",
+      "boundsPx": [
+        [
+          759,
+          1285
+        ],
+        [
+          295,
+          1281
+        ],
+        [
+          1002,
+          1291
+        ],
+        [
+          689,
+          1290
+        ]
+      ],
+      "inspection": "All four requested pieces fully visible, correctly ordered along the same floor, no lettering. The door was tallest. The rabbit reached about 61% of its height instead of 49%."
+    }
+  },
+  {
+    "trial": "tide-combined",
+    "brief": "cinema.txt",
+    "planModel": "tencent/hy4.1-flash",
+    "instructions": "guided",
+    "artModel": "meta/muse-image-2",
+    "artPrompt": "proportions",
+    "meteredUsd": 0.010216103,
+    "answer": "A | Turquoise ticket booth with a scalloped roof | 52 x 118 mm | left 0 mm\nB | Yellow popcorn tub with red stripes | 40 x 62 mm | left 57 mm\nC | Red velvet cinema seat | 32 x 50 mm | left 102 mm\nNEED 134 x 118 mm\nBOARD 134 x 140 mm\nENLARGE",
+    "score": {
+      "cuts": 6,
+      "starts": 3,
+      "backdrop": 4,
+      "labeledStarts": 3,
+      "correctDecision": true,
+      "maxErrorMm": 0,
+      "pass": true,
+      "heightErrorPoints": 4.2
+    },
+    "art": {
+      "file": "tide-combined.webp",
+      "sha256": "790db17d6fb35cad4deb270ab680f20658416d6532b61dcf79876e90f4686f52",
+      "boundsPx": [
+        [
+          127,
+          1400
+        ],
+        [
+          790,
+          1381
+        ],
+        [
+          853,
+          1422
+        ]
+      ],
+      "inspection": "All three props appeared in order along one floor. The booth was tallest and the scalloped roof stayed visible. No legible text. The front feet and roof had perspective, and the chair appeared wider than the popcorn tub."
+    }
+  }
+]

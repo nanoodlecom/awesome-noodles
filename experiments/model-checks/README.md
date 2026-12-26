@@ -1,8 +1,37 @@
-# Image model checks
+# Archived model exercises
 
-These 16 exercises compare a generated illustration with a preset answer. Use them to study how a model handles numbers, geometry and labels. The [workflow collection](../../README.md) focuses on tasks you can adapt to your own material.
+These 36 retired exercises include illustrations, puzzles and listening tests. The main collection keeps tasks you can change and results you can check. Use them to study how a model handles numbers, geometry and labels. The [workflow collection](../../README.md) focuses on tasks you can adapt to your own material.
 
 Each graph keeps its original prompts and the observations from its recorded run. Prices and model availability can change. Open a JSON file with **Load** in the editor to inspect it. A live run can spend balance.
+
+## Second review · 20 exercises
+
+These examples had repeated mistakes or little left for the visitor to decide. Some still make interesting tests. An answer can look convincing and be wrong. Check the [full ranking](../../evidence/2026-12-26/ranking/README.md) for the versions we compared.
+
+| Exercise | Why we retired it |
+| --- | --- |
+| [Read a raised-dot word](braille-check.noodle-graph.json) | The drawing got two cells of LIGHT right. A second reading divided five groups into eight. A beginner has no trustworthy key. [Notes](braille-check.NOTE.txt) |
+| [Compare stretched springs](spring-check.noodle-graph.json) | The unloaded spring hung lowest. Shortening it in the second drawing cost another spring one of its weights. [Notes](spring-check.NOTE.txt) |
+| [Add on an abacus](abacus-check.noodle-graph.json) | Check the tens column of 189 + 452. The revised abacus still shows 601 where the beads should show 641. [Notes](abacus-check.NOTE.txt) |
+| [Read a handshape](fingerspell-check.noodle-graph.json) | The hands earned full marks for anatomy. Two of the four revised handshapes still sign the wrong letters. [Notes](fingerspell-check.NOTE.txt) |
+| [Trace a pulley system](pulley-check.noodle-graph.json) | Try tracing the hoist rope from end to end. The redraw kept too many supporting strands and added three stray markers. [Notes](pulley-check.NOTE.txt) |
+| [Trace a drawn knot](knot-check.noodle-graph.json) | The rope forms a loop, but crossings run together. Neither reading matched even one of the five intended passes. [Notes](knot-check.NOTE.txt) |
+| [Place chess queens](queens-check.noodle-graph.json) | Three queens share a row in the revised picture. The first suggested change tweaks the reader while the model chooses the puzzle. [Notes](queens-check.NOTE.txt) |
+| [Decode a symbol cipher](pigpen-check.noodle-graph.json) | The first plaque simply printed MAGIC in ordinary letters. The second still missed a symbol, leaving no complete example to follow. [Notes](pigpen-check.NOTE.txt) |
+| [Solve a letter sum](alphametic-check.noodle-graph.json) | The poster reveals the answer at once. Both reviews rejected the valid sum 50 + 50 = 100 after misidentifying a leading digit. [Notes](alphametic-check.NOTE.txt) |
+| [Listen for a chord](chord-check.noodle-graph.json) | Both performances omitted the isolated last note. Editing the listening instructions gives a learner little control over what to hear next. [Notes](chord-check.NOTE.txt) |
+| [Compare voice and emotion](feeling-check.noodle-graph.json) | Four preset sentences leave little room to direct the voice. A longer pause still left the supposedly joyful announcement sounding calm to the reviewer. [Notes](feeling-check.NOTE.txt) |
+| [Inspect a fingerprint drawing](fingerprint-check.noodle-graph.json) | A spiral scored full marks for closed rings. Once you notice the difference, there’s little to explore across the four preset patterns. [Notes](fingerprint-check.NOTE.txt) |
+| [Add two waveforms](superposition-check.noodle-graph.json) | Adding wave heights on the grid could make a good lesson. The repair kept the wrong phase and changed the period. [Notes](superposition-check.NOTE.txt) |
+| [Compare compass directions](field-check.noodle-graph.json) | The reviewer endorsed a board with no correct directions. Even the repaired version left two compass needles with red tips at both ends. [Notes](field-check.NOTE.txt) |
+| [Read flag positions](semaphore-check.noodle-graph.json) | Correcting the first flag signal dropped the next figure’s arm. The reader still has no complete word to practice. [Notes](semaphore-check.NOTE.txt) |
+| [Check each line in a binary search tree](bst-check.noodle-graph.json) | One missing line strands two numbers in both trees. The first review gave full marks. The suggested remix changes the frame color. [Notes](bst-check.NOTE.txt) |
+| [Reflect a pattern across a square](kaleidoscope-check.noodle-graph.json) | The medallion looks balanced, yet both attempts aimed the tips inward. The second verdict contradicted its own reading of their direction. [Notes](kaleidoscope-check.NOTE.txt) |
+| [Check the picture inside the frame](droste-check.noodle-graph.json) | A harbor inside its own picture frame invites a second look. Deciding where a flying gull ranks against the boat below it feels arbitrary. [Notes](droste-check.NOTE.txt) |
+| [Check a 4×4 Sudoku](sudoku-check.noodle-graph.json) | The tiny grid satisfied all seven clues. The model chose the puzzle, filled it in and paid to copy the solution. What’s left to play? [Notes](sudoku-check.NOTE.txt) |
+| [Draw a heat map](thermal-check.noodle-graph.json) | A yellow skillet pops against a purple toaster. Five preset colors and no visible scale give the viewer little practice reading heat maps. [Notes](thermal-check.NOTE.txt) |
+
+## First review · 16 exercises
 
 | Exercise | What happened in the recorded run |
 | --- | --- |
@@ -25,4 +54,4 @@ Each graph keeps its original prompts and the observations from its recorded run
 
 ## Reproduce the offline checks
 
-Seven of these graphs have saved simulations. Follow the [Python setup](../../CONTRIBUTING.md#offline-checks) and run `python3 scripts/check-simulations.py` from the repository root. The simulations use prepared responses on a local server. They test the wiring and scoring rules. New images still need independent inspection.
+Thirteen of these graphs have saved simulations. Follow the [Python setup](../../CONTRIBUTING.md#offline-checks) and run `python3 scripts/check-simulations.py` from the repository root. The simulations use prepared responses on a local server. They test the wiring and scoring rules. New images still need independent inspection.

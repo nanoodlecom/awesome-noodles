@@ -1,20 +1,20 @@
-# Compare object sizes
+# Plan a miniature paper scene
 
-Place familiar objects together and check their relative heights.
+Turn a scene brief into a cut list in millimetres and a paper collage. See whether the pieces fit your backdrop.
 
-[Open in Nanoodle](https://nanoodle.com/#library=scale-check) · [Graph JSON](../graphs/scale-check.noodle-graph.json) · [Portable link](https://nanoodle.com/#g=H4sIAAAAAAAAA61ZbXPbuBH-Kzv8QnuOYiT55VJdxh03URK3qZ2xlTaZqh8gciUiBgEWgCzrrvnvnQXAF0l0fGn7ySINLHYXu88-u_wteogmoySSKkcTTf7xW8TzaBJloyiJ7LZC-q3KEqWNkugxmpwOk2gbTV4Ok2jJUeQmmvwWWXy00SR6rcqKaQS1-IqZBcN_RTOXc_lRsAxhyUouONPh3wasWqEtUAOTOWQFZvdgC-QaNApm-QNCgXxVWJOSkDvLtIUNtwXcobVcrlLYPdCAkiQBDCsRVlqtZQ6CS0zhtZMumF6hO82UTAioGNcG2IpxaazfyX9FqASTafQtiTbR5GQ8TCLJSvKD16BAjdG3JPjJeFVaZzlXdD11etbnqks6hUuomMDBSuMWjF3nXMGGFFtgwWUODJaCWbcGlkIpnYBBlGCsZuQYWGpVBr1zBC5hod17fEAJOdsK9zQAJgHLym6DQwdZQZYsWHafa1V5pyqJreBCaf6rkpaJrh9hQ8a7A506UCLSPRbo1E6ca6WyBZcrQGGcSkvNSmzcOey4M7iu8WXONWZW6daZQpTBl-fBmTu-LFWOIppEvw4Yf7ES5eAsPRksBTNFlERmayyW0ST6otZAQcLAZOTJ-pgU3nHyE4O76Wx2df0ugRwNX7k3ry8_TOH15e0bWCoNN9dT54DBugK1BHxkmRVbOG8Cz1gmc7LaXcRi6_-GcOx6kIcIbSK4UMognMObq7dvp7fT61kjM1wuN1CiXMPN9YcvCawNnUIi6GVsIGNSSZ4xARqZGGyUFnm4Zqc6sqxIGo2ZgRUZPZnLhVL3pkCxhPFwCFn5C2hcar5CzazSMHp55l76ixasrGB07tdVylrMQQlKUasRYXTq_7Pg2TYTCKOh37xac8s0jMIBTJdZwbiGP_hns-Y2YwbhZ_9cYs7XJeRqBWdegLFKCTgND9w5DTJmIRy4YRa1fyfhhN6lc3m7FmgmzknnkBXKoKyRBMq1sZDz5RK1S_8NN-6-mAWBzFgYOyEuNJzvajBjkHNjucwsZEqotYYjBksuuSkSWLKF5hkoDZli9YLjFG50jtopkjGd-xudXX74ML2bwZFm8h5Gx2AV3L2_uZ21L89p69pWa9tcnIsDU7AKD5JsMpe3l9d_gdEEXnllL-Df8MorQT_fT6_evZ9N4FVWXkBWhuXjH1t-8mPLT39s-dmPLT__ncujJCrZ40zdozTRJDodDqMk0siMklyupsul0gTGQm0CPo1ftvgUUtPwxzolCVWophH21PAyOht-axDs67DFrq-KSw9eLwN4jX_eQS-DVTSJXGlr0ebIo3lzZBJKojfRuMs_SHRDsELpwK3xEQMbpR0euXjXLpBJcsW4tKiPJ3NZW3yIyO4QKoKdMme3ghvbg8wjJ-B_gGa71nuIy6VVDnIrrcrKwxiTcHkFvGQrhBVKD1IpzAqCVEoUgjXTYjksuTbWeU9C3AqPfbE7B0o0A5YJgVT7FZhCaYu0x3mLyTrz3QZWZz1zddnHmXd7Cn_X3PqyGDQ2ygN_raj3u5nUFd1VBxT4wCxXEo6-U9UTkAoq1KbCjDhReFaVwGOqRZ1qknhVA-4xnRNI7xcoLp1rqYwIBK02T5GmBAQunWc8pyBbCcSUw7Sj2nPOz8fJbuEjJ13fzEA9oBasqpxy-IB623DDWp-eGkm7c802klCZQnp2-2m6Twph0JS3IDMhoRbdjrAmVNtwK4ziw9OuzBFHbpRsfVZbFDQ8cuIfWVkJhJgW1NXNpZMLNsGtFejMhIIJfxvh7HA3TZmNjxN37JpqZ3PF5FKq4iU8MLFG4znUPWK14y9a4uNvZ2cK1wqU49D1RTO5dSwthanMnXETiD8WyiqCDSphWScGHzhukl26mHThhzzI6ighhrhzTxasXuMBXXchSjzX_RBoLWr_Uq7LRf3bx3Aa15Wuc1FKim26h93nP4TdbUZ6yPCCn8Vvl6YtyLm9AebOA8yN_tCLcyVa9qJcGxy4TS_I_IFVg1oEnRtNotGE-qoHprnLfDJs1KP-G802Tnvy87rq4PBaP-C2S5EfuOEqFJrxMCg5HvUquVJqJfDFCksu-eAkfdkg8r86PNmBQTjH37_jzQPfoVW8Qt9T0XqDxKsrntk1tWHLXrx5KoBCN7MDdyl84KEXq0V9mL6dwewGbh3kMtdvbIFVFTKdwtt9ECiRGVKmAwNX1zB7P4WPV69nn26nk_bEvWimLQvio1b57XxVECJUikuqC4-VRmMw90iyKZTAgQ9pQugMpaVYU30wULO-AC41MAXHHfXgDzfEm1smSM5zilZNtpOYQ4I4mcubP_15-noGd9Pp9feZUr3E2RLS82IuZ1Q11T4DRfLMRjktzGQup59nt5fgz7qbwCsmt13c6Bq4wK2Sub9WiQa2ag0ERpgnxJpjqSTGF43ir28-XROLK9QGyq5YF1a1cK02F328LQwF2kvYIW7_2udsoz7ONj4dPkfaPt3-bfqFuoCFoGa9SZkQgN5ajTJHegjtY1wHpSG2BpJAHkzIdt-fErA_QdA-CiZdgVALg_ohYEhjistQ7Oufxz-f_v8aaLbO-VPsq8Nkn-dYnlnJJnW_Q7KOGyrn3B7XrGzX97GpvU8DK1Mn3_4lwFEHMWLTzYVAEg6yeTc5Y9NEtr_N4xT-rvS9j0xuAklyN9WXRXUGvSXyVLOCls84nuU6QUKh6eeP09ez6Ru4e39J6OUsYvK-VTznD5zI3mLrd42afyVgeYkOSRJwYEdx6dmpRKbJpG7u111pTH0EMU7MCVQITgMczeUohfjqzfR6djX7MoHP5KHzGAYOoBxSOoTyXNHDVFtRXNKb-vJKZjPXxtYdNanUNNw0FPTvKfqJAK0lOdqBU_zXq7u7q-t3E4hhqYRQG29_67_Ds3OFhjpnp0QHd35xZ8UOzvbltdtjuokO4HUEpHM5TkOX8bRHnLUNJSe3G9wJPe4dwyWMzvw-F8GHMQBHbGGUoJjxowyUGdImmtSgMXRLJynEN2_fwp--9LpIre1ALQcLsnxPMWYgbmrGKxqIYd455yLujAEP_ktGdG0quVwfqO-un8z6iTQeOCmOHJdsYLBimu0WBuBLoLHorqLGgRINPZnM07k8JYtv30xvwxWcxd0egeVfGeW0m_rQvz04HY0G4wTGg5METganCZwOzhI4G5wfJ53b40tYKFs0527IfMddLq_ftPCg99KyvlRjNXfJv9JI8yqwBQs9l8PDvn11mF9d_216e3d1c33Xe43OGFswC0vGhWcmsRuRvJIXg_Djp9FF_D33pnN5lkJ8O313O72jsybwipgOEulhC_pLi2ntBfk0Dv_091IPzshdIYIcv_L-PR2ckwuoQ6IKnMPRYcjsuOWn0dmxc-szgseDExJMiPa0ZEoGL3YwOjv20OlH_76_tErBgq9gU3DhAzp8ItDYWeF2pBB7VzirjSqxQ9TU2hE9l00L18u4sT01PrKFnUKJPO2EtC-W3NAceQnn6VyeE4qsy5Lp7QR4jtJyu4VXny_cgiTU3_bZl5nwfJaAxhUxVJopPHmDaTyXV0vqEz1OciJrVIIEWqLklgtRVy3yFHWDrl75tN0SIC-obnxd5ytXZ_0XFbaFuBXkG9uaqQWbUrh2fCdID0PMzmcc6Sukax79rIuemOa2KNHy7BfIlXMllw90sEZGTYZJu02koye9PSTNqn5kABjUaiYEbib27Axw3McnT0anv2sIePnpzdWsn_y95a6jqmeA1Lq31M8Z3R6cY8bz0LqenL4Mreuwl_xVqCuBj9xuX1SVeBz4vXrwMErJFFrmuCVNQ6lVXKMh3hlNolmH4ZtCrQWRBbUJEyjyluyg9Xc7QY_RvgXrGyp4sklxEbimC6sO23xqKHqcNCwxMHbPEN30nA5tyGFD7ULn5pigJz-7JDAJ_LRzY2Ay5UTWSZsAl766upxNmnaQMtYL2BT-6ydJRq2VNt57JTLZzeQjj1i1G3eQKwmA5ZqqBquIjRY8K-ABdc4JN7k1f4TYOZZoOKkUu4NMCzMNEEGjdgecIN7Tq97fpFxsoC0hvlU1bGugAaJNwazL_7bXIbdhCrFLKcg1X1rM-zRrqsFpgL7OUdzDa3MOIbAXv2RCGF9lU4g3WslV04j1HHLizQ8sKoU_E8LVg6lKadduJe6wTnMbG1ggW1sHN6qq5zo7zp7LHQvncs-Zc7mjXA8Y3bIw0HIDV6DasjfRahNzdDL89u2fSSS4vO980xfU6VIJpdXSp3X7_bryUOi-T39LIqs6qzpfZsOyMFBrYU-MD4UfbuuV7r6ahAWLrshRj8zfp3BXJNsReXIosru4V1r79eNJ63vEHuzqlV2PHJ-UfHooeW-PnzEeKN2OCnfXtaJ__u-vbPSEf1_2-OFAkWdF7kZBT9h2F_dKa0chTzp21OPZZ-W66t4bWGeH0g6UeFbkruHnPQqOn5FWE4GdNR2ZPXf-u8JpTy4vV6PIgYwkwSdDQhv6MUoix0wmv0UVk5-JwiT064v_5dAwmgzTk5Pxt2__AfgS1OR9JAAA) · [Worked check](#check-the-result)
+[Open this version in Nanoodle](https://nanoodle.com/#g=H4sIAAAAAAAAA51Xy3bbOBL9lTrYZMOwJb_iaOck7iRnOu6cODPTc0a9KJJFEW08GKCox8T-9zkFkBY99mpWliWgUHWr7r3AT7VVq2WhnG8oqtW_fyrdqJWql6pQfOhJPntrybEqlEMrX9wyBoaOAqlC7dXqdFGog1qdy9-dWp2eLwrVajJNVKufimnPaqW-GnSAYLXTyEMg6LGnALEmR2u3dt-HIL-n_6EKmlrQjj0g1AOD0ZFBO7DaGG2JA0VA1wCOYWpvDG6ohFsi2HXEHQXgjqDXVFOEVjMc_BCgwvquCb4v5cxcyE5zB7fHc0t431F9l7Y_np0WIYTBUCjhqmnSz8EPrqEGdrrhLme0wT6W8PdIeX_OC1qfcvQhL-oN1iSggnfmUKqHh2IEPhKzdpsj-gm-I_THNJ9g_3ZxnrG_eAn7L947-IZVpRm--sjwe9vqmtbutkZDsFwtT9bu3YgMLC8vYQ_LN-dg7dp9xB7O0qdfB2NeR_2fhIofOEIbvAVDLQN7CHrTcZGhgD10JP9Lz2q7dldwD7c1BkMMvY9c-f0E6cabBupA0nmGezg7gz1cXqzdO7iHq1B31IDD7QEa7wM0njkBzl3eGRlDhHt4cyFJvz1fu_dwD1-0Y-gx1GSmc2of0EDld3APp7L4YrF2H-Ae_tlpJggZntoPQVOQvBEqMxDU2EtWsuPthXoolEAwQ_fkzfmxfY0OVLMPx_4ZY4_tez-OU-7d-Xlu3unYuzdPemd9QyYNgBNkfukOZ-XydWswdqpQ8RCZ7JFXwe_At9Aa5IkSU5N8eMK7yIko3wMhpxnVrh8YMI7ca5Axj2WaYsK6A81kX0VoHycgd1lGedZncjznpsTe6C05WK5uIMqolfC9o0cOTnwBDARoAmFzyCSfcp3RvYRbnqKOpNYOfGgogHfp68ozewvUSH2_EW4zB2NPtW415bOkMqiId0QOnCRf-RBLeO9tP7CgAdzpmCOX8GUwrHtzyDgcAWi0JRe1d1AdYLlIpTR6qxuSL25K-CbSkHeldCFSjwGZzEHYIok5wkCiLZ03BNYWeVRpjzVDh2ZLEYY-tyGlzR3Fo-ikOcwcFC0G70q4ub7-MDZHR1mvA8TBQm-GmMqXDsV8-mArwa6F2GMtAKfNUz_zIkZjJMVUQgnvfr_69uF586V_qVLZYjBsctzjAMhaRyRZPwInWp0HsNUhctYR6Z3A06Fpx-ZJ8HziVHjjd66EaznQ0X6-c8y6D7TVfoizXxIA3OFYyqs4xkzfe0cCTgn_oKDbQ16X9D2VZzFstAP6MaDJB6S449c-yLFLsHYsvYRvxOJmU8-g9cb4nXYbEX4ZMNpzCe9ItqeWSwLCYOGtcK2A2vcH2aBZqmCmkEFES3kgGr3RI7tpS-EAljAOIbmKTH_72MNGR0ZX0zR2EwBHcNIMPdaVvhrb12qXRBNDU8K1G4VXBqUYhyG7sEHpoHZp49-ur7-Cnvc_BRATFl7B9c1vV98-XssSdIcZleyQXL4OhJEExuST2S07bxoSot546Agb7TaxAMbKUHLlWADtOWACF5LdNlSu3WeR-Bu0JEoPe_gkjbrPlf6RfC2N_fTT2uWyjv-nao5Zr93ncTJF0IqRhT6MUoRJtWKU3vkAg6sNYSggkIhImojRj2LnA8OPgSJL7YHyR7eR6LYUByHbU0hKqFZqoQplcf_d35GLaqVOTheLJ3Y0WcLybGZIfy2OVvSX1-7oRVchoNuMEimekE1puXibXenyMl_nTp7aUqRerZTcnt6Lg5DYJOHAuh3M6DzcEXIQKY29DtSIImbExF9kYGQQpqtVCb8G7xjI0BYFiiLRIUltZUiE7scgsGqLGyrA6Ds5tEPXWGwI6k6bJpB7FaHy_g5qv6WQQPYDw86HRtQdLQWcIqVr5TNHfDdo02Txl_aZKeGRNoEMst7SKHoxOwXN6hBvi1R74WkWV1GN5ACok0p8uv788dP3SdHlemitd3mUAOvgY6ZsdoTgd8Jkfq7E0GpjwMpVbiRqAmdMrYSrcdkoo8iTUieGhZRTmkVZsMMDDP1Lcp89FLOuyWijHEe258PY6oR16q1MM4XRmoW7Ua7NFu_GiYaoTecHkbKYpVTEEY0p4bbzu4yT4EgN9HI5SDaYOFNTcfT6l--c3IEQzYHDIEKab-Ffk3wInWDos5Z7Nwe-wkiiWiVcGfMkQ-0Ya5ZzazM0Uw0TPtNFZHbjiCV81NvxtNq7rXa1bJM5fS0zkgFLSwuIQ8WGgGzlYxRLI0Zt8r0p-pahFkGNHTZ-J_4ECDsMFvTWhwn7x6fM42vjeNPJb40CDB5IGFhjaCL7-m56fhyErqxFfkluxkK8OF2kBP-stFlSj_9vddSiuIlWxTjmck6yqFjkB1IsoNG4CWiTMhqsyMTMD9751OUIDcU66GrMXAR6ZJ2MfXqdHd86azd7IvWo02t0VLU0-UdZ-zp_D46SdnYxXrRPxhfq4sWbtiXGX-wQ6XWK-fpEZXVVK7VcyYN4i0FnpOQr9fDwZ6GMdnezh7ORdTKjElge1U_edL0PPL3pHgrFfrZq9nQYl_XB255nlZuT58Gfb3sxevKBcQHOQ57-v_nOI1bziGfPI87Xvhhs6un_Vv5noZxEvRCgG7U6L9RW0y4ZkYimWi3Ki_NC9ej-UKtl_vQvtTpZPDz8F1seOeXbEAAA) · [Graph JSON](../graphs/scale-check.noodle-graph.json) · [Samples and scores](../evidence/scale-check/README.md) · [Worked check](#check-the-result)
 
 ## Try it in the editor
 
-1. Find **Setting** on the canvas or use the magnifier beside its name in **Outline**. Add a clearer boundary between the studio floor and wall. Keep every object on that same baseline.
-2. This workflow has 6 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
-3. Compare objects on the same ground line. Check large and small pairs against the size plan.
+1. Find **Scene brief** on the canvas or use the magnifier beside its name in **Outline**. In Scene brief, try a scale of 1:24 or replace the props with two to five of your own. Give full-size widths and heights in centimetres. Use millimetres for the small backdrop and gaps.
+2. This workflow has 2 model steps. Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.
+3. Check the cut list with a ruler. Add the rounded widths and gaps. Use the collage for colors and placement only.
 
 ## Check the result
 
-With the bookcase set to 100, the bicycle measured 38 against a target of 53. That difference of 15 was just inside the allowed range. Every smaller object came out short. [Run notes](../graphs/scale-check.NOTE.txt#L8)
+All four cutouts fit on the 188 mm backdrop with 4 mm to spare on each side. The drawing made the rabbit taller relative to the door than the cut list specified. [Run notes](../graphs/scale-check.NOTE.txt#L8)
 
-Measure both objects from the floor. Divide the smaller height by the largest and multiply by 100. Would the result still pass with a margin of 10 points?
+Add the four widths of 37, 63, 30 and 38 mm. Allow 4 mm between pieces. Where would you place the door’s left edge to center the row on a 188 mm backdrop?
 
 ## Inputs
 
@@ -22,34 +22,28 @@ An ellipsis marks a shortened sample. In **Outline**, expand the input and choos
 
 | Input | Sample or file | Command-line key |
 | --- | --- | --- |
-| Setting | A plain pale-grey studio wall behind a flat pale floor, seen straight from the side in bright even daylight… | `setting.text` |
+| Scene brief | Moon Rabbit Post Office Scale 1:12 Backdrop 188 x 175 mm Gap 4 mm Full-size cutouts from left to right,… | `setting.text` |
 
 <details>
 <summary>Wiring diagram</summary>
 
 Read down the page. **From** lists the steps that supply each box. The arrow names its output.
 
-![Diagram of 10 steps. The next table lists the same connections.](maps/scale-check.svg)
+![Diagram of 4 steps. The next table lists the same connections.](maps/scale-check.svg)
 
 </details>
 
 <details>
-<summary>How the 10 steps connect</summary>
+<summary>How the 4 steps connect</summary>
 
 In **Outline**, expand a name to see its connections. Follow a name under **Receives from** to find the source. **Join text** takes the inputs in the order shown. Its separator can include instructions.
 
 | Step | Action | Receives from |
 | --- | --- | --- |
-| 1. Setting | Supply text | — |
-| 2. Choose six objects | Write a response | Setting |
-| 3. Setting and plan | Join text | Setting<br>Choose six objects |
-| 4. Write the image prompt | Write a response | Setting and plan |
-| 5. Draw the lineup | Make a picture | Write the image prompt |
-| 6. Compare the heights | Read a picture | Draw the lineup |
-| 7. Plan and observations | Join text | Choose six objects<br>Compare the heights |
-| 8. Compare with the plan | Write a response | Plan and observations |
-| 9. Findings and review | Join text | Plan and observations<br>Compare with the plan |
-| 10. Rate the first attempt | Choose a label | Findings and review<br>Draw the lineup |
+| 1. Scene brief | Supply text | — |
+| 2. Cut list | Write a response | Scene brief |
+| 3. Arrange the stage | Join text | Cut list<br>Scene brief |
+| 4. Paper collage | Make a picture | Arrange the stage |
 
 </details>
 
@@ -60,12 +54,21 @@ Independent branches can run together. A model’s review can miss mistakes.
 
 | Step | Model |
 | --- | --- |
-| 2. Choose six objects | `z-ai/glm-5.3-flash` |
-| 4. Write the image prompt | `z-ai/glm-5.3-flash` |
-| 5. Draw the lineup | `meta/muse-image/text-to-image` |
-| 6. Compare the heights | `google/gemini-3.8-flash` |
-| 8. Compare with the plan | `z-ai/glm-5.3-flash` |
-| 10. Rate the first attempt | `perplexity/pplx-decider-v1.2` |
+| 2. Cut list | `tencent/hy4.1-flash` |
+| 4. Paper collage | `meta/muse-image-2` |
+
+</details>
+
+<details>
+<summary>Test the steps without a model</summary>
+
+This [Python test](../test/validate_scale.py) sends prepared replies through the workflow and checks which requests each step makes. A real result still needs your review.
+
+Follow the [setup instructions](../CONTRIBUTING.md#offline-checks), then run this command from the repository root.
+
+```sh
+python3 test/validate_scale.py
+```
 
 </details>
 
@@ -81,19 +84,27 @@ npx nanoodle inspect graphs/scale-check.noodle-graph.json
 nanoodle-py inspect graphs/scale-check.noodle-graph.json
 ```
 
-Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves earlier results without repeating the model calls.
+Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves the selected results without repeating the model calls.
 
 Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment.
 
 <details>
 <summary>Try the edit from step 1 in the terminal</summary>
 
-Copy the full text below into the named file. Add a clearer boundary between the studio floor and wall. Keep every object on that same baseline.
+Copy the full text below into the named file. In Scene brief, try a scale of 1:24 or replace the props with two to five of your own. Give full-size widths and heights in centimetres. Use millimetres for the small backdrop and gaps.
 
-**Setting** → `input.txt`
+**Scene brief** → `input.txt`
 
 ~~~text
-A plain pale-grey studio wall behind a flat pale floor, seen straight from the side in bright even daylight - an empty height-chart backdrop with one straight horizontal ground line where the floor meets the wall, and nothing else in frame.
+Moon Rabbit Post Office
+Scale 1:12
+Backdrop 188 x 175 mm
+Gap 4 mm
+Full-size cutouts from left to right, width x height in cm
+A | Scarlet postbox with a gold crescent | 44 x 86
+B | Arched navy door dotted with gold stars | 76 x 195
+C | Mint parcel with a coral bow | 36 x 60
+D | White rabbit courier in a blue cap | 46 x 96
 ~~~
 
 Add this option before `--out` in one command below.
@@ -108,8 +119,7 @@ Run **one** command.
 
 ```sh
 npx nanoodle run graphs/scale-check.noodle-graph.json \
-  --save-step director --save-step paint \
-  --save-step checker \
+  --save-step director \
   --out ./out
 ```
 
@@ -117,20 +127,17 @@ npx nanoodle run graphs/scale-check.noodle-graph.json \
 
 ```sh
 nanoodle-py run graphs/scale-check.noodle-graph.json \
-  --save-step director --save-step paint \
-  --save-step checker \
+  --save-step director \
   --out ./out
 ```
 
 ### Find your results
 
-Open `./out` and match the start of each filename to the step below. The terminal shows the file paths and final text. To keep these files next time, change `--out ./out` to `--out ./second`.
+Open `./out` and match the start of each filename to the step below. The terminal shows the file paths. To keep these files next time, change `--out ./out` to `--out ./second`.
 
 | Step | Where to look |
 | --- | --- |
-| 2. Choose six objects | Text · `step-director.txt` |
-| 5. Draw the lineup | Picture · `step-paint` |
-| 8. Compare with the plan | Text · `step-checker.txt` |
-| 10. Rate the first attempt | Read in the terminal |
+| 2. Cut list | Text · `step-director.txt` |
+| 4. Paper collage | Picture · `Paper_collage` |
 
 [All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)

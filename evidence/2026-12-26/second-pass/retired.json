@@ -1,0 +1,22 @@
+[
+  "braille-check",
+  "spring-check",
+  "abacus-check",
+  "fingerspell-check",
+  "pulley-check",
+  "knot-check",
+  "queens-check",
+  "pigpen-check",
+  "alphametic-check",
+  "chord-check",
+  "feeling-check",
+  "fingerprint-check",
+  "superposition-check",
+  "field-check",
+  "semaphore-check",
+  "bst-check",
+  "kaleidoscope-check",
+  "droste-check",
+  "sudoku-check",
+  "thermal-check"
+]

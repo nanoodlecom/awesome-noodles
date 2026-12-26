@@ -138,6 +138,8 @@ Open `./out` and match the start of each filename to the step below. The termina
 | 6. Retouch the portrait | Picture · `step-pass1` |
 | 10. Retouch again | Picture · `step-pass2` |
 | 11. Choose a version | Text · `step-pick.txt` |
+| 11. Choose a version | Decision details · `step-pick_decision.json` |
+| 11. Choose a version | Chosen picture · `step-pick_image` |
 | 12. Enlarge the selection | Picture · `Enlarge_the_selection` |
 
 [All workflows](../README.md) · [All recipes](README.md) · [Command guide](https://nanoodle.com/guide/run-headless)

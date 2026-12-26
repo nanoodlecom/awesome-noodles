@@ -1,0 +1,7 @@
+0 | 16% | WIDE | orange car at far left near sun-less sky, blue car near right quarter
+1 | 30% | WIDE | orange car over left peak, blue car right of center
+2 | 51% | BOTH | both cars stacked near center, sun at right
+3 | 56% | BOTH | both cars clustered right of center under the sun
+4 | 77% | WIDE | orange car against the sun, blue car near left quarter
+
+Each number sets the crop center as a percent from the left edge of the wide source (the crop spans about ±16% around it). On WIDE rows, if both cars matter for the final shot, consider fitting the entire wide frame with padding instead of a portrait crop. Check motion between the one-second samples since the cars drift several percent per second. I've only estimated from the stills, not produced any edit.

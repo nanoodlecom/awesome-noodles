@@ -1,0 +1,16 @@
+HINT A sky-tinted orb bobs playfully, tugging at an invisible string
+SEND -... .-.. ..- . / -... .- .-.. .-.. --- --- -.
+ANSWER BLUE BALLOON
+B -... ███·█·█·█ +3
+L .-.. █·███·█·█ +3
+U ..- █·█·███ +3
+E . █ +7
+B -... ███·█·█·█ +3
+A .- █·███ +3
+L .-.. █·███·█·█ +3
+L .-.. █·███·█·█ +3
+O --- ███·███·███ +3
+O --- ███·███·███ +3
+N -. ███·█ +0
+
+Share HINT and SEND. Keep ANSWER and the rows for yourself. Hold one beat for each █, lift for each ·, then rest the number of beats after +. Try sending it back.

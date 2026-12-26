@@ -6,9 +6,9 @@
 
 [All 161 workflows ranked, weakest first](evidence/2026-12-26/ranking/README.md) records what worked, what failed and what was worth playing again before the second pass. [Download the scores](evidence/2026-12-26/ranking/ranking.csv) to sort by fun, usefulness, originality or how well the workflow delivers.
 
-The collection now has 161 active workflows. [Twelve reworked recipes](evidence/2026-12-26/README.md) put the user in charge of an image, a decision or a game. Each has an example you can inspect without spending credit. We compared versions on the same task, tried fresh inputs and kept the failed attempts in the trial records. Measures such as wrong labels, mistimed echoes and missing tiles matter more here than a model’s own rating.
+The second review left [**141 workflows** in the library](evidence/2026-12-26/second-pass/current.md). We revisited the bottom 32 and the three-format ad, which also appears in the Nanoodle gallery. We [rebuilt 13](evidence/2026-12-26/second-pass/README.md) around things a visitor can do or decide. Twenty had repeated failures or too little left for a person to try. Their original graphs, observations and six simulations joined the [archive of 36 model checks](experiments/model-checks/README.md). The scores above describe the older versions.
 
-The [16 archived model checks](experiments/model-checks/README.md) ask a model to draw a preset answer and inspect its own work. They belong together as evaluation examples. Their original graphs, observations and seven offline simulations remain available. The main collection now has 161 workflows.
+In the first review we [reworked 12 recipes](evidence/2026-12-26/README.md) and moved 16 model checks and seven offline simulations to the archive. Both rounds let you inspect examples before spending credit. We compared versions on the same task, tried fresh inputs and kept the failures. Measures such as wrong labels, mistimed echoes and missing tiles matter more here than a model’s own rating.
 
 ## 12 December 2026
 
