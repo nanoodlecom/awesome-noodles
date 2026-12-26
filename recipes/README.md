@@ -125,7 +125,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Turn a picture into music and back](paint-through-music.md) | Scene brief | Sample text |
 | [Score a still image](score-the-still.md) | Scene brief | Sample text |
 | [Listen for a chord](chord-check.md) | First reading instructions | Sample text |
-| [Listen for three echoes](echo-check.md) | First reading instructions | Sample text |
+| [Make a game countdown](echo-check.md) | Sound source | Sample text |
 | [Compare voice and emotion](feeling-check.md) | Listening instructions | Sample text |
 | [Check a spoken rhyme](rhyme-check.md) | Poem setting | Sample text |
 | [Read a staff one beat at a time](sheet-music-check.md) | Staff image | Sample image |

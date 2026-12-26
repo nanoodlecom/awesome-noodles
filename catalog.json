@@ -589,15 +589,11 @@
       ]
     },
     "echo-check": {
-      "title": "Listen for three echoes",
-      "task": "Make two recordings of a single strike followed by three echoes. Count the sounds and listen for the fade.",
-      "first": "ask",
-      "edit": "Add “Count the original strike separately from the repeats.” Make the same change in Second reading instructions.",
-      "check": "Listen for four sounds in total. The three repeats should arrive at even intervals, each quieter than the last. Check for silence at the end.",
-      "revision": "music",
-      "also": [
-        "ask2"
-      ]
+      "title": "Make a game countdown",
+      "task": "Turn a sound into a two-second countdown. Save the full cue and a separate hit for a button or a pickup.",
+      "first": "setting",
+      "edit": "In Sound source, swap the woodblock knocks for short high-pitched arcade laser zaps.",
+      "check": "Tap along. Are there four hits half a second apart? Does each get quieter? Play First hit on its own before reusing it."
     },
     "feeling-check": {
       "title": "Compare voice and emotion",

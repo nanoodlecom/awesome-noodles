@@ -1,0 +1,111 @@
+{
+ "v": 1,
+ "nodes": [
+  {
+   "id": "c1",
+   "type": "comment",
+   "name": "Start here",
+   "x": 62,
+   "y": 45,
+   "w": 352,
+   "fields": {
+    "text": "Put one short sound in Your hit. Try a knock, a zap or a camera click.\n\nRun to hear it bounce three times. Mix volume is in percent. Start times are in seconds. Leave the last track muted to keep a quiet ending.",
+    "color": "yellow"
+   }
+  },
+  {
+   "id": "sample",
+   "type": "aupload",
+   "name": "Your hit",
+   "x": 62,
+   "y": 410,
+   "w": 352,
+   "fields": {}
+  },
+  {
+   "id": "echo",
+   "type": "mixaudio",
+   "name": "Three echoes",
+   "x": 649,
+   "y": 45,
+   "w": 452,
+   "fields": {
+    "mode": "together",
+    "start": "0",
+    "volume": "100",
+    "start2": "0.5",
+    "volume2": "60",
+    "start3": "1",
+    "volume3": "36",
+    "start4": "1.5",
+    "volume4": "22",
+    "start5": "1.8",
+    "volume5": "0"
+   }
+  }
+ ],
+ "links": [
+  {
+   "id": "l1",
+   "from": {
+    "node": "sample",
+    "port": "audio"
+   },
+   "to": {
+    "node": "echo",
+    "port": "audio"
+   }
+  },
+  {
+   "id": "l2",
+   "from": {
+    "node": "sample",
+    "port": "audio"
+   },
+   "to": {
+    "node": "echo",
+    "port": "audio2"
+   }
+  },
+  {
+   "id": "l3",
+   "from": {
+    "node": "sample",
+    "port": "audio"
+   },
+   "to": {
+    "node": "echo",
+    "port": "audio3"
+   }
+  },
+  {
+   "id": "l4",
+   "from": {
+    "node": "sample",
+    "port": "audio"
+   },
+   "to": {
+    "node": "echo",
+    "port": "audio4"
+   }
+  },
+  {
+   "id": "l5",
+   "from": {
+    "node": "sample",
+    "port": "audio"
+   },
+   "to": {
+    "node": "echo",
+    "port": "audio5"
+   }
+  }
+ ],
+ "nid": 4,
+ "lid": 6,
+ "view": {
+  "panX": 14,
+  "panY": 14,
+  "scale": 0.85
+ }
+}

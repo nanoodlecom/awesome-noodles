@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 434" width="960" height="434" role="img" aria-labelledby="title desc">
+<title id="title">Two countdowns and their echo mixes</title>
+<desc id="desc">Each of four rows shows four hits about a half second apart, measured in 5 millisecond windows. Both mixes end 13.2 dB below their first hit.</desc>
+<rect width="960" height="434" rx="15" fill="#102033"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="27" y="37" font-size="23" fill="#edf5fc" font-weight="700" text-anchor="start">Four hits in two seconds</text>
+<text x="27" y="64" font-size="16" fill="#bccce0" font-weight="400" text-anchor="start">Each peak is measured in dB relative to the loudest hit in its recording.</text>
+<text x="224" y="102" font-size="15" fill="#bccce0" font-weight="400" text-anchor="middle">0.0 s</text>
+<path d="M224 114V408" stroke="#3a536c" stroke-dasharray="3 4"/>
+<text x="398" y="102" font-size="15" fill="#bccce0" font-weight="400" text-anchor="middle">0.5 s</text>
+<path d="M398 114V408" stroke="#3a536c" stroke-dasharray="3 4"/>
+<text x="572" y="102" font-size="15" fill="#bccce0" font-weight="400" text-anchor="middle">1.0 s</text>
+<path d="M572 114V408" stroke="#3a536c" stroke-dasharray="3 4"/>
+<text x="746" y="102" font-size="15" fill="#bccce0" font-weight="400" text-anchor="middle">1.5 s</text>
+<path d="M746 114V408" stroke="#3a536c" stroke-dasharray="3 4"/>
+<text x="920" y="102" font-size="15" fill="#bccce0" font-weight="400" text-anchor="middle">2.0 s</text>
+<path d="M920 114V408" stroke="#3a536c" stroke-dasharray="3 4"/>
+<text x="27" y="144" font-size="18" fill="#edf5fc" font-weight="700" text-anchor="start">Woodblock</text>
+<text x="27" y="166" font-size="15" fill="#ffc177" font-weight="400" text-anchor="start">Countdown</text>
+<path d="M224 140h696.0" stroke="#546c84" stroke-width="1.3"/>
+<path d="M224.0 121.6v36.8 M225.7 120.6v38.8 M227.5 123.2v33.6 M229.2 133.5v13.1 M231.0 137.1v5.7 M232.7 136.8v6.5 M234.4 137.2v5.7 M236.2 137.2v5.6 M237.9 138.0v4.0 M239.7 137.4v5.1 M241.4 137.3v5.5 M243.1 138.0v3.9 M244.9 138.8v2.4 M246.6 139.2v1.5 M248.4 139.0v2.0 M250.1 139.3v1.4 M251.8 139.5v1.0 M253.6 139.5v1.0 M255.3 139.6v0.9 M257.1 139.5v0.9 M258.8 139.6v0.8 M389.3 139.2v1.5 M391.0 138.7v2.5 M392.8 139.1v1.9 M394.5 139.3v1.3 M396.3 138.1v3.8 M398.0 114.8v50.5 M399.7 122.2v35.7 M401.5 127.3v25.3 M403.2 131.5v17.1 M405.0 135.5v9.0 M406.7 136.4v7.1 M408.4 137.5v5.0 M410.2 138.4v3.2 M411.9 137.4v5.2 M413.7 136.8v6.4 M415.4 138.2v3.7 M417.1 139.0v2.0 M418.9 138.8v2.4 M420.6 138.7v2.6 M422.4 139.3v1.4 M424.1 139.6v0.8 M425.8 139.3v1.3 M427.6 139.4v1.2 M429.3 139.4v1.2 M431.1 139.4v1.3 M432.8 139.5v1.0 M434.5 139.6v0.8 M566.8 139.1v1.8 M568.5 138.1v3.7 M570.3 136.9v6.2 M572.0 114.2v51.5 M573.7 123.9v32.2 M575.5 131.6v16.9 M577.2 132.3v15.3 M579.0 134.0v12.1 M580.7 136.0v8.1 M582.4 136.9v6.2 M584.2 137.9v4.2 M585.9 136.6v6.7 M587.7 136.3v7.4 M589.4 137.2v5.6 M591.1 138.3v3.3 M592.9 139.0v2.1 M594.6 139.2v1.6 M596.4 139.3v1.5 M598.1 139.5v1.1 M599.8 139.5v1.0 M601.6 139.5v0.9 M603.3 139.5v1.0 M605.1 139.6v0.8 M610.3 139.6v0.8 M739.0 138.6v2.8 M740.8 138.1v3.8 M742.5 139.0v2.0 M744.3 137.1v5.7 M746.0 113.0v54.0 M747.7 121.6v36.8 M749.5 129.2v21.6 M751.2 133.5v13.0 M753.0 134.9v10.2 M754.7 135.5v8.9 M756.4 136.0v8.1 M758.2 135.9v8.1 M759.9 137.7v4.6 M761.7 138.6v2.8 M763.4 137.9v4.1 M765.1 138.6v2.9 M766.9 139.1v1.7 M768.6 138.9v2.1 M770.4 138.9v2.3 M772.1 139.0v2.0 M773.8 139.3v1.4 M775.6 139.6v0.8 M777.3 139.6v0.8 M779.1 139.6v0.8 M786.0 139.6v0.8" stroke="#ffc177" stroke-width="2"/>
+<rect x="300" y="129" width="50" height="22" fill="#102033"/>
+<text x="306" y="146" font-size="17" fill="#ffc177" font-weight="700" text-anchor="start">−2.9</text>
+<rect x="472" y="129" width="50" height="22" fill="#102033"/>
+<text x="478" y="146" font-size="17" fill="#ffc177" font-weight="700" text-anchor="start">−0.6</text>
+<rect x="646" y="129" width="50" height="22" fill="#102033"/>
+<text x="652" y="146" font-size="17" fill="#ffc177" font-weight="700" text-anchor="start">−0.4</text>
+<rect x="820" y="129" width="40" height="22" fill="#102033"/>
+<text x="826" y="146" font-size="17" fill="#ffc177" font-weight="700" text-anchor="start">0.0</text>
+<text x="27" y="220" font-size="18" fill="#edf5fc" font-weight="700" text-anchor="start">Woodblock</text>
+<text x="27" y="242" font-size="15" fill="#6fe3d1" font-weight="400" text-anchor="start">Echo mix</text>
+<path d="M224 216h661.2" stroke="#546c84" stroke-width="1.3"/>
+<path d="M224.0 190.4v51.2 M225.7 189.0v54.0 M227.5 192.6v46.8 M229.2 206.9v18.2 M231.0 212.0v8.0 M232.7 211.5v9.0 M234.4 212.1v7.9 M236.2 212.1v7.8 M237.9 213.2v5.6 M239.7 212.4v7.1 M241.4 212.2v7.7 M243.1 213.3v5.4 M244.9 214.3v3.3 M246.6 214.9v2.1 M248.4 214.6v2.8 M250.1 215.0v2.0 M251.8 215.3v1.4 M253.6 215.3v1.4 M255.3 215.4v1.2 M257.1 215.4v1.3 M398.0 200.6v30.7 M399.7 199.8v32.4 M401.5 201.9v28.1 M403.2 210.5v10.9 M405.0 213.6v4.8 M406.7 213.3v5.4 M408.4 213.6v4.7 M410.2 213.6v4.7 M411.9 214.3v3.3 M413.7 213.9v4.3 M415.4 213.7v4.6 M417.1 214.4v3.3 M418.9 215.0v2.0 M420.6 215.4v1.3 M422.4 215.2v1.7 M424.1 215.4v1.2 M425.8 215.6v0.8 M427.6 215.6v0.9 M429.3 215.6v0.7 M431.1 215.6v0.8 M572.0 206.8v18.4 M573.7 206.3v19.4 M575.5 207.6v16.9 M577.2 212.7v6.6 M579.0 214.6v2.9 M580.7 214.4v3.2 M582.4 214.6v2.8 M584.2 214.6v2.8 M585.9 215.0v2.0 M587.7 214.7v2.6 M589.4 214.6v2.8 M591.1 215.0v2.0 M592.9 215.4v1.2 M594.6 215.6v0.8 M596.4 215.5v1.0 M598.1 215.6v0.7 M746.0 210.4v11.3 M747.7 210.1v11.9 M749.5 210.8v10.3 M751.2 214.0v4.0 M753.0 215.1v1.8 M754.7 215.0v2.0 M756.4 215.1v1.7 M758.2 215.1v1.7 M759.9 215.4v1.2 M761.7 215.2v1.6 M763.4 215.2v1.7 M765.1 215.4v1.2 M766.9 215.6v0.7" stroke="#6fe3d1" stroke-width="2"/>
+<rect x="300" y="205" width="40" height="22" fill="#102033"/>
+<text x="306" y="222" font-size="17" fill="#6fe3d1" font-weight="700" text-anchor="start">0.0</text>
+<rect x="474" y="205" width="50" height="22" fill="#102033"/>
+<text x="480" y="222" font-size="17" fill="#6fe3d1" font-weight="700" text-anchor="start">−4.4</text>
+<rect x="648" y="205" width="50" height="22" fill="#102033"/>
+<text x="654" y="222" font-size="17" fill="#6fe3d1" font-weight="700" text-anchor="start">−8.9</text>
+<rect x="822" y="205" width="61" height="22" fill="#102033"/>
+<text x="828" y="222" font-size="17" fill="#6fe3d1" font-weight="700" text-anchor="start">−13.2</text>
+<path d="M27 254H928" stroke="#3a536c"/>
+<text x="27" y="296" font-size="18" fill="#edf5fc" font-weight="700" text-anchor="start">Arcade laser</text>
+<text x="27" y="318" font-size="15" fill="#ffc177" font-weight="400" text-anchor="start">Countdown</text>
+<path d="M224 292h696.0" stroke="#546c84" stroke-width="1.3"/>
+<path d="M224.0 265.0v54.0 M225.7 278.2v27.5 M227.5 279.3v25.4 M229.2 284.8v14.5 M231.0 276.6v30.9 M232.7 281.9v20.1 M234.4 280.0v24.1 M236.2 278.2v27.5 M237.9 277.5v29.1 M239.7 284.4v15.1 M241.4 283.3v17.4 M243.1 283.8v16.4 M244.9 281.1v21.7 M246.6 282.9v18.2 M248.4 283.1v17.9 M250.1 283.3v17.4 M251.8 281.4v21.2 M253.6 276.9v30.2 M255.3 277.4v29.2 M257.1 279.6v24.8 M258.8 276.9v30.2 M260.5 274.8v34.4 M262.3 283.9v16.2 M264.0 279.8v24.3 M265.8 277.2v29.6 M267.5 278.2v27.6 M269.2 274.7v34.5 M271.0 276.0v32.0 M272.7 283.4v17.3 M274.5 285.5v13.0 M276.2 288.6v6.8 M277.9 291.3v1.3 M279.7 291.5v1.1 M283.2 291.6v0.7 M389.3 291.2v1.5 M391.0 290.3v3.4 M392.8 290.6v2.7 M394.5 290.9v2.3 M396.3 287.2v9.7 M398.0 269.5v45.0 M399.7 271.9v40.3 M401.5 281.7v20.6 M403.2 283.2v17.7 M405.0 273.6v36.9 M406.7 281.2v21.6 M408.4 278.6v26.8 M410.2 279.1v25.8 M411.9 276.7v30.6 M413.7 282.1v19.8 M415.4 282.5v19.0 M417.1 280.3v23.4 M418.9 278.9v26.2 M420.6 281.5v21.1 M422.4 283.1v17.8 M424.1 281.1v21.9 M425.8 281.8v20.4 M427.6 281.3v21.5 M429.3 277.1v29.8 M431.1 278.0v28.0 M432.8 275.1v33.8 M434.5 278.1v27.7 M436.3 285.0v13.9 M438.0 279.8v24.4 M439.8 278.9v26.2 M441.5 279.2v25.6 M443.2 275.7v32.7 M445.0 277.5v29.0 M446.7 283.1v17.7 M448.5 286.2v11.7 M450.2 288.1v7.7 M451.9 291.3v1.3 M566.8 290.7v2.7 M568.5 286.4v11.3 M570.3 285.7v12.7 M572.0 265.9v52.2 M573.7 273.8v36.4 M575.5 278.3v27.5 M577.2 284.2v15.6 M579.0 275.1v33.8 M580.7 282.8v18.4 M582.4 281.1v21.7 M584.2 279.1v25.9 M585.9 278.4v27.2 M587.7 282.4v19.2 M589.4 281.7v20.5 M591.1 281.5v21.1 M592.9 278.8v26.3 M594.6 281.2v21.7 M596.4 284.1v15.8 M598.1 284.2v15.7 M599.8 280.2v23.6 M601.6 279.8v24.4 M603.3 278.1v27.8 M605.1 278.0v28.0 M606.8 276.0v32.1 M608.5 274.6v34.8 M610.3 282.3v19.4 M612.0 280.1v23.8 M613.8 278.9v26.2 M615.5 280.6v22.8 M617.2 276.2v31.5 M619.0 275.6v32.9 M620.7 282.9v18.1 M622.5 285.4v13.2 M624.2 288.7v6.6 M625.9 291.2v1.5 M627.7 291.4v1.2 M629.4 291.6v0.8 M631.2 291.6v0.9 M737.3 291.5v1.0 M739.0 290.9v2.3 M740.8 289.3v5.3 M742.5 290.9v2.2 M744.3 286.6v10.8 M746.0 272.3v39.3 M747.7 273.0v38.1 M749.5 283.9v16.2 M751.2 285.0v14.0 M753.0 273.5v36.9 M754.7 278.6v26.7 M756.4 279.5v25.0 M758.2 279.2v25.6 M759.9 277.8v28.4 M761.7 281.3v21.4 M763.4 282.1v19.7 M765.1 279.8v24.4 M766.9 280.0v23.9 M768.6 281.8v20.3 M770.4 284.0v16.1 M772.1 279.7v24.7 M773.8 283.2v17.6 M775.6 284.6v14.8 M777.3 278.9v26.3 M779.1 277.5v29.0 M780.8 275.2v33.7 M782.5 274.8v34.3 M784.3 282.3v19.3 M786.0 281.3v21.5 M787.8 282.3v19.5 M789.5 279.9v24.2 M791.2 275.7v32.5 M793.0 278.3v27.4 M794.7 283.2v17.6 M796.5 285.4v13.2 M798.2 288.2v7.5 M799.9 291.0v2.1 M801.7 291.4v1.2 M803.4 291.6v0.7 M805.2 291.6v0.7" stroke="#ffc177" stroke-width="2"/>
+<rect x="298" y="281" width="40" height="22" fill="#102033"/>
+<text x="304" y="298" font-size="17" fill="#ffc177" font-weight="700" text-anchor="start">0.0</text>
+<rect x="472" y="281" width="50" height="22" fill="#102033"/>
+<text x="478" y="298" font-size="17" fill="#ffc177" font-weight="700" text-anchor="start">−1.6</text>
+<rect x="646" y="281" width="50" height="22" fill="#102033"/>
+<text x="652" y="298" font-size="17" fill="#ffc177" font-weight="700" text-anchor="start">−0.3</text>
+<rect x="820" y="281" width="50" height="22" fill="#102033"/>
+<text x="826" y="298" font-size="17" fill="#ffc177" font-weight="700" text-anchor="start">−2.8</text>
+<text x="27" y="372" font-size="18" fill="#edf5fc" font-weight="700" text-anchor="start">Arcade laser</text>
+<text x="27" y="394" font-size="15" fill="#6fe3d1" font-weight="400" text-anchor="start">Echo mix</text>
+<path d="M224 368h661.2" stroke="#546c84" stroke-width="1.3"/>
+<path d="M224.0 341.0v54.0 M225.7 354.4v27.3 M227.5 355.4v25.2 M229.2 360.8v14.4 M231.0 352.6v30.7 M232.7 358.0v19.9 M234.4 356.0v24.0 M236.2 354.3v27.3 M237.9 353.5v29.0 M239.7 360.5v15.0 M241.4 359.3v17.4 M243.1 359.8v16.4 M244.9 357.2v21.7 M246.6 358.9v18.1 M248.4 359.1v17.9 M250.1 359.3v17.3 M251.8 357.4v21.2 M253.6 352.9v30.2 M255.3 353.4v29.2 M257.1 355.6v24.8 M398.0 351.9v32.3 M399.7 359.8v16.4 M401.5 360.4v15.1 M403.2 363.7v8.6 M405.0 358.8v18.4 M406.7 362.0v12.0 M408.4 360.8v14.4 M410.2 359.8v16.4 M411.9 359.3v17.4 M413.7 363.5v9.0 M415.4 362.8v10.4 M417.1 363.1v9.8 M418.9 361.5v13.0 M420.6 362.6v10.9 M422.4 362.6v10.7 M424.1 362.8v10.4 M425.8 361.6v12.7 M427.6 358.9v18.1 M429.3 359.2v17.5 M431.1 360.6v14.9 M572.0 358.3v19.4 M573.7 363.1v9.8 M575.5 363.5v9.1 M577.2 365.4v5.2 M579.0 362.5v11.1 M580.7 364.4v7.2 M582.4 363.7v8.6 M584.2 363.1v9.8 M585.9 362.8v10.4 M587.7 365.3v5.4 M589.4 364.9v6.3 M591.1 365.0v5.9 M592.9 364.1v7.8 M594.6 364.7v6.5 M596.4 364.8v6.4 M598.1 364.9v6.2 M599.8 364.2v7.6 M601.6 362.6v10.9 M603.3 362.7v10.5 M605.1 363.5v8.9 M746.0 362.1v11.8 M747.7 365.0v6.0 M749.5 365.2v5.5 M751.2 366.4v3.2 M753.0 364.6v6.8 M754.7 365.8v4.4 M756.4 365.4v5.3 M758.2 365.0v6.0 M759.9 364.8v6.4 M761.7 366.3v3.3 M763.4 366.1v3.8 M765.1 366.2v3.6 M766.9 365.6v4.8 M768.6 366.0v4.0 M770.4 366.0v3.9 M772.1 366.1v3.8 M773.8 365.7v4.7 M775.6 364.7v6.6 M777.3 364.8v6.4 M779.1 365.3v5.5" stroke="#6fe3d1" stroke-width="2"/>
+<rect x="298" y="357" width="40" height="22" fill="#102033"/>
+<text x="304" y="374" font-size="17" fill="#6fe3d1" font-weight="700" text-anchor="start">0.0</text>
+<rect x="472" y="357" width="50" height="22" fill="#102033"/>
+<text x="478" y="374" font-size="17" fill="#6fe3d1" font-weight="700" text-anchor="start">−4.5</text>
+<rect x="646" y="357" width="50" height="22" fill="#102033"/>
+<text x="652" y="374" font-size="17" fill="#6fe3d1" font-weight="700" text-anchor="start">−8.9</text>
+<rect x="820" y="357" width="61" height="22" fill="#102033"/>
+<text x="826" y="374" font-size="17" fill="#6fe3d1" font-weight="700" text-anchor="start">−13.2</text>
+</g></svg>

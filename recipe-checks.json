@@ -176,9 +176,10 @@
   "try": "Cover the room with paper, leaving the painting visible. Write down the five objects in the order you see them. Which come before the lighthouse? Uncover the room and check it for stray objects."
  },
  "echo-check": {
-  "source": "only three strikes in all",
-  "observation": "The canyon recording asked for one wood block strike plus three echoes. The first listener counted three sounds altogether, at uneven intervals.",
-  "try": "Tap once for every sound you hear. Set the first tap aside. Do three repeats remain? Compare the gaps, then listen again for a drop in volume after each repeat."
+  "source": "The woodblock hit four times at 5, 500, 1000 and 1500 ms.",
+  "observation": "The woodblock countdown grew louder. The arcade zaps landed exactly half a second apart, but the third was louder than the second. The free mixer gave both a steady fade.",
+  "try": "Play the saved laser countdown, then its echo mix. Tap four times and listen for the third zap getting quieter. Try the first zap as a button sound.",
+  "measured": true
  },
  "edit-with-references": {
   "source": "the blind reader hedged on fine detail",
