@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw
 
 from recipe_validation import MockNanoGPT, Workflow, graph_path, image_response, read_graph
 
-GRAPH = graph_path('kanizsa-check')
+GRAPH = graph_path("kanizsa-check")
 SAMPLES = Path(GRAPH).resolve().parents[1] / 'evidence' / 'kanizsa-check'
 sys.path.insert(0, str(SAMPLES))
 from measure import measure

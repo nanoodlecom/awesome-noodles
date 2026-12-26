@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT / 'evidence' / 'echo-check'))
 from bounce import render
 from measure import pcm, score
 
-GRAPH = graph_path('echo-check')
+GRAPH = graph_path("echo-check")
 g = read_graph(GRAPH)
 nodes = {n['id']: n for n in g['nodes']}
 ref = nodes['paint']['fields']
