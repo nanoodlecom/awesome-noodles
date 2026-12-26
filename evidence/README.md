@@ -1,5 +1,11 @@
 # Saved runs, costs and quality checks
 
+## 26 December 2026
+
+[Try 12 reworked recipes](2026-12-26/README.md) with real outputs, comparison scores and a fresh input for each. Start with a [sideways postcard](anamorphosis-check/README.md), a [station puzzle](metro-map-audit/README.md) or a [voice recording](clean-voice-rescue/README.md).
+
+## 12 September 2026
+
 > These runs describe the September workflows. Pocket mystery has since been retired. See the [current recipes](../recipes/README.md) to open a workflow that is still maintained.
 
 These September 12, 2026 runs test whether a combination makes something worth exploring: an illustrated puzzle, a story that goes through an actual revision, and a miniature film with sound generated from its motion. The [exploration report](../docs/examples-rebuild-2026-09-12.md) explains the historical choices and how the gallery, executors, skills and finished apps fit together.

@@ -93,7 +93,7 @@ The portable link works immediately. To publish the short editor link, sync the 
 
 You can test a recipe’s logic before paying for a run. For example, the [Tower of Hanoi test](test/validate_hanoi.py) works out the legal moves, then feeds the workflow a set of prepared answers. A passing test tells you the steps handled those answers correctly. You still need to look at a real drawing to check the disks.
 
-Use Python 3.11 or newer and a checkout of [nanoodle-py](https://github.com/nanoodlecom/nanoodle-py) beside this repository. The test server lives in the checkout. If you keep it elsewhere, set `NANOODLE_PY` to its path. Install FFmpeg with ffprobe for the video test. From the root of awesome-noodles, run the following in a Python virtual environment.
+Use Python 3.11 or newer and a checkout of [nanoodle-py](https://github.com/nanoodlecom/nanoodle-py) beside this repository. The test server lives in the checkout. If you keep it elsewhere, set `NANOODLE_PY` to its path. Install FFmpeg with ffprobe for the media tests. From the root of awesome-noodles, run the following in a Python virtual environment.
 
 ```sh
 python3 -m pip install "Pillow>=11.3"

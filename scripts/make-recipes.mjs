@@ -250,11 +250,12 @@ Explore ${entries.length} editable [Nanoodle](https://nanoodle.com/) workflows. 
 In [Repeat a sound under a video](recipes/loop-a-soundtrack.md), the cyan wire carries the video and the green wire carries the new audio. [See all five wire types](https://branding.nanoodle.com/noodles/).
 
 - **First visit?** [Join two train shots](recipes/join-two-shots.md) or [animate a pixel fox](https://nanoodle.com/guide/examples/slice-3d) in your browser without a key. You can also [compare saved storyboard frames](evidence/README.md#storyboard-relay) or [try rewriting a short reply](recipes/humanize-comment.md).
+- **Play before you run.** [Try a silent password](evidence/read-my-lips/README.md), [flip one cell in Life](evidence/life-check/README.md) or [find five chart errors](evidence/bar-chart-audit/README.md). [See all 12 comparisons](evidence/2026-12-26/README.md) with their samples, scores and costs.
 - **Explore a workflow.** Open a title to see the canvas or a recipe to see its **Wiring diagram**. In **Outline**, expand a name to trace its wires or choose **Read text** to copy a prompt. “Sample text” means you can keep the supplied inputs.
 - **Read a result before spending.** A recipe pairs an observation from a contributor’s notes with a check you can do yourself. In the [tree example](recipes/bst-check.md#check-the-result), all seven numbers are present but one missing line cuts off a branch.
 - **Run with care.** Check **Details** for what a run involves and how to judge the result. Generating new results sends the relevant inputs to the provider and can spend NanoGPT balance. Review the models and estimate first. A model’s own review can miss mistakes.
 
-[Five free edits with previews](https://nanoodle.com/guide/local-edits) · [Search all workflows](https://nanoodle.com/examples/library/) · [Run from a terminal](recipes/) · [Contribute](CONTRIBUTING.md) · [Curation notes](CURATION.md)
+[Five free edits with previews](https://nanoodle.com/guide/local-edits) · [Live library](https://nanoodle.com/examples/library/) · [Run from a terminal](recipes/) · [Contribute](CONTRIBUTING.md) · [Curation notes](CURATION.md)
 
 ${contents}
 
@@ -282,7 +283,7 @@ For examples with model steps, read **Check the result** first. The observations
 
 1. [Set up one runner](#current-runners). Skip this if your runner already offers the options in your recipe.
 2. Open a recipe and try ${code("inspect")}. Once installed, the runner reads the file offline without a key. Review the prompts, models and file inputs.
-3. The [local video edits](#local-video-editing) run without a key. Install FFmpeg, including ffprobe. For model steps, set ${code("NANOGPT_API_KEY")} in your environment. Each model run can spend balance. Use media you have permission to send to the provider. Keep keys out of graphs, shell history and version control.
+3. Install FFmpeg with ffprobe for local media steps, including the [five video edits](#local-video-editing) that run without a key. For model steps, set ${code("NANOGPT_API_KEY")} in your environment. Each model run can spend balance. Use media you have permission to send to the provider. Keep keys out of graphs, shell history and version control.
 
 [Compare the five sample edits](https://nanoodle.com/guide/local-edits). Try one change in each recipe and save the second version in a new folder.
 
@@ -465,7 +466,9 @@ export function renderRecipe(e, steps = recipeSteps(e)) {
   const run = e.practice
     ? "Choose **Run** and keep the tab visible. These steps run on this device without a model or API key."
     : review + "Check the estimate and the inputs before you choose **Run**. Generating results can spend NanoGPT balance.";
+  const ffmpeg = e.measured && steps.some(n => ["resize", "trim", "vframes"].includes(n.type));
   const cost = e.practice ? "Install FFmpeg with ffprobe. You can run this edit offline without a key." :
+    (ffmpeg ? "Install FFmpeg with ffprobe for the local media steps. " : "") +
     "Generating results sends the relevant inputs to the provider and **spends balance**. Set " + code("NANOGPT_API_KEY") + " in your environment.";
   const practice = e.practice ? "\nUse your own files or save the examples in the table. They come from the [original run](https://nanoodle.com/guide/field-notes/#" + e.practice.story + "). Save each file under its linked name in the repository root for the commands below.\n" : "";
   const joinTip = steps.some(n => n.type === "join")

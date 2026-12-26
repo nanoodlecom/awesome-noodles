@@ -8,7 +8,7 @@ For examples with model steps, read **Check the result** first. The observations
 
 1. [Set up one runner](#current-runners). Skip this if your runner already offers the options in your recipe.
 2. Open a recipe and try `inspect`. Once installed, the runner reads the file offline without a key. Review the prompts, models and file inputs.
-3. The [local video edits](#local-video-editing) run without a key. Install FFmpeg, including ffprobe. For model steps, set `NANOGPT_API_KEY` in your environment. Each model run can spend balance. Use media you have permission to send to the provider. Keep keys out of graphs, shell history and version control.
+3. Install FFmpeg with ffprobe for local media steps, including the [five video edits](#local-video-editing) that run without a key. For model steps, set `NANOGPT_API_KEY` in your environment. Each model run can spend balance. Use media you have permission to send to the provider. Keep keys out of graphs, shell history and version control.
 
 [Compare the five sample edits](https://nanoodle.com/guide/local-edits). Try one change in each recipe and save the second version in a new folder.
 

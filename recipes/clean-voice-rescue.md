@@ -88,7 +88,7 @@ nanoodle-py inspect graphs/clean-voice-rescue.noodle-graph.json
 
 Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves the selected results without repeating the model calls.
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment.
+Install FFmpeg with ffprobe for the local media steps. Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment.
 
 The commands use the public sample URL. Replace it with a direct HTTPS link to audio you have permission to share. Leave off the `@`.
 

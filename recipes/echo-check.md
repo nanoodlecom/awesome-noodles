@@ -2,7 +2,7 @@
 
 Turn a sound into a two-second countdown. Save the full cue and a separate hit for a button or a pickup.
 
-[Open this version in Nanoodle](https://nanoodle.com/#g=H4sIAAAAAAAAA51UTW_bOBD9K4M5s6qk2I6jS9HdbG9dFEgOu2h7oKmRxZriaEnKjhH4vy8o-UOxE3e3Nxkevffmvad5xjUWmUDLJXksvj6jLrFAlaHAsG0pPnPTkA0o8AmLSSpwi0U-F2hlE_9-CNIFqMkRCtxgcZNOBVaaTOmxeMZATwEL_CxXBBKWsiFQ3NlQ8sZ-s9_sY-csSPDc2RK0DQwSwobfeVJsy9NsAg9yTRBqgqozBlRHIG0ZX6VWOhkIah2gYgcSFl0IbKF_brVadW0SuQapGx1qeOj5PHdOUQKPsgVp2C4T-Oh6EkdQcecipodamqon6iXJVrrwAe6ZPJBUNSwpwD-dpkDuA3wxcguftPOh18MWIgJvLCyoYkfgqPPaLkGHBAUqNuywwC0Zwxvc7cQ-AU8haLs8xdAbOc5gkqenEEbrXIvB19K1UHMkgw1zuTCsVrCyrFZ-xB50c538Njs14PdDRteYj0MQdENuHzhVFamQwB9PUgWz7T2_kJG_quNm3guZZ9OjkMd-vK9FSUpuBz35dP6KHhliooFkuYUsT-G3L5_FEGefduzZmk3XEPDwq3W01tx5YEvJPmHDXSkOvfBcBQGh1q4c6iD6dUINldQ2JHDvtqBtqde67KQBZbRaRTgIHKQBrw3Z2MY_GZrOayVgzVqRjz1eSLVauuhZMvLnR3qy5gdru7dmkg8FuTtldE9eOb0YPqDB9b07MdCTO55aLBDGHNlrHLezwf5ZOu5B0xoKA4fq9kXM88l1gja6c-LoVx9IsiwdWCaT86r3FOe9y8dEDZdksEAytCZr5MK_7zv3btjev1_foMCyczJotlhgPtI0qD-UzukGj_yf9tcHX2wVLwsWGPMwZJehjoBJjrthkWk629_NdDBlfnvkqnV4k-twR35OlibZOdnt3Ynsu0Cj7Wp04k3MtXLcRMh4_l8cnZZ7iv5j2QkMPJrqW7cfWIxMM_kl4vGQ_FdAOQa8uQTs63gN7FCn_UzruGnDGHTyCmj6M4XZGwqnb62c_w_EFybOLhHPVpJdqfkCcKjky5ET6u0vog7dO0P9LtBG2CyNrSqxmAtca9rE91pp_8IiuxPx6e_YRoFeSUNYpMlsutv9C0I4sEVyCAAA) · [Graph JSON](../graphs/echo-check.noodle-graph.json) · [Samples and scores](../evidence/echo-check/README.md) · [Worked check](#check-the-result)
+[Open this version in Nanoodle](https://nanoodle.com/#g=H4sIAAAAAAAAA51Uy3LbRhD8lak5r2EA4kPCxeVE8c0pV0mHpGwflosBseZiB9ldkGKp-O-pBfiASIlOfAOLg-6e7sY84xqLTKDlkjwWX59Rl1igylBg2LYUn7lpyAYU-ITFJBW4xSK_FWhlE_9-CNIFqMkRCtxgcZNOBVaaTOmxeMZATwEL_CxXBBKWsiFQ3NlQ8sZ-s9_sY-csSPDc2RK0DQwSwobfeVJsy9NsAg9yTRBqgqozBlRHIG0ZX6VWOhkIah2gYgcSFl0IbKF_brVadW0SuQapGx1qeOj5PHdOUQKPsgVp2C4T-Oh6EkdQcecipodamqon6iXJVrrwAe6ZPJBUNSwpwD-dpkDuA3wxcguftPOh18MWIgJvLCyoYkfgqPPaLkGHBAUqNuywwC0Zwxvc7cQ-AU8haLs8xdAbOc5gkqenEEbrXIvB19K1UHMkgw1zuTCsVrCyrFZ-xB50c518np0a8Psho2vMxyEIuiG3D5yqilRI4I8nqYLZ9p5fyMhf1XFz2wu5y6ZHIY_9eF-LkpTcDnry6e0remSIiQaS5RayPIXfvnwWQ5x92rFnazZdQ8DDr9bRWnPngS0l-4QNd6U49MJzFQSEWrtyqIPo1wk1VFLbkMC924K2pV7rspMGlNFqFeEgcJAGvDZkYxv_ZGg6r5WANWtFPvZ4IdVq6aJnycifH-nJmh-s7d6aST4U5O6U0T155fRi-IAG1_fuxEBP7nhqsUAYc2Svccxng_2zdNyDpjUUBg7V7YuY55PrBG1058TRrz6QZFk6sEwm51XvKc57l4-JGi7JYIFkaE3WyIV_33fu3bC9f7--QYFl52TQbLHAfKRpUH8ondMNHvk_7a8PvtgqXhYsMOZhyC5DHQGTHHfDItN0tr-b6WDK7fzIVevwJtfhjvycLE2yc7L53Ynsu0Cj7Wp04k3MtXLcRMh4_l8cnZZ7iv5j2QkMPJrqW7cfWIxMM_kl4vGQ_FdAOQa8uQTs63gN7FCn_UzruGnDGHTyCmj6M4XZGwqnb62c_w_EFybOLhHPVpJdqfkCcKjky5ET6vwXUYfunaF-F2gjbJbGVpVY3Apca9rE91pp_8IiuxPx6e_YRoFeSUNYpMlsutv9C_hmpU9yCAAA) · [Graph JSON](../graphs/echo-check.noodle-graph.json) · [Samples and scores](../evidence/echo-check/README.md) · [Worked check](#check-the-result)
 
 ## Try it in the editor
 
@@ -91,7 +91,7 @@ nanoodle-py inspect graphs/echo-check.noodle-graph.json
 
 Check that `npx nanoodle --help` or `nanoodle-py run --help` lists `--save-step`. If it’s missing, [install the current runner](README.md#current-runners). This option saves the selected results without repeating the model calls.
 
-Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment.
+Install FFmpeg with ffprobe for the local media steps. Generating results sends the relevant inputs to the provider and **spends balance**. Set `NANOGPT_API_KEY` in your environment.
 
 <details>
 <summary>Try the edit from step 1 in the terminal</summary>
