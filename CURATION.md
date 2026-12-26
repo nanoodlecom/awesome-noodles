@@ -2,6 +2,10 @@
 
 [Browse current workflows](README.md) or [see saved results](https://nanoodle.com/examples/gallery/). The entries below record decisions and observations from the dates shown. Old names, prices and membership can differ from the current catalog.
 
+## 26 December 2026
+
+The [16 archived model checks](experiments/model-checks/README.md) ask a model to draw a preset answer and inspect its own work. They belong together as evaluation examples. Their original graphs, observations and seven offline simulations remain available. The main collection now has 161 workflows.
+
 ## 12 December 2026
 
 Every entry has a task, an editable input and a check a person can perform. The compact index links to the editor and to a recipe with the complete graph. Longer notes and captured runs remain available as historical evidence. The browser checks exercise opening and inspecting workflows. They do not measure a new generation’s quality or cost.

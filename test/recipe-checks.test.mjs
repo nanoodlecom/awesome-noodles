@@ -86,7 +86,7 @@ test('the terminal edit includes every prompt in full and uses matching files on
 });
 
 test('the new report limits cover both readings and warn readers about longer replies', () => {
-  for (const slug of ['float-check', 'pulley-check', 'repose-check', 'superposition-check', 'words-only-repaint']) {
+  for (const slug of ['float-check', 'pulley-check', 'superposition-check', 'words-only-repaint']) {
     const entry = rows.find(e => e.slug === slug);
     const comparison = slug === 'words-only-repaint';
     const limit = comparison ? 1200 : 2400;

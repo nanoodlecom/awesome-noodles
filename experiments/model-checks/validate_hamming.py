@@ -12,9 +12,10 @@ Canned round 1: LANTERN read back perfectly, so the mock editor must demand a
 verbatim copy; round 2 re-audits CODE TRUE."""
 import re
 
-from recipe_validation import MockNanoGPT, Workflow, chat_response, graph_path, image_response, read_graph
+from pathlib import Path
+from recipe_validation import MockNanoGPT, Workflow, chat_response, image_response, read_graph
 
-GRAPH_PATH = graph_path("hamming-check")
+GRAPH_PATH = str(Path(__file__).with_name("hamming-check.noodle-graph.json"))
 GRAPH = read_graph(GRAPH_PATH)
 NODES = {n["id"]: n for n in GRAPH["nodes"]}
 DIRECTOR_SYS = NODES["director"]["fields"]["system"]

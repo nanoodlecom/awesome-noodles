@@ -9,9 +9,10 @@ classification (CALENDAR TRUE / SHIFTED / DATE WRONG / CONTROL WRONG / UNBUILT)
 is exercised on canned reads. Canned round 1: EMBER MONTH read back perfectly, so
 the mock editor must demand a verbatim copy; round 2 re-audits CALENDAR TRUE."""
 
-from recipe_validation import MockNanoGPT, Workflow, chat_response, graph_path, image_response
+from pathlib import Path
+from recipe_validation import MockNanoGPT, Workflow, chat_response, image_response
 
-GRAPH_PATH = graph_path("calendar-check")
+GRAPH_PATH = str(Path(__file__).with_name("calendar-check.noodle-graph.json"))
 
 WEEKDAYS = ["MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY", "SATURDAY", "SUNDAY"]
 MENU = [("EMBER MONTH", 30, 2), ("HARBOUR MONTH", 31, 5),

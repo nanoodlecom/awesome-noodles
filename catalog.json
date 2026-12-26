@@ -918,45 +918,12 @@
         "ask2"
       ]
     },
-    "roman-check": {
-      "title": "Write Roman numerals",
-      "task": "Turn a number into a Roman inscription and check its value and spelling.",
-      "first": "ask",
-      "edit": "Add “Copy repeated letters individually and keep the order exactly as carved.” Make the same change in Second reading instructions.",
-      "check": "Convert it back to digits and check the order of any subtractive pairs.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
     "morse-check": {
       "title": "Read dots and dashes",
       "task": "Draw a Morse message and decode the lengths and gaps.",
       "first": "ask",
       "edit": "Add “Compare bar lengths within each row and keep empty rows in their original positions.” Make the same change in Second reading instructions.",
       "check": "Compare each group with a Morse chart. Check the spacing between letters.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "hamming-check": {
-      "title": "Decode a seven-bit message",
-      "task": "Draw a Hamming code and check the data and parity bits.",
-      "first": "ask",
-      "edit": "Add “Read the discs in order. Check light and dark separately before writing the bits.” Make the same change in Second reading instructions.",
-      "check": "Number the positions from one and recompute each parity group separately.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "luhn-check": {
-      "title": "Verify a check digit",
-      "task": "Picture a numeric code and check its final digit with the Luhn calculation.",
-      "first": "ask",
-      "edit": "Add “Copy the digits one by one, including any zeros. Record the gold tile’s position.” Make the same change in Second reading instructions.",
-      "check": "Work from the right with the supplied example digits. Compare each intermediate total.",
       "revision": "edit",
       "also": [
         "ask2"
@@ -1011,28 +978,6 @@
         "ask2"
       ]
     },
-    "dewey-check": {
-      "title": "Sort a library shelf",
-      "task": "Illustrate a row of books and check the order of the spine labels.",
-      "first": "ask",
-      "edit": "Add “Check the decimal point on every label. Use ? if you can’t read the number.” Make the same change in Second reading instructions.",
-      "check": "Read the printed numbers from left to right. Compare the digits after the decimal point.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "dna-check": {
-      "title": "Check a DNA tile diagram",
-      "task": "Draw two rows of letter tiles and compare the pairs with the diagram brief.",
-      "first": "ask",
-      "edit": "Add “Read each row from left to right. Check the stars at the ends separately.” Make the same change in Second reading instructions.",
-      "check": "Read both rows, one tile at a time. Check that the stars are at the requested ends.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
     "fingerprint-check": {
       "title": "Inspect a fingerprint drawing",
       "task": "Illustrate a fingerprint pattern and compare its ridges with the requested features.",
@@ -1079,17 +1024,6 @@
         "ask2"
       ]
     },
-    "sort-check": {
-      "title": "Trace a sorting network",
-      "task": "Draw a sequence of pairwise comparisons that sorts four digits.",
-      "first": "ask",
-      "edit": "Add “Read each column from top to bottom, keeping unclear digits in their original positions.” Make the same change in Second reading instructions.",
-      "check": "Read from left to right. Track the four digits through every swap and check the final column from top to bottom.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
     "venn-check": {
       "title": "Sort objects into sets",
       "task": "Make a Venn diagram and check which region contains each object.",
@@ -1101,34 +1035,12 @@
         "ask2"
       ]
     },
-    "calendar-check": {
-      "title": "Lay out a month",
-      "task": "Draw a calendar from a starting weekday and month length and check each date.",
-      "first": "ask",
-      "edit": "Add “Check the first and last rows for empty squares before reading the dates.” Make the same change in Second reading instructions.",
-      "check": "Count forward from day one. Check the week breaks and the final date.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
     "clock-check": {
       "title": "Read a clock face",
       "task": "Draw an analog clock for a requested time and read the hands back.",
       "first": "ask",
       "edit": "Add “Trace each hand from the center to its tip. Check which hand is longer.” Make the same change in Second review instructions.",
       "check": "Check the minute hand first, then where the hour hand should fall between numbers.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "segment-check": {
-      "title": "Read a digital clock",
-      "task": "Draw a segmented display and check which bars form each digit.",
-      "first": "ask",
-      "edit": "Add “Count only bars that glow, even if you can see the outlines of the others.” Make the same change in Second reading instructions.",
-      "check": "Count the lit bars for each digit. Compare the decoded time with the brief.",
       "revision": "edit",
       "also": [
         "ask2"
@@ -1322,13 +1234,6 @@
       "edit": "Add a clearer boundary between the studio floor and wall. Keep every object on that same baseline.",
       "check": "Compare objects on the same ground line. Check large and small pairs against the size plan."
     },
-    "stack-check": {
-      "title": "Balance a stack of objects",
-      "task": "Draw a tower and compare the shape and order of its supports.",
-      "first": "setting",
-      "edit": "Change the tabletop color. Use a straight side view so you can see where the pieces meet.",
-      "check": "Work from the bottom up. Look for floating pieces, gaps and unsupported edges."
-    },
     "perspective-check": {
       "title": "Test a vanishing point",
       "task": "Draw a one-point perspective scene and check the direction of its receding edges.",
@@ -1396,34 +1301,12 @@
         "ask2"
       ]
     },
-    "weave-check": {
-      "title": "Trace a woven pattern",
-      "task": "Draw a close-up of plain weave and check where threads cross.",
-      "first": "ask",
-      "edit": "Add “At each crossing, trace which strand continues across the other without a break.” Make the same change in Second review instructions.",
-      "check": "Follow one thread across the fabric. Check that over and under alternate in both directions.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
     "kaleidoscope-check": {
       "title": "Reflect a pattern across a square",
       "task": "Draw a square design in four parts. Check the directions of small shapes as you cross the center lines.",
       "first": "ask",
       "edit": "Add “Check each quadrant separately. Record tip directions relative to the whole page.” Make the same change in Second review instructions.",
       "check": "Compare each part with its reflection across both center lines. Look for tips and curves that should change direction.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "paint-mix-check": {
-      "title": "Check a paint chart",
-      "task": "Illustrate a mixing chart and compare the painted results with the specified color rules.",
-      "first": "ask",
-      "edit": "Add “Check each result for streaks before deciding whether it is one even color.” Make the same change in Second review instructions.",
-      "check": "Read each pair of starting swatches, then compare the mixture with the chart key.",
       "revision": "edit",
       "also": [
         "ask2"
@@ -1457,29 +1340,6 @@
       "first": "ask",
       "edit": "Add “Start with the top band and work down, counting a new layer at each boundary.” Make the same change in Second review instructions.",
       "check": "Read the colors from top to bottom. Compare them with the plan, starting with the least dense liquid.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "repose-check": {
-      "title": "Compare piles of material",
-      "task": "Illustrate piles of loose material and compare the steepness of their sides.",
-      "first": "ask",
-      "edit": "Add “Compare each pile’s height with its own base width, including the widest pile.” Make the same change in Second reading instructions.",
-      "check": "Check the slope of each pile against the proposed order. Look for impossible overhangs.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ],
-      "caution": "Each picture report can now use up to 2,400 tokens. The earlier limit of 700 cut a report short. Longer replies can cost more."
-    },
-    "tree-ring-check": {
-      "title": "Read a tree’s rings",
-      "task": "Illustrate a cross-section and compare its ring widths with a sequence of growing seasons.",
-      "first": "ask",
-      "edit": "Add “Trace a second path from center to bark before counting a faint line as a new ring.” Make the same change in Second reading instructions.",
-      "check": "Trace a radius from the center outward. Check the order of narrow and wide bands.",
       "revision": "edit",
       "also": [
         "ask2"
@@ -1616,17 +1476,6 @@
         "ask2"
       ]
     },
-    "capillary-check": {
-      "title": "Compare liquid in narrow tubes",
-      "task": "Show liquid rising in tubes and compare the heights with the requested pattern.",
-      "first": "ask",
-      "edit": "Add “Use the water in the trough as the same starting level for every tube.” Make the same change in Second reading instructions.",
-      "check": "Find the shared reservoir level. Compare each tube’s width and the height above it.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
     "diffusion-check": {
       "title": "Track a spreading spot",
       "task": "Draw a dye stain at several times and compare its size in each view.",
@@ -1683,34 +1532,12 @@
         "ask2"
       ]
     },
-    "resistor-check": {
-      "title": "Read color bands",
-      "task": "Picture a row of resistors and decode the colored bands in the illustration.",
-      "first": "ask",
-      "edit": "Add “Keep pale bands in the sequence and check the order from the same end each time.” Make the same change in Second reading instructions.",
-      "check": "Check the reading direction and each stripe against the color key.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
     "field-check": {
       "title": "Compare compass directions",
       "task": "Draw compasses around magnets and check which way the needles point.",
       "first": "ask",
       "edit": "Add “Check both ends of each needle before you choose the red tip.” Make the same change in Second review instructions.",
       "check": "Locate the poles, then compare the direction of each needle with the field diagram.",
-      "revision": "edit",
-      "also": [
-        "ask2"
-      ]
-    },
-    "falloff-check": {
-      "title": "Compare light at a distance",
-      "task": "Illuminate a row of cards and check how brightness changes with distance.",
-      "first": "ask",
-      "edit": "Add “Check that you can see the card behind the screen before judging its shade.” Make the same change in Second reading instructions.",
-      "check": "Read the distance labels and rank the cards from lightest to darkest.",
       "revision": "edit",
       "also": [
         "ask2"
