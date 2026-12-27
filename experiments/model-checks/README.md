@@ -1,8 +1,45 @@
 # Archived model exercises
 
-These 36 retired exercises include illustrations, puzzles and listening tests. The main collection keeps tasks you can change and results you can check. Use them to study how a model handles numbers, geometry and labels. The [workflow collection](../../README.md) focuses on tasks you can adapt to your own material.
+These 66 retired exercises include illustrations, puzzles and listening tests. The main collection keeps tasks you can change and results you can check. Use them to study how a model handles numbers, geometry and labels. The [workflow collection](../../README.md) focuses on tasks you can adapt to your own material.
 
 Each graph keeps its original prompts and the observations from its recorded run. Prices and model availability can change. Open a JSON file with **Load** in the editor to inspect it. A live run can spend balance.
+
+## Third review
+
+These 30 ranks come from the [141 recipes we reviewed](../../evidence/2026-12-26/second-pass/current.md), weakest first. We cut puzzles that give away the move, repeated drawings that offer little to change, and illustrations that still miss the effect they promise. [Browse the remaining 111](../../evidence/2026-12-26/cleanup/README.md).
+
+| Rank | Exercise | Why we retired it |
+| ---: | --- | --- |
+| 1 | [Unfold a punched sheet](punch-check.noodle-graph.json) | The folded sheet finally had the right punch. Opening it revealed five holes where there should be four. [Notes](punch-check.NOTE.txt) |
+| 2 | [Trace an oscilloscope curve](lissajous-check.noodle-graph.json) | The repaired trace still has a loose end and touches the right side once instead of twice. [Notes](lissajous-check.NOTE.txt) |
+| 3 | [Count spirals in a flower](phyllotaxis-check.noodle-graph.json) | Neither reading could count both families of sunflower spirals. Counting them was the point of the exercise. [Notes](phyllotaxis-check.NOTE.txt) |
+| 4 | [Track a spreading spot](diffusion-check.noodle-graph.json) | The colors faded in the right order, but all three dye spots were a size too large to read the time from them. [Notes](diffusion-check.NOTE.txt) |
+| 5 | [Measure water with two jugs](jug-check.noodle-graph.json) | The labels earned full credit even as the drawing showed three liters filling more than half a seven-liter jug. [Notes](jug-check.NOTE.txt) |
+| 6 | [Move a stack of disks](hanoi-check.noodle-graph.json) | The tenth attempt finally showed the eight correct states after a redraw. The viewer still had no move to make. [Notes](hanoi-check.NOTE.txt) |
+| 7 | [Split light with a prism](spectrum-check.noodle-graph.json) | The glass resembles a pyramid and the white reference spot runs into the violet band. [Notes](spectrum-check.NOTE.txt) |
+| 8 | [Inspect a ball-and-stick model](molecule-check.noodle-graph.json) | A redraw of an already correct structure changed the colors of four of its six atoms, breaking the key. [Notes](molecule-check.NOTE.txt) |
+| 11 | [Count neighboring mines](minesweeper-check.noodle-graph.json) | The card gives away all five mine positions before you can use any of the twenty clues. [Notes](minesweeper-check.NOTE.txt) |
+| 12 | [Test a repeating tile](tile-check.noodle-graph.json) | The center seams improved, but a new right border breaks the pattern when you tile two copies. [Notes](tile-check.NOTE.txt) |
+| 13 | [Flip a wireframe cube](bistable-check.noodle-graph.json) | The same cube got opposite verdicts about a broken edge. The suggested edit changes how the model reads it. [Notes](bistable-check.NOTE.txt) |
+| 14 | [Check a spoken rhyme](rhyme-check.noodle-graph.json) | The four choices supply every rhyme in advance. Even changing the subject leaves the end words fixed. [Notes](rhyme-check.NOTE.txt) |
+| 15 | [Sort objects into sets](venn-check.noodle-graph.json) | All six objects were in the right regions. A second drawing went into judging a tiny fitting on a buoy. [Notes](venn-check.NOTE.txt) |
+| 16 | [Make a shape from empty space](negative-space-check.noodle-graph.json) | A painted backdrop supplies the heart. The surrounding shapes never form it on their own. [Notes](negative-space-check.NOTE.txt) |
+| 17 | [Freeze a moving ball](strobe-check.noodle-graph.json) | The ball still rises at the start of a horizontal launch. [Compare a lob and a drop](../../recipes/trajectory-check.md) instead. [Notes](strobe-check.NOTE.txt) |
+| 19 | [Layer liquids by density](settle-check.noodle-graph.json) | The repair swaps two colors in a preset jar. Changing the reading instructions leaves the experiment the same. [Notes](settle-check.NOTE.txt) |
+| 21 | [Balance a beam](balance-check.noodle-graph.json) | The lever tips the right way, but the redraw sinks half the stone into the beam. [Notes](balance-check.NOTE.txt) |
+| 23 | [Trace a double jump](checkers-check.noodle-graph.json) | The workflow chooses both jumps for you. Both pictures show the same correct move to F3. [Notes](checkers-check.NOTE.txt) |
+| 24 | [Find the cheapest route on a map](dijkstra-check.noodle-graph.json) | Both maps lost the D–E connection and misplaced its price. [Check a route on your own map](../../recipes/metro-map-audit.md). [Notes](dijkstra-check.NOTE.txt) |
+| 25 | [Follow a gear train](gear-check.noodle-graph.json) | A marker landed a tooth away from its target. The checker gave full credit for all three positions. [Notes](gear-check.NOTE.txt) |
+| 27 | [Check a grid of changing lights](lights-out-check.noodle-graph.json) | Both presses are supplied. All nine lights ended in the right state and the final report still rejected the board. [Notes](lights-out-check.NOTE.txt) |
+| 28 | [Check a domino chain](domino-check.noodle-graph.json) | The chain comes solved. The instructions ask for a count of dots on tiles illustrated with symbols. [Notes](domino-check.NOTE.txt) |
+| 29 | [Build a word square](word-square-check.noodle-graph.json) | The titles reveal the first words. Three of the four preset grids reuse SEAL. [Notes](word-square-check.NOTE.txt) |
+| 33 | [Trace a rolling wheel](cycloid-check.noodle-graph.json) | Two nearly identical curves earned opposite verdicts on whether the wheel’s trail touched the ground. [Notes](cycloid-check.NOTE.txt) |
+| 35 | [Reveal a second word](red-reveal-check.noodle-graph.json) | The edit made MAGIC so prominent that the hidden word was visible before applying the red filter. [Notes](red-reveal-check.NOTE.txt) |
+| 38 | [Compare connected water levels](level-check.noodle-graph.json) | The waterlines moved closer together, but the remaining spread of eleven points still exceeded the allowed eight. [Notes](level-check.NOTE.txt) |
+| 42 | [Compare a stereo pair](stereo-check.noodle-graph.json) | The distant lighthouse shifted twice as far as the nearby boat, reversing the intended depth. [Notes](stereo-check.NOTE.txt) |
+| 46 | [Score a code-breaking guess](mastermind-check.noodle-graph.json) | You see the secret and the preset guess together. There’s no chance to use the feedback to make a guess. [Notes](mastermind-check.NOTE.txt) |
+| 48 | [Camouflage an animal](blend-check.noodle-graph.json) | The paler cuttlefish still stood out immediately. Its eye and folded arms spoiled the search. [Notes](blend-check.NOTE.txt) |
+| 53 | [Connect matching dots](flow-check.noodle-graph.json) | Both drawings show all sixteen cells filled correctly. There’s no empty board to solve or route to choose. [Notes](flow-check.NOTE.txt) |
 
 ## Second review · 20 exercises
 
@@ -54,4 +91,4 @@ These examples had repeated mistakes or little left for the visitor to decide. S
 
 ## Reproduce the offline checks
 
-Thirteen of these graphs have saved simulations. Follow the [Python setup](../../CONTRIBUTING.md#offline-checks) and run `python3 scripts/check-simulations.py` from the repository root. The simulations use prepared responses on a local server. They test the wiring and scoring rules. New images still need independent inspection.
+Twenty-four of these graphs have saved simulations. Follow the [Python setup](../../CONTRIBUTING.md#offline-checks) and run `python3 scripts/check-simulations.py` from the repository root. The simulations use prepared responses on a local server. They test the wiring and scoring rules. New images still need independent inspection.

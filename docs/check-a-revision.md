@@ -27,7 +27,7 @@ If you only want to read about a past run, start with the examples below.
 | [Paper folds](../recipes/fold-check.md) | Two blank squares got credit. All four squares showed the wrong side, so the score should have been zero of four. | Check both the paper side and the dot. [Try the folds on paper](../graphs/fold-check.NOTE.txt). |
 | [Puzzle cube](../recipes/twist-check.md) | The first picture kept all three center colors but misplaced other stickers. | Recheck the centers. The second drawing improved two faces and turned the top center green. [Compare both scores](../graphs/twist-check.NOTE.txt). |
 
-The same cost question comes up when a model [records a second reading](../recipes/rhyme-check.md), [plays another chord](../recipes/chord-check.md) or [makes a second video](../recipes/permanence-check.md). Compare the two outputs yourself. A model can give an accurate label and still count incorrectly.
+The same cost question comes up when a model [records a second dub](../recipes/dub-the-clip.md), [edits a cube](../recipes/twist-check.md) or [makes a second video](../recipes/permanence-check.md). Compare the two outputs yourself. A model can give an accurate label and still count incorrectly.
 
 ## When a decision really does skip work
 

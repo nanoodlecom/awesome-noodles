@@ -1,4 +1,4 @@
-// Frozen second edition. Retain both sets of ratings so readers can compare runs.
+// The second edition preserves the reviewed recipes. The current list filters it without rescoring.
 import assert from 'node:assert/strict';
 import { readFileSync, writeFileSync } from 'node:fs';
 
@@ -33,14 +33,18 @@ const changes = new Map(revised.map(r => [r.slug, r]));
 assert.equal(changes.size, revised.length);
 for (const s of changes.keys()) assert(old.has(s) && !retired.has(s), s);
 
-const current = original.filter(r => !retired.has(r.slug)).map(r => changes.get(r.slug) ?? r)
+const second = original.filter(r => !retired.has(r.slug)).map(r => changes.get(r.slug) ?? r)
   .sort(compare).map((r, i) => ({...r, rank: i+1}));
-assert.equal(current.length, 141);
-const recipe = r => '['+r.title+'](../../../recipes/'+r.slug+'.md)';
+assert.equal(second.length, 141);
+const repo = 'https://github.com/nanoodlecom/awesome-noodles/blob/';
+const release = repo + 'a9790d48561a7922c69b4f11bf7fb5e46ec9a238/recipes/';
+const recipe = (r, base = release) => '['+r.title+']('+base+r.slug+'.md)';
 const scoreFields = ['score','fun','use','idea','works'];
 const tableRow = values => '| '+values.join(' | ')+' |';
 const page = [
-  '# All 141 active Awesome Noodles, weakest first',
+  '# Second review of Awesome Noodles · 141 recipes, weakest first',
+  '',
+  'This snapshot links to the versions we reviewed. [Browse the current ranking](../cleanup/README.md).',
   '',
   'On 26 December 2026 we [ranked all 161 recipes](../ranking/README.md), [retired 20](../../../experiments/model-checks/README.md) and [rebuilt 13](README.md). The other 128 keep their original ratings and comments. Rank 1 is the weakest. Start at the [high end](#121-141) for the most rewarding examples.',
   '',
@@ -55,27 +59,54 @@ const page = [
   '| Recipe | Rank | /40 | Fun | Use | Idea | Works |',
   '| --- | ---: | ---: | ---: | ---: | ---: | ---: |',
 ];
-for (const r of current.filter(r => changes.has(r.slug)).sort((a,b) => old.get(a.slug).rank - old.get(b.slug).rank)) {
+for (const r of second.filter(r => changes.has(r.slug)).sort((a,b) => old.get(a.slug).rank - old.get(b.slug).rank)) {
   page.push(tableRow([recipe(r), ...['rank', ...scoreFields].map(k => old.get(r.slug)[k]+' → '+r[k])]));
 }
-page.push('', '[1–40](#1-40) · [41–80](#41-80) · [81–120](#81-120) · [121–141](#121-141)', '');
-const csv = [['Rank','Recipe','Category','Score out of 40','Fun','Use','Idea','Works','Why','Current recipe','ID','Original rank','Original score']];
-for (const r of current) {
-  if ((r.rank-1) % 40 === 0) {
-    page.push('## '+r.rank+'-'+Math.min(current.length,r.rank+39), '',
-      '| Rank | Recipe | /40 | Fun | Use | Idea | Works | Why |',
-      '| ---: | --- | ---: | ---: | ---: | ---: | ---: | --- |');
+publish(second, page, 'current.md', 'ranking.csv', release, release);
+
+const cut = json('../cleanup/retired.json');
+assert.equal(cut.length, 30);
+const exclude = new Set(cut);
+assert.deepEqual(second.filter(r => exclude.has(r.slug)).map(r => r.slug), cut, 'List retired IDs once in review order');
+const current = second.filter(r => !exclude.has(r.slug)).map((r, i) => ({...r, rank: i+1}));
+const catalog = Object.values(json('../../../catalog.json')).flatMap(section => Object.keys(section));
+assert.deepEqual(current.map(r => r.slug).sort(), catalog.sort(), 'Current ranking must match the catalog');
+publish(current, [
+  '# All 111 Awesome Noodles, weakest first',
+  '',
+  'Start with the [highest scores](#81-111) to find a game or a useful tool. [Download the CSV](ranking.csv) to sort by fun, usefulness, originality or how well each example works.',
+  '',
+  'We [retired 30 exercises](../../../experiments/model-checks/README.md#third-review) after looking at the [previous 141](../second-pass/current.md). We kept the scores and comments from that review and closed the gaps in the ranks. The CSV compares each entry with its place in the [original 161](../ranking/README.md).',
+  '',
+  'Two reviewers scored each example on four dimensions from 0 to 4. The [formula](../ranking/README.md#reading-the-scores) rewards examples that are especially fun or useful. These are editorial judgments. For measurements on specific inputs, see the [first 12 comparisons](../README.md) and [next 13](../second-pass/README.md).',
+], '../cleanup/README.md', '../cleanup/ranking.csv', '../../../recipes/', repo + 'main/recipes/');
+
+function publish(rows, page, markdown, spreadsheet, relative, absolute) {
+  const jumps = [];
+  for (let start = 1; start <= rows.length; start += 40) {
+    const end = Math.min(rows.length, start + 39);
+    jumps.push('['+start+'–'+end+'](#'+start+'-'+end+')');
   }
-  const values = scoreFields.map(k => r[k]);
-  const previous = old.get(r.slug);
-  page.push(tableRow([r.rank,recipe(r),...values,r.reason]));
-  csv.push([r.rank,r.title,r.category,...values,r.reason,
-    'https://github.com/nanoodlecom/awesome-noodles/blob/main/recipes/'+r.slug+'.md',r.slug,previous.rank,previous.score]);
-  if (r.rank % 40 === 0 || r.rank === current.length) page.push('');
+  page.push('', jumps.join(' · '), '');
+  const csv = [['Rank','Recipe','Category','Score out of 40','Fun','Use','Idea','Works','Why',
+    absolute === release ? 'Reviewed recipe' : 'Current recipe','ID','Original rank','Original score']];
+  for (const r of rows) {
+    if ((r.rank-1) % 40 === 0) {
+      page.push('## '+r.rank+'-'+Math.min(rows.length,r.rank+39), '',
+        '| Rank | Recipe | /40 | Fun | Use | Idea | Works | Why |',
+        '| ---: | --- | ---: | ---: | ---: | ---: | ---: | --- |');
+    }
+    const values = scoreFields.map(k => r[k]);
+    const previous = old.get(r.slug);
+    page.push(tableRow([r.rank,recipe(r,relative),...values,r.reason]));
+    csv.push([r.rank,r.title,r.category,...values,r.reason, absolute+r.slug+'.md',r.slug,previous.rank,previous.score]);
+    if (r.rank % 40 === 0 || r.rank === rows.length) page.push('');
+  }
+  put(markdown, page.join('\n'));
+  put(spreadsheet, csv.map(r => r.map(s => typeof s === 'number' ? s : '"'+s.replaceAll('"','""')+'"').join(',')).join('\n')+'\n');
 }
+
 function put(name, body) {
   if (process.argv.includes('--check')) assert.equal(readFileSync(url(name),'utf8'),body,name+' is stale');
   else writeFileSync(url(name),body);
 }
-put('current.md',page.join('\n'));
-put('ranking.csv',csv.map(r => r.map(s => typeof s === 'number' ? s : '"'+s.replaceAll('"','""')+'"').join(',')).join('\n')+'\n');
