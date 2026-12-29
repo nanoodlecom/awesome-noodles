@@ -144,6 +144,11 @@
   "observation": "On the recorded run the winter restyle kept the scene's geometry on the pixels, yet its depth card read the cottage a band nearer (4 of 5, DEPTH DRIFTED); the repair shrank the cottage to a speck the re-reader never carded - SUBJECT LOST.",
   "try": "Open the scene and its depth map side by side, then the restyle and its depth map. Name the subjects near to far in each map - does the order and brightness band of each subject match?"
  },
+ "describe-the-song": {
+  "source": "recover the music itself: style, instrumentation and structure",
+  "observation": "No live run has passed the description step. On 29 December 2026 a minimal probe of this exact model was rejected by the transcription endpoint with 400 Unsupported transcription model, billed $0.00, so the flow is built and offline-tested only.",
+  "try": "Play the song once without reading the card. Write down its genre, instruments, tempo, mood, voice and sections in order, then compare your list with the model's description."
+ },
  "dub-the-clip": {
   "source": "fewer words, longer audio",
   "observation": "The German script fit its word budget, but the voice needed 7.37 seconds for a 6.04-second clip, so the dub's transcript stops before the stall number. The compressed repair script was spoken even more slowly.",

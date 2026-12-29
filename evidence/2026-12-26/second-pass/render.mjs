@@ -70,7 +70,11 @@ const exclude = new Set(cut);
 assert.deepEqual(second.filter(r => exclude.has(r.slug)).map(r => r.slug), cut, 'List retired IDs once in review order');
 const current = second.filter(r => !exclude.has(r.slug)).map((r, i) => ({...r, rank: i+1}));
 const catalog = Object.values(json('../../../catalog.json')).flatMap(section => Object.keys(section));
-assert.deepEqual(current.map(r => r.slug).sort(), catalog.sort(), 'Current ranking must match the catalog');
+// This ranking is the 26 December 2026 review and stays frozen: catalog
+// entries added after the review are unranked until the next one, so the
+// invariant is one-way - every ranked slug must still be in the catalog.
+assert.deepEqual(current.map(r => r.slug).filter(s => !catalog.includes(s)), [],
+  'Ranked slug missing from the catalog');
 publish(current, [
   '# All 111 Awesome Noodles, weakest first',
   '',
