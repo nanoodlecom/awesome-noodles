@@ -129,6 +129,7 @@ Try `npx nanoodle --help` or `nanoodle-py run --help`. Look for `--save-step` to
 | [Make a game countdown](echo-check.md) | Sound source | Sample text |
 | [Read a staff one beat at a time](sheet-music-check.md) | Staff image | Sample image |
 | [Play a chord from a diagram](fret-check.md) | Chord box | Sample image |
+| [Transcribe a tune into a score](transcribe-the-score.md) | Melody brief | Sample text |
 
 ## Puzzles and games
 

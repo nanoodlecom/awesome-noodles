@@ -563,6 +563,11 @@
   "observation": "The arch peaked halfway across. A manual check put its height at about 39% of the horizontal distance. The closest choice the reader had was three sevenths, about 43%.",
   "try": "Mark the highest dot. Compare its height above the starting level with the horizontal distance across the whole arch. How close is that ratio to the reader’s choice?"
  },
+ "transcribe-the-score": {
+  "source": "recovered from performed audio, never from a picture of it",
+  "observation": "No live run has passed the transcription step. On 29 December 2026 a minimal probe of this exact model was rejected by the transcription endpoint with 400 Unsupported transcription model, billed $0.00, so the flow is built and offline-tested only.",
+  "try": "Play the card's ABC on any instrument, then read the recovered score and mark the first bar where a pitch, a duration or a chord symbol differs from the card."
+ },
  "try-it-on": {
   "source": "The auditor compares cards, not pixels",
   "observation": "On the recorded run the try-on was convicted on a stripe count the pixels acquit: the blind reader counted two chest stripes in both rounds while three are visible under the hair; the repair restored the face's freckles and the re-audit's anchors went 6 of 6.",

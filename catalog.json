@@ -621,6 +621,15 @@
       "edit": "Upload one upright six-string diagram with the thick nut at the top and low E on the left. In Practice question, try “How can I avoid sounding the muted string as I strum?”",
       "check": "Read from low E to high E. An X means skip and a ring means open. Count spaces down to each dot for its fret. A number inside a dot names a finger.",
       "caution": "Use a single open-position shape without a capo or a barre. Crop out unrelated material before uploading."
+    },
+    "transcribe-the-score": {
+      "title": "Transcribe a tune into a score",
+      "task": "Compose a short instrumental tune from an exact written score, record it, then recover the notation from the sound and compare the two note by note.",
+      "first": "brief",
+      "revision": "music",
+      "edit": "Describe a short instrumental tune - a folk dance, a music-box waltz, a solo flute line - with one clear lead instrument, so the recovered notation has one melody to follow.",
+      "check": "Play the final recording and read its score bar by bar against the card: same key, tempo and chords, and every pitch in its bar.",
+      "caution": "The transcription step cannot run live yet: the provider's transcription endpoint rejects this model today (400 Unsupported transcription model), so a run stops at that step until the model is served there. The run notes carry the probe evidence."
     }
   },
   "Puzzles and games": {
