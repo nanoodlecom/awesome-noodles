@@ -1,0 +1,559 @@
+{
+ "v": 1,
+ "nodes": [
+  {
+   "id": "c1",
+   "type": "comment",
+   "x": 40,
+   "y": 390,
+   "fields": {
+    "text": "Describe a song from its sound\n\nCard a song's genre, instruments, tempo, mood, voice and sections, record it, then have a music model describe the recording back and check every field against the card.\n\nStart with Song brief. Listen to the final song and read its description against the card field by field: genre, each instrument, tempo, mood, vocal type and the section labels in order."
+   },
+   "w": 320,
+   "name": "Start here"
+  },
+  {
+   "id": "brief",
+   "type": "text",
+   "x": 40,
+   "y": 780,
+   "fields": {
+    "text": "An original short song about Ines, the night ferryman who rows the last crossing of a wide river. She knows every passenger by the colour of their lantern, the far bank appears slowly through mist, and the hook line is 'one more crossing'. Warm and wistful, not gloomy."
+   },
+   "w": 300,
+   "name": "Song brief"
+  },
+  {
+   "id": "director",
+   "type": "llm",
+   "x": 460,
+   "y": 360,
+   "fields": {
+    "model": "z-ai/glm-5.3-flash",
+    "system": "You are the director of a song-description test. From the brief, design ONE original song and write its SONG CARD in exactly this format and nothing else:\nGENRE: <one specific genre>\nINSTRUMENTS: <3 to 5 named instruments, comma-separated>\nTEMPO: <beats per minute, a whole number> BPM\nMOOD: <2 or 3 words>\nVOCAL: <the singing voice, e.g. low female alto, solo>\nSECTIONS: <the section structure in order, e.g. Verse, Chorus, Verse, Chorus>\nRules: keep the sections to Verse and Chorus only, four sections at most; choose instruments a listener can tell apart; the tempo and mood must fit the brief. The card is the ground truth the recording will be judged against, so card only what a performance can actually deliver.",
+    "maxTokens": "900",
+    "reasoningEffort": "low"
+   },
+   "w": 280,
+   "name": "Card the song",
+   "sizes": {
+    "system": 150
+   }
+  },
+  {
+   "id": "j0",
+   "type": "join",
+   "x": 860,
+   "y": 560,
+   "fields": {
+    "sep": "\n\nSONG CARD:\n"
+   },
+   "w": 200,
+   "name": "Brief and card"
+  },
+  {
+   "id": "lyricist",
+   "type": "llm",
+   "x": 1200,
+   "y": 360,
+   "fields": {
+    "model": "z-ai/glm-5.3-flash",
+    "system": "You write short original song lyrics. The input gives a song brief and its SONG CARD. Write lyrics with exactly the card's SECTIONS, in the card's order: print each section label in brackets, e.g. [Verse], then its lines - 4 lines per section. Singable lines, natural stresses, concrete images from the brief, and the brief's hook line word for word in every Chorus. Use only the brief's facts and names. Output only the section labels and the lyric lines - no title, no commentary.",
+    "maxTokens": "600",
+    "reasoningEffort": "low"
+   },
+   "w": 280,
+   "name": "Write the lyrics",
+   "sizes": {
+    "system": 150
+   }
+  },
+  {
+   "id": "j1",
+   "type": "join",
+   "x": 1200,
+   "y": 760,
+   "fields": {
+    "sep": "\n\nLYRICS:\n"
+   },
+   "w": 200,
+   "name": "Card and lyrics"
+  },
+  {
+   "id": "producer",
+   "type": "llm",
+   "x": 1620,
+   "y": 360,
+   "fields": {
+    "model": "z-ai/glm-5.3-flash",
+    "system": "You write one compact music-generator prompt for the song on the input SONG CARD, whose lyrics follow it. A single paragraph, at most 60 words, naming the card's genre, its vocal type, its instruments, its tempo and its mood exactly as carded. Do not name artists or songs, and do not change any carded field. Output only the prompt.",
+    "maxTokens": "300",
+    "reasoningEffort": "low"
+   },
+   "w": 280,
+   "name": "Plan the sound",
+   "sizes": {
+    "system": 150
+   }
+  },
+  {
+   "id": "song",
+   "type": "music",
+   "x": 2020,
+   "y": 300,
+   "fields": {
+    "model": "minimax/music-3",
+    "instrumental": "False",
+    "response_format": "mp3"
+   },
+   "w": 260,
+   "name": "Record the song"
+  },
+  {
+   "id": "trim1",
+   "type": "trim",
+   "x": 2420,
+   "y": 370,
+   "fields": {
+    "start": "0",
+    "length": "90"
+   },
+   "w": 240,
+   "name": "Trim the recording"
+  },
+  {
+   "id": "desc1",
+   "type": "transcribe",
+   "x": 2720,
+   "y": 410,
+   "fields": {
+    "model": "ace-music/song-description",
+    "language": "auto"
+   },
+   "w": 260,
+   "name": "Describe the recording"
+  },
+  {
+   "id": "j2",
+   "type": "join",
+   "x": 2420,
+   "y": 760,
+   "fields": {
+    "sep": "\n\nSONG DESCRIPTION (FROM THE RECORDING):\n"
+   },
+   "w": 200,
+   "name": "Card and description"
+  },
+  {
+   "id": "auditor",
+   "type": "llm",
+   "x": 2820,
+   "y": 760,
+   "fields": {
+    "model": "z-ai/glm-5.3-flash",
+    "system": "You are a song-description auditor. The input gives a SONG CARD - the genre, instruments, tempo, mood, vocal type and section structure a song was composed to - then the marker 'SONG DESCRIPTION (FROM THE RECORDING):' and the description a music model produced from listening to the recording. The describing model never saw the card. Compare the description against the card field by field, in this format and nothing else:\nGENRE: MATCH, or DRIFTED (card <genre>, heard <genre>)\nINSTRUMENTS: <n> of <m> heard (name any carded instrument the description does not mention, and any prominent instrument it adds)\nTEMPO: MATCH, or OFF (card <tempo>, heard <tempo>)\nMOOD: MATCH, or DRIFTED (card <mood>, heard <mood>)\nVOCAL: MATCH, or WRONG (card <vocal type>, heard <vocal type>)\nSECTIONS: MATCH, or LOST (the description's section labels, in order, against the card's)\nVERDICT: <one of: SONG AS CARDED, SOUND DRIFTED, VOCAL WRONG, SECTIONS LOST, UNREADABLE>\nDETAIL: <one sentence naming the largest mismatch, or what matched best if none does>\nVerdict precedence: UNREADABLE if the description is missing, garbled or not a song description; otherwise SECTIONS LOST if the section labels differ in content or order; otherwise VOCAL WRONG if the vocal type differs; otherwise SOUND DRIFTED if genre, instruments, tempo or mood differ; otherwise SONG AS CARDED. Judge what the description says the recording contains, not the card's intentions.",
+    "maxTokens": "2400",
+    "reasoningEffort": "low"
+   },
+   "w": 280,
+   "name": "Audit the description",
+   "sizes": {
+    "system": 150
+   }
+  },
+  {
+   "id": "j3",
+   "type": "join",
+   "x": 3220,
+   "y": 760,
+   "fields": {
+    "sep": "\n\nDESCRIPTION AUDIT:\n"
+   },
+   "w": 200,
+   "name": "Add the audit"
+  },
+  {
+   "id": "audit",
+   "type": "decide",
+   "x": 3620,
+   "y": 120,
+   "fields": {
+    "model": "perplexity/pplx-decider-v1.2",
+    "mode": "choose",
+    "question": "The text gives a SONG CARD - the genre, instruments, tempo, mood, vocal type and section structure a song was composed to - then after the marker 'SONG DESCRIPTION (FROM THE RECORDING):' the description a music model produced from listening to the recording, then after 'DESCRIPTION AUDIT:' an auditor's field-by-field comparison. Which verdict fits? 'song as carded' means every field of the description matches the card. 'sound drifted' means the genre, instruments, tempo or mood came back different while the voice and sections held. 'vocal wrong' means the singing voice differs from the card. 'sections lost' means the section labels differ in content or order. 'unreadable' means the description is missing, garbled or not a song description at all. Judge what the description says the recording contains, not the card's intentions.",
+    "options": "song as carded\nsound drifted\nvocal wrong\nsections lost\nunreadable"
+   },
+   "w": 280,
+   "name": "Rate the description",
+   "sizes": {
+    "question": 130
+   }
+  },
+  {
+   "id": "editor",
+   "type": "llm",
+   "x": 3620,
+   "y": 760,
+   "fields": {
+    "model": "z-ai/glm-5.3-flash",
+    "system": "You write the second-round music-generator prompt for this song-description test. The input gives the SONG CARD, the round-1 SONG DESCRIPTION and the DESCRIPTION AUDIT of what the first recording got wrong. Write ONE paragraph, at most 80 words: a complete generation prompt that restates the card's genre, vocal type, instruments, tempo and mood in full, and turns every failure the audit names into an explicit demand (name the field and the correction, e.g. 'the cello must be clearly audible under the second verse', 'keep the sections exactly Verse, Chorus, Verse, Chorus'). The prompt must stand alone - the generator never sees the card. Gated rule: if the audit's VERDICT is SONG AS CARDED, add no corrections and invent no changes - restate the card faithfully and ask for the identical song again. Never mention the audit, the card, descriptions or verdicts in your output. Output only the prompt.",
+    "maxTokens": "1200",
+    "reasoningEffort": "low"
+   },
+   "w": 280,
+   "name": "Write the fix brief",
+   "sizes": {
+    "system": 150
+   }
+  },
+  {
+   "id": "song2",
+   "type": "music",
+   "x": 4020,
+   "y": 700,
+   "fields": {
+    "model": "minimax/music-3",
+    "instrumental": "False",
+    "response_format": "mp3"
+   },
+   "w": 260,
+   "name": "Record the corrected song"
+  },
+  {
+   "id": "trim2",
+   "type": "trim",
+   "x": 4420,
+   "y": 760,
+   "fields": {
+    "start": "0",
+    "length": "90"
+   },
+   "w": 240,
+   "name": "Trim the corrected recording"
+  },
+  {
+   "id": "desc2",
+   "type": "transcribe",
+   "x": 4720,
+   "y": 800,
+   "fields": {
+    "model": "ace-music/song-description",
+    "language": "auto"
+   },
+   "w": 260,
+   "name": "Describe the corrected song"
+  },
+  {
+   "id": "j4",
+   "type": "join",
+   "x": 4420,
+   "y": 1100,
+   "fields": {
+    "sep": "\n\nSONG DESCRIPTION (FROM THE RECORDING):\n"
+   },
+   "w": 200,
+   "name": "Card and corrected description"
+  },
+  {
+   "id": "auditor2",
+   "type": "llm",
+   "x": 4820,
+   "y": 1100,
+   "fields": {
+    "model": "z-ai/glm-5.3-flash",
+    "system": "You are a song-description auditor. The input gives a SONG CARD - the genre, instruments, tempo, mood, vocal type and section structure a song was composed to - then the marker 'SONG DESCRIPTION (FROM THE RECORDING):' and the description a music model produced from listening to the recording. The describing model never saw the card. Compare the description against the card field by field, in this format and nothing else:\nGENRE: MATCH, or DRIFTED (card <genre>, heard <genre>)\nINSTRUMENTS: <n> of <m> heard (name any carded instrument the description does not mention, and any prominent instrument it adds)\nTEMPO: MATCH, or OFF (card <tempo>, heard <tempo>)\nMOOD: MATCH, or DRIFTED (card <mood>, heard <mood>)\nVOCAL: MATCH, or WRONG (card <vocal type>, heard <vocal type>)\nSECTIONS: MATCH, or LOST (the description's section labels, in order, against the card's)\nVERDICT: <one of: SONG AS CARDED, SOUND DRIFTED, VOCAL WRONG, SECTIONS LOST, UNREADABLE>\nDETAIL: <one sentence naming the largest mismatch, or what matched best if none does>\nVerdict precedence: UNREADABLE if the description is missing, garbled or not a song description; otherwise SECTIONS LOST if the section labels differ in content or order; otherwise VOCAL WRONG if the vocal type differs; otherwise SOUND DRIFTED if genre, instruments, tempo or mood differ; otherwise SONG AS CARDED. Judge what the description says the recording contains, not the card's intentions.",
+    "maxTokens": "2400",
+    "reasoningEffort": "low"
+   },
+   "w": 280,
+   "name": "Re-audit the description",
+   "sizes": {
+    "system": 150
+   }
+  }
+ ],
+ "links": [
+  {
+   "id": "l1",
+   "from": {
+    "node": "brief",
+    "port": "text"
+   },
+   "to": {
+    "node": "director",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l2",
+   "from": {
+    "node": "brief",
+    "port": "text"
+   },
+   "to": {
+    "node": "j0",
+    "port": "a"
+   }
+  },
+  {
+   "id": "l3",
+   "from": {
+    "node": "director",
+    "port": "text"
+   },
+   "to": {
+    "node": "j0",
+    "port": "b"
+   }
+  },
+  {
+   "id": "l4",
+   "from": {
+    "node": "j0",
+    "port": "text"
+   },
+   "to": {
+    "node": "lyricist",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l5",
+   "from": {
+    "node": "director",
+    "port": "text"
+   },
+   "to": {
+    "node": "j1",
+    "port": "a"
+   }
+  },
+  {
+   "id": "l6",
+   "from": {
+    "node": "lyricist",
+    "port": "text"
+   },
+   "to": {
+    "node": "j1",
+    "port": "b"
+   }
+  },
+  {
+   "id": "l7",
+   "from": {
+    "node": "j1",
+    "port": "text"
+   },
+   "to": {
+    "node": "producer",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l8",
+   "from": {
+    "node": "producer",
+    "port": "text"
+   },
+   "to": {
+    "node": "song",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l9",
+   "from": {
+    "node": "lyricist",
+    "port": "text"
+   },
+   "to": {
+    "node": "song",
+    "port": "lyrics"
+   }
+  },
+  {
+   "id": "l10",
+   "from": {
+    "node": "song",
+    "port": "audio"
+   },
+   "to": {
+    "node": "trim1",
+    "port": "audio"
+   }
+  },
+  {
+   "id": "l11",
+   "from": {
+    "node": "trim1",
+    "port": "audio"
+   },
+   "to": {
+    "node": "desc1",
+    "port": "audio"
+   }
+  },
+  {
+   "id": "l12",
+   "from": {
+    "node": "director",
+    "port": "text"
+   },
+   "to": {
+    "node": "j2",
+    "port": "a"
+   }
+  },
+  {
+   "id": "l13",
+   "from": {
+    "node": "desc1",
+    "port": "text"
+   },
+   "to": {
+    "node": "j2",
+    "port": "b"
+   }
+  },
+  {
+   "id": "l14",
+   "from": {
+    "node": "j2",
+    "port": "text"
+   },
+   "to": {
+    "node": "auditor",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l15",
+   "from": {
+    "node": "j2",
+    "port": "text"
+   },
+   "to": {
+    "node": "j3",
+    "port": "a"
+   }
+  },
+  {
+   "id": "l16",
+   "from": {
+    "node": "auditor",
+    "port": "text"
+   },
+   "to": {
+    "node": "j3",
+    "port": "b"
+   }
+  },
+  {
+   "id": "l17",
+   "from": {
+    "node": "j3",
+    "port": "text"
+   },
+   "to": {
+    "node": "audit",
+    "port": "text"
+   }
+  },
+  {
+   "id": "l18",
+   "from": {
+    "node": "j3",
+    "port": "text"
+   },
+   "to": {
+    "node": "editor",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l19",
+   "from": {
+    "node": "editor",
+    "port": "text"
+   },
+   "to": {
+    "node": "song2",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l20",
+   "from": {
+    "node": "lyricist",
+    "port": "text"
+   },
+   "to": {
+    "node": "song2",
+    "port": "lyrics"
+   }
+  },
+  {
+   "id": "l21",
+   "from": {
+    "node": "song2",
+    "port": "audio"
+   },
+   "to": {
+    "node": "trim2",
+    "port": "audio"
+   }
+  },
+  {
+   "id": "l22",
+   "from": {
+    "node": "trim2",
+    "port": "audio"
+   },
+   "to": {
+    "node": "desc2",
+    "port": "audio"
+   }
+  },
+  {
+   "id": "l23",
+   "from": {
+    "node": "director",
+    "port": "text"
+   },
+   "to": {
+    "node": "j4",
+    "port": "a"
+   }
+  },
+  {
+   "id": "l24",
+   "from": {
+    "node": "desc2",
+    "port": "text"
+   },
+   "to": {
+    "node": "j4",
+    "port": "b"
+   }
+  },
+  {
+   "id": "l25",
+   "from": {
+    "node": "j4",
+    "port": "text"
+   },
+   "to": {
+    "node": "auditor2",
+    "port": "prompt"
+   }
+  }
+ ],
+ "nid": 22,
+ "lid": 27,
+ "view": {
+  "panX": 20,
+  "panY": 20,
+  "scale": 0.36
+ }
+}

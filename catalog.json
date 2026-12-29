@@ -621,6 +621,15 @@
       "edit": "Upload one upright six-string diagram with the thick nut at the top and low E on the left. In Practice question, try “How can I avoid sounding the muted string as I strum?”",
       "check": "Read from low E to high E. An X means skip and a ring means open. Count spaces down to each dot for its fret. A number inside a dot names a finger.",
       "caution": "Use a single open-position shape without a capo or a barre. Crop out unrelated material before uploading."
+    },
+    "describe-the-song": {
+      "title": "Describe a song from its sound",
+      "task": "Card a song's genre, instruments, tempo, mood, voice and sections, record it, then have a music model describe the recording back and check every field against the card.",
+      "first": "brief",
+      "revision": "music",
+      "edit": "Choose a song subject with a distinctive sound - an unusual instrument, a duet, a spoken bridge - so the description has something definite to catch or miss.",
+      "check": "Listen to the final song and read its description against the card field by field: genre, each instrument, tempo, mood, vocal type and the section labels in order.",
+      "caution": "The description step cannot run live yet: the provider's transcription endpoint rejects this model today (400 Unsupported transcription model), so a run stops at that step until the model is served there. The run notes carry the probe evidence."
     }
   },
   "Puzzles and games": {
