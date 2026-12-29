@@ -1,0 +1,443 @@
+{
+ "v": 1,
+ "nodes": [
+  {
+   "id": "c1",
+   "type": "comment",
+   "x": 40,
+   "y": 390,
+   "fields": {
+    "text": "Transcribe a tune into a score\n\nCompose a short instrumental tune from an exact written score, record it, then recover the notation from the sound and compare the two note by note.\n\nStart with Melody brief. Play the final recording and read its score bar by bar against the card: same key, tempo and chords, and every pitch in its bar."
+   },
+   "w": 320,
+   "name": "Start here"
+  },
+  {
+   "id": "brief",
+   "type": "text",
+   "x": 40,
+   "y": 780,
+   "fields": {
+    "text": "A short original instrumental tune: a bright harbour-side dance melody for solo fiddle over a plucked double bass, in a major key, at a steady dance tempo, eight bars long, cheerful and unhurried. One clear melodic line and one chord per bar."
+   },
+   "w": 300,
+   "name": "Melody brief"
+  },
+  {
+   "id": "director",
+   "type": "llm",
+   "x": 460,
+   "y": 360,
+   "fields": {
+    "model": "z-ai/glm-5.3-flash",
+    "system": "You are the director of a music transcription test. From the brief, compose ONE short original instrumental melody and write its MELODY CARD in exactly this format and nothing else:\nKEY: <key, e.g. D major>\nMETER: <e.g. 4/4>\nTEMPO: <beats per minute, a whole number> BPM\nBARS: 8\nCHORDS: | <one chord symbol per bar, 8 bars, separated by | > |\nABC:\nX:1\nM:4/4\nL:1/8\nQ:1/4=<the same tempo>\nK:<the same key, ABC form>\n<the melody in ABC notation, bar lines as |, exactly 8 bars>\nRules: one melodic line only, no chords or double stops in the ABC; quarter and eighth notes only; every bar's durations sum to the meter; use only notes in the key (sharps or flats that belong to the key signature are fine, no accidentals); the chord symbols must harmonise with each bar's melody; the ABC must be complete, valid and playable as written. The card is the ground truth the recording will be judged against, so write music a single lead instrument can actually play.",
+    "maxTokens": "1200",
+    "reasoningEffort": "low"
+   },
+   "w": 280,
+   "name": "Card the melody",
+   "sizes": {
+    "system": 150
+   }
+  },
+  {
+   "id": "producer",
+   "type": "llm",
+   "x": 860,
+   "y": 360,
+   "fields": {
+    "model": "z-ai/glm-5.3-flash",
+    "system": "You write one compact music-generator prompt for an instrumental performance of the melody on the input MELODY CARD. A single paragraph, at most 60 words: name the lead instrument and the accompaniment from the brief behind the card, the card's key, tempo and meter, and the mood; demand the melody played exactly once through, one clear melodic line, no vocals, no intro, no outro, no improvisation or added runs. Do not reproduce the ABC notation. Output only the prompt.",
+    "maxTokens": "400",
+    "reasoningEffort": "low"
+   },
+   "w": 280,
+   "name": "Brief the performer",
+   "sizes": {
+    "system": 150
+   }
+  },
+  {
+   "id": "tune",
+   "type": "music",
+   "x": 1260,
+   "y": 300,
+   "fields": {
+    "model": "minimax/music-3",
+    "instrumental": "True",
+    "response_format": "mp3"
+   },
+   "w": 260,
+   "name": "Perform the tune"
+  },
+  {
+   "id": "trim1",
+   "type": "trim",
+   "x": 1620,
+   "y": 370,
+   "fields": {
+    "start": "0",
+    "length": "90"
+   },
+   "w": 240,
+   "name": "Trim the recording"
+  },
+  {
+   "id": "score1",
+   "type": "transcribe",
+   "x": 1960,
+   "y": 410,
+   "fields": {
+    "model": "ace-music/score-transcription",
+    "language": "auto"
+   },
+   "w": 260,
+   "name": "Transcribe the score"
+  },
+  {
+   "id": "j1",
+   "type": "join",
+   "x": 1620,
+   "y": 760,
+   "fields": {
+    "sep": "\n\nTRANSCRIBED SCORE (ABC):\n"
+   },
+   "w": 200,
+   "name": "Card and recovered score"
+  },
+  {
+   "id": "auditor",
+   "type": "llm",
+   "x": 2020,
+   "y": 760,
+   "fields": {
+    "model": "z-ai/glm-5.3-flash",
+    "system": "You are a notation auditor. The input gives a MELODY CARD - the exact ABC notation of a composed tune - then the marker 'TRANSCRIBED SCORE (ABC):' and the ABC notation a transcription model recovered from a recording of that tune. The transcription model never saw the card. Compare the two notations exactly, in this format and nothing else:\nKEY: MATCH, or DRIFTED (card <key>, heard <key>)\nTEMPO: MATCH, or OFF (card <bpm>, heard <bpm>)\nMETER: MATCH, or DRIFTED (card <meter>, heard <meter>)\nPITCHES: <n> of <N> notes match (count every note in order across all bars; an octave error is a wrong pitch)\nRHYTHM: MATCH, or BROKEN (name the first bar whose durations differ or fail to sum to the meter)\nCHORDS: <n> of <bar count> bars match (compare the chord symbol of each bar in order)\nVERDICT: <one of: SCORE RECOVERED, PITCHES DRIFTED, RHYTHM BROKEN, CHORDS WRONG, UNREADABLE>\nDETAIL: <one sentence naming the first bar that differs and how, or what matched best if none does>\nVerdict precedence: UNREADABLE if the transcription is missing, garbled or not ABC notation; otherwise PITCHES DRIFTED if any pitch differs; otherwise RHYTHM BROKEN if any duration or bar sum differs; otherwise CHORDS WRONG if any bar's chord differs; otherwise SCORE RECOVERED. Judge the notation, not the performance.",
+    "maxTokens": "2400",
+    "reasoningEffort": "low"
+   },
+   "w": 280,
+   "name": "Audit the notation",
+   "sizes": {
+    "system": 150
+   }
+  },
+  {
+   "id": "j2",
+   "type": "join",
+   "x": 2400,
+   "y": 760,
+   "fields": {
+    "sep": "\n\nNOTATION AUDIT:\n"
+   },
+   "w": 200,
+   "name": "Add the audit"
+  },
+  {
+   "id": "audit",
+   "type": "decide",
+   "x": 2780,
+   "y": 120,
+   "fields": {
+    "model": "perplexity/pplx-decider-v1.2",
+    "mode": "choose",
+    "question": "The text gives a MELODY CARD with the exact ABC notation of a composed tune, then after the marker 'TRANSCRIBED SCORE (ABC):' the ABC notation a transcription model recovered from a recording of that tune, then after 'NOTATION AUDIT:' an auditor's note-by-note comparison. Which verdict fits? 'score recovered' means key, tempo, meter, the full pitch sequence, the rhythm and every bar's chord match the card. 'pitches drifted' means at least one pitch in the recovered notation differs from the card. 'rhythm broken' means the pitches match but a duration or a bar's beat total differs. 'chords wrong' means melody and rhythm match but at least one bar's chord symbol differs. 'unreadable' means the recovered text is missing, garbled or not ABC notation at all. Judge the notation that came back, not the performance.",
+    "options": "score recovered\npitches drifted\nrhythm broken\nchords wrong\nunreadable"
+   },
+   "w": 280,
+   "name": "Rate the transcription",
+   "sizes": {
+    "question": 130
+   }
+  },
+  {
+   "id": "editor",
+   "type": "llm",
+   "x": 2780,
+   "y": 760,
+   "fields": {
+    "model": "z-ai/glm-5.3-flash",
+    "system": "You write the second-round music-generator prompt for this transcription test. The input gives the MELODY CARD, the round-1 TRANSCRIBED SCORE and the NOTATION AUDIT of what the first performance got wrong. Write ONE paragraph, at most 80 words: a complete performance brief that restates the card's key, tempo, meter, lead instrument, accompaniment and mood, and turns every failure the audit names into an explicit performance demand (name the bar and the correction, e.g. 'in bar 5 the melody must fall to A, not rise to B'). The brief must stand alone - the performer never sees the card. Gated rule: if the audit's VERDICT is SCORE RECOVERED, add no corrections and invent no changes - restate the card faithfully and demand the identical performance again. Never mention the audit, the card, scores or verdicts in your output. Output only the brief.",
+    "maxTokens": "1200",
+    "reasoningEffort": "low"
+   },
+   "w": 280,
+   "name": "Write the fix brief",
+   "sizes": {
+    "system": 150
+   }
+  },
+  {
+   "id": "tune2",
+   "type": "music",
+   "x": 3180,
+   "y": 700,
+   "fields": {
+    "model": "minimax/music-3",
+    "instrumental": "True",
+    "response_format": "mp3"
+   },
+   "w": 260,
+   "name": "Perform the corrected tune"
+  },
+  {
+   "id": "trim2",
+   "type": "trim",
+   "x": 3580,
+   "y": 760,
+   "fields": {
+    "start": "0",
+    "length": "90"
+   },
+   "w": 240,
+   "name": "Trim the corrected recording"
+  },
+  {
+   "id": "score2",
+   "type": "transcribe",
+   "x": 3960,
+   "y": 800,
+   "fields": {
+    "model": "ace-music/score-transcription",
+    "language": "auto"
+   },
+   "w": 260,
+   "name": "Transcribe the corrected tune"
+  },
+  {
+   "id": "j4",
+   "type": "join",
+   "x": 3580,
+   "y": 1100,
+   "fields": {
+    "sep": "\n\nTRANSCRIBED SCORE (ABC):\n"
+   },
+   "w": 200,
+   "name": "Card and corrected score"
+  },
+  {
+   "id": "auditor2",
+   "type": "llm",
+   "x": 3960,
+   "y": 1100,
+   "fields": {
+    "model": "z-ai/glm-5.3-flash",
+    "system": "You are a notation auditor. The input gives a MELODY CARD - the exact ABC notation of a composed tune - then the marker 'TRANSCRIBED SCORE (ABC):' and the ABC notation a transcription model recovered from a recording of that tune. The transcription model never saw the card. Compare the two notations exactly, in this format and nothing else:\nKEY: MATCH, or DRIFTED (card <key>, heard <key>)\nTEMPO: MATCH, or OFF (card <bpm>, heard <bpm>)\nMETER: MATCH, or DRIFTED (card <meter>, heard <meter>)\nPITCHES: <n> of <N> notes match (count every note in order across all bars; an octave error is a wrong pitch)\nRHYTHM: MATCH, or BROKEN (name the first bar whose durations differ or fail to sum to the meter)\nCHORDS: <n> of <bar count> bars match (compare the chord symbol of each bar in order)\nVERDICT: <one of: SCORE RECOVERED, PITCHES DRIFTED, RHYTHM BROKEN, CHORDS WRONG, UNREADABLE>\nDETAIL: <one sentence naming the first bar that differs and how, or what matched best if none does>\nVerdict precedence: UNREADABLE if the transcription is missing, garbled or not ABC notation; otherwise PITCHES DRIFTED if any pitch differs; otherwise RHYTHM BROKEN if any duration or bar sum differs; otherwise CHORDS WRONG if any bar's chord differs; otherwise SCORE RECOVERED. Judge the notation, not the performance.",
+    "maxTokens": "2400",
+    "reasoningEffort": "low"
+   },
+   "w": 280,
+   "name": "Re-audit the notation",
+   "sizes": {
+    "system": 150
+   }
+  }
+ ],
+ "links": [
+  {
+   "id": "l1",
+   "from": {
+    "node": "brief",
+    "port": "text"
+   },
+   "to": {
+    "node": "director",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l2",
+   "from": {
+    "node": "director",
+    "port": "text"
+   },
+   "to": {
+    "node": "producer",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l3",
+   "from": {
+    "node": "producer",
+    "port": "text"
+   },
+   "to": {
+    "node": "tune",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l4",
+   "from": {
+    "node": "tune",
+    "port": "audio"
+   },
+   "to": {
+    "node": "trim1",
+    "port": "audio"
+   }
+  },
+  {
+   "id": "l5",
+   "from": {
+    "node": "trim1",
+    "port": "audio"
+   },
+   "to": {
+    "node": "score1",
+    "port": "audio"
+   }
+  },
+  {
+   "id": "l6",
+   "from": {
+    "node": "director",
+    "port": "text"
+   },
+   "to": {
+    "node": "j1",
+    "port": "a"
+   }
+  },
+  {
+   "id": "l7",
+   "from": {
+    "node": "score1",
+    "port": "text"
+   },
+   "to": {
+    "node": "j1",
+    "port": "b"
+   }
+  },
+  {
+   "id": "l8",
+   "from": {
+    "node": "j1",
+    "port": "text"
+   },
+   "to": {
+    "node": "auditor",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l9",
+   "from": {
+    "node": "j1",
+    "port": "text"
+   },
+   "to": {
+    "node": "j2",
+    "port": "a"
+   }
+  },
+  {
+   "id": "l10",
+   "from": {
+    "node": "auditor",
+    "port": "text"
+   },
+   "to": {
+    "node": "j2",
+    "port": "b"
+   }
+  },
+  {
+   "id": "l11",
+   "from": {
+    "node": "j2",
+    "port": "text"
+   },
+   "to": {
+    "node": "audit",
+    "port": "text"
+   }
+  },
+  {
+   "id": "l12",
+   "from": {
+    "node": "j2",
+    "port": "text"
+   },
+   "to": {
+    "node": "editor",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l13",
+   "from": {
+    "node": "editor",
+    "port": "text"
+   },
+   "to": {
+    "node": "tune2",
+    "port": "prompt"
+   }
+  },
+  {
+   "id": "l14",
+   "from": {
+    "node": "tune2",
+    "port": "audio"
+   },
+   "to": {
+    "node": "trim2",
+    "port": "audio"
+   }
+  },
+  {
+   "id": "l15",
+   "from": {
+    "node": "trim2",
+    "port": "audio"
+   },
+   "to": {
+    "node": "score2",
+    "port": "audio"
+   }
+  },
+  {
+   "id": "l16",
+   "from": {
+    "node": "director",
+    "port": "text"
+   },
+   "to": {
+    "node": "j4",
+    "port": "a"
+   }
+  },
+  {
+   "id": "l17",
+   "from": {
+    "node": "score2",
+    "port": "text"
+   },
+   "to": {
+    "node": "j4",
+    "port": "b"
+   }
+  },
+  {
+   "id": "l18",
+   "from": {
+    "node": "j4",
+    "port": "text"
+   },
+   "to": {
+    "node": "auditor2",
+    "port": "prompt"
+   }
+  }
+ ],
+ "nid": 20,
+ "lid": 20,
+ "view": {
+  "panX": 20,
+  "panY": 20,
+  "scale": 0.4
+ }
+}
